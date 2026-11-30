@@ -1,0 +1,757 @@
+{
+  "id": 929,
+  "pattern": "2->3->5->3",
+  "topic": "スマートデバイス、ガラケー",
+  "subtopics": [
+    "Android",
+    "SIMフリー端末",
+    "iPhone",
+    "ウェアラブル端末",
+    "ガラケー",
+    "スマートフォン",
+    "スマートフォンアクセサリー",
+    "タブレット端末",
+    "格安スマホ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "もとかず（男性）",
+    "ほのか（女性）",
+    "ちえ（女性）",
+    "めぐ（女性）",
+    "しおん（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しおん",
+        "めぐ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "もとかず"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ちえ",
+          "ほのか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しおん",
+        "ちえ",
+        "ほのか",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちえ",
+          "ほのか"
+        ]
+      },
+      "members": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しおん（男性）",
+      "text": "俺の婆ちゃん、まだガラケーやねん。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "めぐ（女性）",
+      "text": "そうなんや。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しおん（男性）",
+      "text": "LINEしてほしいから、そろそろスマホを持ってもらいたいと思ってんねんけど。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "めぐ（女性）",
+      "text": "けど？",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しおん（男性）",
+      "text": "かたくなに、スマホを拒否するねん。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "めぐ（女性）",
+      "text": "なんで？",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しおん（男性）",
+      "text": "使い方がわからんからって。電話しか使わんからって。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "めぐ（女性）",
+      "text": "婆ちゃん言うても、そんな歳ちゃうやろ？",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しおん（男性）",
+      "text": "まだ65歳やねん。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "めぐ（女性）",
+      "text": "えー、まだまだ若いやん。珍しいな、ガラケーでいいって。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しおん（男性）",
+      "text": "ガラケーも、いつまでサービス続くかわからんやんって言うてるねんけど。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "めぐ（女性）",
+      "text": "今が一番若い訳やし、それこそあと5年経ったらますます理解ができひんくなるよな。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しおん（男性）",
+      "text": "せやねん。それ言うてるねんけど。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "めぐ（女性）",
+      "text": "簡単スマホみたいなのもあるしな。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しおん（男性）",
+      "text": "せやな、まずはそれからでもええよな。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "めぐ（女性）",
+      "text": "うん、まずはガラケーからの脱出やな。",
+      "subtopic": "ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "もとかず（男性）",
+      "text": "やっほー！何話してんの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しおん（男性）",
+      "text": "婆ちゃんにいかにスマホを持たせるか。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "めぐ（女性）",
+      "text": "そしたらやっぱ、アンドロイドになるか。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しおん（男性）",
+      "text": "そりゃ、そうやろう。いきなりアイフォンはハードル高すぎ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もとかず（男性）",
+      "text": "アンドロイドの方が、いろんな機種あるし。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "めぐ（女性）",
+      "text": "なんか、大竹しのぶがコマーシャルしてたスマホあったよな。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しおん（男性）",
+      "text": "らくらくフォンやろ。今もあるんかな。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もとかず（男性）",
+      "text": "あれな、一長一短やで。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "めぐ（女性）",
+      "text": "それ、私に聞かれても使い方わからんわ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もとかず（男性）",
+      "text": "せやねん。らくらくフォン特有の操作やから、俺らにしたらよーわからんねん。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しおん（男性）",
+      "text": "なるほどな。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "めぐ（女性）",
+      "text": "普通のスマホやけど、かんたんモードになるのあるよな。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もとかず（男性）",
+      "text": "それ、いいやん！",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しおん（男性）",
+      "text": "婆ちゃん連れて、ショップに行くかなー。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "めぐ（女性）",
+      "text": "うんうん、半ば強引に連れて行かんとあかんかもな。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちえ（女性）",
+      "text": "おっつー。やっと10分休憩やわ。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ほのか（女性）",
+      "text": "お疲れー。同じくやっと10分休憩。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "もとかず（男性）",
+      "text": "お疲れー。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "めぐ（女性）",
+      "text": "さっきの話の続きやけど、格安スマホとかで十分ちゃう？",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "しおん（男性）",
+      "text": "確かに。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ちえ（女性）",
+      "text": "えっ、スマホ変えるん？",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しおん（男性）",
+      "text": "うん、婆ちゃんがな。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちえ（女性）",
+      "text": "私、格安スマホやけど、何にも困ることないで。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ほのか（女性）",
+      "text": "うんうん。ＵＱとか楽天とか店舗あるやろ。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "めぐ（女性）",
+      "text": "そうそう。わからんとこ、教えてくれるで。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しおん（男性）",
+      "text": "俺auやから、UQがいいかもな。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちえ（女性）",
+      "text": "私UQやけど、何にも問題ないで。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "めぐ（女性）",
+      "text": "金額、だいぶ安いしなー。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "もとかず（男性）",
+      "text": "駅前のイオンにUQ入ってたで。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しおん（男性）",
+      "text": "これを機会に俺も格安、検討してみようかな。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "もとかず（男性）",
+      "text": "いいと思う！",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ちえ（女性）",
+      "text": "あ、もう休憩終わるわ。ほな行くね！",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ほのか（女性）",
+      "text": "あっという間やん。ほなね。",
+      "subtopic": "格安スマホ",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "めぐ（女性）",
+      "text": "ところで、みんなスマホケースってどんなタイプの使ってるん？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しおん（男性）",
+      "text": "一番シンプルな外側だけのん。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "もとかず（男性）",
+      "text": "俺は、裏にリングついてるのがマスト。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "しおん（男性）",
+      "text": "リング、置いた時に安定悪ない？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "もとかず（男性）",
+      "text": "落とす方が怖いから。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "めぐ（女性）",
+      "text": "女子は手帳タイプが圧倒的に多いねんなぁ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "しおん（男性）",
+      "text": "手帳タイプ、なんかダサい。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "めぐ（女性）",
+      "text": "私も、重たいし見た目もあんまり好きじゃない。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "もとかず（男性）",
+      "text": "俺の妹は、裏側が透けててそこに推しのカードとか入れてるわ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "めぐ（女性）",
+      "text": "確かに、今の学生の子とかそれ多いよな。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "もとかず（男性）",
+      "text": "いや、俺の妹、十分に社会人やけどな。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "しおん（男性）",
+      "text": "そういえば、画面保護シール貼ってる？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "めぐ（女性）",
+      "text": "貼ってるよ。100均で買ったやつ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "もとかず（男性）",
+      "text": "えっ、そんなんで効果あるん？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "めぐ（女性）",
+      "text": "ショップの店員さんから聞いてんけど、効果変わらんらしいで。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "しおん（男性）",
+      "text": "そうなん！ほなら、100均でいいか。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "めぐ（女性）",
+      "text": "ただ、アンドロイドの機種のシールないかも。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "もとかず（男性）",
+      "text": "確かに。アイフォン用のしか見たことないわ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ほのかは、しおんが祖母にLINEをしてほしいからスマホを持ってもらいたいと考えていると思っているか。",
+      "correct_answer": "ほのかは、しおんが祖母にLINEをしてほしいからスマホを持ってもらいたいと思っていることを知らない。",
+      "wrong_answer": "しおんは、祖母にLINEをしてほしいからスマホを持ってもらいたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "めぐは、しおんが祖母にLINEをしてほしいからスマホを持ってもらいたいと考えていると思っているか。",
+      "correct_answer": "めぐは、しおんが祖母にLINEをしてほしいからスマホを持ってもらいたいと思っていると思っている。",
+      "wrong_answer": "めぐは、しおんが祖母にLINEをしてほしいからスマホを持ってもらいたいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ほのかは、しおんの祖母が65歳だと思っているか。",
+      "correct_answer": "ほのかは、しおんの祖母が65歳だということを知らない。",
+      "wrong_answer": "しおんの祖母は65歳だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "もとかずは、しおんの祖母が65歳だと思っているか。",
+      "correct_answer": "もとかずは、しおんの祖母が65歳だということを知らない。",
+      "wrong_answer": "もとかずは、しおんの祖母が65歳だというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ほのかは、めぐがらくらくフォンの使い方がわからないと思っているか。",
+      "correct_answer": "ほのかは、めぐがらくらくフォンの使い方がわからないことを知らない。",
+      "wrong_answer": "めぐは、らくらくフォンの使い方がわからない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もとかずは、めぐがらくらくフォンの使い方がわからないと思っているか。",
+      "correct_answer": "もとかずは、めぐがらくらくフォンの使い方がわからないと思っている。",
+      "wrong_answer": "もとかずは、めぐがらくらくフォンの使い方がわからないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ほのかは、めぐがスマホの画面保護シールを100均で買ったと思っているか。",
+      "correct_answer": "ほのかは、めぐがスマホの画面保護シールを100均で買ったことを知らない。",
+      "wrong_answer": "めぐは、スマホの画面保護シールを100均で買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もとかずは、めぐがスマホの画面保護シールを100均で買ったと思っているか。",
+      "correct_answer": "もとかずは、めぐがスマホの画面保護シールを100均で買ったと思っている。",
+      "wrong_answer": "もとかずは、めぐがスマホの画面保護シールを100均で買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ほのかは、もとかずが100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがないと思っているか。",
+      "correct_answer": "ほのかは、もとかずが100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがないことを知らない。",
+      "wrong_answer": "もとかずは、100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ちえは、もとかずが100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがないと思っているか。",
+      "correct_answer": "ちえは、もとかずが100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがないことを知らない。",
+      "wrong_answer": "ちえは、もとかずが100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがないと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しおんは、祖母に何をしてほしいからスマホを持ってもらいたいと思っているのか。",
+        "answer": "しおんは、祖母にLINEをしてほしいからスマホを持ってもらいたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しおんの祖母は何歳か。",
+        "answer": "しおんの祖母は65歳だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "めぐは、何の使い方がわからないのか。",
+        "answer": "めぐは、らくらくフォンの使い方がわからない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "めぐは、スマホの画面保護シールをどこで買ったか。",
+        "answer": "めぐは、スマホの画面保護シールを100均で買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もとかずは、100均にあるスマホの画面保護シールは何用のものしか見たことがないのか。",
+        "answer": "もとかずは、100均にあるスマホの画面保護シールはアイフォン用のものしか見たことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しおんは、祖母に何をしてほしいからスマホを持ってもらいたいと思っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しおんの祖母は何歳か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "めぐは、何の使い方がわからないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "めぐは、スマホの画面保護シールをどこで買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もとかずは、100均にあるスマホの画面保護シールは何用のものしか見たことがないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "めぐ",
+        "もとかず"
+      ]
+    }
+  ]
+}

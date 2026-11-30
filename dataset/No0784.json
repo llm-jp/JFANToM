@@ -1,0 +1,599 @@
+{
+  "id": 784,
+  "pattern": "3->2",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 3,
+  "characters": [
+    "りょう（男性）",
+    "かずあき（男性）",
+    "むねよし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずあき",
+        "むねよし",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "むねよし"
+        ]
+      },
+      "members": [
+        "かずあき",
+        "りょう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "りょう（男性）",
+      "text": "俺、ついに昨日からデビットカードを使い始めたんだ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "かずあき（男性）",
+      "text": "お、そうなんだ。俺は3年前から使ってるけど、とても便利だよ。見た目もかっこいいし。何色？俺は黒。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "むねよし（男性）",
+      "text": "俺は赤。黒もかっこいいよな。クレジットって銀行口座があれば審査なしでも作れるんだっけ？",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずあき（男性）",
+      "text": "そうだよ、デビットは銀行口座があれば作れる。だから僕は銀行口座を開設したと同時にデビットカードを作ったよ。俺の使ってる三菱UFJは還元率が高くてとても気に入ってる。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "りょう（男性）",
+      "text": "かずあきは三菱なんだ。俺はりそな銀行のデビットだよ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずあき（男性）",
+      "text": "なんでりそな銀行のデビットカードにしたの？",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "りょう（男性）",
+      "text": "バイト先の会社が、振り込みのためにりそな銀行の口座を作って欲しいって言ってきたから。だから口座作って、じゃあデビットもこのタイミングで作りますかってなって。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "むねよし（男性）",
+      "text": "りょうはなんで三菱のデビットカードにしたの？やっぱり還元率？",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "りょう（男性）",
+      "text": "俺はどこの会社のデビットを作るか悩んでて、親に相談したら親が三菱使ってて、すごくいいよって言うから、俺も三菱のデビットカード作った。だから、デビットほしさに口座開設したって感じ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かずあき（男性）",
+      "text": "そうだったんだ。たしかに親が使ってていいって言われたら安心するよね。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "むねよし（男性）",
+      "text": "わかんないことあっても相談できるしね。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りょう（男性）",
+      "text": "ネットで物買う時ってさ、クレジットの番号入力して買ったりとか、ペイペイとか連携して買えたりするじゃん？俺今までクレジット持ってなかったから全部手数料払って現金で買ってたんだよね。すごく不便だと思ってて、デビットカードでネットショッピングとかしたいんだけど、できるかな？",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずあき（男性）",
+      "text": "できるできる。クレジットっていうところにデビットカードの番号を入力すればいいんだよ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "むねよし（男性）",
+      "text": "俺一回それキャッシュカードの口座番号入力しちゃってエラーが出てパニックになったことある。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずあき（男性）",
+      "text": "あはは。むねよしならありそう。りょう、デビットカードの番号だからな。間違えんなよ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りょう（男性）",
+      "text": "ああ、ていうか、最初はちょっと怖いから、買う時一緒にやってほしい。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずあき（男性）",
+      "text": "ああ、いいよ。一緒にやろう。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "むねよし（男性）",
+      "text": "りょうが使ってるのってアイフォンだろ？俺もアイフォンじゃん？Apple Payにデビットを登録したら便利だぜ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りょう（男性）",
+      "text": "どういうこと？それ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "むねよし（男性）",
+      "text": "いや、まだいいか。まずデビットでネットショッピングできるようになってからだよね、そういうのは。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りょう（男性）",
+      "text": "そうだね。でもやってみたいからまた詳しく教えてよ。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "むねよし（男性）",
+      "text": "おっけー。え、やばいもうこんな時間！あと5分で数学の授業始まるから行くね！",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずあき（男性）",
+      "text": "うぃー。",
+      "subtopic": "デビットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りょう（男性）",
+      "text": "かずあきは交通系カードは何使ってる？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かずあき（男性）",
+      "text": "俺はSuicaかな。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りょう（男性）",
+      "text": "へー。何でSuicaにしたの？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずあき（男性）",
+      "text": "JERポイントが貯まるから。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りょう（男性）",
+      "text": "ポイント貯まったら何ができるの？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずあき（男性）",
+      "text": "んー、駅ビルとかで買い物する時に使える。俺はいつもそのポイントでスタバ飲んでる。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りょう（男性）",
+      "text": "いいなーそれ。かずあきは毎日通勤で電車使ってるからすごくたくさんポイント貯まるでしょ。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かずあき（男性）",
+      "text": "ああ、結構貯まるぜ。しかも乗り換えあるからな。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りょう（男性）",
+      "text": "じゃあ交通系はかずあきはSuicaがおすすめ？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずあき（男性）",
+      "text": "うん。そうだね。あとペンギンが可愛いよな。Suicaペンギン。俺動物好きだから。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りょう（男性）",
+      "text": "そこにも動物好きが発動するんだ。かずあきはいつもいくらチャージしてる？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずあき（男性）",
+      "text": "俺は1万かな。定期も買ってるんだけど。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りょう（男性）",
+      "text": "そうだよな。毎日同じ駅で乗って同じ駅で降りるんだから、定期がお得だよな。1万円は休日に遊ぶ時に電車乗る時のため？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずあき（男性）",
+      "text": "うん、それもあるし、営業だからさ、俺。まずは会社に出勤するんだけど、その後は色んなところ回るから。それで電車乗る時のため。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りょう（男性）",
+      "text": "あ、なるほどな！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずあき（男性）",
+      "text": "だから遊ぶ時よりも仕事で電車乗る時の方が多いよ。1万円もすぐなくなっちゃう。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りょう（男性）",
+      "text": "じゃあ本当にたくさん電車乗ってるんだね。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずあき（男性）",
+      "text": "ああ、もう毎日毎日数え切れないほどに。だからマジでポイント貯まるのよ。Suicaにしてめっちゃよかったよ。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りょう（男性）",
+      "text": "それ聞いたら俺もSuicaにしたくなっちゃったな。今までICOCA使ってて、東京の電車もそれで乗れるけど、せっかくだから首都圏のやつにしたいなと思ってなんだ。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずあき（男性）",
+      "text": "ああ、前まで関西住んでたもんな。俺も最初はPASMOと迷ったけど、Suicaにしてよかったかな。あくまで俺は、の話だけど。他の会社は他の会社できっといいところがあると思うし。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りょう（男性）",
+      "text": "そうだな、かずあきの意見も受け入れつつ、他にも色々調べてから決めることにするよ。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずあき（男性）",
+      "text": "うん、そうしてみな。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "りょう（男性）",
+      "text": "ところでさ、Suicaペンギンってどんなポーズしてるっけ？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずあき（男性）",
+      "text": "え、急だな。毎日カード見てるのに覚えてないの？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りょう（男性）",
+      "text": "いや、スマホに入れてるからカード見ずに改札通ってる。だから見てない。今ふと気になっちゃった。カードにペンギンがいるかどうかもわかんない。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずあき（男性）",
+      "text": "どんなポーズだろ。陽気なポーズだったような気がするけどな。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りょう（男性）",
+      "text": "なんかすげー気になってきた。調べてすっきりしよ。",
+      "subtopic": "Suica",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "むねよしは、かずあきが交通系カードはSuicaを使っていると思っているか。",
+      "correct_answer": "むねよしは、かずあきが交通系カードはSuicaを使っていることを知らない。",
+      "wrong_answer": "かずあきは交通系カードはSuicaを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずあきは、かずあきが交通系カードはSuicaを使っていると思っているか。",
+      "correct_answer": "かずあきは、かずあきが交通系カードはSuicaを使っていると思っている。",
+      "wrong_answer": "かずあきは、かずあきが交通系カードはSuicaを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "むねよしは、かずあきがJERポイントが貯まるからSuicaにしたと思っているか。",
+      "correct_answer": "むねよしは、かずあきがJERポイントが貯まるからSuicaにしたことを知らない。",
+      "wrong_answer": "かずあきはJERポイントが貯まるからSuicaにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずあきは、かずあきがJERポイントが貯まるからSuicaにしたと思っているか。",
+      "correct_answer": "かずあきは、かずあきがJERポイントが貯まるからSuicaにしたと思っている。",
+      "wrong_answer": "かずあきは、かずあきがJERポイントが貯まるからSuicaにしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "むねよしは、かずあきがSuicaのポイントでスタバを飲んでいると思っているか。",
+      "correct_answer": "むねよしは、かずあきがSuicaのポイントでスタバを飲んでいることを知らない。",
+      "wrong_answer": "かずあきはSuicaのポイントでスタバを飲んでいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずあきは、かずあきがSuicaのポイントでスタバを飲んでいると思っているか。",
+      "correct_answer": "かずあきは、かずあきがSuicaのポイントでスタバを飲んでいると思っている。",
+      "wrong_answer": "かずあきは、かずあきがSuicaのポイントでスタバを飲んでいることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "むねよしは、かずあきがSuicaにいつも1万円チャージしていると思っているか。",
+      "correct_answer": "むねよしは、かずあきがSuicaにいつも1万円チャージしていることを知らない。",
+      "wrong_answer": "かずあきはSuicaにいつも1万円チャージしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずあきは、かずあきがSuicaにいつも1万円チャージしていると思っているか。",
+      "correct_answer": "かずあきは、かずあきがSuicaにいつも1万円チャージしていると思っている。",
+      "wrong_answer": "かずあきは、かずあきがSuicaにいつも1万円チャージしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "むねよしは、りょうが前まで関西に住んでいたと思っているか。",
+      "correct_answer": "むねよしは、りょうが前まで関西に住んでいたことを知らない。",
+      "wrong_answer": "りょうは前まで関西に住んでいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かずあきは、りょうが前まで関西に住んでいたと思っているか。",
+      "correct_answer": "かずあきは、りょうが前まで関西に住んでいたと思っている。",
+      "wrong_answer": "かずあきは、りょうが前まで関西に住んでいたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずあきは交通系カードは何を使っているか。",
+        "answer": "かずあきは交通系カードはSuicaを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずあきはなぜSuicaにしたか。",
+        "answer": "かずあきはJERポイントが貯まるからSuicaにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずあきはSuicaのポイントで何を飲んでいるか。",
+        "answer": "かずあきはSuicaのポイントでスタバを飲んでいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずあきはSuicaにいつもいくらチャージしているか。",
+        "answer": "かずあきはSuicaにいつも1万円チャージしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りょうは前までどこに住んでいたか。",
+        "answer": "りょうは前まで関西に住んでいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずあきは交通系カードは何を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずあきはなぜSuicaにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずあきはSuicaのポイントで何を飲んでいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずあきはSuicaにいつもいくらチャージしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りょうは前までどこに住んでいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "りょう"
+      ]
+    }
+  ]
+}

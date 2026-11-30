@@ -1,0 +1,607 @@
+{
+  "id": 642,
+  "pattern": "2->4",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たもつ（男性）",
+    "じゅりあ（女性）",
+    "ますひろ（男性）",
+    "きよか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きよか",
+          "ますひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよか",
+        "じゅりあ",
+        "たもつ",
+        "ますひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たもつ（男性）",
+      "text": "じゅりあ、Instagram始めたんだね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅりあ（女性）",
+      "text": "うん、まだ登録して2週間だけどね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たもつ（男性）",
+      "text": "なんで始めようって思ったの？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "じゅりあ（女性）",
+      "text": "ママ友に誘われたの。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たもつ（男性）",
+      "text": "やってる人、多いもんね。俺の周りも結構やってる人いるなー。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "じゅりあ（女性）",
+      "text": "うんうん、私もそれまで全然知らなかったんだけど、同級生ママの半分以上がやってた。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たもつ（男性）",
+      "text": "へー、そんなに多いんだね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "じゅりあ（女性）",
+      "text": "あと、お店のホームページがインスタってこともあるよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たもつ（男性）",
+      "text": "あるね、あれ見ようと思っても登録してないと見れないでしょ？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "じゅりあ（女性）",
+      "text": "そうそう、このお店気になるって思って、見ようと思っても会員登録してくださいって今まで出てた。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たもつ（男性）",
+      "text": "そっか、じゃあ登録してからいろいろ見れた？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "じゅりあ（女性）",
+      "text": "うんうん、見れたよ。もっと早く登録しとけばよかったって思ってる。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たもつ（男性）",
+      "text": "フォロー機能使ってる？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "じゅりあ（女性）",
+      "text": "使ってるよー、タイムラインに流れてくるから便利だよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たもつ（男性）",
+      "text": "うん、使い始めて2週間にしては、結構使いこなしてるんじゃない？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "じゅりあ（女性）",
+      "text": "そうかな？ストーリーズってよくきくけど、あれって消えるんだよね？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たもつ（男性）",
+      "text": "24時間で投稿が消えるやつだね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅりあ（女性）",
+      "text": "そうそう、あれってどこに載ってるの？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たもつ（男性）",
+      "text": "見たい人のホーム画面の丸いアイコンをタップすると見れるよ。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "じゅりあ（女性）",
+      "text": "そんなに簡単だったんだ。でもまだほとんど見る専門で、投稿は最初の1回だけっていうね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たもつ（男性）",
+      "text": "ゆっくり覚えていけばいいと思うよ。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "じゅりあ（女性）",
+      "text": "ハッシュタグも分かんないし、投稿について覚えるのはまだまだかかりそう。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たもつ（男性）",
+      "text": "最初はみんな、そんなもんだよ。俺で分かることなら教えてるから、いつでもきいて。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "じゅりあ（女性）",
+      "text": "ありがとう。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ますひろ（男性）",
+      "text": "二人ともお待たせー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きよか（女性）",
+      "text": "すっかり遅くなっちゃった、ごめんね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "じゅりあ（女性）",
+      "text": "二人とも待ってたよー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たもつ（男性）",
+      "text": "LINEで連絡もらってたから、大丈夫。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じゅりあ（女性）",
+      "text": "LINEって便利だよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ますひろ（男性）",
+      "text": "電話かけれない場所でも連絡できるしね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きよか（女性）",
+      "text": "その時見れなくても後から見れるしね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たもつ（男性）",
+      "text": "相手が自分のメッセージ見たかどうかも分かるし。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "じゅりあ（女性）",
+      "text": "グループラインなら、みんなに一斉に連絡できるしね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ますひろ（男性）",
+      "text": "子供の写真や動画も俺の親に送れるようになって、便利になった。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たもつ（男性）",
+      "text": "確かに、昔は一回一回メールに添付してたもんなー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きよか（女性）",
+      "text": "しかもメールって、1回で送れる容量少なかったよね？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たもつ（男性）",
+      "text": "そうそう、送ろうと思っても送れないこと結構あった。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "じゅりあ（女性）",
+      "text": "家族グループ作ってたら、一気に送れるしね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きよか（女性）",
+      "text": "グループラインは、私もいくつもあるなー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "じゅりあ（女性）",
+      "text": "うんうん、私も何個もある。なんだかんだで増えるよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ますひろ（男性）",
+      "text": "俺ら4人のもあるしね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たもつ（男性）",
+      "text": "アルバム機能も便利だよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じゅりあ（女性）",
+      "text": "私、家族グループで作ってるよ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きよか（女性）",
+      "text": "私も作ってる。便利な時代だよねー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ますひろ（男性）",
+      "text": "でもたまに知り合いから、データ移行失敗したって話きくと怖くなる。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たもつ（男性）",
+      "text": "あー、たまにきくね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅりあ（女性）",
+      "text": "私この前やったんだけど、ちょっとドキドキしちゃったもん。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きよか（女性）",
+      "text": "その気持ち、わかるかも。でもメールアドレスとパスワード覚えてたら大丈夫じゃない？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ますひろ（男性）",
+      "text": "あとバックアップかな。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たもつ（男性）",
+      "text": "俺、来月スマホ買い替えようと思ってるから、もう一回やり方しっかり調べようっと。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じゅりあ（女性）",
+      "text": "うんうん、それがいいかも。",
+      "subtopic": "LINE",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "きよかは、じゅりあがInstagramに登録して、まだ２週間だと思っているか。",
+      "correct_answer": "きよかは、じゅりあがInstagramに登録して、まだ２週間なことを知らない。",
+      "wrong_answer": "じゅりあはInstagramに登録して、まだ２週間だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "じゅりあは、じゅりあがInstagramに登録して、まだ２週間だと思っているか。",
+      "correct_answer": "じゅりあは、じゅりあがInstagramに登録して、まだ２週間なと思っている。",
+      "wrong_answer": "じゅりあは、じゅりあがInstagramに登録して、まだ２週間なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "きよかは、じゅりあの同級生ママの半分以上がInstagramを使っていたと思っているか。",
+      "correct_answer": "きよかは、じゅりあの同級生ママの半分以上がInstagramを使っていたことを知らない。",
+      "wrong_answer": "じゅりあの同級生ママの半分以上がInstagramを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たもつは、じゅりあの同級生ママの半分以上がInstagramを使っていたと思っているか。",
+      "correct_answer": "たもつは、じゅりあの同級生ママの半分以上がInstagramを使っていたと思っている。",
+      "wrong_answer": "たもつは、じゅりあの同級生ママの半分以上がInstagramを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きよかは、じゅりあがInstagramを始める前、お店のホームページをみようとすると会員登録をしてくださいと出たと思っているか。",
+      "correct_answer": "きよかは、じゅりあがInstagramを始める前、お店のホームページをみようとすると会員登録をしてくださいと出たことを知らない。",
+      "wrong_answer": "じゅりあがInstagramを始める前、お店のホームページをみようとすると、会員登録をしてくださいと出た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "じゅりあは、じゅりあがInstagramを始める前、お店のホームページをみようとすると会員登録をしてくださいと出たと思っているか。",
+      "correct_answer": "じゅりあは、じゅりあがInstagramを始める前、お店のホームページをみようとすると会員登録をしてくださいと出たと思っている。",
+      "wrong_answer": "じゅりあは、じゅりあがInstagramを始める前、お店のホームページをみようとすると会員登録をしてくださいと出たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きよかは、たもつがInstagramのストーリーズが24時間で消えることを知っていると思っているか。",
+      "correct_answer": "きよかは、たもつがInstagramのストーリーズが24時間で消えることを知っていることを知らない。",
+      "wrong_answer": "たもつはInstagramのストーリーズが24時間で消えることを知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ますひろは、たもつがInstagramのストーリーズが24時間で消えることを知っていると思っているか。",
+      "correct_answer": "ますひろは、たもつがInstagramのストーリーズが24時間で消えることを知っていることを知らない。",
+      "wrong_answer": "ますひろは、たもつがInstagramのストーリーズが24時間で消えることを知っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きよか（女性）は、じゅりあがInstagramは見る専門で、投稿は1回だと思っているか。",
+      "correct_answer": "きよかは、じゅりあがInstagramは見る専門で、投稿は1回だということを知らない。",
+      "wrong_answer": "じゅりあはInstagramは見る専門で、投稿は1回した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たもつ（女性）は、じゅりあがInstagramは見る専門で、投稿は1回だと思っているか。",
+      "correct_answer": "たもつは、じゅりあがInstagramは見る専門で、投稿は1回だというと思っている。",
+      "wrong_answer": "たもつは、じゅりあがInstagramは見る専門で、投稿は1回だということを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅりあはInstagramに登録して、まだどれくらいか。",
+        "answer": "じゅりあはInstagramに登録して、まだ２週間だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "じゅりあの同級生ママのどれくらい以上がInstagramを使っていたか。",
+        "answer": "じゅりあの同級生ママの半分以上がInstagramを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "じゅりあがInstagramを始める前、お店のホームページをみようとすると、何をしてくださいと出たか。",
+        "answer": "じゅりあがInstagramを始める前、お店のホームページをみようとすると、会員登録をしてくださいと出た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たもつはInstagramの何が24時間で消えることを知っているか。",
+        "answer": "たもつはInstagramのストーリーズが24時間で消えることを知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "じゅりあはInstagramは見る専門で、投稿は何回したか。",
+        "answer": "じゅりあはInstagramは見る専門で、投稿は1回した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅりあはInstagramに登録して、まだどれくらいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "じゅりあの同級生ママのどれくらい以上がInstagramを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "じゅりあがInstagramを始める前、お店のホームページをみようとすると、何をしてくださいと出たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たもつはInstagramの何が24時間で消えることを知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "じゅりあはInstagramは見る専門で、投稿は何回したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅりあ",
+        "たもつ"
+      ]
+    }
+  ]
+}

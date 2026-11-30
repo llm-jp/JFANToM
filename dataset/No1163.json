@@ -1,0 +1,631 @@
+{
+  "id": 1163,
+  "pattern": "2->3->5",
+  "topic": "音楽",
+  "subtopics": [
+    "DTM",
+    "K-POP、アジア",
+    "カラオケ",
+    "ギター、ベース",
+    "クラシック",
+    "ジャズ",
+    "ドラム、打楽器",
+    "バンド",
+    "ピアノ、キーボード",
+    "ライブ、コンサート",
+    "作詞、作曲",
+    "合唱、声楽",
+    "吹奏楽",
+    "楽器全般",
+    "洋楽",
+    "管弦楽、オーケストラ",
+    "邦楽"
+  ],
+  "character_count": 5,
+  "characters": [
+    "まい（女性）",
+    "きょうこ（女性）",
+    "みきこ（女性）",
+    "ひろこ（女性）",
+    "ひでよし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ひろこ",
+        "まい"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みきこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "きょうこ",
+          "ひでよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きょうこ",
+        "ひでよし",
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "まい（女性）",
+      "text": "おーい、ひろこー！あれ？イヤホンつけてるから気づいてないかな？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろこ（女性）",
+      "text": "うん？なに？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まい（女性）",
+      "text": "一緒に帰ろう！ところで今、イヤホンつけて、何聴いてたの？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろこ（女性）",
+      "text": "Fantastic Plastic MachineのQLASSIXっていうアルバム。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まい（女性）",
+      "text": "何それ？洋楽？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろこ（女性）",
+      "text": "違う違う。邦楽。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "まい（女性）",
+      "text": "へー。どんな感じ？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろこ（女性）",
+      "text": "えっと、クラシックの名曲をエレクトロニックアレンジしたアルバムなの。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "まい（女性）",
+      "text": "へー。新しいんだか、古いんだかわかんないね。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろこ（女性）",
+      "text": "本当だよね。まいは、どんなのを聴くの？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まい（女性）",
+      "text": "私はねえ、Mrs. GREEN APPLE。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろこ（女性）",
+      "text": "お。今、すごく流行ってるよね。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まい（女性）",
+      "text": "そうなんだよー。嬉しんだけどさ、おかげで、ライブのチケット、取りづらくなっちゃって大変だよー。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろこ（女性）",
+      "text": "あはは、わかるー。そういう時って、複雑な気持ちになるよね。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まい（女性）",
+      "text": "本当だよー。あー、ライラックのイントロ、生で聴いて盛り上がりたいのになー。",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろこ（女性）",
+      "text": "あ、知ってる、その曲！イントロすごくかっこ良いよね！",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まい（女性）",
+      "text": "でしょでしょー？あ、ちょっと待って。前歩いてるの、みきこじゃない？",
+      "subtopic": "邦楽",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろこ（女性）",
+      "text": "あ、本当だ！みきこー！一緒に帰ろうー？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "みきこ（女性）",
+      "text": "あれ？まいとひろこだ。良いよー、一緒に帰ろう！",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まい（女性）",
+      "text": "やったー！でも、あれ？今日、部活は？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みきこ（女性）",
+      "text": "休みー。音楽室のメンテナンスだって。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まい（女性）",
+      "text": "そうだったんだー。そういえば、みきこの部活って合唱部だっけ？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みきこ（女性）",
+      "text": "違うよ、吹奏楽部。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まい（女性）",
+      "text": "あ、そっか！吹奏楽部か。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろこ（女性）",
+      "text": "確か、金管楽器の担当だったよね？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みきこ（女性）",
+      "text": "うん。チューバっていう、大きい金管楽器だよ。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まい（女性）",
+      "text": "へー、大きい楽器を扱うなんてすごいね。重くないの？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "みきこ（女性）",
+      "text": "めっちゃ重いよ。おかげで腕の力ついたもん。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まい（女性）",
+      "text": "えー！そんなにー！？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひろこ（女性）",
+      "text": "そりゃつくよー。私、中学の時、ホルン吹いてたけど、あれでもそれなりに重かったもん。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "みきこ（女性）",
+      "text": "ホルン吹いてたんだ？高校では吹奏楽やらないの？",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろこ（女性）",
+      "text": "うん。私は演奏するより、聴く方が得意だなって悟ったから。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みきこ（女性）",
+      "text": "あはは。そうなんだー。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まい（女性）",
+      "text": "私は演奏するならフルートかな！軽そうだし。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "みきこ（女性）",
+      "text": "お！今度、体験入部する？いつでも大歓迎だよ。",
+      "subtopic": "吹奏楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きょうこ（女性）",
+      "text": "ねぇ、そこの3人！ちょっと待ってー！",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひでよし（男性）",
+      "text": "おーい、3人とも、今帰りかー？",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まい（女性）",
+      "text": "あれ？ひでよしときょうこだ。どうしたのー？",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きょうこ（女性）",
+      "text": "私たち、バンドの練習してから帰ろうと思ってたんだけど、メンバーの半数が急に来られなくなっちゃって。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひでよし（男性）",
+      "text": "そうなんだよー。それで、カラオケで歌の練習だけして帰ろうって話になってさ。でも、人数多い方が楽しいし、一緒にどうかなって。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まい（女性）",
+      "text": "え！良いの！？行きたい行きたい！",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひろこ（女性）",
+      "text": "良いねぇ。私も行こうかな。きょうこの歌声も聴きたいし。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きょうこ（女性）",
+      "text": "あはは、良いよ。リクエストも受け付けるよ。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まい（女性）",
+      "text": "本当！？じゃぁ、Adoの曲とか歌ってほしい！",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きょうこ（女性）",
+      "text": "うーん、上手く歌えるかどうかわからないけど、頑張るよ。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みきこ（女性）",
+      "text": "私も参加して良いかな？",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひでよし（男性）",
+      "text": "もちろん！みんなで行こうよ。その方が絶対盛り上がるし。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まい（女性）",
+      "text": "よし、じゃぁ決定！",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みきこ（女性）",
+      "text": "カラオケ行くのなんて、本当に久々だから楽しみだなー。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろこ（女性）",
+      "text": "私も！よし、今日は歌いまくるぞー。",
+      "subtopic": "カラオケ",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "きょうこは、ひろこがイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていたと思っているか。",
+      "correct_answer": "きょうこは、ひろこがイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていたことを知らない。",
+      "wrong_answer": "ひろこはイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひでよしは、ひろこがイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていたと思っているか。",
+      "correct_answer": "ひでよしは、ひろこがイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていたことを知らない。",
+      "wrong_answer": "ひでよしは、ひろこがイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "きょうこは、まいがMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えていると思っているか。",
+      "correct_answer": "きょうこは、まいがMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えていることを知らない。",
+      "wrong_answer": "まいはMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひろこは、まいがMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えていると思っているか。",
+      "correct_answer": "ひろこは、まいがMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えていると思っている。",
+      "wrong_answer": "ひろこは、まいがMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きょうこは、みきこが今日音楽室のメンテナンスで部活が休みだったと思っているか。",
+      "correct_answer": "きょうこは、みきこが今日音楽室のメンテナンスで部活が休みだったことを知らない。",
+      "wrong_answer": "みきこは今日音楽室のメンテナンスで部活が休みだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろこは、みきこが今日音楽室のメンテナンスで部活が休みだったと思っているか。",
+      "correct_answer": "ひろこは、みきこが今日音楽室のメンテナンスで部活が休みだったと思っている。",
+      "wrong_answer": "ひろこは、みきこが今日音楽室のメンテナンスで部活が休みだったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きょうこは、みきこがチューバという大きい金管楽器を担当していると思っているか。",
+      "correct_answer": "きょうこは、みきこがチューバという大きい金管楽器を担当していることを知らない。",
+      "wrong_answer": "みきこはチューバという大きい金管楽器を担当している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひでよしは、みきこがチューバという大きい金管楽器を担当していると思っているか。",
+      "correct_answer": "ひでよしは、みきこがチューバという大きい金管楽器を担当していることを知らない。",
+      "wrong_answer": "ひでよしは、みきこがチューバという大きい金管楽器を担当していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きょうこは、ひろこが中学の時にホルンを吹いていたと思っているか。",
+      "correct_answer": "きょうこは、ひろこが中学の時にホルンを吹いていたことを知らない。",
+      "wrong_answer": "ひろこは中学の時にホルンを吹いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひろこは、ひろこが中学の時にホルンを吹いていたと思っているか。",
+      "correct_answer": "ひろこは、ひろこが中学の時にホルンを吹いていたと思っている。",
+      "wrong_answer": "ひろこは、ひろこが中学の時にホルンを吹いていたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろこはイヤホンでFantastic Plastic Machineの何というアルバムを聴いていたか。",
+        "answer": "ひろこはイヤホンでFantastic Plastic MachineのQLASSIXというアルバムを聴いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まいはどのアーティストのライブのチケットが取りづらくなって大変だと考えているか。",
+        "answer": "まいはMrs. GREEN APPLEのライブのチケットが取りづらくなって大変だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みきこは今日どこのメンテナンスで部活が休みだったか。",
+        "answer": "みきこは今日音楽室のメンテナンスで部活が休みだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みきこは何という大きい金管楽器を担当しているか。",
+        "answer": "みきこはチューバという大きい金管楽器を担当している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひろこはいつホルンを吹いていたか。",
+        "answer": "ひろこは中学の時にホルンを吹いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろこはイヤホンでFantastic Plastic Machineの何というアルバムを聴いていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まいはどのアーティストのライブのチケットが取りづらくなって大変だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みきこは今日どこのメンテナンスで部活が休みだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みきこは何という大きい金管楽器を担当しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひろこはいつホルンを吹いていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろこ",
+        "まい",
+        "みきこ"
+      ]
+    }
+  ]
+}

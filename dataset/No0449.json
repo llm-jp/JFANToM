@@ -1,0 +1,670 @@
+{
+  "id": 449,
+  "pattern": "2->4->2->4",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "きよみ（女性）",
+    "かよこ（女性）",
+    "ひろみち（男性）",
+    "さいこ（女性）",
+    "のりよし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かよこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きよみ",
+          "さいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かよこ",
+        "きよみ",
+        "さいこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "さいこ",
+          "ひろみち"
+        ]
+      },
+      "members": [
+        "かよこ",
+        "きよみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "のりよし",
+          "ひろみち"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かよこ",
+        "きよみ",
+        "のりよし",
+        "ひろみち"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かよこ（女性）",
+      "text": "携帯ってどこの使ってるの？",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろみち（男性）",
+      "text": "最近ソフトバンクにしたよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かよこ（女性）",
+      "text": "変えたんだ。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろみち（男性）",
+      "text": "iPhoneのキャンペーンがあったからさ。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かよこ（女性）",
+      "text": "やっぱり2年縛りとかはあるの？",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろみち（男性）",
+      "text": "2年使って返却するとその後の分は払わなくていいっていうやつ。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かよこ（女性）",
+      "text": "なんかすごいお得そうだね。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろみち（男性）",
+      "text": "携帯変えたいの？",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かよこ（女性）",
+      "text": "安いから楽天モバイルだったけど、最近ちょいちょい実家に行くようになって、実家って田舎だから楽天だと電波悪いんだよね。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろみち（男性）",
+      "text": "へー、大体どこでもカバーされてるのかと思ったら違うんだな。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かよこ（女性）",
+      "text": "うん、だからやっぱり大手キャリアがいいのかもなって気になってるよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろみち（男性）",
+      "text": "きよみ、さいこ、こっちこっち。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さいこ（女性）",
+      "text": "遅れてごめんね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きよみ（女性）",
+      "text": "ちょっと道間違えちゃって。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろみち（男性）",
+      "text": "大丈夫だよ。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かよこ（女性）",
+      "text": "今携帯変えようかなって思っててね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さいこ（女性）",
+      "text": "私はもうずっとドコモだな。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きよみ（女性）",
+      "text": "ドコモって安い？",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さいこ（女性）",
+      "text": "正直あんまりよく分かってない。昔家族で入ってそのままって感じ。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろみち（男性）",
+      "text": "ahamoなら結構安いんじゃないの？",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "きよみ（女性）",
+      "text": "今ドコモミニとかもよくCMやってるよね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さいこ（女性）",
+      "text": "みんなのほうがよく知ってるね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かよこ（女性）",
+      "text": "月々いくらぐらいのイメージ？",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さいこ（女性）",
+      "text": "1万円まではいかないかな。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろみち（男性）",
+      "text": "一回マイページとかで契約内容見てみたら？",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さいこ（女性）",
+      "text": "ほんとはそうしないといけないよね。あれ、ごめん。私もう行かなきゃ、こんな時間なの気づかなかった。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひろみち（男性）",
+      "text": "よかったら駅まで送るよ。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かよこ（女性）",
+      "text": "二人とも気をつけてね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きよみ（女性）",
+      "text": "またゆっくり話そうね。",
+      "subtopic": "ドコモ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かよこ（女性）",
+      "text": "きよみは携帯会社どこ？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きよみ（女性）",
+      "text": "私はずーっとおんなじ。au。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かよこ（女性）",
+      "text": "auって使っててどう？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きよみ（女性）",
+      "text": "特に不満はないかな。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かよこ（女性）",
+      "text": "私全然知らないんだけど、auって安いの？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きよみ（女性）",
+      "text": "旦那が全部やってくれてるから任せてるけど、家のネットとかauペイとかなんだかんだ組み合わせで得になってるらしいよ。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かよこ（女性）",
+      "text": "旦那さんそういうの強いんだね。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きよみ（女性）",
+      "text": "私は全然うといんだけどさ。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かよこ（女性）",
+      "text": "もう娘ちゃんにも携帯持たせてる？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きよみ（女性）",
+      "text": "うん、やっぱり女の子は色々心配だから。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かよこ（女性）",
+      "text": "分かる、位置情報把握したいよね。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きよみ（女性）",
+      "text": "そう。それでポボ？みたいなプランで格安で持たせてる。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かよこ（女性）",
+      "text": "通信料節約できるのはいいよね。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひろみち（男性）",
+      "text": "ただいま。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かよこ（女性）",
+      "text": "お帰り、お疲れ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きよみ（女性）",
+      "text": "あれ、のりよし？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろみち（男性）",
+      "text": "駅で会ったから連れてきたよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のりよし（男性）",
+      "text": "邪魔じゃなかった？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かよこ（女性）",
+      "text": "そんなわけないよ、その代わり携帯のこと教えて。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "のりよし（男性）",
+      "text": "携帯？ワイモバイルだよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きよみ（女性）",
+      "text": "ワイモバイルってすごい安いイメージあるよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "のりよし（男性）",
+      "text": "うーん、でもデータ無制限のほうがよかったかなって最近は思ってるよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ひろみち（男性）",
+      "text": "無制限じゃないんだ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "のりよし（男性）",
+      "text": "そう。あとつい長電話したときはむっちゃ高くなる。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "きよみ（女性）",
+      "text": "そうなんだ。ちょっとのつもりで話が長くなるときあるもんね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "かよこ（女性）",
+      "text": "うーん、よっぽどしっかり検討しないと、簡単には乗り換えられないなあ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のりよしは、ひろみちがiPhoneのキャンペーンでソフトバンクにしたと思っているか。",
+      "correct_answer": "のりよしは、ひろみちがiPhoneのキャンペーンでソフトバンクにしたことを知らない。",
+      "wrong_answer": "ひろみちは、iPhoneのキャンペーンでソフトバンクにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろみちは、ひろみちがiPhoneのキャンペーンでソフトバンクにしたと思っているか。",
+      "correct_answer": "ひろみちは、ひろみちがiPhoneのキャンペーンでソフトバンクにしたと思っている。",
+      "wrong_answer": "ひろみちは、ひろみちがiPhoneのキャンペーンでソフトバンクにしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のりよしは、かよこが楽天モバイルだが、実家だと電波が悪いと感じていると思っているか。",
+      "correct_answer": "のりよしは、かよこが楽天モバイルだが、実家だと電波が悪いことを知らない。",
+      "wrong_answer": "かよこは楽天モバイルだが、実家だと電波が悪い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きよみは、かよこが楽天モバイルだが、実家だと電波が悪いと感じていると思っているか。",
+      "correct_answer": "きよみは、かよこが楽天モバイルだが、実家だと電波が悪いことを知らない。",
+      "wrong_answer": "きよみは、かよこが楽天モバイルだが、実家だと電波が悪いと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のりよしは、さいこがずっとドコモの携帯を使っていると思っているか。",
+      "correct_answer": "のりよしは、さいこがずっとドコモの携帯を使っていることを知らない。",
+      "wrong_answer": "さいこは、ずっとドコモの携帯を使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かよこは、さいこがずっとドコモの携帯を使っていると思っているか。",
+      "correct_answer": "かよこは、さいこがずっとドコモの携帯を使っていると思っている。",
+      "wrong_answer": "かよこは、さいこがずっとドコモの携帯を使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のりよしは、きよみがネットやauペイなど組み合わせて、得をしていると思っているか。",
+      "correct_answer": "のりよしは、きよみがネットやauペイなど組み合わせて、得をしていることを知らない。",
+      "wrong_answer": "きよみは、ネットやauペイなど組み合わせて得をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かよこは、きよみがネットやauペイなど組み合わせて、得をしていると思っているか。",
+      "correct_answer": "かよこは、きよみがネットやauペイなど組み合わせて、得をしていると思っている。",
+      "wrong_answer": "かよこは、きよみがネットやauペイなど組み合わせて、得をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さいこは、のりよしがワイモバイルで、長電話すると高くなってると思っているか。",
+      "correct_answer": "さいこは、のりよしがワイモバイルで、長電話すると高くなることを知らない。",
+      "wrong_answer": "のりよしはワイモバイルで、長電話すると高くなる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かよこは、のりよしがワイモバイルで、長電話すると高くなってると思っているか。",
+      "correct_answer": "かよこは、のりよしがワイモバイルで、長電話すると高くなると思っている。",
+      "wrong_answer": "かよこは、のりよしがワイモバイルで、長電話すると高くなることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろみちは、何のキャンペーンでソフトバンクにしたか。",
+        "answer": "ひろみちは、iPhoneのキャンペーンでソフトバンクにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かよこはどのキャリアだが、実家だと電波が悪いか。",
+        "answer": "かよこは楽天モバイルだが、実家だと電波が悪い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さいこは、ずっとどこの携帯を使っているか。",
+        "answer": "さいこは、ずっとドコモの携帯を使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ",
+        "さいこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きよみは、何やauペイなど組み合わせて得をしているか。",
+        "answer": "きよみは、ネットやauペイなど組み合わせて得をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のりよしはワイモバイルで、何すると高くなるか。",
+        "answer": "のりよしはワイモバイルで、長電話すると高くなる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ",
+        "のりよし",
+        "ひろみち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろみちは、何のキャンペーンでソフトバンクにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かよこはどのキャリアだが、実家だと電波が悪いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さいこは、ずっとどこの携帯を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ",
+        "さいこ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きよみは、何やauペイなど組み合わせて得をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のりよしはワイモバイルで、何すると高くなるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かよこ",
+        "きよみ",
+        "のりよし",
+        "ひろみち"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "id": 758,
+  "pattern": "2->4->3->5",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ともみち（男性）",
+    "かの（女性）",
+    "まさよし（男性）",
+    "さだはる（男性）",
+    "まさのり（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ともみち",
+        "まさのり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだはる",
+          "まさよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ともみち"
+        ]
+      },
+      "members": [
+        "さだはる",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かの",
+          "ともみち"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かの",
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ともみち（男性）",
+      "text": "スカイプってもうなくなったんだった？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まさのり（男性）",
+      "text": "どうだったかな、なんかに統合されてなかったっけ。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ともみち（男性）",
+      "text": "そうだったかも。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まさのり（男性）",
+      "text": "ああ、マイクロソフトに買収されたんだよ。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ともみち（男性）",
+      "text": "じゃあ、今も一応はあるのか。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まさのり（男性）",
+      "text": "いや、もうサービスは終了して、チームスに集約されたらしい。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ともみち（男性）",
+      "text": "そうなのかー。昔バイトで使ってたことふっと思い出してさ。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まさのり（男性）",
+      "text": "バイトで？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ともみち（男性）",
+      "text": "友達のネットショップ手伝ってたんだけど、取引先とスカイプでやりとりしてたんだよね。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まさのり（男性）",
+      "text": "へー。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみち（男性）",
+      "text": "英語なんてできないから、ひたすら翻訳サイトで英文に直してメッセージ送ってたの、懐かしいな。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "さだはる（男性）",
+      "text": "お疲れー。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まさよし（男性）",
+      "text": "ども。コーラ要る？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まさのり（男性）",
+      "text": "もらうもらう、ありがとう。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ともみち（男性）",
+      "text": "さだはるって今もツイッターやってる？ていうかXか。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さだはる（男性）",
+      "text": "いや、この頃放置気味。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まさよし（男性）",
+      "text": "へー、なに上げてたの？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さだはる（男性）",
+      "text": "あー、釣りの記録。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まさのり（男性）",
+      "text": "Xって治安どうなん？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さだはる（男性）",
+      "text": "まあジャンルにもよるけど、よくはないかも。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まさよし（男性）",
+      "text": "やっぱそうなんだ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さだはる（男性）",
+      "text": "俺も変なのが沸いて、一気に萎えたんだよ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まさのり（男性）",
+      "text": "そうなんだ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ともみち（男性）",
+      "text": "フォロワーもけっこういたのにな。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まさよし（男性）",
+      "text": "自分も時々のぞくけど、関わりたくないのが一定数いるなー。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ともみち（男性）",
+      "text": "ちょいトイレ行くわ。さだはる、また鍵垢ででも始めたら、その時は教えてよ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まさのり（男性）",
+      "text": "いってらー。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさよし（男性）",
+      "text": "変なのが沸くって話だけど、うちの嫁もインスタやっててさ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さだはる（男性）",
+      "text": "そうだったな。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "まさよし（男性）",
+      "text": "飼ってるハムスターメインに上げてたんだけど、フォロワー7千人ぐらいいってたらしいんだよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさのり（男性）",
+      "text": "7千！",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さだはる（男性）",
+      "text": "相当じゃん。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まさよし（男性）",
+      "text": "まあいいカメラも買って、入れ込んでたからな。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まさのり（男性）",
+      "text": "今もずっとやってんの？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まさよし（男性）",
+      "text": "それがアンチに粘着されるようになって。英文で飼育環境がどうのこうのってめっちゃ言ってくるらしい。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さだはる（男性）",
+      "text": "うげーって感じ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まさよし（男性）",
+      "text": "「外国からコメントきた」って喜んで一生懸命翻訳してたら文句しか書いてなくて、へこんでたわ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まさのり（男性）",
+      "text": "気の毒だなー。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ともみち（男性）",
+      "text": "ども、ただいま。かのに会ったから一緒に来たよ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かの（女性）",
+      "text": "このメンバー久しぶりだから会いたいなって思って。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まさよし（男性）",
+      "text": "ほんと久しぶりだな。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まさのり（男性）",
+      "text": "かのってグループラインから消えてなかった？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かの（女性）",
+      "text": "スマホが壊れて、新しくしたときにラインの引継ぎが上手くいかなかったんだよ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともみち（男性）",
+      "text": "そうだったんだ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さだはる（男性）",
+      "text": "ライン消えるとかなり困るよな。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まさよし（男性）",
+      "text": "俺も前にトークのバックアップしてるつもりができてなくて、履歴消えて困ったことあったよ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさのり（男性）",
+      "text": "友達のラインならまだしも、仕事関係のラインでデータ消えるとぞっとする。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともみち（男性）",
+      "text": "そうだな、あと誤爆。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かの（女性）",
+      "text": "前に友達がまあまあな極秘情報をグループラインに送っちゃって、送られた側のほうが怖かったよ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さだはる（男性）",
+      "text": "すぐ消した？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かの（女性）",
+      "text": "それが削除と送信取消間違えて、自分で消せなくなったっていう。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まさのり（男性）",
+      "text": "やばすぎ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "かの（女性）",
+      "text": "幸いそれを悪用するようなメンバーじゃなかったから大事にはならなかったけどね。",
+      "subtopic": "LINE",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かのは、ともみちが友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていたと思っているか。",
+      "correct_answer": "かのは、ともみちが友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていたことを知らない。",
+      "wrong_answer": "ともみちは、友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "まさよしは、ともみちが友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていたと思っているか。",
+      "correct_answer": "まさよしは、ともみちが友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていたことを知らない。",
+      "wrong_answer": "まさよしは、ともみちが友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かのは、ともみちがSkypeで英語でやりとりするときに、メッセージを翻訳サイトで直していたと思っているか。",
+      "correct_answer": "かのは、ともみちがSkypeで英語でやりとりするときに、メッセージを翻訳サイトで直していたことを知らない。",
+      "wrong_answer": "ともみちは、Skypeで英語でやりとりするときに、メッセージを翻訳サイトで直していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まさよしは、ともみちがSkypeで英語でやりとりするときに、メッセージを翻訳サイトで直していたと思っているか。",
+      "correct_answer": "まさよしは、ともみちがSkypeで英語でやりとりするときに、メッセージを翻訳サイトで直していたことを知らない。",
+      "wrong_answer": "まさよしは、ともみちがSkypeで英語でやりとりするときに、メッセージを翻訳サイトで直していたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かのは、さだはるがXのアカウントをこの頃放置気味だと思っているか。",
+      "correct_answer": "かのは、さだはるがXのアカウントをこの頃放置気味なことを知らない。",
+      "wrong_answer": "さだはるは、Xのアカウントをこの頃放置気味だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さだはるは、さだはるがXのアカウントをこの頃放置気味だと思っているか。",
+      "correct_answer": "さだはるは、さだはるがXのアカウントをこの頃放置気味なと思っている。",
+      "wrong_answer": "さだはるは、さだはるがXのアカウントをこの頃放置気味なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かのは、さだはるがXに釣りの記録を上げていたと思っているか。",
+      "correct_answer": "かのは、さだはるがXに釣りの記録を上げていたことを知らない。",
+      "wrong_answer": "さだはるは、Xに釣りの記録を上げていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まさよしは、さだはるがXに釣りの記録を上げていたと思っているか。",
+      "correct_answer": "まさよしは、さだはるがXに釣りの記録を上げていたと思っている。",
+      "wrong_answer": "まさよしは、さだはるがXに釣りの記録を上げていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かのは、まさよしの妻がインスタをやっていると思っているか。",
+      "correct_answer": "かのは、まさよしの妻がインスタをやっていることを知らない。",
+      "wrong_answer": "まさよしの妻は、インスタをやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まさのりは、まさよしの妻がインスタをやっていると思っているか。",
+      "correct_answer": "まさのりは、まさよしの妻がインスタをやっていると思っている。",
+      "wrong_answer": "まさのりは、まさよしの妻がインスタをやっていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ともみちは、友達のネットショップを手伝っていたときに、誰とスカイプでやりとりしていたか。",
+        "answer": "ともみちは、友達のネットショップを手伝っていたときに、取引先とスカイプでやりとりしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "まさのり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ともみちは、Skypeで英語でやりとりするときに、メッセージを何で直していたか。",
+        "answer": "ともみちは、Skypeで英語でやりとりするときに、メッセージを翻訳サイトで直していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "まさのり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さだはるは、どのSNSのアカウントをこの頃放置気味か。",
+        "answer": "さだはるは、Xのアカウントをこの頃放置気味だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さだはるは、Xに何の記録を上げていたか。",
+        "answer": "さだはるは、Xに釣りの記録を上げていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まさよしの妻は、どのSNSをやっているか。",
+        "answer": "まさよしの妻は、インスタをやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "まさのり",
+        "まさよし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ともみちは、友達のネットショップを手伝っていたときに、誰とスカイプでやりとりしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "まさのり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ともみちは、Skypeで英語でやりとりするときに、メッセージを何で直していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "まさのり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さだはるは、どのSNSのアカウントをこの頃放置気味か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さだはるは、Xに何の記録を上げていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "ともみち",
+        "まさのり",
+        "まさよし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まさよしの妻は、どのSNSをやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "まさのり",
+        "まさよし"
+      ]
+    }
+  ]
+}

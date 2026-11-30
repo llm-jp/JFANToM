@@ -1,0 +1,641 @@
+{
+  "id": 317,
+  "pattern": "2->3->5",
+  "topic": "コンピュータテクノロジー",
+  "subtopics": [
+    "OS",
+    "アプリ開発",
+    "セキュリティ",
+    "データベース",
+    "ネットワーク技術",
+    "プログラミング"
+  ],
+  "character_count": 5,
+  "characters": [
+    "りゅう（男性）",
+    "あき（女性）",
+    "いずみ（女性）",
+    "えりな（女性）",
+    "まさみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "まさみ",
+          "りゅう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あき",
+        "いずみ",
+        "えりな",
+        "まさみ",
+        "りゅう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "いずみ（女性）",
+      "text": "あのさ、セキュリティ対策ってやってる？",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "えりな（女性）",
+      "text": "えっ？セコムとか？",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "いずみ（女性）",
+      "text": "違う、違う。パソコン。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "えりな（女性）",
+      "text": "あぁ、たぶんやってる。買った時にお店の人に勧められたソフト使ってる。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "いずみ（女性）",
+      "text": "私、今のパソコン親のお下がりだから、よく分かんないんだよね。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "えりな（女性）",
+      "text": "私も詳しくないよ。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "いずみ（女性）",
+      "text": "親が詳しいから任せっきりで、良くないよね。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "えりな（女性）",
+      "text": "最近、情報漏洩とか怖いから、不安になるよね。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "いずみ（女性）",
+      "text": "この間、急に「警告！」って凄い色の画面出てきてビビったよ。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "えりな（女性）",
+      "text": "えっ？なにそれ？",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "いずみ（女性）",
+      "text": "セキュリティ対策のＣＭだった。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えりな（女性）",
+      "text": "なんか、最近そんな詐欺も多いってニュースでやってたよ。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "いずみ（女性）",
+      "text": "詐欺？",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えりな（女性）",
+      "text": "警告出して、「カスタマーセンターに電話してください」って電話番号出てくるんだって。お年寄りとかさ、訳分かんないで電話して、高額な請求が来たりするんだって。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "いずみ（女性）",
+      "text": "えっ、やばっ、私のに出たのも、それかも。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えりな（女性）",
+      "text": "気を付けてよ。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "いずみ（女性）",
+      "text": "うん、ありがと。",
+      "subtopic": "セキュリティ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あき（女性）",
+      "text": "先輩たち、何してるんですか？",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "いずみ（女性）",
+      "text": "パソコンの話。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えりな（女性）",
+      "text": "あき、詳しい？",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あき（女性）",
+      "text": "詳しくはないですけど、今プログラミングの勉強してます。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "いずみ（女性）",
+      "text": "えっ！凄い！",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "えりな（女性）",
+      "text": "なんで急に？",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あき（女性）",
+      "text": "大学でも少しやってたんですけど、友達のお父さんが教えてくれるんです。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "いずみ（女性）",
+      "text": "私の弟は小さい時からプログラミング教室行ってたな。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "えりな（女性）",
+      "text": "難しそう…。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あき（女性）",
+      "text": "面白いですよ。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "いずみ（女性）",
+      "text": "なんか、種類があるよね？",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あき（女性）",
+      "text": "そうです、そうです。私はPythonやってます。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "えりな（女性）",
+      "text": "パイソンって何ができるの？",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あき（女性）",
+      "text": "AIとかアプリ開発に強いんです。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "いずみ（女性）",
+      "text": "私にはAIの仕組みさえ理解できないのに…。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えりな（女性）",
+      "text": "分かる！便利だから、AI使う機会増えたけど、ネット検索とAIの違いを説明しろと言われたら困る。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あき（女性）",
+      "text": "私もまだ学び始めたばっかりなんで、全然ダメですよ。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "いずみ（女性）",
+      "text": "勉強しようという姿勢が素晴らしいよ。",
+      "subtopic": "プログラミング",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りゅう（男性）",
+      "text": "おす！何やってんの？",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まさみ（女性）",
+      "text": "お疲れ！",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "いずみ（女性）",
+      "text": "お疲れ！あきが進化してる話！",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あき（女性）",
+      "text": "いや、まだ進化途中です。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "えりな（女性）",
+      "text": "プログラミングやってるんだって。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りゅう（男性）",
+      "text": "おぉ！ちょうど良かった。ちょっと相談にのってよ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あき（女性）",
+      "text": "どうしたんですか？",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りゅう（男性）",
+      "text": "俺、次のボーナスで家のパソコンもう1台買おうと思ってて、OS何にするか、迷ってるんだよね。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あき（女性）",
+      "text": "いや、私、パソコンには詳しくないですよ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りゅう（男性）",
+      "text": "えっ？そうなの？",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まさみ（女性）",
+      "text": "私はWindowsがいいと思うよ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "いずみ（女性）",
+      "text": "使い慣れてるからね。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "えりな（女性）",
+      "text": "Macも魅力的だけどね。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りゅう（男性）",
+      "text": "そうなんだよな。学生時代はMacだったから、自宅でMacもありかなぁ…。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あき（女性）",
+      "text": "何に使うのが多いんですか？",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りゅう（男性）",
+      "text": "ゲーム。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あき（女性）",
+      "text": "えっ？じゃあ、Macはあんまり。遊べることは遊べるとは思いますけど。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "りゅう（男性）",
+      "text": "やっぱそうだよな。",
+      "subtopic": "OS",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "りゅうは、えりながパソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っていると思っているか。",
+      "correct_answer": "りゅうは、えりながパソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っていることを知らない。",
+      "wrong_answer": "えりなは、パソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あきは、えりながパソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っていると思っているか。",
+      "correct_answer": "あきは、えりながパソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っていることを知らない。",
+      "wrong_answer": "あきは、えりながパソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "りゅうは、いずみが今使っているパソコンが親のお下がりだと思っているか。",
+      "correct_answer": "りゅうは、いずみが今使っているパソコンが親のお下がりだということを知らない。",
+      "wrong_answer": "いずみが今使っているパソコンは、親のお下がりだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきは、いずみが今使っているパソコンが親のお下がりだと思っているか。",
+      "correct_answer": "あきは、いずみが今使っているパソコンが親のお下がりだということを知らない。",
+      "wrong_answer": "あきは、いずみが今使っているパソコンが親のお下がりだというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "りゅうは、あきが友達のお父さんにプログラミングを教わっていると思っているか。",
+      "correct_answer": "りゅうは、あきが友達のお父さんにプログラミングを教わっていることを知らない。",
+      "wrong_answer": "あきは、友達のお父さんにプログラミングを教わっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "えりなは、あきが友達のお父さんにプログラミングを教わっていると思っているか。",
+      "correct_answer": "えりなは、あきが友達のお父さんにプログラミングを教わっていると思っている。",
+      "wrong_answer": "えりなは、あきが友達のお父さんにプログラミングを教わっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "りゅうは、いずみの弟が小さい時からプログラミング教室に行っていたと思っているか。",
+      "correct_answer": "りゅうは、いずみの弟が小さい時からプログラミング教室に行っていたことを知らない。",
+      "wrong_answer": "いずみの弟は、小さい時からプログラミング教室に行っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あきは、いずみの弟が小さい時からプログラミング教室に行っていたと思っているか。",
+      "correct_answer": "あきは、いずみの弟が小さい時からプログラミング教室に行っていたと思っている。",
+      "wrong_answer": "あきは、いずみの弟が小さい時からプログラミング教室に行っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "りゅうは、あきがPythonはAIとかアプリ開発に強い言語と考えていると思っているか。",
+      "correct_answer": "りゅうは、あきがPythonはAIとかアプリ開発に強い言語と考えていることを知らない。",
+      "wrong_answer": "あきは、PythonはAIとかアプリ開発に強い言語と考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきは、あきがPythonはAIとかアプリ開発に強い言語と考えていると思っているか。",
+      "correct_answer": "あきは、あきがPythonはAIとかアプリ開発に強い言語と考えていると思っている。",
+      "wrong_answer": "あきは、あきがPythonはAIとかアプリ開発に強い言語と考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えりなは、パソコンのセキュリティ対策として、買った時に誰に勧められたソフトを使っているか。",
+        "answer": "えりなは、パソコンのセキュリティ対策として、買った時にお店の人に勧められたソフトを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "いずみが今使っているパソコンは、誰のお下がりか。",
+        "answer": "いずみが今使っているパソコンは、親のお下がりだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきは、誰にプログラミングを教わっているか。",
+        "answer": "あきは、友達のお父さんにプログラミングを教わっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "いずみの弟は、小さい時から何の教室に行っていたか。",
+        "answer": "いずみの弟は、小さい時からプログラミング教室に行っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あきがAIとかアプリ開発に強い言語と考えているのは何か。",
+        "answer": "あきは、PythonはAIとかアプリ開発に強い言語と考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えりなは、パソコンのセキュリティ対策として、買った時に誰に勧められたソフトを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "いずみが今使っているパソコンは、誰のお下がりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきは、誰にプログラミングを教わっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "いずみの弟は、小さい時から何の教室に行っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あきがAIとかアプリ開発に強い言語と考えているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "いずみ",
+        "えりな"
+      ]
+    }
+  ]
+}

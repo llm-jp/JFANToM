@@ -1,0 +1,702 @@
+{
+  "id": 62,
+  "pattern": "3->4->3->2",
+  "topic": "OS",
+  "subtopics": [
+    "Linux系",
+    "Macintosh（Mac)",
+    "Unix系",
+    "Windows 10",
+    "Windows 7",
+    "Windows 8",
+    "Windows Vista",
+    "Windows XP",
+    "Windows 全般",
+    "Windows系"
+  ],
+  "character_count": 4,
+  "characters": [
+    "きょうた（男性）",
+    "みつはる（男性）",
+    "てるき（男性）",
+    "なお（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きょうた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きょうた",
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "なお"
+        ]
+      },
+      "members": [
+        "きょうた",
+        "てるき",
+        "みつはる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "きょうた"
+        ]
+      },
+      "members": [
+        "てるき",
+        "みつはる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てるき（男性）",
+      "text": "最近Linux系を触り始めたんだけど、思ったより使いやすいね。正直もっと取っつきにくいと思ってたんだ。実際に入れてみたら拍子抜けするくらい普通に動いてさ。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なお（女性）",
+      "text": "へえ、どのディストリビューションを入れたの。最初に選ぶやつでだいぶ印象変わるよね。インストールはスムーズだった？",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "みつはる（男性）",
+      "text": "Ubuntu系？それとも別のやつ？最近は選択肢も多いし迷うよな。初心者向けって言われてるのにしたの？",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てるき（男性）",
+      "text": "Ubuntuを入れてみたよ。インストールも簡単だったし、日本語設定も迷わなかった。拍子抜けするくらいあっさり終わったよ。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なお（女性）",
+      "text": "昔より敷居が下がったよね。私が触ったときは設定で何度もつまずいた記憶あるもん。今はGUIも整ってるし安心だよね。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "みつはる（男性）",
+      "text": "コマンド操作は慣れが必要だけどね。最初は黒い画面にちょっとビビるよな。でも覚えると自由度が高くて楽しい。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てるき（男性）",
+      "text": "ターミナル触ってるとちょっと楽しい。意味もなくコマンド打って確認したくなるんだよ。できることが増える感覚がいい。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "なお（女性）",
+      "text": "開発環境を作るには便利だよね。パッケージ管理も分かりやすいし。仕事で使う人が多いのも納得。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "みつはる（男性）",
+      "text": "サーバー用途でも安定してるし。実際、現場でもLinuxは定番だよな。落ちにくいのは大事。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "てるき（男性）",
+      "text": "軽いから古いノートでも動いたよ。処分しようと思ってたPCが復活した。ちょっと得した気分だ。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なお（女性）",
+      "text": "それはいいね。再利用できるのは嬉しいよね。環境にも優しい感じするし。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みつはる（男性）",
+      "text": "デスクトップ用途でも十分いける？ブラウザとか動画視聴は問題ないのか気になる。普段使いできるなら興味ある。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "てるき（男性）",
+      "text": "普段使いも意外と問題ないよ。ネットと文章作成くらいなら全然困らない。最初の印象よりずっと実用的だ。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なお（女性）",
+      "text": "今度少し触らせて。実際に触ると印象変わるしね。ちょっと試してみたいな。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "みつはる（男性）",
+      "text": "設定見せてもらおうかな。どんなカスタマイズしてるのか興味ある。テーマとかも気になるな。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "てるき（男性）",
+      "text": "じゃあ次持ってくるよ。実機見たほうが早いしね。みんなで触ってみよう。",
+      "subtopic": "Linux系",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きょうた（男性）",
+      "text": "遅れた、ごめん。OSの話してるのか？外から少し聞こえてたけど盛り上がってるな。何の流れ？",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "てるき（男性）",
+      "text": "Linux系の話をしてたところ。ちょうど環境づくりの楽しさを語ってた。きょうたは何使ってるんだ？",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なお（女性）",
+      "text": "きょうたは何使ってるの。仕事と自宅で違ったりする？使い分けてそうだよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きょうた（男性）",
+      "text": "自宅はWindows 10だよ。やっぱり互換性が楽なんだ。ソフトも周辺機器もほぼ困らない。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みつはる（男性）",
+      "text": "Windows 10はアップデート頻繁だよね。急に再起動求められると焦る。そこはちょっと大変。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きょうた（男性）",
+      "text": "そこが少し大変だけどね。タイミング悪いと作業止まるし。でもセキュリティ面は安心かな。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "てるき（男性）",
+      "text": "UIはだいぶ洗練された印象。昔より統一感あるよね。使いやすさは上がってると思う。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なお（女性）",
+      "text": "スタートメニューも戻ったしね。あれは正直ほっとしたよ。慣れた形が一番。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "みつはる（男性）",
+      "text": "業務ソフトはやっぱりWindows強い。会社だと選択肢ほぼ一択だしね。互換性は大事。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きょうた（男性）",
+      "text": "ドライバ対応も広いし安心感あるよ。プリンタとかすぐ使えるし。細かいところで助かる。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "てるき（男性）",
+      "text": "ゲームも多いしね。趣味用途なら強いよな。そこは正直うらやましい。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なお（女性）",
+      "text": "私は仕事で使うならWindowsかな。トラブルが少ないのが一番。安定は正義だよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みつはる（男性）",
+      "text": "Linuxと併用するのもありだね。用途で分ければいい。両方触れるのは強みだ。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きょうた（男性）",
+      "text": "デュアルブートも面白そうだ。設定は少し手間だけど。挑戦する価値はありそう。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "てるき（男性）",
+      "text": "環境作りは楽しいよ。試行錯誤してる時間が一番ワクワクする。完成すると達成感ある。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なお（女性）",
+      "text": "選択肢が多いのはいいことだね。昔より自由度高いよね。自分に合うもの選べるし。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "なお（女性）",
+      "text": "ごめん、今日はここで失礼するね。またね。続きはまた今度聞かせて。お疲れさま。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "てるき（男性）",
+      "text": "なおが帰ったし、今度はMacの話をしようか。最近ちょっと気になっててさ。触ったことある？",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "みつはる（男性）",
+      "text": "最近MacBookを触る機会があったよ。思ったより直感的だった。最初の印象はかなり良い。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きょうた（男性）",
+      "text": "デザインはやっぱりいいよね。持ってるだけで満足感ある。あの質感は魅力だ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "てるき（男性）",
+      "text": "トラックパッドの操作感が好き。ジェスチャーが自然で快適だった。一度慣れると戻れなさそう。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "みつはる（男性）",
+      "text": "クリエイティブ用途に向いてる印象。動画編集とか強そうだよね。そういう人には人気だ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きょうた（男性）",
+      "text": "UNIXベースだから開発にも使える。実はエンジニアにも支持あるよな。そこは意外だった。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "てるき（男性）",
+      "text": "ターミナルも使いやすいしね。Linux触ってると親近感ある。違和感は少ない。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みつはる（男性）",
+      "text": "iPhoneとの連携も便利だった。AirDropとか快適すぎる。あれは正直うらやましい。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きょうた（男性）",
+      "text": "価格は少し高めだけど満足度は高い。長く使えるって聞くし。投資と考えればありかも。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "てるき（男性）",
+      "text": "一度はじっくり使ってみたい。短時間じゃ分からない良さもありそうだし。本気で検討中。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みつはる（男性）",
+      "text": "それぞれ良さがあるね。優劣というより方向性の違い。好みも大きいよな。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きょうた（男性）",
+      "text": "用途次第で選ぶのが一番だな。仕事か趣味かで変わるし。正解は人それぞれだ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "てるき（男性）",
+      "text": "選択肢が多い時代だよ。昔より自由に選べる。迷うのも楽しい。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みつはる（男性）",
+      "text": "環境づくりを楽しもう。触って比べるのが一番だ。経験が増えるのはいいこと。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きょうた（男性）",
+      "text": "俺はここで失礼するよ。またな。次は実機レビュー聞かせてくれ。じゃあな。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "てるき（男性）",
+      "text": "じゃあ最後はUnix系の話を少しだけ。原点みたいな存在だよな。歴史を知ると面白い。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みつはる（男性）",
+      "text": "歴史あるOSだよね。長く使われ続けてるのがすごい。信頼の積み重ねだ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "てるき（男性）",
+      "text": "サーバー分野で長く使われてきた。裏側を支えてる存在だよな。目立たないけど重要だ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "みつはる（男性）",
+      "text": "安定性が評価されてるよね。一度動いたら落ちにくいって聞く。堅実なイメージ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "てるき（男性）",
+      "text": "Linuxにも影響を与えた存在だし。思想面でも受け継がれてる。歴史の流れを感じるよ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "みつはる（男性）",
+      "text": "コマンド体系も共通点が多い。触ってると似てると感じる。基礎は同じだね。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "てるき（男性）",
+      "text": "哲学的な設計思想が面白い。一つのことをうまくやるって考え方。シンプルだけど深い。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "みつはる（男性）",
+      "text": "小さなプログラムを組み合わせる考え方だね。パイプでつなぐのが気持ちいい。効率的だ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "てるき（男性）",
+      "text": "今でも学ぶ価値があると思う。基礎を知ると応用も効く。歴史を学ぶのは大事だ。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "みつはる（男性）",
+      "text": "今日はOSの話がたくさんできたな。かなり濃い時間だった。頭の整理にもなった。",
+      "subtopic": "Unix系",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "てるき（男性）",
+      "text": "充実した雑談だったよ。こういう技術談義は楽しい。またやろう。",
+      "subtopic": "Unix系",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "きょうたは、てるきがLinuxディストリビューションのUbuntuをインストールしたと思っているか。",
+      "correct_answer": "きょうたは、てるきがLinuxディストリビューションのUbuntuをインストールしたことを知らない。",
+      "wrong_answer": "てるきは、LinuxディストリビューションのUbuntuをインストールした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "みつはるは、てるきがLinuxディストリビューションのUbuntuをインストールしたと思っているか。",
+      "correct_answer": "みつはるは、てるきがLinuxディストリビューションのUbuntuをインストールしたと思っている。",
+      "wrong_answer": "みつはるは、てるきがLinuxディストリビューションのUbuntuをインストールしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "なおは、みつはるがMacとiPhoneの連携でAirDropが快適すぎると言ったと思っているか。",
+      "correct_answer": "なおは、みつはるがMacとiPhoneの連携でAirDropが快適すぎると言ったことを知らない。",
+      "wrong_answer": "みつはるは、MacとiPhoneの連携でAirDropが快適すぎると言った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きょうたは、みつはるがMacとiPhoneの連携でAirDropが快適すぎると言ったと思っているか。",
+      "correct_answer": "きょうたは、みつはるがMacとiPhoneの連携でAirDropが快適すぎると言ったと思っている。",
+      "wrong_answer": "きょうたは、みつはるがMacとiPhoneの連携でAirDropが快適すぎると言ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きょうたは、なおが今のLinuxはGUIが整っているから安心だと考えていると思っているか。",
+      "correct_answer": "きょうたは、なおが今のLinuxはGUIが整っているから安心だと思っていることを知らない。",
+      "wrong_answer": "なおは、今のLinuxはGUIが整っているから安心だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なおは、なおが今のLinuxはGUIが整っているから安心だと考えていると思っているか。",
+      "correct_answer": "なおは、なおが今のLinuxはGUIが整っているから安心だと思っていると思っている。",
+      "wrong_answer": "なおは、なおが今のLinuxはGUIが整っているから安心だと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きょうたは、てるきが処分しようと思っていた古いノートPCでLinuxを動かしたと思っているか。",
+      "correct_answer": "きょうたは、てるきが処分しようと思っていた古いノートPCでLinuxを動かしたことを知らない。",
+      "wrong_answer": "てるきは、処分しようと思っていた古いノートPCでLinuxを動かした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "てるきは、てるきが処分しようと思っていた古いノートPCでLinuxを動かしたと思っているか。",
+      "correct_answer": "てるきは、てるきが処分しようと思っていた古いノートPCでLinuxを動かしたと思っている。",
+      "wrong_answer": "てるきは、てるきが処分しようと思っていた古いノートPCでLinuxを動かしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なおは、みつはるがMacはクリエイティブ用途に向いていると考えていると思っているか。",
+      "correct_answer": "なおは、みつはるがMacはクリエイティブ用途に向いていると思っていることを知らない。",
+      "wrong_answer": "みつはるは、Macはクリエイティブ用途に向いていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "てるきは、みつはるがMacはクリエイティブ用途に向いていると考えていると思っているか。",
+      "correct_answer": "てるきは、みつはるがMacはクリエイティブ用途に向いていると思っていると思っている。",
+      "wrong_answer": "てるきは、みつはるがMacはクリエイティブ用途に向いていると思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "てるきは、どのLinuxディストリビューションをインストールしたか。",
+        "answer": "てるきは、LinuxディストリビューションのUbuntuをインストールした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "みつはるは、MacとiPhoneの連携で何が快適すぎると言ったか。",
+        "answer": "みつはるは、MacとiPhoneの連携でAirDropが快適すぎると言った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "てるき",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なおは、今のLinuxは何が整っているから安心だと思っているか。",
+        "answer": "なおは、今のLinuxはGUIが整っているから安心だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "てるきは、どのようなPCでLinuxを動かしたか。",
+        "answer": "てるきは、処分しようと思っていた古いノートPCでLinuxを動かした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みつはるは、Macはどのような用途に向いていると思っているか。",
+        "answer": "みつはるは、Macはクリエイティブ用途に向いていると思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "てるき",
+        "みつはる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "てるきは、どのLinuxディストリビューションをインストールしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "みつはるは、MacとiPhoneの連携で何が快適すぎると言ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "てるき",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なおは、今のLinuxは何が整っているから安心だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "てるきは、どのようなPCでLinuxを動かしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "なお",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みつはるは、Macはどのような用途に向いていると思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "てるき",
+        "みつはる"
+      ]
+    }
+  ]
+}

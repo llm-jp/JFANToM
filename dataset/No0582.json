@@ -1,0 +1,628 @@
+{
+  "id": 582,
+  "pattern": "3->5",
+  "topic": "アプリ開発",
+  "subtopics": [
+    "Android開発",
+    "iOS開発"
+  ],
+  "character_count": 5,
+  "characters": [
+    "なお（女性）",
+    "ひろみ（女性）",
+    "ひなつ（女性）",
+    "あいの（女性）",
+    "まい（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひろみ",
+          "まい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あいの",
+        "なお",
+        "ひなつ",
+        "ひろみ",
+        "まい"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あいの（女性）",
+      "text": "研修、結構操作に慣れてきた気がする。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なお（女性）",
+      "text": "うん、Android Studioの画面、最初は戸惑ったけどドラッグでレイアウト作れるの楽しいね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひなつ（女性）",
+      "text": "ボタンで画面切り替えも少し試したよ。ちゃんと動くと嬉しい。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あいの（女性）",
+      "text": "私は通知機能もつけてみたんだ。天気アプリで今日の天気を通知するようにしたの。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なお（女性）",
+      "text": "へー、それ便利そう。日記アプリにも通知つけようかな。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひなつ（女性）",
+      "text": "私はシンプルに電卓アプリだけど、テーマ色を変えられるように工夫したんだ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あいの（女性）",
+      "text": "それ、いいね！",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "なお（女性）",
+      "text": "色のカスタマイズって思ったより簡単にできたよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひなつ（女性）",
+      "text": "あと、ボタンの配置もドラッグで微調整できるのが助かる。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あいの（女性）",
+      "text": "天気アプリは、朝と夜で背景色が変わるようにしてみたんだ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なお（女性）",
+      "text": "なるほど、季節や時間で変わるのも面白そう。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひなつ（女性）",
+      "text": "電卓はボタンの大きさを少し大きめにして押しやすくしたんだ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あいの（女性）",
+      "text": "なるほど、ユーザー目線は大事だよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なお（女性）",
+      "text": "日記アプリは、文字入力欄に日付を自動で入れるようにして工夫してみたよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひなつ（女性）",
+      "text": "あと、アニメーションもつけてみたんだ、ボタン押すと色が変わる感じ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あいの（女性）",
+      "text": "おお、見た目に動きがあると楽しいよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なお（女性）",
+      "text": "午前中はレイアウト作りだったけど、午後は課題を完成させる感じだね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あいの（女性）",
+      "text": "そうだね、完成させると達成感ありそう。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひなつ（女性）",
+      "text": "困ったら相談しあおうね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なお（女性）",
+      "text": "Gitを使ってファイル管理も練習したし、チーム開発っぽくて面白いね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひなつ（女性）",
+      "text": "提出来週だけど、その前にレビューしてもらえるのがありがたいね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なお（女性）",
+      "text": "ちゃんと動くとやっぱり嬉しい。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あいの（女性）",
+      "text": "うん、嬉しいね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひなつ（女性）",
+      "text": "午後もう少し完成度上げたいな。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あいの（女性）",
+      "text": "色を変えるだけでも印象がガラッと変わるからね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひなつ（女性）",
+      "text": "凝りだすときりがないよね！",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "なお（女性）",
+      "text": "とりあえず仕上げようよ、今週末レビューだよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひろみ（女性）",
+      "text": "お疲れ様！iOSのアプリ開発研修って結構いろいろやらせてもらえて楽しいよね！",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まい（女性）",
+      "text": "どうも！私も今日はStoryboardで画面作ったんだけど、思ったより簡単でびっくりした。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひなつ（女性）",
+      "text": "Storyboard？それってレイアウトをドラッグで作る感じ？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひろみ（女性）",
+      "text": "そうそう。あと、SwiftUIでアニメーションも少し試したんだ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あいの（女性）",
+      "text": "アニメーションって？ボタンが動くとか？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひろみ（女性）",
+      "text": "そう、画面上のアイコンを押したら動くようにしてみたんだ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なお（女性）",
+      "text": "へー、いいじゃん。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まい（女性）",
+      "text": "シミュレーターでiPhoneのサイズ違いも確認したよ。SEとPro Maxで見え方が全然違うんだ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひなつ（女性）",
+      "text": "なるほど、端末の種類多いもんね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひろみ（女性）",
+      "text": "そうそう、あとGitも使ってバージョン管理の練習した。初めてだったからちょっと緊張したよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あいの（女性）",
+      "text": "リーダーさんに教えてもらえるんだよね？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひろみ（女性）",
+      "text": "うん、間違えてもフォローもらえるから助かる。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なお（女性）",
+      "text": "課題は何作ったの？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まい（女性）",
+      "text": "TODOリストっぽいアプリ作ったんだけど、通知機能もつけてみた。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひなつ（女性）",
+      "text": "通知機能便利だよね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひろみ（女性）",
+      "text": "UI楽しむの大事って社員さん言ってたよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あいの（女性）",
+      "text": "UIは大事！",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まい（女性）",
+      "text": "課題提出は来週。その前にレビューしてもらえるの。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろみ（女性）",
+      "text": "完成度上げるために少しずつ改善してるところなんだ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まい（女性）",
+      "text": "まだまだ勉強中だよね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なお（女性）",
+      "text": "操作方法独特で面白そうだね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "まい（女性）",
+      "text": "自分の課題がちゃんと動くと嬉しいよね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろみ（女性）",
+      "text": "見た目も大事だから、ボタンやフォントの色を変えたりしてるんだ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひなつ（女性）",
+      "text": "それおもしろそう。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まい（女性）",
+      "text": "UIちょっと変えるだけでも雰囲気変わるよね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "なお（女性）",
+      "text": "あ、時間だ。午後の研修も頑張ろうね",
+      "subtopic": "iOS開発",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひろみは、なおが今Androidの日記アプリを作っていると思っているか。",
+      "correct_answer": "ひろみは、なおが今Androidの日記アプリを作っていることを知らない。",
+      "wrong_answer": "なおは今、Androidの日記アプリを作っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あいのは、なおが今Androidの日記アプリを作っていると思っているか。",
+      "correct_answer": "あいのは、なおが今Androidの日記アプリを作っていると思っている。",
+      "wrong_answer": "あいのは、なおが今Androidの日記アプリを作っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひろみは、あいのが天気アプリの背景色を朝と夜で変わるようにしたと思っているか。",
+      "correct_answer": "ひろみは、あいのが天気アプリの背景色を朝と夜で変わるようにしたことを知らない。",
+      "wrong_answer": "あいのは、天気アプリの背景色を朝と夜で変わるようにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なおは、あいのが天気アプリの背景色を朝と夜で変わるようにしたと思っているか。",
+      "correct_answer": "なおは、あいのが天気アプリの背景色を朝と夜で変わるようにしたと思っている。",
+      "wrong_answer": "なおは、あいのが天気アプリの背景色を朝と夜で変わるようにしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひろみは、なおが日記アプリの文字入力欄に日付を自動で入れるようにしたと思っているか。",
+      "correct_answer": "ひろみは、なおが日記アプリの文字入力欄に日付を自動で入れるようにしたことを知らない。",
+      "wrong_answer": "なおは、日記アプリの文字入力欄に日付を自動で入れるようにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひなつは、なおが日記アプリの文字入力欄に日付を自動で入れるようにしたと思っているか。",
+      "correct_answer": "ひなつは、なおが日記アプリの文字入力欄に日付を自動で入れるようにしたと思っている。",
+      "wrong_answer": "ひなつは、なおが日記アプリの文字入力欄に日付を自動で入れるようにしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひろみは、なおがGitを使ってファイル管理を練習したと思っているか。",
+      "correct_answer": "ひろみは、なおがGitを使ってファイル管理を練習したことを知らない。",
+      "wrong_answer": "なおは、Gitを使ってファイル管理を練習した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まいは、なおがGitを使ってファイル管理を練習したと思っているか。",
+      "correct_answer": "まいは、なおがGitを使ってファイル管理を練習したことを知らない。",
+      "wrong_answer": "まいは、なおがGitを使ってファイル管理を練習したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひろみは、なおが開発しているアプリは今週末にレビューがあると思っているか。",
+      "correct_answer": "ひろみは、なおが開発しているアプリは今週末にレビューがあることを知らない。",
+      "wrong_answer": "なおが開発しているアプリは、今週末にレビューがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あいのは、なおが開発しているアプリは今週末にレビューがあると思っているか。",
+      "correct_answer": "あいのは、なおが開発しているアプリは今週末にレビューがあると思っている。",
+      "wrong_answer": "あいのは、なおが開発しているアプリは今週末にレビューがあることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なおは今、Androidの何のアプリを作っているか。",
+        "answer": "なおは今、Androidの日記アプリを作っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あいのは、天気アプリの何を朝と夜で変わるようにしたか。",
+        "answer": "あいのは、天気アプリの背景色を朝と夜で変わるようにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なおは、日記アプリの文字入力欄に何を自動で入れるようにしたか。",
+        "answer": "なおは、日記アプリの文字入力欄に日付を自動で入れるようにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "なおは、何のバージョン管理システムを使ってファイル管理を練習したのか。",
+        "answer": "なおは、Gitを使ってファイル管理を練習した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "なおが開発しているアプリは、いつレビューがあるのか。",
+        "answer": "なおが開発しているアプリは、今週末にレビューがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なおは今、Androidの何のアプリを作っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あいのは、天気アプリの何を朝と夜で変わるようにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なおは、日記アプリの文字入力欄に何を自動で入れるようにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "なおは、何のバージョン管理システムを使ってファイル管理を練習したのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "なおが開発しているアプリは、いつレビューがあるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいの",
+        "なお",
+        "ひなつ"
+      ]
+    }
+  ]
+}

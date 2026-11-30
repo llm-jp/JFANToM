@@ -1,0 +1,651 @@
+{
+  "id": 482,
+  "pattern": "3->4->5->3",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "いぶき（男性）",
+    "あつしげ（男性）",
+    "まさあき（男性）",
+    "まお（女性）",
+    "たかつぐ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まさあき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "まお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "あつしげ",
+          "いぶき"
+        ]
+      },
+      "members": [
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あつしげ（男性）",
+      "text": "遂にこの間、初めてニコニコ動画を見てみたよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "いぶき（男性）",
+      "text": "ニコニコ動画って俺たちが子供の時からあるけど、何気に見たことないな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あつしげ（男性）",
+      "text": "そうなんだよ！ドラマの電車男でさ、コメントが横から流れてくるシーンあったじゃん？あれ体験してみたいと思って、思い切って使ってみたんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかつぐ（男性）",
+      "text": "あったねー懐かしい！それでどうだった？楽しかった？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あつしげ（男性）",
+      "text": "なんかいい意味で、思ってたのと違ったっていうか、整っているというか。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "いぶき（男性）",
+      "text": "え、どういうこと？整ってる？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あつしげ（男性）",
+      "text": "なんかさ、普通に有名なアニメとか観れるんだよ。芸能人とかも配信していたし。もっとマイナーなものが多いイメージだったからさ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たかつぐ（男性）",
+      "text": "俺が友達の家で初めて見たニコ動は、ウミウシの動画だったよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あつしげ（男性）",
+      "text": "そういう癒し系動画も沢山あるよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "いぶき（男性）",
+      "text": "何か話聞いてたら見てみたくなってきたな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかつぐ（男性）",
+      "text": "でも、俺的には流れてくるコメントで、動画に集中出来なくて、別にわざわざ見なくてもいいかなって感じだった。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あつしげ（男性）",
+      "text": "会員登録不要の無料アニメ動画もあるから、そういうのから見てみたらいいんじゃない？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "いぶき（男性）",
+      "text": "いいね！一先ず会員登録しないで見てみるわ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まさあき（男性）",
+      "text": "好きなYoutuberの生配信見てたら、こんな時間になっちゃた。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "いぶき（男性）",
+      "text": "またゲームの生配信見てたの？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "まさあき（男性）",
+      "text": "あ、さすがいぶき、バレた？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たかつぐ（男性）",
+      "text": "何ていうYoutuber？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まさあき（男性）",
+      "text": "キヨ。っていう人。コメントが面白くてハマるんだよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あつしげ（男性）",
+      "text": "まさあきはゲームしないのに、ゲーム配信見て楽しめるの？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさあき（男性）",
+      "text": "うん！よく言われるけど、ゲームをやるやらないはあんまり関係ないんだよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "いぶき（男性）",
+      "text": "あつしげとたかつぐは、好きなYoutuberいるの？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あつしげ（男性）",
+      "text": "俺は釣りが好きだから、釣り系のチャンネルばかり見てるよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかつぐ（男性）",
+      "text": "俺はこのYoutuberが特別好きとかはないけど、筋トレする時に家トレ系の動画をよく見るかな。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "いぶき（男性）",
+      "text": "たかつぐは相変わらず筋トレ続けてるんだね。尊敬するよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかつぐ（男性）",
+      "text": "いぶきはYoutube見たりするの？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "いぶき（男性）",
+      "text": "俺はYoutubeショートを永遠に見ちゃってるよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まお（女性）",
+      "text": "お、揃ってるねー久しぶり！みんな変わらないね。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさあき（男性）",
+      "text": "まおが一番変わってないって。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まお（女性）",
+      "text": "みんなで何の話してたの？",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "いぶき（男性）",
+      "text": "普段何見るかって話！",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まお（女性）",
+      "text": "え！久しぶりに会って話すような内容なのそれ？",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あつしげ（男性）",
+      "text": "とか言ってるけど、昔まおだって、GYAO!で限定配信してるドラマ観るからって言って、みんなの集まりに来なかったことあるよな。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まお（女性）",
+      "text": "だってあれは、その日が配信最終日だったから、観れなくなっちゃう前にどうしても見たかったのよ。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかつぐ（男性）",
+      "text": "GYAO!って何年か前にサービス終了したよね？",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まさあき（男性）",
+      "text": "今はTVerが取って代わってるって感じだね。でも、GYAO!のミニマム感、個人的にすごく好きだったな。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まお（女性）",
+      "text": "わかる！GYAO！オリジナルのドラマで、何かすごく好きだったのがあった気がするけど、思い出せないな・・ショック。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "いぶき（男性）",
+      "text": "ほら、まおも結局何見るかで盛り上がってるじゃん。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あつしげ（男性）",
+      "text": "まおが一番テレビっ子だったもんな昔から。みんな悪いけど、明日朝一の飛行機で出張だから、俺先帰るわ。",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "いぶき（男性）",
+      "text": "俺も子どもの誕生日だから、そろそろ帰らないと。また呼んでよ！",
+      "subtopic": "GYAO!",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まお（女性）",
+      "text": "今日ここ来る前に映画一人で観て来たんだ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まさあき（男性）",
+      "text": "だからちょっと遅かったのか。相変わらずマイペースだな。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかつぐ（男性）",
+      "text": "何の映画観て来たの？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まお（女性）",
+      "text": "あーそれは秘密。ちょっと恥ずかしいからさ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかつぐ（男性）",
+      "text": "まあなんでもいいけどさ。映画も最近高いから、俺は映画館じゃなくてNetflixばっかだよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まさあき（男性）",
+      "text": "Huluだと毎月の月額に映画の割引券がついてきてお得だよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まお（女性）",
+      "text": "そうなの？知らなかった。私毎月なんかしら映画館に観に行ってるから、Huluに変えようかな。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさあき（男性）",
+      "text": "それに、まおはミニシアター系の映画も好きだから、Huluは結構おすすめだよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まお（女性）",
+      "text": "本当だ！私が観たかった『ミツバチと私』もあるじゃん！",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかつぐ（男性）",
+      "text": "俺にも見せて。あ、俺この『レイニーデイ・イン・ニューヨーク』が観たかったんだ。ウディ・アレンが好きだからさ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさあき（男性）",
+      "text": "皮肉屋のたかつぐらしいね。俺もウディ・アレン作品はなんだかんだ観てるけどね。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "まお（女性）",
+      "text": "早速今週末仕事休みの日にHulu絶対登録する。教えてくれてありがとう、まさあき！",
+      "subtopic": "Hulu",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まおは、たかつぐが初めて見たニコニコ動画が、ウミウシの動画であると思っているか。",
+      "correct_answer": "まおは、たかつぐが初めて見たニコニコ動画が、ウミウシの動画であることを知らない。",
+      "wrong_answer": "たかつぐが初めて見たニコニコ動画は、ウミウシの動画である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あつしげは、たかつぐが初めて見たニコニコ動画が、ウミウシの動画であると思っているか。",
+      "correct_answer": "あつしげは、たかつぐが初めて見たニコニコ動画が、ウミウシの動画であると思っている。",
+      "wrong_answer": "あつしげは、たかつぐが初めて見たニコニコ動画が、ウミウシの動画であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まおは、まさあきが好きなYoutuberがキヨ。であると思っているか。",
+      "correct_answer": "まおは、まさあきが好きなYoutuberがキヨ。であることを知らない。",
+      "wrong_answer": "まさあきが好きなYoutuberはキヨ。である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "いぶきは、まさあきが好きなYoutuberがキヨ。であると思っているか。",
+      "correct_answer": "いぶきは、まさあきが好きなYoutuberがキヨ。であると思っている。",
+      "wrong_answer": "いぶきは、まさあきが好きなYoutuberがキヨ。であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まおは、まさあきがYoutubeでゲームの生配信を見ていたと思っているか。",
+      "correct_answer": "まおは、まさあきがYoutubeでゲームの生配信を見ていたことを知らない。",
+      "wrong_answer": "まさあきはYoutubeでゲームの生配信を見ていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかつぐは、まさあきがYoutubeでゲームの生配信を見ていたと思っているか。",
+      "correct_answer": "たかつぐは、まさあきがYoutubeでゲームの生配信を見ていたと思っている。",
+      "wrong_answer": "たかつぐは、まさあきがYoutubeでゲームの生配信を見ていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "いぶきは、たかつぐが映画をNetflixで見ると思っているか。",
+      "correct_answer": "いぶきは、たかつぐが映画をNetflixで見ることを知らない。",
+      "wrong_answer": "たかつぐは映画をNetflixで見る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あつしげは、たかつぐが映画をNetflixで見ると思っているか。",
+      "correct_answer": "あつしげは、たかつぐが映画をNetflixで見ることを知らない。",
+      "wrong_answer": "あつしげは、たかつぐが映画をNetflixで見ると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "いぶきは、まおが毎月映画館に行っていると思っているか。",
+      "correct_answer": "いぶきは、まおが毎月映画館に行っていることを知らない。",
+      "wrong_answer": "まおは毎月映画館に行っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あつしげは、まおが毎月映画館に行っていると思っているか。",
+      "correct_answer": "あつしげは、まおが毎月映画館に行っていることを知らない。",
+      "wrong_answer": "あつしげは、まおが毎月映画館に行っていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "たかつぐが初めて見たニコニコ動画は、何の動画か。",
+        "answer": "たかつぐが初めて見たニコニコ動画は、ウミウシの動画である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まさあきが好きなYoutuberは誰か。",
+        "answer": "まさあきが好きなYoutuberはキヨ。である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まさあきはYoutubeで何の生配信を見ていたか。",
+        "answer": "まさあきはYoutubeでゲームの生配信を見ていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかつぐは映画をどこで見るか。",
+        "answer": "たかつぐは映画をNetflixで見る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まおは毎月どこに行っているか。",
+        "answer": "まおは毎月映画館に行っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "たかつぐが初めて見たニコニコ動画は、何の動画か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まさあきが好きなYoutuberは誰か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まさあきはYoutubeで何の生配信を見ていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "いぶき",
+        "たかつぐ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかつぐは映画をどこで見るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まおは毎月どこに行っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "まお",
+        "まさあき"
+      ]
+    }
+  ]
+}

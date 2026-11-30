@@ -1,0 +1,629 @@
+{
+  "id": 1571,
+  "pattern": "3->4->5",
+  "topic": "アウトドア",
+  "subtopics": [
+    "キャンプ、バーベキュー",
+    "ヨット、ボート",
+    "登山",
+    "釣り"
+  ],
+  "character_count": 5,
+  "characters": [
+    "はやた（男性）",
+    "たかね（女性）",
+    "えり（女性）",
+    "ともゆき（男性）",
+    "のりこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えり",
+        "ともゆき",
+        "のりこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "はやた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たかね"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えり",
+        "たかね",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えり（女性）",
+      "text": "最近釣りハマってるんだよね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ともゆき（男性）",
+      "text": "楽しいよね。何釣りが好き？",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えり（女性）",
+      "text": "私海釣り好き。イカ釣りに行ってるんだ。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ともゆき（男性）",
+      "text": "いいね。楽しいよね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えり（女性）",
+      "text": "ともゆきも何か釣ったりするの？",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ともゆき（男性）",
+      "text": "僕は渓流釣りが好きなんだ。鮎とか釣るよ。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えり（女性）",
+      "text": "いいな。食べたいね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のりこ（女性）",
+      "text": "私釣りしたことないんだけど、してみたいな。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えり（女性）",
+      "text": "釣るとしたら何釣りたいの？",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のりこ（女性）",
+      "text": "バス釣りしてみたいんだよね、父親が好きでさ。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えり（女性）",
+      "text": "それもいいね。大きいの釣りたいね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のりこ（女性）",
+      "text": "そうなんだよね、魚拓取ってみたくて。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ともゆき（男性）",
+      "text": "魚拓って渋いよね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "のりこ（女性）",
+      "text": "今度みんなでどこか釣り行こうよ。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ともゆき（男性）",
+      "text": "いいね！賛成。楽しそうだね。",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えり（女性）",
+      "text": "早めに予定空けるようにするよ！",
+      "subtopic": "釣り",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "はやた（男性）",
+      "text": "ごめん、タクシーなかなか捕まらなくてさ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えり（女性）",
+      "text": "今趣味の話してたんだ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "はやた（男性）",
+      "text": "そうなんだ、僕最近バーベキューにハマってるよ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えり（女性）",
+      "text": "いいね、どこでするの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "はやた（男性）",
+      "text": "いつも川沿いでしてるよ。川好きだから。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ともゆき（男性）",
+      "text": "どんなの焼いたりするの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はやた（男性）",
+      "text": "やっぱり肉だね。肉大好き。みんな何の肉好き？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ともゆき（男性）",
+      "text": "僕は豚肉かな。ジューシーで美味しいし。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "えり（女性）",
+      "text": "私牛肉が好きかな。高いけど。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "のりこ（女性）",
+      "text": "私も牛肉すき。赤身が好きなんだよね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はやた（男性）",
+      "text": "僕もやっぱり牛肉かな。ハラミが一番好きだね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ともゆき（男性）",
+      "text": "野菜はあまり食べないの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はやた（男性）",
+      "text": "僕、野菜ほんとに嫌いだから、食べれないんだよね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "のりこ（女性）",
+      "text": "もったいないね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えり（女性）",
+      "text": "玉ねぎとか甘くて美味しいのに。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はやた（男性）",
+      "text": "今はお肉だけでいいかな。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たかね（女性）",
+      "text": "やあ。仕事で遅れちゃったよ。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "はやた（男性）",
+      "text": "やあ。今趣味の話してたところだよ。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たかね（女性）",
+      "text": "いいね。私登山ハマってるんだ。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "えり（女性）",
+      "text": "どこか最近登ったの？",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかね（女性）",
+      "text": "富士山登ったよ！",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ともゆき（男性）",
+      "text": "富士山大変だよね、僕も登ったことあるよ。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかね（女性）",
+      "text": "そうなんだ、何合目から行った？",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともゆき（男性）",
+      "text": "一番下から行ったよ。死ぬかと思った。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のりこ（女性）",
+      "text": "ともゆきすごいね、体力あるんだね。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ともゆき（男性）",
+      "text": "登山サークルに入ってたからね。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たかね（女性）",
+      "text": "他の山にも登ったことある？",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともゆき（男性）",
+      "text": "高尾山とか、色々登ったよ！",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかね（女性）",
+      "text": "すごいね。私海外の山も登りたいな。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ともゆき（男性）",
+      "text": "例えばどこ登りたい？",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たかね（女性）",
+      "text": "エベレスト目指したいね。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともゆき（男性）",
+      "text": "あれはトップレベルだよ。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかね（女性）",
+      "text": "そのレベルまでいきたいんだよね。",
+      "subtopic": "登山",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ともゆき（男性）",
+      "text": "怪我しないで欲しいな。",
+      "subtopic": "登山",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "はやたは、えりが最近、海でイカを釣っていると思っているか。",
+      "correct_answer": "はやたは、えりが最近、海でイカを釣っていることを知らない。",
+      "wrong_answer": "えりは最近、海でイカを釣っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかねは、えりが最近、海でイカを釣っていると思っているか。",
+      "correct_answer": "たかねは、えりが最近、海でイカを釣っていることを知らない。",
+      "wrong_answer": "たかねは、えりが最近、海でイカを釣っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "はやたは、のりこが釣りをしたことがないと思っているか。",
+      "correct_answer": "はやたは、のりこが釣りをしたことがないことを知らない。",
+      "wrong_answer": "のりこは釣りをしたことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のりこは、のりこが釣りをしたことがないと思っているか。",
+      "correct_answer": "のりこは、のりこが釣りをしたことがないと思っている。",
+      "wrong_answer": "のりこは、のりこが釣りをしたことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかねは、はやたが最近、川沿いでバーベキューをしていると思っているか。",
+      "correct_answer": "たかねは、はやたが最近、川沿いでバーベキューをしていることを知らない。",
+      "wrong_answer": "はやたは最近、川沿いでバーベキューをしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はやたは、はやたが最近、川沿いでバーベキューをしていると思っているか。",
+      "correct_answer": "はやたは、はやたが最近、川沿いでバーベキューをしていると思っている。",
+      "wrong_answer": "はやたは、はやたが最近、川沿いでバーベキューをしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかねは、ともゆきが豚肉が好きと思っているか。",
+      "correct_answer": "たかねは、ともゆきが豚肉が好きことを知らない。",
+      "wrong_answer": "ともゆきは豚肉が好き。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともゆきは、ともゆきが豚肉が好きと思っているか。",
+      "correct_answer": "ともゆきは、ともゆきが豚肉が好きと思っている。",
+      "wrong_answer": "ともゆきは、ともゆきが豚肉が好きことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかねは、はやたが野菜が食べれないと思っているか。",
+      "correct_answer": "たかねは、はやたが野菜が食べれないことを知らない。",
+      "wrong_answer": "はやたは野菜が食べれない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ともゆきは、はやたが野菜が食べれないと思っているか。",
+      "correct_answer": "ともゆきは、はやたが野菜が食べれないと思っている。",
+      "wrong_answer": "ともゆきは、はやたが野菜が食べれないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えりは最近、海で何を釣っているのか。",
+        "answer": "えりは最近、海でイカを釣っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "のりこは何をしたことがないのか。",
+        "answer": "のりこは釣りをしたことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はやたは最近、何処でバーベキューをしているか。",
+        "answer": "はやたは最近、川沿いでバーベキューをしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ともゆきは何肉が好きか。",
+        "answer": "ともゆきは豚肉が好き。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はやたは何が食べれないのか。",
+        "answer": "はやたは野菜が食べれない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えりは最近、海で何を釣っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "のりこは何をしたことがないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はやたは最近、何処でバーベキューをしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ともゆきは何肉が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はやたは何が食べれないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ともゆき",
+        "のりこ",
+        "はやた"
+      ]
+    }
+  ]
+}

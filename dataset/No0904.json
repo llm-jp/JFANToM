@@ -1,0 +1,702 @@
+{
+  "id": 904,
+  "pattern": "2->4->2->4",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "りえこ（女性）",
+    "まちこ（女性）",
+    "ひかり（女性）",
+    "もえみ（女性）",
+    "さくらこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひかり",
+          "もえみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ひかり",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひかり",
+          "もえみ"
+        ]
+      },
+      "members": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "さくらこ",
+          "もえみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さくらこ",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "まちこ（女性）",
+      "text": "インスタグラムって、何？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りえこ（女性）",
+      "text": "何ってなに？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まちこ（女性）",
+      "text": "なんかそういうのいっぱいあるやん。違いがわからんくて。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りえこ（女性）",
+      "text": "なるほどね。インスタグラムは主に写真をメインに情報の発信を行う場やねん。例えば私は編み物の作品を公開してる。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まちこ（女性）",
+      "text": "えっ、すごい！",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りえこ（女性）",
+      "text": "アプリをあけると、まず写真がどんと出てくる。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "まちこ（女性）",
+      "text": "写真だけなん？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りえこ（女性）",
+      "text": "あー、動画でももちろんＯＫ。文字ばかりの記事より、興味そそられるやろ？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "まちこ（女性）",
+      "text": "確かに。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りえこ（女性）",
+      "text": "なので、何か伝えたい事がある人にとっては効果的なツールやねん。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まちこ（女性）",
+      "text": "それって、見るだけでもいいん？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りえこ（女性）",
+      "text": "もちろん！見るだけの人が多いんちゃう？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まちこ（女性）",
+      "text": "好きなアーティストの投稿を見たいねんけど、見れるん？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りえこ（女性）",
+      "text": "まずはアプリ入れて、アカウント作るところからやな。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まちこ（女性）",
+      "text": "アカウントって何？急に難しなった。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひかり（女性）",
+      "text": "まいどー！何の話してるん？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "もえみ（女性）",
+      "text": "お疲れー！アカウントって聞こえてきてんけど、何か登録するん？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まちこ（女性）",
+      "text": "アカウントってよく聞くけどなんなん。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りえこ（女性）",
+      "text": "アカウントは、そのサービスを利用するにあたっての自分の住所みたいなもんやわ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひかり（女性）",
+      "text": "まちこ、詳しいな。私ツイッターについて教えてほしいねん。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もえみ（女性）",
+      "text": "ツイッターって、最近Ｘって名前に変わったで。私結構見てる。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りえこ（女性）",
+      "text": "Xは、言葉のやり取りを主にするスペースで、タイムリーな情報を得たいときにそこ見るかな。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まちこ（女性）",
+      "text": "どういう事？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りえこ（女性）",
+      "text": "例えばめっちゃ大雨降ってて電車が止まってないか心配やけど、状況わからんって時ない？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まちこ（女性）",
+      "text": "あるある。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りえこ（女性）",
+      "text": "そういう時に、ツイッター見たら、誰かが今10分遅延してるーとか投稿してくれてたりするねん。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "もえみ（女性）",
+      "text": "そうそう、ローカルな話題ってネットニュースになんかあがってけーへんやん。なので、そういうの知りたい時便利。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひかり（女性）",
+      "text": "でもそんな都合よく自分の知りたい情報、出てくるん？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りえこ（女性）",
+      "text": "大丈夫。検索できるから。例えばＪＲ京都線とかって検索したら出てくる。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひかり（女性）",
+      "text": "そうなんや、あっ、電話かかってきたから、ちょっと抜ける。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "もえみ（女性）",
+      "text": "おトイレ行ってくるわ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "まちこ（女性）",
+      "text": "わかったー。そしたらFacebookは？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りえこ（女性）",
+      "text": "いろんなサービスの名前はよー知ってるんやな。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まちこ（女性）",
+      "text": "うん、名前しか知らん。ほんで、Facebookって何？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りえこ（女性）",
+      "text": "SNSの先駆けかな。Facebookの特徴は主に本名で登録すること。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まちこ（女性）",
+      "text": "えー、なんか怖いやん。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りえこ（女性）",
+      "text": "Facebookのそもそもの目的が、例えば同じ趣味、連絡取れてない同郷の人とつながりましょう、みたいな、そういうのから始まってるから。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まちこ（女性）",
+      "text": "なるほど。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りえこ（女性）",
+      "text": "プロフィールに経歴など書いておくと、お知り合いかも？みたいな案内が出てくるねん。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まちこ（女性）",
+      "text": "それって全世界の人に公開されるん？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りえこ（女性）",
+      "text": "あっ、ううん。公開する範囲は自分で設定できるねん。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まちこ（女性）",
+      "text": "そしたら、たとえば、日記みたいに記録だけ残したいねんけど、そんなんできる？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りえこ（女性）",
+      "text": "できるできる！",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まちこ（女性）",
+      "text": "じゃあ、Facebookやりたい。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りえこ（女性）",
+      "text": "ほな、まずアプリ入れてアカウント作るところからやな。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まちこ（女性）",
+      "text": "えっ、また、アカウントなん。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さくらこ（女性）",
+      "text": "お疲れー！今から休憩やから、話まぜてー。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "もえみ（女性）",
+      "text": "えらい時間かかったわ。お手洗い、前の人全然出てけぇへんくてめちゃ待った。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "まちこ（女性）",
+      "text": "あっ、真っ先にしたいこと思い出した。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もえみ（女性）",
+      "text": "何何？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "まちこ（女性）",
+      "text": "この前、旅行行ったやん。あの写真、みんなで見れるようにしたい。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "もえみ（女性）",
+      "text": "そしたらlineのグループの中にアルバム作ろう！",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "まちこ（女性）",
+      "text": "lineって、一定の期間たつと、写真見れへんくならへん？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "もえみ（女性）",
+      "text": "アルバム作れば、ずっと見れるねん。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "りえこ（女性）",
+      "text": "そうそう。ほなら、私作ろうか？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "さくらこ（女性）",
+      "text": "よろしくー！",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "まちこ（女性）",
+      "text": "みんな、詳しいな。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "りえこ（女性）",
+      "text": "lineもいろんな機能が増えて、かと思ったら前できた事ができひんくなったりもあるし。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "さくらこ（女性）",
+      "text": "私は好きなスタンプもらえたら、それでほぼ満足やわ。",
+      "subtopic": "LINE",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さくらこは、りえこがインスタグラムで編み物の作品を公開していると思っているか。",
+      "correct_answer": "さくらこは、りえこがインスタグラムで編み物の作品を公開していることを知らない。",
+      "wrong_answer": "りえこはインスタグラムで編み物の作品を公開している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "まちこは、りえこがインスタグラムで編み物の作品を公開していると思っているか。",
+      "correct_answer": "まちこは、りえこがインスタグラムで編み物の作品を公開していると思っている。",
+      "wrong_answer": "まちこは、りえこがインスタグラムで編み物の作品を公開していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さくらこは、まちこがインスタグラムで好きなアーティストの投稿を見たいと考えていると思っているか。",
+      "correct_answer": "さくらこは、まちこがインスタグラムで好きなアーティストの投稿を見たいことを知らない。",
+      "wrong_answer": "まちこはインスタグラムで好きなアーティストの投稿を見たい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まちこは、まちこがインスタグラムで好きなアーティストの投稿を見たいと考えていると思っているか。",
+      "correct_answer": "まちこは、まちこがインスタグラムで好きなアーティストの投稿を見たいと思っている。",
+      "wrong_answer": "まちこは、まちこがインスタグラムで好きなアーティストの投稿を見たいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さくらこは、りえこがタイムリーな情報を得たいときに、Ｘのスペースを使うと思っているか。",
+      "correct_answer": "さくらこは、りえこがタイムリーな情報を得たいときに、Ｘのスペースを使うことを知らない。",
+      "wrong_answer": "りえこはタイムリーな情報を得たいときに、Ｘのスペースを使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひかりは、りえこがタイムリーな情報を得たいときに、Ｘのスペースを使うと思っているか。",
+      "correct_answer": "ひかりは、りえこがタイムリーな情報を得たいときに、Ｘのスペースを使うと思っている。",
+      "wrong_answer": "ひかりは、りえこがタイムリーな情報を得たいときに、Ｘのスペースを使うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひかりは、まちこがFacebookに日記みたいな記録だけ残したいと考えていると思っているか。",
+      "correct_answer": "ひかりは、まちこがFacebookに日記みたいな記録だけ残したいことを知らない。",
+      "wrong_answer": "まちこはFacebookに日記みたいな記録だけ残したい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まちこは、まちこがFacebookに日記みたいな記録だけ残したいと考えていると思っているか。",
+      "correct_answer": "まちこは、まちこがFacebookに日記みたいな記録だけ残したいと思っている。",
+      "wrong_answer": "まちこは、まちこがFacebookに日記みたいな記録だけ残したいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひかりは、さくらこがラインで好きなスタンプをもらえたら満足すると思っているか。",
+      "correct_answer": "ひかりは、さくらこがラインで好きなスタンプをもらえたら満足であることを知らない。",
+      "wrong_answer": "さくらこは、ラインで好きなスタンプをもらえたら満足だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "りえこは、さくらこがラインで好きなスタンプをもらえたら満足すると思っているか。",
+      "correct_answer": "りえこは、さくらこがラインで好きなスタンプをもらえたら満足であると思っている。",
+      "wrong_answer": "りえこは、さくらこがラインで好きなスタンプをもらえたら満足であることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りえこはインスタグラムで何の作品を公開しているか。",
+        "answer": "りえこはインスタグラムで編み物の作品を公開している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まちこはどのSNSで好きなアーティストの投稿を見たいか。",
+        "answer": "まちこはインスタグラムで好きなアーティストの投稿を見たい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "りえこはどんな情報を得たいときに、Ｘのスペースを使うか。",
+        "answer": "りえこはタイムリーな情報を得たいときに、Ｘのスペースを使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひかり",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "まちこはFacebookに何みたいな記録だけ残したいか。",
+        "answer": "まちこはFacebookに日記みたいな記録だけ残したい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さくらこは、ラインで好きな何をもらえたら満足か。",
+        "answer": "さくらこは、ラインで好きなスタンプをもらえたら満足だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りえこはインスタグラムで何の作品を公開しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まちこはどのSNSで好きなアーティストの投稿を見たいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "りえこはどんな情報を得たいときに、Ｘのスペースを使うか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひかり",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "まちこはFacebookに何みたいな記録だけ残したいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まちこ",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さくらこは、ラインで好きな何をもらえたら満足か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "まちこ",
+        "もえみ",
+        "りえこ"
+      ]
+    }
+  ]
+}

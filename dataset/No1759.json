@@ -1,0 +1,639 @@
+{
+  "id": 1759,
+  "pattern": "3->2->3->2",
+  "topic": "メンタルヘルス",
+  "subtopics": [
+    "うつ病",
+    "カウンセリング、治療",
+    "ストレス",
+    "発達障害"
+  ],
+  "character_count": 4,
+  "characters": [
+    "そうた（男性）",
+    "かずあき（男性）",
+    "ひびき（女性）",
+    "ちさと（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "そうた",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "そうた"
+        ]
+      },
+      "members": [
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "かずあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずあき",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひびき"
+        ]
+      },
+      "members": [
+        "かずあき",
+        "ちさと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひびき（女性）",
+      "text": "最近、職場の先輩がうつ病で休職しちゃったんだよね。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちさと（女性）",
+      "text": "そっか。心配だね。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "そうた（男性）",
+      "text": "突然だったのか？",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひびき（女性）",
+      "text": "んー、やる気がないって言われて、落ち込んだりしてたんだ。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "そうた（男性）",
+      "text": "辛いな。でも、病気ってことがわかってよかったんじゃね？",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ちさと（女性）",
+      "text": "確かに！うつ病って、周りが気付きにくいって言うもんね。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひびき（女性）",
+      "text": "そうなの。私もだけど、みんな驚いてた。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ちさと（女性）",
+      "text": "大変だけど、治療とか休養で回復する人も多いって聞くし。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひびき（女性）",
+      "text": "うん。ゆっくり休んで、早く元気になってほしいよ。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "そうた（男性）",
+      "text": "仲良かったのか？",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひびき（女性）",
+      "text": "お昼一緒に食べたりしてた。もっと寄り添ってあげれたらよかったな。",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ちさと（女性）",
+      "text": "これからだって、力になれるよ！",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "そうた（男性）",
+      "text": "おう、ひびきもムリすんなよ！ってか、すまん！ちょっと時間だからもう行くわ！",
+      "subtopic": "うつ病",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひびき（女性）",
+      "text": "そうた、ありがと！またね！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ちさと（女性）",
+      "text": "そうたまたねー！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひびき（女性）",
+      "text": "ねー、ちさとはカウンセリング受けたことある？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ちさと（女性）",
+      "text": "んー、興味はあるけど、実際に受けたことはないよ。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひびき（女性）",
+      "text": "そっか。最近もやもやしてて、誰かに話を聞いてほしいときがあるんだよね。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ちさと（女性）",
+      "text": "そうなんだ。私的にはカウンセリングってハードルが高くてさ。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひびき（女性）",
+      "text": "わかる！病院ってのも大袈裟な感じがしちゃって。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ちさと（女性）",
+      "text": "あっ、でも、カウンセリングルームってのがあるみたいだよ。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひびき（女性）",
+      "text": "えっ、聞いたことない。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちさと（女性）",
+      "text": "じっくり話を聴いてもらえるんだって。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひびき（女性）",
+      "text": "うわっ、それ私の希望通りかも！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ちさと（女性）",
+      "text": "だよね？そんな気がした！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひびき（女性）",
+      "text": "ありがと！早速調べてみるね！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずあき（男性）",
+      "text": "よっ！なにしてんの？",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちさと（女性）",
+      "text": "かずあき！えー、秘密の女子会？",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひびき（女性）",
+      "text": "かずあき、やっほ！ちさと、女子会って！ウケる！",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずあき（男性）",
+      "text": "楽しそうだな！俺ちょっと落ち込んでんのに。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひびき（女性）",
+      "text": "なんかあった？",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずあき（男性）",
+      "text": "んー、俺、発達障害らしい。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ちさと（女性）",
+      "text": "そうなんだ。困ってることあるなら手伝うよ。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずあき（男性）",
+      "text": "えっ、全然驚かねーんだな？",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひびき（女性）",
+      "text": "驚いたけど。ま、かずあきの個性だからね！",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちさと（女性）",
+      "text": "そっ。特別なことなんてないよね。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひびき（女性）",
+      "text": "こうしてほしい、とかあれば言ってほしい、ってだけ。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずあき（男性）",
+      "text": "マジかー。俺、すげー不安だったんだよ。",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひびき（女性）",
+      "text": "えー、大丈夫だよ！やだ、電話！タイミング悪いなー！",
+      "subtopic": "発達障害",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ちさと（女性）",
+      "text": "ひびき、行ってら！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずあき（男性）",
+      "text": "おー、ゆっくり行ってこいよ！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ちさと（女性）",
+      "text": "ね、このあと、焼肉の食べ放題行かない？",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずあき（男性）",
+      "text": "突然どうしたんだよ？",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ちさと（女性）",
+      "text": "いや、もうストレス溜まりまくりでさ！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずあき（男性）",
+      "text": "ちさとは食べて発散するタイプか。",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ちさと（女性）",
+      "text": "うん。あと、お酒飲んで発散する！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずあき（男性）",
+      "text": "俺はカラオケだな！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ちさと（女性）",
+      "text": "あっ、それもいいね！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずあき（男性）",
+      "text": "じゃ、食べ放題からのカラオケか？",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちさと（女性）",
+      "text": "最高だね！飲み放題もつけよう！",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずあき（男性）",
+      "text": "俺、明日仕事なんだけどな。",
+      "subtopic": "ストレス",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ちさと（女性）",
+      "text": "えー、今日はとことん付き合ってよね！",
+      "subtopic": "ストレス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずあきは、ひびきの職場の先輩がうつ病で休職したと思っているか。",
+      "correct_answer": "かずあきは、ひびきの職場の先輩がうつ病で休職したことを知らない。",
+      "wrong_answer": "ひびきの職場の先輩はうつ病で休職した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "そうたは、ひびきの職場の先輩がうつ病で休職したと思っているか。",
+      "correct_answer": "そうたは、ひびきの職場の先輩がうつ病で休職したと思っている。",
+      "wrong_answer": "そうたは、ひびきの職場の先輩がうつ病で休職したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かずあきは、ちさとがカウンセリングがハードルが高いと考えていると思っているか。",
+      "correct_answer": "かずあきは、ちさとがカウンセリングがハードルが高いと考えていることを知らない。",
+      "wrong_answer": "ちさとはカウンセリングがハードルが高いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちさとは、ちさとがカウンセリングがハードルが高いと考えていると思っているか。",
+      "correct_answer": "ちさとは、ちさとがカウンセリングがハードルが高いと考えていると思っている。",
+      "wrong_answer": "ちさとは、ちさとがカウンセリングがハードルが高いと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "そうたは、かずあきが発達障害らしいと思っているか。",
+      "correct_answer": "そうたは、かずあきが発達障害らしいことを知らない。",
+      "wrong_answer": "かずあきは発達障害らしい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひびきは、かずあきが発達障害らしいと思っているか。",
+      "correct_answer": "ひびきは、かずあきが発達障害らしいと思っている。",
+      "wrong_answer": "ひびきは、かずあきが発達障害らしいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "そうたは、ちさとがこのあと焼肉の食べ放題に行かないかと考えていると思っているか。",
+      "correct_answer": "そうたは、ちさとがこのあと焼肉の食べ放題に行かないかと考えていることを知らない。",
+      "wrong_answer": "ちさとはこのあと焼肉の食べ放題に行かないかと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひびきは、ちさとがこのあと焼肉の食べ放題に行かないかと考えていると思っているか。",
+      "correct_answer": "ひびきは、ちさとがこのあと焼肉の食べ放題に行かないかと考えていることを知らない。",
+      "wrong_answer": "ひびきは、ちさとがこのあと焼肉の食べ放題に行かないかと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "そうたは、かずあきがストレスをカラオケで発散すると思っているか。",
+      "correct_answer": "そうたは、かずあきがストレスをカラオケで発散することを知らない。",
+      "wrong_answer": "かずあきはストレスをカラオケで発散する。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かずあきは、かずあきがストレスをカラオケで発散すると思っているか。",
+      "correct_answer": "かずあきは、かずあきがストレスをカラオケで発散すると思っている。",
+      "wrong_answer": "かずあきは、かずあきがストレスをカラオケで発散することを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひびきの職場の先輩は何の病気で休職したか。",
+        "answer": "ひびきの職場の先輩はうつ病で休職した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうた",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ちさとは何がハードルが高いと考えているか。",
+        "answer": "ちさとはカウンセリングがハードルが高いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずあきはどんな障害らしいか。",
+        "answer": "かずあきは発達障害らしい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ちさとはこのあと何の食べ放題に行かないかと考えているか。",
+        "answer": "ちさとはこのあと焼肉の食べ放題に行かないかと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずあきはストレスをどうやって発散するか。",
+        "answer": "かずあきはストレスをカラオケで発散する。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひびきの職場の先輩は何の病気で休職したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうた",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ちさとは何がハードルが高いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずあきはどんな障害らしいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ちさとはこのあと何の食べ放題に行かないかと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずあきはストレスをどうやって発散するか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "ちさと"
+      ]
+    }
+  ]
+}

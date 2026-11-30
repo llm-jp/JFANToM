@@ -1,0 +1,814 @@
+{
+  "id": 1570,
+  "pattern": "2->4->3->4",
+  "topic": "生物、動物、植物",
+  "subtopics": [
+    "ヒト",
+    "動物",
+    "昆虫",
+    "植物",
+    "水の生物"
+  ],
+  "character_count": 4,
+  "characters": [
+    "せいいち（男性）",
+    "たかのり（男性）",
+    "よしかつ（男性）",
+    "くにひこ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "くにひこ",
+          "せいいち"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くにひこ",
+        "せいいち",
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかのり"
+        ]
+      },
+      "members": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "たかのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くにひこ",
+        "せいいち",
+        "たかのり",
+        "よしかつ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかのり（男性）",
+      "text": "人間の体ってほんと不思議だよな。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしかつ（男性）",
+      "text": "そうだね、特に脳とかマジ複雑すぎる。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかのり（男性）",
+      "text": "記憶の仕組みとか、まだよくわかってない部分もあるらしいよ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしかつ（男性）",
+      "text": "え、じゃあ僕の物覚えの悪さも脳のせいってことかな？",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかのり（男性）",
+      "text": "まあ、一理あるかもね。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしかつ（男性）",
+      "text": "睡眠不足も関係してるらしいよ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかのり（男性）",
+      "text": "なるほど、だからテスト前は寝ないとダメなんだ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしかつ（男性）",
+      "text": "そうそう、寝てる間に記憶整理されるらしい。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかのり（男性）",
+      "text": "運動も脳にいいんだってさ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしかつ（男性）",
+      "text": "へぇ、じゃあ走れば天才になれるかも？",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかのり（男性）",
+      "text": "無理しない程度が大事らしいけどね。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしかつ（男性）",
+      "text": "ジョギングかぁ。明日から本気出そうかな。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかのり（男性）",
+      "text": "いやいや、継続しないと意味ないって。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしかつ（男性）",
+      "text": "だよね、習慣化が大事か。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たかのり（男性）",
+      "text": "健康も脳も鍛えられるなら一石二鳥だね。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしかつ（男性）",
+      "text": "それにバランスのいい食事も大事らしいよ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たかのり（男性）",
+      "text": "食事まで気にしたら、もう管理されてる気分だわ。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしかつ（男性）",
+      "text": "まあ、それくらいしないと脳は育たないかもね。",
+      "subtopic": "ヒト",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くにひこ（男性）",
+      "text": "おはよう。みんなは1限から？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかのり（男性）",
+      "text": "そう。1限入れたの後悔しかない！",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "せいいち（男性）",
+      "text": "最近、動物園行った？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よしかつ（男性）",
+      "text": "行った行った、パンダ見てきたよ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかのり（男性）",
+      "text": "パンダって意外と動かないよね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしかつ（男性）",
+      "text": "それがまた可愛いんだよなぁ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかのり（男性）",
+      "text": "猿とか群れで行動するの観察すると面白い。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くにひこ（男性）",
+      "text": "群れのリーダーってどうやって決まるんだろう？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "せいいち（男性）",
+      "text": "年齢とか強さとか色々関係してるらしいよ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "くにひこ（男性）",
+      "text": "へぇ、人間社会みたいだな。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしかつ（男性）",
+      "text": "犬とか猫も面白いけど、野生動物の行動も興味深い。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くにひこ（男性）",
+      "text": "動物の鳴き声ってコミュニケーションになってるんだって。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "せいいち（男性）",
+      "text": "そんな鳴き方で意思疎通できるのか！",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかのり（男性）",
+      "text": "鳥も知能差結構あるらしい。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "くにひこ（男性）",
+      "text": "カラスとか賢いんだっけ？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかのり（男性）",
+      "text": "そうそう、道具使ったりするんだって。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしかつ（男性）",
+      "text": "じゃあ人間より賢いのもいるかもね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "くにひこ（男性）",
+      "text": "自然観察ってやっぱり面白いなぁ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "せいいち（男性）",
+      "text": "次は野生のライオンとかも見てみたい。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしかつ（男性）",
+      "text": "危なそうだけど、スリルあって楽しそうかも。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかのり（男性）",
+      "text": "あ、俺次も授業あるから行くね！",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにひこ（男性）",
+      "text": "最近さ、昆虫の動画見てたんだ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "よしかつ（男性）",
+      "text": "どんなの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くにひこ（男性）",
+      "text": "ハチが巣作ってるやつ。めっちゃ精密で笑っちゃう。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "せいいち（男性）",
+      "text": "え、そんなに細かいの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くにひこ（男性）",
+      "text": "卵を守る行動とか観察してると面白いんだよね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "せいいち（男性）",
+      "text": "女王蜂の役割とかも勉強になるんだって。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしかつ（男性）",
+      "text": "女王蜂ってずっと産卵してるの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "くにひこ（男性）",
+      "text": "そうそう、他の働き蜂が世話するんだって。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よしかつ（男性）",
+      "text": "人間社会みたいだなぁ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "くにひこ（男性）",
+      "text": "働き蜂も協力的で感心するよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "せいいち（男性）",
+      "text": "飛び方も研究されてるらしい。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしかつ（男性）",
+      "text": "え、飛ぶだけで研究されるの！？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "くにひこ（男性）",
+      "text": "昆虫の世界って奥が深いわ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "よしかつ（男性）",
+      "text": "ゴキブリの耐久力とかもすごいんだって。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "せいいち（男性）",
+      "text": "え、そこも見ちゃうの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "くにひこ（男性）",
+      "text": "比較対象としてね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "よしかつ（男性）",
+      "text": "昆虫の種類って数え切れないくらいいるらしいよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "くにひこ（男性）",
+      "text": "じゃあ次は蝶とかも調べてみようかな。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "たかのり（男性）",
+      "text": "やっと今日の授業終わったー。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "くにひこ（男性）",
+      "text": "お疲れ。最近水族館行ったりした？",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "よしかつ（男性）",
+      "text": "あるある、クラゲとか見た。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "たかのり（男性）",
+      "text": "クラゲって透き通ってて幻想的だよね。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "くにひこ（男性）",
+      "text": "ほんと漂う感じが癒される。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "よしかつ（男性）",
+      "text": "魚も種類多くて面白い。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "せいいち（男性）",
+      "text": "サメとか迫力あったなぁ。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "たかのり（男性）",
+      "text": "水槽の大きさで見え方変わるよね。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "よしかつ（男性）",
+      "text": "ウミガメも可愛かったな。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "せいいち（男性）",
+      "text": "海の生物ってまだまだ謎多いらしいよ。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 68,
+      "speaker": "くにひこ（男性）",
+      "text": "深海魚とか本当に謎だらけだね。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 69,
+      "speaker": "たかのり（男性）",
+      "text": "光る魚とかもいるんだって。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 70,
+      "speaker": "くにひこ（男性）",
+      "text": "発光する仕組みが科学的に面白いらしいよ。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 71,
+      "speaker": "よしかつ（男性）",
+      "text": "動きが意外と速いのもいるんだって。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 72,
+      "speaker": "たかのり（男性）",
+      "text": "タコとかも頭良いんだってね。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 73,
+      "speaker": "せいいち（男性）",
+      "text": "え、タコも？賢すぎるだろ！",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 74,
+      "speaker": "よしかつ（男性）",
+      "text": "道具使ったり脱出したりもするらしい。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 75,
+      "speaker": "くにひこ（男性）",
+      "text": "海の世界も奥が深いなぁ。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 76,
+      "speaker": "たかのり（男性）",
+      "text": "もっと色んな生物を見に行きたくなる。",
+      "subtopic": "水の生物",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "せいいちは、よしかつが人間の体の中で特に脳が複雑だと考えていると思っているか。",
+      "correct_answer": "せいいちは、よしかつが人間の体の中で特に脳が複雑だと考えていることを知らない。",
+      "wrong_answer": "よしかつは、人間の体の中で特に脳が複雑だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしかつは、よしかつが人間の体の中で特に脳が複雑だと考えていると思っているか。",
+      "correct_answer": "よしかつは、よしかつが人間の体の中で特に脳が複雑だと考えていると思っている。",
+      "wrong_answer": "よしかつは、よしかつが人間の体の中で特に脳が複雑だと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "せいいちは、運動が脳にいいとたかのりが考えていると思っているか。",
+      "correct_answer": "せいいちは、運動が脳にいいとたかのりが考えていることを知らない。",
+      "wrong_answer": "たかのりは運動が脳にいいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "くにひこは、運動が脳にいいとたかのりが考えていると思っているか。",
+      "correct_answer": "くにひこは、運動が脳にいいとたかのりが考えていることを知らない。",
+      "wrong_answer": "くにひこは、運動が脳にいいとたかのりが考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかのりは、くにひこがハチが卵を守る行動を観察して面白いと感じていると思っているか。",
+      "correct_answer": "たかのりは、くにひこがハチが卵を守る行動を観察して面白いと感じていることを知らない。",
+      "wrong_answer": "くにひこは、ハチが卵を守る行動を観察して面白いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "くにひこは、くにひこがハチが卵を守る行動を観察して面白いと感じていると思っているか。",
+      "correct_answer": "くにひこは、くにひこがハチが卵を守る行動を観察して面白いと感じていると思っている。",
+      "wrong_answer": "くにひこは、くにひこがハチが卵を守る行動を観察して面白いと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかのりは、他の働き蜂が女王蜂の世話をするとくにひこが考えていると思っているか。",
+      "correct_answer": "たかのりは、他の働き蜂が女王蜂の世話をするとくにひこが考えていることを知らない。",
+      "wrong_answer": "くにひこは、他の働き蜂が女王蜂の世話をすると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしかつは、他の働き蜂が女王蜂の世話をするとくにひこが考えていると思っているか。",
+      "correct_answer": "よしかつは、他の働き蜂が女王蜂の世話をするとくにひこが考えていると思っている。",
+      "wrong_answer": "よしかつは、他の働き蜂が女王蜂の世話をするとくにひこが考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかのりは、よしかつがゴキブリの耐久力をすごいと考えていると思っているか。",
+      "correct_answer": "たかのりは、よしかつがゴキブリの耐久力をすごいと考えていることを知らない。",
+      "wrong_answer": "よしかつは、ゴキブリの耐久力がすごいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "せいいちは、よしかつがゴキブリの耐久力をすごいと考えていると思っているか。",
+      "correct_answer": "せいいちは、よしかつがゴキブリの耐久力をすごいと考えていると思っている。",
+      "wrong_answer": "せいいちは、よしかつがゴキブリの耐久力をすごいと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしかつは、人間の体の中で特にどこが複雑だと考えているか。",
+        "answer": "よしかつは、人間の体の中で特に脳が複雑だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかのりは何が脳にいいと考えているか。",
+        "answer": "たかのりは運動が脳にいいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くにひこは、何が卵を守る行動を観察して面白いと感じているか。",
+        "answer": "くにひこは、ハチが卵を守る行動を観察して面白いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "くにひこは、他の働き蜂がどのハチの世話をすると考えているか。",
+        "answer": "くにひこは、他の働き蜂が女王蜂の世話をすると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしかつは、何の耐久力がすごいと考えているか。",
+        "answer": "よしかつは、ゴキブリの耐久力がすごいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしかつは、人間の体の中で特にどこが複雑だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかのりは何が脳にいいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかのり",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くにひこは、何が卵を守る行動を観察して面白いと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "くにひこは、他の働き蜂がどのハチの世話をすると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしかつは、何の耐久力がすごいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "せいいち",
+        "よしかつ"
+      ]
+    }
+  ]
+}

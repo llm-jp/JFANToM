@@ -1,0 +1,618 @@
+{
+  "id": 1593,
+  "pattern": "2->3->5",
+  "topic": "マナー、冠婚葬祭",
+  "subtopics": [
+    "クリスマス",
+    "マナー",
+    "冠婚葬祭",
+    "宗教",
+    "年中行事",
+    "正月、年末年始"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきつぐ（男性）",
+    "よしかつ（男性）",
+    "わかな（女性）",
+    "くりす（女性）",
+    "たかね（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あきつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきつぐ",
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "よしかつ",
+          "わかな"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきつぐ",
+        "くりす",
+        "たかね",
+        "よしかつ",
+        "わかな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "くりす（女性）",
+      "text": "この前、親戚の結婚式に出席してきたの。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たかね（女性）",
+      "text": "いいね。結婚式、久しぶり？",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "くりす（女性）",
+      "text": "そうなの。せっかくだからと思って、着物着たのよ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかね（女性）",
+      "text": "おお、着物いいじゃん！",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "くりす（女性）",
+      "text": "でね、上手に着れたから、写真撮ってSNSにアップしたの。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たかね（女性）",
+      "text": "いいねたくさんついたんじゃない？",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "くりす（女性）",
+      "text": "それがさ、やっかいな人に目をつけられちゃって。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たかね（女性）",
+      "text": "え？どんなの？",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "くりす（女性）",
+      "text": "帯の結び方がどうとか、格が合ってないとか、いろいろとお叱りを受けちゃった。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかね（女性）",
+      "text": "げー、めんどくさいね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "くりす（女性）",
+      "text": "一緒に写真に映ってた夫と娘の服装にもダメ出しされちゃってさ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかね（女性）",
+      "text": "えー、それは辛いね。でもさ、冠婚葬祭の服装って本当に悩むよね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "くりす（女性）",
+      "text": "ね、毎回ネットで調べながら準備してるよ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかね（女性）",
+      "text": "私も。大人だからこそ、変な恰好できないってのもあるよね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "くりす（女性）",
+      "text": "そういえば私、今週末、法事あるんだった。服装、心配になってきたよ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかね（女性）",
+      "text": "心配ならSNSに載せて聞いてみたら？",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "くりす（女性）",
+      "text": "それは絶対いやー！",
+      "subtopic": "冠婚葬祭",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきつぐ（男性）",
+      "text": "二人ともおつかれー。何の話してたの？",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くりす（女性）",
+      "text": "あきつぐ、打ち合わせおつかれさま。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかね（女性）",
+      "text": "冠婚葬祭のマナーって難しいよねって話。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あきつぐ（男性）",
+      "text": "そっか。マナーって言われると俺は一番にビジネスマナーが浮かぶな。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかね（女性）",
+      "text": "私たちが若手の頃って先輩に結構厳しく言われたよね。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "くりす（女性）",
+      "text": "言われた言われた。名刺の出し方とか、電話の取り方とか。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきつぐ（男性）",
+      "text": "当時はうるさいなって思ってたけどね。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかね（女性）",
+      "text": "でも、そのおかげで恥かかずに済んだ場面多いよね。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あきつぐ（男性）",
+      "text": "だよな。だから今の若手にもいろいろ教えたいんだけどさ。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "くりす（女性）",
+      "text": "あー、まあ、気持ちはわかる。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきつぐ（男性）",
+      "text": "ハラスメントだと思われるかも？ってちょっと躊躇してる。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかね（女性）",
+      "text": "たしかに言い方難しいよね。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くりす（女性）",
+      "text": "頭ごなしに言うとダメそうだしね。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきつぐ（男性）",
+      "text": "こうした方がいいよって軽く伝えるくらいがいいのかな。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くりす（女性）",
+      "text": "そうだね。経験談みたいに話すとか。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たかね（女性）",
+      "text": "昔これで失敗したんだよねって言い方も角が立たなくて良さそう。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あきつぐ（男性）",
+      "text": "なるほど。それなら伝えやすいかもな。",
+      "subtopic": "マナー",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "わかな（女性）",
+      "text": "あ、みんな集まってる！",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "よしかつ（男性）",
+      "text": "おーす、おつかれー。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あきつぐ（男性）",
+      "text": "おう、おつかれ。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "わかな（女性）",
+      "text": "ねえ、みんなに聞きたいことあるんだけど！",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかね（女性）",
+      "text": "なになに？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "わかな（女性）",
+      "text": "もうすぐクリスマスじゃん？みんなはサンタ業務どうしてる？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "くりす（女性）",
+      "text": "うちはもう中学生だからね。サンタは卒業した！",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "よしかつ（男性）",
+      "text": "うちは去年ばれたよ。サンタはパパとママでしょって。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あきつぐ（男性）",
+      "text": "おー。ちなみによしかつの子っていくつ？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしかつ（男性）",
+      "text": "今、小4。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかね（女性）",
+      "text": "え、じゃあ、バレたの小3？ちょっと早くない？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしかつ（男性）",
+      "text": "友達から聞いて知っちゃったみたい。今年のプレゼントは現金がいいって。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あきつぐ（男性）",
+      "text": "まじか！シビアだな。",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "くりす（女性）",
+      "text": "本当だね。で、わかなのとこはどうなの？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "わかな（女性）",
+      "text": "うちは小6なんだけど、まだ信じてるっぽい。そろそろ真実を伝えたほうがいいと思う？",
+      "subtopic": "クリスマス",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかね（女性）",
+      "text": "信じてるなら、自分で気が付くまで言わなくていいと思う！",
+      "subtopic": "クリスマス",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしかつは、くりすがこの前親戚の結婚式に出席してきたと思っているか。",
+      "correct_answer": "よしかつは、くりすがこの前親戚の結婚式に出席してきたことを知らない。",
+      "wrong_answer": "くりすはこの前親戚の結婚式に出席してきた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "わかなは、くりすがこの前親戚の結婚式に出席してきたと思っているか。",
+      "correct_answer": "わかなは、くりすがこの前親戚の結婚式に出席してきたことを知らない。",
+      "wrong_answer": "わかなは、くりすがこの前親戚の結婚式に出席してきたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしかつは、くりすが親戚の結婚式に着物を着たと思っているか。",
+      "correct_answer": "よしかつは、くりすが親戚の結婚式に着物を着たことを知らない。",
+      "wrong_answer": "くりすは親戚の結婚式に着物を着た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきつぐは、くりすが親戚の結婚式に着物を着たと思っているか。",
+      "correct_answer": "あきつぐは、くりすが親戚の結婚式に着物を着たことを知らない。",
+      "wrong_answer": "あきつぐは、くりすが親戚の結婚式に着物を着たと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしかつは、くりすが今週末、法事があると思っているか。",
+      "correct_answer": "よしかつは、くりすが今週末、法事があることを知らない。",
+      "wrong_answer": "くりすは今週末、法事がある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "くりすは、くりすが今週末、法事があると思っているか。",
+      "correct_answer": "くりすは、くりすが今週末、法事があると思っている。",
+      "wrong_answer": "くりすは、くりすが今週末、法事があることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしかつは、あきつぐがマナーと言われると一番にビジネスマナーが浮かぶと思っているか。",
+      "correct_answer": "よしかつは、あきつぐがマナーと言われると一番にビジネスマナーが浮かぶことを知らない。",
+      "wrong_answer": "あきつぐはマナーと言われると一番にビジネスマナーが浮かぶ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "わかなは、あきつぐがマナーと言われると一番にビジネスマナーが浮かぶと思っているか。",
+      "correct_answer": "わかなは、あきつぐがマナーと言われると一番にビジネスマナーが浮かぶことを知らない。",
+      "wrong_answer": "わかなは、あきつぐがマナーと言われると一番にビジネスマナーが浮かぶと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしかつは、たかねが若手の頃は先輩に結構厳しく言われたと思っているか。",
+      "correct_answer": "よしかつは、たかねが若手の頃は先輩に結構厳しく言われたことを知らない。",
+      "wrong_answer": "たかねが若手の頃は先輩に結構厳しく言われた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "わかなは、たかねが若手の頃は先輩に結構厳しく言われたと思っているか。",
+      "correct_answer": "わかなは、たかねが若手の頃は先輩に結構厳しく言われたことを知らない。",
+      "wrong_answer": "わかなは、たかねが若手の頃は先輩に結構厳しく言われたと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "くりすはこの前誰の結婚式に出席してきたか。",
+        "answer": "くりすはこの前親戚の結婚式に出席してきた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くりすは親戚の結婚式に何を着たか。",
+        "answer": "くりすは親戚の結婚式に着物を着た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くりすはいつ、法事があるか。",
+        "answer": "くりすは今週末、法事がある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あきつぐはマナーと言われると一番に何のマナーが浮かぶか。",
+        "answer": "あきつぐはマナーと言われると一番にビジネスマナーが浮かぶ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかねが若手の頃は誰に結構厳しく言われたか。",
+        "answer": "たかねが若手の頃は先輩に結構厳しく言われた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "くりす",
+        "たかね"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "くりすはこの前誰の結婚式に出席してきたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くりすは親戚の結婚式に何を着たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くりすはいつ、法事があるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あきつぐはマナーと言われると一番に何のマナーが浮かぶか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "くりす",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかねが若手の頃は誰に結構厳しく言われたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "くりす",
+        "たかね"
+      ]
+    }
+  ]
+}

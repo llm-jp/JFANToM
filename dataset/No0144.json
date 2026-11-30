@@ -1,0 +1,631 @@
+{
+  "id": 144,
+  "pattern": "2->3->5->4",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "さちよ（女性）",
+    "ゆうご（男性）",
+    "よしのり（男性）",
+    "ひさし（男性）",
+    "あつひで（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひさし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつひで",
+        "さちよ",
+        "ひさし"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ゆうご",
+          "よしのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつひで",
+        "さちよ",
+        "ひさし",
+        "ゆうご",
+        "よしのり"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "あつひで"
+        ]
+      },
+      "members": [
+        "さちよ",
+        "ひさし",
+        "ゆうご",
+        "よしのり"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あつひで（男性）",
+      "text": "iphoneのブラウザってなんて名前だっけ？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さちよ（女性）",
+      "text": "Safariのこと？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あつひで（男性）",
+      "text": "そうそう！あのブラウザって使いやすくない？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "さちよ（女性）",
+      "text": "確かに、すぐシークレットモードに変えられるし使いやすいUIだよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あつひで（男性）",
+      "text": "だよね、なんだかいつも普通に使ってるけどかなり便利だなあと思ってさ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "さちよ（女性）",
+      "text": "うん、そうだね。Appleの製品を使ってると同じアカウントで同期して一つのデバイスみたいに使えることも便利だよね。スマホとパソコン、タブレットで同期しているよ！",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あつひで（男性）",
+      "text": "そうなんだ、自分はiphoneしか持ってないから知らなかったわ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "さちよ（女性）",
+      "text": "でも最近のOSのアップデートでデザイン変わったよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あつひで（男性）",
+      "text": "そうなんだよ！なんだか前より使いにくくなった気がする。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さちよ（女性）",
+      "text": "慣れるまでは我慢するしかないかもね。なるべく前みたいな画面にする設定とかあるらしいからしれべてみるといいよ！",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あつひで（男性）",
+      "text": "そうなんだ、じゃあそれ試してみようかな。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "さちよ（女性）",
+      "text": "うん、あとでそれについて詳しく話してるビデオ送るね！",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひさし（男性）",
+      "text": "お疲れ様！ちょっと遅れちゃった。なんの話してたの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あつひで（男性）",
+      "text": "ネットのブラウザについて話してた！ひさしは何使ってる？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひさし（男性）",
+      "text": "そうなんだ、俺はGoogle Chrome使ってるよ！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さちよ（女性）",
+      "text": "聞いたことはあるけど使ったことないかも。何がいいの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひさし（男性）",
+      "text": "そうだね、色々なプラットフォームで使えたり、拡張機能で自分の好みでカスタマイズできることかな！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あつひで（男性）",
+      "text": "すごい便利そう！Googleのだし、安心して使えそうだね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひさし（男性）",
+      "text": "うん！でも少し重かったりバッテリーの消費が早いのが玉に瑕かな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さちよ（女性）",
+      "text": "なんだか難しそうだけど、パソコンに詳しい人なら自分好みにできていいかもね！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あつひで（男性）",
+      "text": "俺も気になるからちょっと触ってみようかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひさし（男性）",
+      "text": "うん、色々なカスタマイズできるから試してみるといいよ！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さちよ（女性）",
+      "text": "私もやってみようかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ゆうご（男性）",
+      "text": "久しぶり！元気？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしのり（男性）",
+      "text": "みんなおつかれ！偶然暇してるゆうごにあって一緒にきたよ！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あつひで（男性）",
+      "text": "久しぶりだね！元気してた？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さちよ（女性）",
+      "text": "一年ぶりくらい？今ちょうどブラウザについての話してたんだ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひさし（男性）",
+      "text": "ゆうごとよしのりはどれ使ってる？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ゆうご（男性）",
+      "text": "俺は最近Firefox使ってる！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さちよ（女性）",
+      "text": "聞いたことないかも、どんな感じのやつ？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ゆうご（男性）",
+      "text": "一番の特徴は広告ブロッカーと仮想通貨が稼げることかな。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あつひで（男性）",
+      "text": "広告ブロッカーってことは余計な広告を取り除いてくれるってこと？すごい便利じゃん！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしのり（男性）",
+      "text": "何かデメリットみたいなことはあるの？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆうご（男性）",
+      "text": "そこまで広まってないから最適化されないページがあるとかかな。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひさし（男性）",
+      "text": "えー、すごい便利そうだけどどうしてそこまで有名じゃないのかな？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さちよ（女性）",
+      "text": "有名じゃないってだけでいいものはたくさんあるってことじゃない！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひさし（男性）",
+      "text": "確かにそうとも言えるね！俺も色々探してみる！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あつひで（男性）",
+      "text": "やべっ、もうバイトの時間だ！みんなまた明日ね！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さちよ（女性）",
+      "text": "そういえばもうinternet explorerって使われてないんだっけ？",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ゆうご（男性）",
+      "text": "確かedgeって方に移行するように推奨されていたかな。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "よしのり（男性）",
+      "text": "なんか昔は全部internet explorerだったイメージだわ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひさし（男性）",
+      "text": "確かに最近になって色々増えたイメージあるな。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さちよ（女性）",
+      "text": "だよね、パソコン買ったら最初からついてるからブラウザを選ぶって概念すらなかったわ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしのり（男性）",
+      "text": "そうだよね、でもなんで使われなくなったんだろう。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひさし（男性）",
+      "text": "なんかセキュリティーでの問題があったからとかだった気がする。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆうご（男性）",
+      "text": "それは信用問題にも関わるしなるべく避けたいよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしのり（男性）",
+      "text": "そうだね、インターネット上に無数の情報があるのに安全面が懸念されてら誰も使いたくないよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さちよ（女性）",
+      "text": "自分の個人情報とか抜き取られたらとか考えると怖くて眠れないよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひさし（男性）",
+      "text": "そうだね、ちょっとどのブラウザが一番いいのか比較してみようよ！",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ゆうご（男性）",
+      "text": "いいね！他の友達にも教えてあげなきゃ！！",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしのりは、あつひでがブラウザのSafariが使いやすいと考えていると思っているか。",
+      "correct_answer": "よしのりは、あつひでがブラウザのSafariが使いやすいと思っていることを知らない。",
+      "wrong_answer": "あつひでは、ブラウザのSafariが使いやすいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さちよは、あつひでがブラウザのSafariが使いやすいと考えていると思っているか。",
+      "correct_answer": "さちよは、あつひでがブラウザのSafariが使いやすいと思っていると思っている。",
+      "wrong_answer": "さちよは、あつひでがブラウザのSafariが使いやすいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしのりは、さちよがスマホとパソコン、タブレットを同じアカウントで同期していると思っているか。",
+      "correct_answer": "よしのりは、さちよが、スマホとパソコン、タブレットを同じアカウントで同期していることを知らない。",
+      "wrong_answer": "さちよは、スマホとパソコン、タブレットを同じアカウントで同期している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ゆうごは、さちよがスマホとパソコン、タブレットを同じアカウントで同期していると思っているか。",
+      "correct_answer": "ゆうごは、さちよが、スマホとパソコン、タブレットを同じアカウントで同期していることを知らない。",
+      "wrong_answer": "ゆうごは、さちよが、スマホとパソコン、タブレットを同じアカウントで同期していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしのりは、あつひでが持っているデバイスが、スマホのiphoneだけであると思っているか。",
+      "correct_answer": "よしのりは、あつひでが持っているデバイスが、スマホのiphoneだけであることを知らない。",
+      "wrong_answer": "あつひでが持っているデバイスは、スマホのiphoneだけである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さちよは、あつひでが持っているデバイスが、スマホのiphoneだけであると思っているか。",
+      "correct_answer": "さちよは、あつひでが持っているデバイスが、スマホのiphoneだけであると思っている。",
+      "wrong_answer": "さちよは、あつひでが持っているデバイスが、スマホのiphoneだけであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしのりは、ひさしが使っているブラウザが、Google Chromeであると思っているか。",
+      "correct_answer": "よしのりは、ひさしが使っているブラウザが、Google Chromeであることを知らない。",
+      "wrong_answer": "ひさしが使っているブラウザは、Google Chromeである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひさしは、ひさしが使っているブラウザが、Google Chromeであると思っているか。",
+      "correct_answer": "ひさしは、ひさしが使っているブラウザが、Google Chromeであると思っている。",
+      "wrong_answer": "ひさしは、ひさしが使っているブラウザが、Google Chromeであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしのりは、ひさしが、Google Chromeを拡張機能で自分の好みでカスタマイズしていると思っているか。",
+      "correct_answer": "よしのりは、ひさしがGoogle Chromeを拡張機能で自分の好みでカスタマイズしていることを知らない。",
+      "wrong_answer": "ひさしは、Google Chromeを拡張機能で自分の好みでカスタマイズしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さちよは、ひさしが、Google Chromeを拡張機能で自分の好みでカスタマイズしていると思っているか。",
+      "correct_answer": "さちよは、ひさしがGoogle Chromeを拡張機能で自分の好みでカスタマイズしていると思っている。",
+      "wrong_answer": "さちよは、ひさしがGoogle Chromeを拡張機能で自分の好みでカスタマイズしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あつひでは、どのブラウザが使いやすいと思っているか。",
+        "answer": "あつひでは、ブラウザのSafariが使いやすいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "さちよは、スマホとパソコンと何を同じアカウントで同期しているか。",
+        "answer": "さちよは、スマホとパソコン、タブレットを同じアカウントで同期している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あつひでが持っているデバイスは、スマホの何だけか。",
+        "answer": "あつひでが持っているデバイスは、スマホのiphoneだけである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひさしが使っているブラウザは、何か。",
+        "answer": "ひさしが使っているブラウザは、Google Chromeである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ",
+        "ひさし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひさしは、Google Chromeをどの機能で自分の好みでカスタマイズしているか。",
+        "answer": "ひさしは、Google Chromeを拡張機能で自分の好みでカスタマイズしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ",
+        "ひさし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あつひでは、どのブラウザが使いやすいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "さちよは、スマホとパソコンと何を同じアカウントで同期しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あつひでが持っているデバイスは、スマホの何だけか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひさしが使っているブラウザは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ",
+        "ひさし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひさしは、Google Chromeをどの機能で自分の好みでカスタマイズしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつひで",
+        "さちよ",
+        "ひさし"
+      ]
+    }
+  ]
+}

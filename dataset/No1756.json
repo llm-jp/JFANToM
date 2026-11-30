@@ -1,0 +1,654 @@
+{
+  "id": 1756,
+  "pattern": "2->3->5->3",
+  "topic": "ブログサービス",
+  "subtopics": [
+    "FC2ブログ",
+    "Yahoo!ブログ",
+    "アメーバブログ",
+    "ライブドアブログ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "きみえ（女性）",
+    "けい（女性）",
+    "ただかず（男性）",
+    "かずふみ（男性）",
+    "えいきち（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずふみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずふみ",
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "えいきち",
+          "けい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいきち",
+        "かずふみ",
+        "きみえ",
+        "けい",
+        "ただかず"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずふみ",
+          "けい"
+        ]
+      },
+      "members": [
+        "えいきち",
+        "きみえ",
+        "ただかず"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きみえ（女性）",
+      "text": "最近アメーバブログ始めたんだけど、意外と使いやすいのよ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ただかず（男性）",
+      "text": "へー、俺はブログとか全然詳しくないんだよな。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きみえ（女性）",
+      "text": "私も詳しくないから迷ったけど、デザインが可愛いから選んだの。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ただかず（男性）",
+      "text": "どんなこと書いてるの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみえ（女性）",
+      "text": "主に料理の写真とか、作り方のメモとかかな。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ただかず（男性）",
+      "text": "なるほどね、写真とか簡単にアップできるの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きみえ（女性）",
+      "text": "うん、スマホからでもすぐできるから便利よ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ただかず（男性）",
+      "text": "そういえば昔友達がやってたような気がする。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きみえ（女性）",
+      "text": "芸能人とかも結構やってるよ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ただかず（男性）",
+      "text": "コメントとかもらえるの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみえ（女性）",
+      "text": "たまにもらえるよ、嬉しいからつい返事書いちゃう。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ただかず（男性）",
+      "text": "面白そうだな。ちょっと興味出てきた。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きみえ（女性）",
+      "text": "ただかずなら釣りのブログとか良さそう。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずふみ（男性）",
+      "text": "みんな早いね。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ただかず（男性）",
+      "text": "おう、お疲れ！",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かずふみ（男性）",
+      "text": "何の話してたの？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きみえ（女性）",
+      "text": "ブログの話してた。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずふみ（男性）",
+      "text": "そうなんだ。俺今日来る前にブログ更新してきたわ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ただかず（男性）",
+      "text": "かずふみは、どこのブログサービスなの？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずふみ（男性）",
+      "text": "FC2使ってる。カスタマイズがかなりできるんだよ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "きみえ（女性）",
+      "text": "へー、詳しいのね。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずふみ（男性）",
+      "text": "HTMLとかいじれるから、凝りたい人には最高だよ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ただかず（男性）",
+      "text": "そういうの難しそうだなあ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずふみ（男性）",
+      "text": "最初は俺も苦労したけど、慣れると楽しいよ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きみえ（女性）",
+      "text": "何のブログ書いてるの？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かずふみ（男性）",
+      "text": "映画のレビューとか、音楽の話が多いかな。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ただかず（男性）",
+      "text": "なんか、かっこいいね。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "えいきち（男性）",
+      "text": "遅くなったわ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けい（女性）",
+      "text": "みんなお疲れ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きみえ（女性）",
+      "text": "お疲れ！ブログの話でもりあがってるんだ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えいきち（男性）",
+      "text": "ブログ？俺Yahoo!ブログやってたよ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "けい（女性）",
+      "text": "あ、それ確か終了しちゃったやつよね？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えいきち（男性）",
+      "text": "そうそう、たしか2019年に終わったんだよ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずふみ（男性）",
+      "text": "へー、そんなことあったんだ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えいきち（男性）",
+      "text": "結構長く使ってたから、データ移すの大変だった。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "けい（女性）",
+      "text": "私もYahoo!使ってたから、すごくわかる！",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ただかず（男性）",
+      "text": "そういうリスクもあるのか。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "けい（女性）",
+      "text": "思い出の写真とかもたくさんあったから焦ったわ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみえ（女性）",
+      "text": "サービス終了って怖いものね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "けい（女性）",
+      "text": "私、電話かかってきたから、外行くね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずふみ（男性）",
+      "text": "俺もそろそろ行くわ。みんなまたな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ただかず（男性）",
+      "text": "おう、またな。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えいきち（男性）",
+      "text": "ライブドアブログってどうなんだろうね？",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きみえ（女性）",
+      "text": "ライブドアってニュースサイトで有名よね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ただかず（男性）",
+      "text": "ブログサービスもやってるんだ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "えいきち（男性）",
+      "text": "昔からあるから安定してそうな気がするけど。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きみえ（女性）",
+      "text": "なんか、検索エンジンで表示がされやすいとか聞いたことあるよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "えいきち（男性）",
+      "text": "SEOに強いのかもな。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ただかず（男性）",
+      "text": "結局どれがいいか迷うよな。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "えいきち（男性）",
+      "text": "目的によって使い分けるのがいいのかもね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きみえ（女性）",
+      "text": "そうね、簡単さを取るか自由度を取るかよね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ただかず（男性）",
+      "text": "俺は簡単な方がいいや、続かないし。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "えいきち（男性）",
+      "text": "継続が一番大事だからね、それが正解だと思うよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "けいは、きみえが最近アメーバブログを始めたと思っているか。",
+      "correct_answer": "けいは、きみえが最近アメーバブログを始めたことを知らない。",
+      "wrong_answer": "きみえは最近アメーバブログを始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きみえは、きみえが最近アメーバブログを始めたと思っているか。",
+      "correct_answer": "きみえは、きみえが最近アメーバブログを始めたと思っている。",
+      "wrong_answer": "きみえは、きみえが最近アメーバブログを始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "けいは、きみえがアメーバブログで主に料理の写真とか、作り方のメモなどを書いていると思っているか。",
+      "correct_answer": "けいは、きみえがアメーバブログで主に料理の写真とか、作り方のメモなどを書いていることを知らない。",
+      "wrong_answer": "きみえはアメーバブログで主に料理の写真とか、作り方のメモなどを書いている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えいきちは、きみえがアメーバブログで主に料理の写真とか、作り方のメモなどを書いていると思っているか。",
+      "correct_answer": "えいきちは、きみえがアメーバブログで主に料理の写真とか、作り方のメモなどを書いていることを知らない。",
+      "wrong_answer": "えいきちは、きみえがアメーバブログで主に料理の写真とか、作り方のメモなどを書いていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "けいは、かずふみがFC2を使っていると思っているか。",
+      "correct_answer": "けいは、かずふみがFC2を使っていることを知らない。",
+      "wrong_answer": "かずふみはFC2を使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きみえは、かずふみがFC2を使っていると思っているか。",
+      "correct_answer": "きみえは、かずふみがFC2を使っていると思っている。",
+      "wrong_answer": "きみえは、かずふみがFC2を使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けいは、かずふみがFC2で書いているのは映画のレビューや音楽の話が多いかなと考えていると思っているか。",
+      "correct_answer": "けいは、かずふみがFC2で書いているのは映画のレビューや音楽の話が多いかなと考えていることを知らない。",
+      "wrong_answer": "かずふみはFC2で書いているのは映画のレビューや音楽の話が多いかなと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ただかずは、かずふみがFC2で書いているのは映画のレビューや音楽の話が多いかなと考えていると思っているか。",
+      "correct_answer": "ただかずは、かずふみがFC2で書いているのは映画のレビューや音楽の話が多いかなと考えていると思っている。",
+      "wrong_answer": "ただかずは、かずふみがFC2で書いているのは映画のレビューや音楽の話が多いかなと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいは、きみえがライブドアがニュースサイトで有名だと考えていると思っているか。",
+      "correct_answer": "けいは、きみえがライブドアがニュースサイトで有名だと考えていることを知らない。",
+      "wrong_answer": "きみえはライブドアがニュースサイトで有名だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えいきちは、きみえがライブドアがニュースサイトで有名だと考えていると思っているか。",
+      "correct_answer": "えいきちは、きみえがライブドアがニュースサイトで有名だと考えていると思っている。",
+      "wrong_answer": "えいきちは、きみえがライブドアがニュースサイトで有名だと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きみえは最近何のブログサービスを始めたか。",
+        "answer": "きみえは最近アメーバブログを始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "きみえはアメーバブログで主に料理の写真とか、何のメモなどを書いているか。",
+        "answer": "きみえはアメーバブログで主に料理の写真とか、作り方のメモなどを書いている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずふみはどこのブログサービスを使っているか。",
+        "answer": "かずふみはFC2を使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずふみ",
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずふみはFC2で書いているのは映画のレビューや何の話が多いかなと考えているか。",
+        "answer": "かずふみはFC2で書いているのは映画のレビューや音楽の話が多いかなと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずふみ",
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きみえはライブドアがどんなサイトで有名だと考えているか。",
+        "answer": "きみえはライブドアがニュースサイトで有名だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみえ",
+        "ただかず"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きみえは最近何のブログサービスを始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "きみえはアメーバブログで主に料理の写真とか、何のメモなどを書いているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずふみはどこのブログサービスを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずふみ",
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずふみはFC2で書いているのは映画のレビューや何の話が多いかなと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずふみ",
+        "きみえ",
+        "ただかず"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きみえはライブドアがどんなサイトで有名だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみえ",
+        "ただかず"
+      ]
+    }
+  ]
+}

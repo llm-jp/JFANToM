@@ -1,0 +1,691 @@
+{
+  "id": 1612,
+  "pattern": "3->5",
+  "topic": "アプリ開発",
+  "subtopics": [
+    "Android開発",
+    "iOS開発"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきな（女性）",
+    "あきよ（女性）",
+    "たかとも（男性）",
+    "しずか（女性）",
+    "じろう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あきよ",
+          "じろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきな",
+        "あきよ",
+        "しずか",
+        "じろう",
+        "たかとも"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきな（女性）",
+      "text": "今日のAndroid講座、楽しかったね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しずか（女性）",
+      "text": "Android Studioって初めて触ったけど意外と動かせたね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかとも（男性）",
+      "text": "最初は画面のボタンがどこにあるか探すだけで時間かかったよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきな（女性）",
+      "text": "でもドラッグでレイアウト作れるのは分かりやすかったわ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しずか（女性）",
+      "text": "ボタンとか文字、そのまま配置できたね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たかとも（男性）",
+      "text": "そうそう、ちょっと工作みたいで面白かった。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきな（女性）",
+      "text": "私はボタン押すとメッセージが出るアプリ作ってみたよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しずか（女性）",
+      "text": "あ、それ私もやった。押したら「こんにちは」って出るようになったわ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかとも（男性）",
+      "text": "俺はメモアプリ作る課題やってたよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきな（女性）",
+      "text": "メモアプリってどんな感じ？",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかとも（男性）",
+      "text": "文字入力して保存すると、次に開いても残るんだよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "しずか（女性）",
+      "text": "それ便利そう。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきな（女性）",
+      "text": "色も少し変えてみたんだ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しずか（女性）",
+      "text": "背景の色変えるだけでも雰囲気変わるよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たかとも（男性）",
+      "text": "あと電卓アプリ作ってみたよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あきな（女性）",
+      "text": "え、電卓って足し算とかできるの？",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たかとも（男性）",
+      "text": "簡単なやつだけどね、ボタン押すと計算できるようにした。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきな（女性）",
+      "text": "それはすごいね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかとも（男性）",
+      "text": "最初はボタンの位置がずれて大変だったけどね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あきな（女性）",
+      "text": "分かる、レイアウト調整ちょっと難しいよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しずか（女性）",
+      "text": "でも少し動かすだけで画面の見え方変わるんだよね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかとも（男性）",
+      "text": "講師の人もUIは見やすさが大事って言ってたね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あきな（女性）",
+      "text": "あと通知機能も少し触ったよ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しずか（女性）",
+      "text": "通知？スマホにお知らせが出るの？",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あきな（女性）",
+      "text": "そうそう、アプリに簡単な通知機能つけてみた。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかとも（男性）",
+      "text": "へえ、そんなこともできるんだ。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しずか（女性）",
+      "text": "こうやって少しずつアプリっぽくなると面白いね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきな（女性）",
+      "text": "完成したら人に見せたくなるね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかとも（男性）",
+      "text": "とりあえず来週の講座までにいろいろ工夫してみようかな。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しずか（女性）",
+      "text": "せっかくだしもう少し使いやすくしてみたいね。",
+      "subtopic": "Android開発",
+      "scene": 1
+    },
+    {
+      "utt_id": 31,
+      "speaker": "じろう（男性）",
+      "text": "よっ！",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あきよ（女性）",
+      "text": "あれ、もうお昼休み終わりそう？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あきな（女性）",
+      "text": "まだ少し大丈夫だよ。そっちは講座どうだった？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "じろう（男性）",
+      "text": "今日はiOSの画面作りやったんだよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しずか（女性）",
+      "text": "iOSってiPhoneの？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきよ（女性）",
+      "text": "そうそう、Storyboardっていう画面で作る方法教わった。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかとも（男性）",
+      "text": "へえ、どんな感じなの？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "じろう（男性）",
+      "text": "画面にボタンとか置いて配置していく感じ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あきな（女性）",
+      "text": "それちょっと楽しそうだね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あきよ（女性）",
+      "text": "あとSwiftっていう言語も少し触ったよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しずか（女性）",
+      "text": "難しくなかった？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あきよ（女性）",
+      "text": "最初は緊張したけど、サンプル通りにやると動いた。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じろう（男性）",
+      "text": "俺はボタン押すと画面が変わるの作った。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかとも（男性）",
+      "text": "おお、ちゃんとアプリっぽいね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "じろう（男性）",
+      "text": "そうそう、画面遷移っていうらしい。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきよ（女性）",
+      "text": "私はアイコンが少し動くアニメーションやってみた。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あきな（女性）",
+      "text": "え、そんなこともできるの？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あきよ（女性）",
+      "text": "簡単な動きだけどね、押すと少し動く感じ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しずか（女性）",
+      "text": "それだけでも楽しそうだなあ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "じろう（男性）",
+      "text": "あとシミュレーターっていうのでiPhoneの画面を確認した。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たかとも（男性）",
+      "text": "パソコンの中で動かすやつ？",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "じろう（男性）",
+      "text": "そうそう、サイズ違いの機種でも見れるみたい。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "あきな（女性）",
+      "text": "なるほど、それは便利だね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 54,
+      "speaker": "あきよ（女性）",
+      "text": "講師がいうにはUIが一番重要なんだって。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しずか（女性）",
+      "text": "やっぱり見た目か。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 56,
+      "speaker": "じろう（男性）",
+      "text": "ちょっと色変えるだけでも印象変わるらしいよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 57,
+      "speaker": "たかとも（男性）",
+      "text": "そういう細かいところも面白そうだね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 58,
+      "speaker": "あきよ（女性）",
+      "text": "今日は基本だけだったけど結構勉強になったよ。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 59,
+      "speaker": "あきな（女性）",
+      "text": "初心者でも意外と触れるもんだね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 60,
+      "speaker": "しずか（女性）",
+      "text": "ほんとだね、少しずつ慣れていきたいな。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 61,
+      "speaker": "じろう（男性）",
+      "text": "さて、そろそろ午後の講座始まるね。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 62,
+      "speaker": "あきな（女性）",
+      "text": "うん、続きも頑張ろう。",
+      "subtopic": "iOS開発",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきよは、あきながAndroid Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えていると思っているか。",
+      "correct_answer": "あきよは、あきながAndroid Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えていることを知らない。",
+      "wrong_answer": "あきなは、Android Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しずかは、あきながAndroid Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えていると思っているか。",
+      "correct_answer": "しずかは、あきながAndroid Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えていると思っている。",
+      "wrong_answer": "しずかは、あきながAndroid Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきよは、たかともが今日メモアプリを作る課題をやったと思っているか。",
+      "correct_answer": "あきよは、たかともが今日メモアプリを作る課題をやったことを知らない。",
+      "wrong_answer": "たかともは今日、メモアプリを作る課題をやった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきなは、たかともが今日メモアプリを作る課題をやったと思っているか。",
+      "correct_answer": "あきなは、たかともが今日メモアプリを作る課題をやったと思っている。",
+      "wrong_answer": "あきなは、たかともが今日メモアプリを作る課題をやったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あきよは、たかともがAndroid講座で電卓アプリ作ったと思っているか。",
+      "correct_answer": "あきよは、たかともがAndroid講座で電卓アプリ作ったことを知らない。",
+      "wrong_answer": "たかともはAndroid講座で電卓アプリ作った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あきなは、たかともがAndroid講座で電卓アプリ作ったと思っているか。",
+      "correct_answer": "あきなは、たかともがAndroid講座で電卓アプリ作ったと思っている。",
+      "wrong_answer": "あきなは、たかともがAndroid講座で電卓アプリ作ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきよは、たかともが参加したAndroid講座の講師がUIは見やすさが大事と言っていたと思っているか。",
+      "correct_answer": "あきよは、たかともが参加したAndroid講座の講師がUIは見やすさが大事と言っていたことを知らない。",
+      "wrong_answer": "たかともが参加したAndroid講座の講師は、UIは見やすさが大事と言っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たかともは、たかともが参加したAndroid講座の講師がUIは見やすさが大事と言っていたと思っているか。",
+      "correct_answer": "たかともは、たかともが参加したAndroid講座の講師がUIは見やすさが大事と言っていたと思っている。",
+      "wrong_answer": "たかともは、たかともが参加したAndroid講座の講師がUIは見やすさが大事と言っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきよは、たかともが来週の講座までに作っているアプリに工夫をしてみようと考えていると思っているか。",
+      "correct_answer": "あきよは、たかともが来週の講座までに作っているアプリに工夫をしてみようと考えていることを知らない。",
+      "wrong_answer": "たかともは来週の講座までに作っているアプリに工夫をしてみようと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しずかは、たかともが来週の講座までに作っているアプリに工夫をしてみようと考えていると思っているか。",
+      "correct_answer": "しずかは、たかともが来週の講座までに作っているアプリに工夫をしてみようと考えていると思っている。",
+      "wrong_answer": "しずかは、たかともが来週の講座までに作っているアプリに工夫をしてみようと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきながドラッグでレイアウトを作れるのが分かりやすかったと考えている開発ツールは、何か。",
+        "answer": "あきなは、Android Studioはドラッグでレイアウトを作れるのが分かりやすかったと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかともはいつ、メモアプリを作る課題をやったのか。",
+        "answer": "たかともは今日、メモアプリを作る課題をやった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかともは何の講座で電卓アプリ作ったのか。",
+        "answer": "たかともはAndroid講座で電卓アプリ作った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかともが参加したAndroid講座の講師は、UIは何が大事と言っていたのか。",
+        "answer": "たかともが参加したAndroid講座の講師は、UIは見やすさが大事と言っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかともはいつの講座までに作っているアプリに工夫をしてみようと考えているか。",
+        "answer": "たかともは来週の講座までに作っているアプリに工夫をしてみようと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきながドラッグでレイアウトを作れるのが分かりやすかったと考えている開発ツールは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかともはいつ、メモアプリを作る課題をやったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかともは何の講座で電卓アプリ作ったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかともが参加したAndroid講座の講師は、UIは何が大事と言っていたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかともはいつの講座までに作っているアプリに工夫をしてみようと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "しずか",
+        "たかとも"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "id": 1100,
+  "pattern": "3->5->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかね（女性）",
+    "りゅうま（男性）",
+    "きみのぶ（男性）",
+    "ひでよし（男性）",
+    "わこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きみのぶ",
+          "わこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみのぶ",
+        "たかね",
+        "ひでよし",
+        "りゅうま",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "きみのぶ",
+          "ひでよし"
+        ]
+      },
+      "members": [
+        "たかね",
+        "りゅうま",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "きみのぶ",
+          "ひでよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみのぶ",
+        "たかね",
+        "ひでよし",
+        "りゅうま",
+        "わこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかね（女性）",
+      "text": "YouTubeって見始めると止まらなくならない？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひでよし（男性）",
+      "text": "わかる。気づいたら1時間とか普通に経ってる。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "りゅうま（男性）",
+      "text": "おすすめに出てくるやつが絶妙なんだよな。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかね（女性）",
+      "text": "そうそう。興味あるやつばっか出てくる。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひでよし（男性）",
+      "text": "完全にYouTubeのアルゴリズムにやられてるよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たかね（女性）",
+      "text": "あとさ、ショート動画もやばくない？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "りゅうま（男性）",
+      "text": "あー、ほんと無限に見れるよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひでよし（男性）",
+      "text": "見始めたら最後って感じ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかね（女性）",
+      "text": "短いのに面白い動画多くてさ、作ってる人すごいなって感心しちゃう。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りゅうま（男性）",
+      "text": "てか、作り手側の技術、めっちゃ上がってるよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひでよし（男性）",
+      "text": "だな。ジャンルも幅広いし、手軽に情報つかめるのはいいよな。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかね（女性）",
+      "text": "私、テレビより見てるかも。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひでよし（男性）",
+      "text": "なんか時代変わったなって感じするね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きみのぶ（男性）",
+      "text": "お、いたいた。おつかれー！",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "わこ（女性）",
+      "text": "なんか盛り上がってるじゃん？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかね（女性）",
+      "text": "おつかれー。今YouTubeの話、みんなでしてたとこ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "わこ（女性）",
+      "text": "YouTubeか。実は私、あんまり見ないんだよね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひでよし（男性）",
+      "text": "そうなんだ。動画自体あんまり見ない感じ？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わこ（女性）",
+      "text": "あ、ドラマとかはみるよ！Huluとかよく使ってる。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "りゅうま（男性）",
+      "text": "Huluって日テレ系のやつだよね。あれいいの？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "わこ（女性）",
+      "text": "うーん、日テレ系のドラマとか見る人はいいかも。Hulu限定のスピンオフとかもあるし。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きみのぶ（男性）",
+      "text": "へー。そんなのがあるんだ。面白そうだね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わこ（女性）",
+      "text": "たぶん、それが見たくて登録してるって人も多いんじゃないかな。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りゅうま（男性）",
+      "text": "そういう独自性のある配信サービスってたしかに魅力かも。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きみのぶ（男性）",
+      "text": "うん、良さそうだな。あ、ごめん。俺、ちょっとトイレ行ってくるわ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひでよし（男性）",
+      "text": "じゃあ、俺も行ってこよーっと。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りゅうま（男性）",
+      "text": "はいよ。そういやさ、昔、ニコニコ動画って流行ったよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかね（女性）",
+      "text": "懐かしい！コメントがダーって流れるの面白かったよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "わこ（女性）",
+      "text": "私、いまでも見てるよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たかね（女性）",
+      "text": "そうなんだ！わこは何見てるの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "わこ（女性）",
+      "text": "最近よく見てるのは国会中継かな？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りゅうま（男性）",
+      "text": "え、国会中継？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "わこ（女性）",
+      "text": "そう！コメント付きでみてると、わかりやすいんだよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかね（女性）",
+      "text": "たしかに。専門用語とかもコメントで解説してくれたりするのは助かりそう。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "わこ（女性）",
+      "text": "そうそう。今の発言こういう意味だよって補足が入るから理解しやすいの。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りゅうま（男性）",
+      "text": "それいいな。普通にニュース見るより頭に入りやすそうだね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "わこ（女性）",
+      "text": "うん、ニコニコならではの見方って感じで結構おすすめだよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひでよし（男性）",
+      "text": "おーい、戻ったよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみのぶ（男性）",
+      "text": "今は何の話？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "わこ（女性）",
+      "text": "ニコニコ動画の話だよー。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きみのぶ（男性）",
+      "text": "なつかしいね。俺さ、最近ツイキャス好きで、結構見るんだよね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかね（女性）",
+      "text": "ツイキャスってライブ配信のやつ？どんな感じなの？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きみのぶ（男性）",
+      "text": "結構ゆるい雑談配信が多いイメージかな。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りゅうま（男性）",
+      "text": "俺も見たことある！コメントとかできるし、おもしろいよね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひでよし（男性）",
+      "text": "へー、そのコメント読んでくれたりするの？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きみのぶ（男性）",
+      "text": "するする。名前呼んでくれることもあって、テンション上がるよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "わこ（女性）",
+      "text": "わー、それはたしかにハマりそう。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りゅうま（男性）",
+      "text": "俺は作業しながら、ラジオ感覚で流してることも多いよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかね（女性）",
+      "text": "あ、それいいね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "わこ（女性）",
+      "text": "ちょっと気になるから、今度見てみるね！",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "きみのぶは、ひでよしがYouTubeを見始めると1時間経っていることがあると思っているか。",
+      "correct_answer": "きみのぶは、ひでよしがYouTubeを見始めると1時間経っていることがあるのを知らない。",
+      "wrong_answer": "ひでよしは、YouTubeを見始めると1時間経っていることがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "りゅうまは、ひでよしがYouTubeを見始めると1時間経っていることがあると思っているか。",
+      "correct_answer": "りゅうまは、ひでよしがYouTubeを見始めると1時間経っていることがあると思っている。",
+      "wrong_answer": "りゅうまは、ひでよしがYouTubeを見始めると1時間経っていることがあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "きみのぶは、りゅうまがYouTubeのショート動画を無限に見れると考えていると思っているか。",
+      "correct_answer": "きみのぶは、りゅうまがYouTubeのショート動画を無限に見れると考えていることを知らない。",
+      "wrong_answer": "りゅうまは、YouTubeのショート動画を無限に見れると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りゅうまは、りゅうまがYouTubeのショート動画を無限に見れると考えていると思っているか。",
+      "correct_answer": "りゅうまは、りゅうまがYouTubeのショート動画を無限に見れると考えていると思っている。",
+      "wrong_answer": "りゅうまは、りゅうまがYouTubeのショート動画を無限に見れると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きみのぶは、たかねがテレビよりYouTubeを見ているかもしれないと感じていると思っているか。",
+      "correct_answer": "きみのぶは、たかねがテレビよりYouTubeを見ているかもしれないと感じていることを知らない。",
+      "wrong_answer": "たかねは、テレビよりYouTubeを見ているかもしれないと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひでよしは、たかねがテレビよりYouTubeを見ているかもしれないと感じていると思っているか。",
+      "correct_answer": "ひでよしは、たかねがテレビよりYouTubeを見ているかもしれないと感じていると思っている。",
+      "wrong_answer": "ひでよしは、たかねがテレビよりYouTubeを見ているかもしれないと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きみのぶは、たかねがニコニコ動画はコメントが流れるのが面白かったと考えていると思っているか。",
+      "correct_answer": "きみのぶは、たかねがニコニコ動画はコメントが流れるのが面白かったと思っていることを知らない。",
+      "wrong_answer": "たかねは、ニコニコ動画はコメントが流れるのが面白かったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たかねは、たかねがニコニコ動画はコメントが流れるのが面白かったと考えていると思っているか。",
+      "correct_answer": "たかねは、たかねがニコニコ動画はコメントが流れるのが面白かったと思っていると思っている。",
+      "wrong_answer": "たかねは、たかねがニコニコ動画はコメントが流れるのが面白かったと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きみのぶは、わこが最近、国会中継をニコニコ動画でよく見ていると思っているか。",
+      "correct_answer": "きみのぶは、わこが最近、国会中継をニコニコ動画でよく見ていることを知らない。",
+      "wrong_answer": "わこは最近、国会中継をニコニコ動画でよく見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "わこは、わこが最近、国会中継をニコニコ動画でよく見ていると思っているか。",
+      "correct_answer": "わこは、わこが最近、国会中継をニコニコ動画でよく見ていると思っている。",
+      "wrong_answer": "わこは、わこが最近、国会中継をニコニコ動画でよく見ていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひでよしは、YouTubeを見始めると何時間経っていることがあるか。",
+        "answer": "ひでよしは、YouTubeを見始めると1時間経っていることがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りゅうまは、YouTubeの何を無限に見れると考えているか。",
+        "answer": "りゅうまは、YouTubeのショート動画を無限に見れると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかねは、何よりYouTubeを見ているかもしれないと感じているか。",
+        "answer": "たかねは、テレビよりYouTubeを見ているかもしれないと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかねがコメントが流れるのが面白かったと思っているのは、どの動画サービスか。",
+        "answer": "たかねは、ニコニコ動画はコメントが流れるのが面白かったと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "りゅうま",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "わこは最近、何をニコニコ動画でよく見ているか。",
+        "answer": "わこは最近、国会中継をニコニコ動画でよく見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "りゅうま",
+        "わこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひでよしは、YouTubeを見始めると何時間経っていることがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りゅうまは、YouTubeの何を無限に見れると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかねは、何よりYouTubeを見ているかもしれないと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "ひでよし",
+        "りゅうま"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかねがコメントが流れるのが面白かったと思っているのは、どの動画サービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "りゅうま",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "わこは最近、何をニコニコ動画でよく見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "りゅうま",
+        "わこ"
+      ]
+    }
+  ]
+}

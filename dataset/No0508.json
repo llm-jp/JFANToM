@@ -1,0 +1,683 @@
+{
+  "id": 508,
+  "pattern": "3->2->3->2",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "さおり（女性）",
+    "ちあき（女性）",
+    "じゅんか（女性）",
+    "もえみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さおり",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "さおり"
+        ]
+      },
+      "members": [
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "じゅんか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じゅんか",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちあき"
+        ]
+      },
+      "members": [
+        "じゅんか",
+        "もえみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さおり（女性）",
+      "text": "みんなは携帯、どこの会社にしてる？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちあき（女性）",
+      "text": "私ドコモ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もえみ（女性）",
+      "text": "同じだよ、私も。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "さおり（女性）",
+      "text": "やっぱドコモ多い気がする！私はソフトバンクなんだけど。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ちあき（女性）",
+      "text": "私が選んだっていうか、親がずっとドコモだからって理由だけで、小学校で初めて持たせてもらったときからずっとドコモ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "もえみ（女性）",
+      "text": "うちも。家族割がどうとか言ってた、親が。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さおり（女性）",
+      "text": "料金はどうなんだろうね？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ちあき（女性）",
+      "text": "親が払ってるからよくわからないけど、そこそこ高いっぽいよ。普通の電話使うと、使いすぎとか怒られるもん。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "もえみ（女性）",
+      "text": "でも電波は安定してる気がする。とか言っちゃってドコモ以外知らんけど。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さおり（女性）",
+      "text": "私はソフトバンク推しだけどな。先週もライブ会場で友達のスマホ圏外だったのに、私だけ普通に使えたし。これ、別に自慢じゃないからね？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちあき（女性）",
+      "text": "まあドコモと同じくらい、ソフトバンクユーザーもいるんじゃない？私調べだけど。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "もえみ（女性）",
+      "text": "ドコモとソフトバンクって料金も変わらない気がする。調べたことないけど。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さおり（女性）",
+      "text": "そうなの？わわっ、親から早く帰れってLINE来た。怒られるとご飯抜きになるから先帰るね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "もえみ（女性）",
+      "text": "うん、また明日ね！",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ちあき（女性）",
+      "text": "そういえばさ、うちの兄貴、最近ワイモバに変えたらしくって。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もえみ（女性）",
+      "text": "あ、安いってやつだよね？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ちあき（女性）",
+      "text": "うん、そう。前は私と同じドコモだったけど、乗り換えたら毎月の料金見てびっくりしたって、なんか知らんけど私にLINE来たんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "もえみ（女性）",
+      "text": "いくらくらいなんだろ？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ちあき（女性）",
+      "text": "半分くらいらしいよ。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "もえみ（女性）",
+      "text": "それ大きい！うちの親にも言ってみようかな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ちあき（女性）",
+      "text": "待って！12時とか13時頃はちょっと遅いときあるかもって言ってたから。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "もえみ（女性）",
+      "text": "お昼休みってみんなスマホいじってるもんね。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちあき（女性）",
+      "text": "でも私思うけど、その時間に動画見なければ平気なんじゃない？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もえみ（女性）",
+      "text": "うちら高校生にはちょうどいいかも。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ちあき（女性）",
+      "text": "そうそう！だって昼休み、うちらずっとしゃべってるし。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もえみ（女性）",
+      "text": "あぁでもうちは家族割がなぁ。ワイモバイルってソフトバンクだもんね？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ちあき（女性）",
+      "text": "あそっか。ドコモにも格安ってなかったっけ？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "もえみ（女性）",
+      "text": "あった？何だっけ？わかんない。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じゅんか（女性）",
+      "text": "ねぇねぇ。私も話に入れてよ。何の話か教えて！",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "もえみ（女性）",
+      "text": "スマホの会社どこかって話してただけだよ。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "じゅんか（女性）",
+      "text": "あ、それなら私au。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちあき（女性）",
+      "text": "お！うちらの中で初めて聞いた。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "じゅんか（女性）",
+      "text": "前はドコモだったんだけど、私が高校入るときに家族みんなでauに乗り換えたんだ。なんでかな？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちあき（女性）",
+      "text": "知らんし。使い心地はどう？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "じゅんか（女性）",
+      "text": "普通にいいよ。この前、修学旅行のとき山のほう行ったじゃん？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "もえみ（女性）",
+      "text": "ああ、あの山道。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "じゅんか（女性）",
+      "text": "あそこでも普通に通信できたし。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "もえみ（女性）",
+      "text": "えええ！それ地味にすごい。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちあき（女性）",
+      "text": "写真送れなくてみんな困ってたときだよね。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "じゅんか（女性）",
+      "text": "そうそうそう。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちあき（女性）",
+      "text": "ちょっとauにも惹かれてきたとこで。私、塾の時間だからもう行くね。ばいばーい。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "もえみ（女性）",
+      "text": "ばいばい！",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じゅんか（女性）",
+      "text": "ちあき帰っちゃったねぇ。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "もえみ（女性）",
+      "text": "彼女、塾大変らしいよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "じゅんか（女性）",
+      "text": "へぇ。そういえばね、従兄弟がソフトバンク使ってたの思い出した。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "もえみ（女性）",
+      "text": "なんで従兄弟のまで知ってるの？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅんか（女性）",
+      "text": "この前のお正月に会ったとき、LINE交換したし。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "もえみ（女性）",
+      "text": "へぇ、仲いいんだね。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "じゅんか（女性）",
+      "text": "年いちしか会わないけどね。でさ、もともとauだったのになんで変えたのか聞いたらね。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もえみ（女性）",
+      "text": "うん。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じゅんか（女性）",
+      "text": "なんかキャンペーンで端末1円だったって言ってた。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "もえみ（女性）",
+      "text": "そんなのあるんだ？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "じゅんか（女性）",
+      "text": "あと、まだ学割がきくから安いって。でもお正月の初売りに一緒に出かけたけど、車の中でずっと動画見てて普通にサクサクだったよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "もえみ（女性）",
+      "text": "安くて快適、最高じゃんね。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "じゅんか（女性）",
+      "text": "だけどデータの料金プランが複雑でよくわかってないってぼやいてた。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "もえみ（女性）",
+      "text": "データっていえば、月末にギガ足りないことない？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "じゅんか（女性）",
+      "text": "あるある。月末に動画見たら終わる。だから最近は家のwifi使うように超気をつけてる！",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "もえみ（女性）",
+      "text": "同じ同じ。通信制限まじだるい。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "じゅんかは、ちあきが小学生の時からずっとドコモの携帯を使っていると思っているか。",
+      "correct_answer": "じゅんかは、ちあきが小学生の時からずっとドコモの携帯を使っていることを知らない。",
+      "wrong_answer": "ちあきは小学生の時からずっとドコモの携帯を使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちあきは、ちあきが小学生の時からずっとドコモの携帯を使っていると思っているか。",
+      "correct_answer": "ちあきは、ちあきが小学生の時からずっとドコモの携帯を使っていると思っている。",
+      "wrong_answer": "ちあきは、ちあきが小学生の時からずっとドコモの携帯を使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "じゅんかは、さおりがソフトバンクを使っていて、ライブ会場でも普通に使えたと思っているか。",
+      "correct_answer": "じゅんかは、さおりがソフトバンクを使っていて、ライブ会場でも普通に使えたことを知らない。",
+      "wrong_answer": "さおりはソフトバンクを使っていて、ライブ会場でも普通に使えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "もえみは、さおりがソフトバンクを使っていて、ライブ会場でも普通に使えたと思っているか。",
+      "correct_answer": "もえみは、さおりがソフトバンクを使っていて、ライブ会場でも普通に使えたと思っている。",
+      "wrong_answer": "もえみは、さおりがソフトバンクを使っていて、ライブ会場でも普通に使えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さおりは、ちあきの兄が、ドコモからワイモバイルに乗り換えたと思っているか。",
+      "correct_answer": "さおりは、ちあきの兄が、ドコモからワイモバイルに乗り換えたことを知らない。",
+      "wrong_answer": "ちあきの兄は、ドコモからワイモバイルに乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちあきは、ちあきの兄が、ドコモからワイモバイルに乗り換えたと思っているか。",
+      "correct_answer": "ちあきは、ちあきの兄が、ドコモからワイモバイルに乗り換えたと思っている。",
+      "wrong_answer": "ちあきは、ちあきの兄が、ドコモからワイモバイルに乗り換えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さおりは、じゅんかが高校に入るとき、家族みんなでauに乗り換えたと思っているか。",
+      "correct_answer": "さおりは、じゅんかが高校に入るとき、家族みんなでauに乗り換えたことを知らない。",
+      "wrong_answer": "じゅんかが高校に入るとき、家族みんなでauに乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もえみは、じゅんかが高校に入るとき、家族みんなでauに乗り換えたと思っているか。",
+      "correct_answer": "もえみは、じゅんかが高校に入るとき、家族みんなでauに乗り換えたと思っている。",
+      "wrong_answer": "もえみは、じゅんかが高校に入るとき、家族みんなでauに乗り換えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さおりは、じゅんかの従兄弟がソフトバンク使っていると思っているか。",
+      "correct_answer": "さおりは、じゅんかの従兄弟がソフトバンク使っていることを知らない。",
+      "wrong_answer": "じゅんかの従兄弟はソフトバンク使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "もえみは、じゅんかの従兄弟がソフトバンク使っていると思っているか。",
+      "correct_answer": "もえみは、じゅんかの従兄弟がソフトバンク使っていると思っている。",
+      "wrong_answer": "もえみは、じゅんかの従兄弟がソフトバンク使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちあきはどの時からずっとドコモの携帯を使っているか。",
+        "answer": "ちあきは小学生の時からずっとドコモの携帯を使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さおり",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "さおりはソフトバンクを使っていて、どこでも普通に使えたか。",
+        "answer": "さおりはソフトバンクを使っていて、ライブ会場でも普通に使えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さおり",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちあきの兄は、ドコモからどのキャリアに乗り換えたか。",
+        "answer": "ちあきの兄は、ドコモからワイモバイルに乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅんかがどこに入るとき、家族みんなでauに乗り換えたか。",
+        "answer": "じゅんかが高校に入るとき、家族みんなでauに乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "じゅんかの従兄弟はどのキャリアを使っているか。",
+        "answer": "じゅんかの従兄弟はソフトバンク使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "もえみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちあきはどの時からずっとドコモの携帯を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さおり",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "さおりはソフトバンクを使っていて、どこでも普通に使えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さおり",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちあきの兄は、ドコモからどのキャリアに乗り換えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅんかがどこに入るとき、家族みんなでauに乗り換えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちあき",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "じゅんかの従兄弟はどのキャリアを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "もえみ"
+      ]
+    }
+  ]
+}

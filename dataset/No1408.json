@@ -1,0 +1,602 @@
+{
+  "id": 1408,
+  "pattern": "2->4",
+  "topic": "地域、旅行、お出かけ",
+  "subtopics": [
+    "交通、地図",
+    "国内",
+    "海外"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たけろう（男性）",
+    "かなえ（女性）",
+    "てつや（男性）",
+    "みなみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かなえ",
+          "たけろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かなえ",
+        "たけろう",
+        "てつや",
+        "みなみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てつや（男性）",
+      "text": "最近、一人旅にハマってるんだけど、どこか良い旅行先ってないかな？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みなみ（女性）",
+      "text": "国内旅行？それとも海外旅行？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "てつや（男性）",
+      "text": "国内が良いな。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "みなみ（女性）",
+      "text": "じゃあ、銀山温泉かな！",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "てつや（男性）",
+      "text": "あ、聞いたことある！どこにあるんだっけ？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "みなみ（女性）",
+      "text": "山形県だよ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てつや（男性）",
+      "text": "どんな所なの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "みなみ（女性）",
+      "text": "大正時代のようなレトロモダンな街並みが特徴の温泉街なんだー。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "てつや（男性）",
+      "text": "へー。みなみは行ったことあるの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "みなみ（女性）",
+      "text": "うん。あるよ！5年前に一度だけ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "てつや（男性）",
+      "text": "一人旅？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みなみ（女性）",
+      "text": "一人旅じゃなくて、その時は家族と行った。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "てつや（男性）",
+      "text": "へー。ちなみに、周辺に観光できる所ってあるの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "みなみ（女性）",
+      "text": "温泉はもちろんだけど、延沢銀山遺跡を見たり、食べ歩きもできるよ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "てつや（男性）",
+      "text": "僕、旅先では必ず名物料理を食べるんだけど、食べ歩きだと、どんなものがあるの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みなみ（女性）",
+      "text": "野川とうふやの立ち食い豆腐とか。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "てつや（男性）",
+      "text": "へー！僕、豆腐は大好物だから、絶対寄らなきゃだね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "みなみ（女性）",
+      "text": "うん！是非是非。あとね、明友庵のかりんとまんじゅう。こしあんとみそあんで、味が2種類あるんだー。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "てつや（男性）",
+      "text": "みそあんは珍しいね！それも要チェックだ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "みなみ（女性）",
+      "text": "あと、食べ物じゃないけど、伊豆こけし工房っていう所があって、そこでこけしの絵付け体験をしたよ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "てつや（男性）",
+      "text": "こけしが有名なの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みなみ（女性）",
+      "text": "うん。銀山こけしっていうこけしで、TVドラマのおしんにも出てくるこけしなの。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "てつや（男性）",
+      "text": "そうなんだ？知らなかった。絵付け体験はいくらくらいかかるんだろう？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "みなみ（女性）",
+      "text": "サイズによって違うけど、500円から2000円くらいだったと思う。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "てつや（男性）",
+      "text": "へー、僕もやってみたいな。銀山温泉、チェックしとくよ。ありがとう！",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みなみ（女性）",
+      "text": "本当に良い所だから、是非行ってみてね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たけろう（男性）",
+      "text": "よっ！お待たせ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かなえ（女性）",
+      "text": "お待たせー。そこでたけろうと会ったから、一緒に来たんだ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みなみ（女性）",
+      "text": "待ってないよ。私たちもさっき来たところだから。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "てつや（男性）",
+      "text": "たけろう、久しぶりだなー。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たけろう（男性）",
+      "text": "久しぶり！はい、これ、おみやげ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "てつや（男性）",
+      "text": "うん？どこか行ってきたの？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たけろう（男性）",
+      "text": "ボリビアに行ってきたんだ。ウユニ塩湖を見に。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "みなみ（女性）",
+      "text": "ウユニ塩湖って、映えスポットで話題の所じゃん！良いなぁ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たけろう（男性）",
+      "text": "絶景だったよ！あと、このおみやげはエケコ人形。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みなみ（女性）",
+      "text": "何それ？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たけろう（男性）",
+      "text": "人形に欲しいもののミニチュアを背負わせると、いつかそれを手に入れることができるっていう願掛け人形だよ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "てつや（男性）",
+      "text": "へー！面白いね。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たけろう（男性）",
+      "text": "ちなみに、大好物のタバコをあげると効果がアップするらしい。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "みなみ（女性）",
+      "text": "私タバコ吸わないから難しいなぁ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かなえ（女性）",
+      "text": "私もおみやげがあるんだ！",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みなみ（女性）",
+      "text": "かなえのは何？っていうか、どこ行ってきたの？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かなえ（女性）",
+      "text": "私は台湾に行ってきたよ。どうしても、宮原眼科に行きたくて。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みなみ（女性）",
+      "text": "眼科？え？病院？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かなえ（女性）",
+      "text": "元々は日本人の医師が建てた建築物なんだけど、今はレトロなスイーツ専門店になってるの。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "てつや（男性）",
+      "text": "ははは！ややこしいな。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みなみ（女性）",
+      "text": "ってことは、おみやげはスイーツ？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かなえ（女性）",
+      "text": "そう！宮原眼科のパイナップルケーキ！",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たけろう（男性）",
+      "text": "パイナップルケーキって美味しいよなー。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みなみ（女性）",
+      "text": "へー！すぐ食べたい！今食べたい！",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かなえ（女性）",
+      "text": "良いよ！みんなで食べようよ。",
+      "subtopic": "海外",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たけろうは、てつやが一人旅にハマっていると思っているか。",
+      "correct_answer": "たけろうは、てつやが一人旅にハマっていることを知らない。",
+      "wrong_answer": "てつやは一人旅にハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "てつやは、てつやが一人旅にハマっていると思っているか。",
+      "correct_answer": "てつやは、てつやが一人旅にハマっていると思っている。",
+      "wrong_answer": "てつやは、てつやが一人旅にハマっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たけろうは、みなみがてつやに山形県の銀山温泉を勧めたと思っているか。",
+      "correct_answer": "たけろうは、みなみがてつやに山形県の銀山温泉を勧めたことを知らない。",
+      "wrong_answer": "みなみはてつやに山形県の銀山温泉を勧めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "みなみは、みなみがてつやに山形県の銀山温泉を勧めたと思っているか。",
+      "correct_answer": "みなみは、みなみがてつやに山形県の銀山温泉を勧めたと思っている。",
+      "wrong_answer": "みなみは、みなみがてつやに山形県の銀山温泉を勧めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たけろうは、みなみが5年前に家族と銀山温泉へ行ったと思っているか。",
+      "correct_answer": "たけろうは、みなみが5年前に家族と銀山温泉へ行ったことを知らない。",
+      "wrong_answer": "みなみは5年前に家族と銀山温泉へ行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かなえは、みなみが5年前に家族と銀山温泉へ行ったと思っているか。",
+      "correct_answer": "かなえは、みなみが5年前に家族と銀山温泉へ行ったことを知らない。",
+      "wrong_answer": "かなえは、みなみが5年前に家族と銀山温泉へ行ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たけろうは、てつやが旅先で必ず名物料理を食べると思っているか。",
+      "correct_answer": "たけろうは、てつやが旅先で必ず名物料理を食べることを知らない。",
+      "wrong_answer": "てつやは旅先で必ず名物料理を食べる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みなみは、てつやが旅先で必ず名物料理を食べると思っているか。",
+      "correct_answer": "みなみは、てつやが旅先で必ず名物料理を食べると思っている。",
+      "wrong_answer": "みなみは、てつやが旅先で必ず名物料理を食べることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たけろうは、みなみが伊豆こけし工房で、こけしの絵付け体験をしたと思っているか。",
+      "correct_answer": "たけろうは、みなみが伊豆こけし工房で、こけしの絵付け体験をしたことを知らない。",
+      "wrong_answer": "みなみは伊豆こけし工房で、こけしの絵付け体験をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みなみは、みなみが伊豆こけし工房で、こけしの絵付け体験をしたと思っているか。",
+      "correct_answer": "みなみは、みなみが伊豆こけし工房で、こけしの絵付け体験をしたと思っている。",
+      "wrong_answer": "みなみは、みなみが伊豆こけし工房で、こけしの絵付け体験をしたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "てつやはどんな旅にハマっているか。",
+        "answer": "てつやは一人旅にハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "みなみはてつやに山形県のどの温泉を勧めたか。",
+        "answer": "みなみはてつやに山形県の銀山温泉を勧めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みなみは5年前に誰と銀山温泉へ行ったか。",
+        "answer": "みなみは5年前に家族と銀山温泉へ行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "てつやは旅先で必ず何を食べるか。",
+        "answer": "てつやは旅先で必ず名物料理を食べる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みなみは伊豆こけし工房で、こけしのどの体験をしたか。",
+        "answer": "みなみは伊豆こけし工房で、こけしの絵付け体験をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "てつやはどんな旅にハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "みなみはてつやに山形県のどの温泉を勧めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みなみは5年前に誰と銀山温泉へ行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "てつやは旅先で必ず何を食べるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みなみは伊豆こけし工房で、こけしのどの体験をしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てつや",
+        "みなみ"
+      ]
+    }
+  ]
+}

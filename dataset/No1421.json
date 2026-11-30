@@ -1,0 +1,620 @@
+{
+  "id": 1421,
+  "pattern": "3->4",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "しげみつ（男性）",
+    "じゅんこ（女性）",
+    "ひろこ（女性）",
+    "かずよ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずよ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずよ",
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅんこ（女性）",
+      "text": "最近さ、auのサービスってけっこう増えてない？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろこ（女性）",
+      "text": "あー、通信以外のサービスもいろいろやってるよね。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しげみつ（男性）",
+      "text": "確かに、ポイントとか決済系が強いイメージあるかも。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろこ（女性）",
+      "text": "あっ、Ponta！コンビニとかでポイント使えるの便利だと思う。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅんこ（女性）",
+      "text": "私はau PAYもよく使ってる。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しげみつ（男性）",
+      "text": "へー。なんか、エンタメ系のサービスもなかったっけ？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅんこ（女性）",
+      "text": "んー、動画配信とか音楽とかがセットのプランあったかも。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろこ（女性）",
+      "text": "えっ、それは知らなかった。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しげみつ（男性）",
+      "text": "携帯のプランはさ、定期的に見直したほうがいいよな。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろこ（女性）",
+      "text": "だよね。わかってはいるんだけど。私、もう三年くらい見直してないかも。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅんこ（女性）",
+      "text": "えー、なんか、機種変のタイミングで見直したりしない？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろこ（女性）",
+      "text": "するよ？でも、もうずっと機種変してないんだよね。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげみつ（男性）",
+      "text": "マジか！俺、三年も同じ機種使ってらんない。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "じゅんこ（女性）",
+      "text": "しげみつは頻繁に機種変する方なんだ？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しげみつ（男性）",
+      "text": "そーだな。頑張って二年我慢してる感じ。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろこ（女性）",
+      "text": "えー！だって、今ってスマホの本体、めっちゃ高いじゃん！",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "じゅんこ（女性）",
+      "text": "わかる！私も昔はけっこう機種変してたけど、今はムリ。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろこ（女性）",
+      "text": "あー、確かにauデザインプロジェクトとかやってた頃は、新機種出る度にほしくなってたわ！",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しげみつ（男性）",
+      "text": "うわっ、それ懐かしいな。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "じゅんこ（女性）",
+      "text": "うん。INFOBARとかかわいくて、当時衝撃的だった！",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひろこ（女性）",
+      "text": "ほんそれ！私、それ使いたくて、auに乗り換えたもん。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しげみつ（男性）",
+      "text": "多分、そういう人多かったよな。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんこ（女性）",
+      "text": "でもさ、今のauは格安と比べると料金高いから、逆に乗り換え考えちゃうな。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しげみつ（男性）",
+      "text": "だよな。やっぱ格安スマホの料金は魅力的だよ。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろこ（女性）",
+      "text": "そだね。でもうち、家のネットもau光だから、セット割とかあるんだよね。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "じゅんこ（女性）",
+      "text": "あー、じゃー、スマホのキャリア変えにくいね。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずよ（女性）",
+      "text": "あれー、みんな、なにしてんの？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひろこ（女性）",
+      "text": "かずよ、やほっ！",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しげみつ（男性）",
+      "text": "おーっす！なんか、スマホの話してたわ！",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずよ（女性）",
+      "text": "そうなんだ。私は先週、ドコモからワイモバに乗り換えたよ！",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "じゅんこ（女性）",
+      "text": "そうなの？えっ、使い心地はどう？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずよ（女性）",
+      "text": "全然いいよ。通信も普通に安定してるし。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しげみつ（男性）",
+      "text": "格安系って通信が遅いイメージあったけどな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろこ（女性）",
+      "text": "そーそー！気にならない？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずよ（女性）",
+      "text": "ん－、時間帯で多少はあるけど、あんま気にならないかな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんこ（女性）",
+      "text": "へー。料金はやっぱ安くなった？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずよ（女性）",
+      "text": "かなりね。もっと早く乗り換えてればよかったよ。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろこ（女性）",
+      "text": "他にもワイモバに変えてよかったことってあったりする？",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "じゅんこ（女性）",
+      "text": "それ、気になるよね。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かずよ（女性）",
+      "text": "んー、どうだろ。家族割とかは充実してるかな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しげみつ（男性）",
+      "text": "家族割かー。一人暮らしだと、あんまメリットないんだよな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "じゅんこ（女性）",
+      "text": "まーねー。なんか、子どもの料金安くして、親も一緒に割引、みたいなイメージあるかも。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずよ（女性）",
+      "text": "あー、そんな感じだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひろこ（女性）",
+      "text": "そっか。私子どもいないから、あんま割引にならないのか。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しげみつ（男性）",
+      "text": "とはいえ、もともとの料金が安いけどな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろこ（女性）",
+      "text": "まー、そうだけど。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅんこ（女性）",
+      "text": "えっ、なんか私はサポートとかも気になるー！",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かずよ（女性）",
+      "text": "あー、ワイモバはソフトバンク系列だから店舗も利用できて安心だよ。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろこ（女性）",
+      "text": "へー、それ、ポイント高いかも。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しげみつ（男性）",
+      "text": "うん、店舗で相談できるのは心強いよな。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じゅんこ（女性）",
+      "text": "んー、コスパ重視なら、ワイモバもアリだね。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "かずよ（女性）",
+      "text": "うんうん。ほんとそう思うよ。",
+      "subtopic": "Y!mobile",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずよは、しげみつがauにポイントと決済系が強いイメージを抱いていると思っているか。",
+      "correct_answer": "かずよは、しげみつがauにポイントと決済系が強いイメージを抱いていることを知らない。",
+      "wrong_answer": "しげみつは、auにポイントと決済系が強いイメージを抱いている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しげみつは、しげみつがauにポイントと決済系が強いイメージを抱いていると思っているか。",
+      "correct_answer": "しげみつは、しげみつがauにポイントと決済系が強いイメージを抱いていると思っている。",
+      "wrong_answer": "しげみつは、しげみつがauにポイントと決済系が強いイメージを抱いていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かずよは、じゅんこが決済でau PAYをよく使っていると思っているか。",
+      "correct_answer": "かずよは、じゅんこが決済でau PAYをよく使っていることを知らない。",
+      "wrong_answer": "じゅんこは、決済でau PAYをよく使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しげみつは、じゅんこが決済でau PAYをよく使っていると思っているか。",
+      "correct_answer": "しげみつは、じゅんこが決済でau PAYをよく使っていると思っている。",
+      "wrong_answer": "しげみつは、じゅんこが決済でau PAYをよく使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かずよは、ひろこが携帯のプランを3年くらい見直していないと思っているか。",
+      "correct_answer": "かずよは、ひろこが携帯のプランを3年くらい見直していないことを知らない。",
+      "wrong_answer": "ひろこは、携帯のプランを3年くらい見直していない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろこは、ひろこが携帯のプランを3年くらい見直していないと思っているか。",
+      "correct_answer": "ひろこは、ひろこが携帯のプランを3年くらい見直していないと思っている。",
+      "wrong_answer": "ひろこは、ひろこが携帯のプランを3年くらい見直していないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かずよは、しげみつが機種変を2年我慢していると思っているか。",
+      "correct_answer": "かずよは、しげみつが機種変を2年我慢していることを知らない。",
+      "wrong_answer": "しげみつは、機種変を2年我慢している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひろこは、しげみつが機種変を2年我慢していると思っているか。",
+      "correct_answer": "ひろこは、しげみつが機種変を2年我慢していると思っている。",
+      "wrong_answer": "ひろこは、しげみつが機種変を2年我慢していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずよは、ひろこがINFOBARを使いたくてauに乗り換えたと思っているか。",
+      "correct_answer": "かずよは、ひろこがINFOBARを使いたくてauに乗り換えたことを知らない。",
+      "wrong_answer": "ひろこは、INFOBARを使いたくてauに乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じゅんこは、ひろこがINFOBARを使いたくてauに乗り換えたと思っているか。",
+      "correct_answer": "じゅんこは、ひろこがINFOBARを使いたくてauに乗り換えたと思っている。",
+      "wrong_answer": "じゅんこは、ひろこがINFOBARを使いたくてauに乗り換えたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しげみつは、auに何と決済系が強いイメージを抱いているか。",
+        "answer": "しげみつは、auにポイントと決済系が強いイメージを抱いている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "じゅんこは、決済で何をよく使っているか。",
+        "answer": "じゅんこは、決済でau PAYをよく使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひろこは、携帯のプランを何年くらい見直していないか。",
+        "answer": "ひろこは、携帯のプランを3年くらい見直していない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "しげみつは、何を2年我慢しているか。",
+        "answer": "しげみつは、機種変を2年我慢している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひろこは、何を使いたくてauに乗り換えたのか。",
+        "answer": "ひろこは、INFOBARを使いたくてauに乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しげみつは、auに何と決済系が強いイメージを抱いているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "じゅんこは、決済で何をよく使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひろこは、携帯のプランを何年くらい見直していないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "しげみつは、何を2年我慢しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひろこは、何を使いたくてauに乗り換えたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "じゅんこ",
+        "ひろこ"
+      ]
+    }
+  ]
+}

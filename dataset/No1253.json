@@ -1,0 +1,657 @@
+{
+  "id": 1253,
+  "pattern": "3->2->4->5",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 5,
+  "characters": [
+    "こゆき（女性）",
+    "きみのぶ（男性）",
+    "みつやす（男性）",
+    "えいきち（男性）",
+    "むねひろ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えいきち",
+        "きみのぶ",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "きみのぶ"
+        ]
+      },
+      "members": [
+        "えいきち",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "きみのぶ",
+          "こゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいきち",
+        "きみのぶ",
+        "こゆき",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "みつやす"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいきち",
+        "きみのぶ",
+        "こゆき",
+        "みつやす",
+        "むねひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えいきち（男性）",
+      "text": "Yahoo!って使ってる？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きみのぶ（男性）",
+      "text": "使ってるよ。Yahoo!検索は普通に使う。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "むねひろ（男性）",
+      "text": "俺も。なんとなく検索するときはYahoo!でしちゃうな。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "えいきち（男性）",
+      "text": "Googleじゃなくて？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "むねひろ（男性）",
+      "text": "うん。昔からの癖なんだよね。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "きみのぶ（男性）",
+      "text": "最初に使った検索ってYahoo!だったし。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えいきち（男性）",
+      "text": "俺もパソコン開いたらまずYahoo!だったな。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "むねひろ（男性）",
+      "text": "スマホでも使ってる？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きみのぶ（男性）",
+      "text": "使ってるよ。普通に使いやすいし。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "むねひろ（男性）",
+      "text": "うん、もう慣れちゃってる感じだよね。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみのぶ（男性）",
+      "text": "あ、ごめん、ちょっと電話出てくる。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えいきち（男性）",
+      "text": "OK、行ってらっしゃい。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "むねひろ（男性）",
+      "text": "そういえばさ、Yahoo!知恵袋って見る？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えいきち（男性）",
+      "text": "たまに見るよ。困ったとき便利だし。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "むねひろ（男性）",
+      "text": "どんなこと調べる？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えいきち（男性）",
+      "text": "ニュースのこと調べるかな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "むねひろ（男性）",
+      "text": "あー、俺もそう。わかりやすいよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えいきち（男性）",
+      "text": "うん。他にもいろんな質問あって読むだけでも面白いよ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "むねひろ（男性）",
+      "text": "わかる。くだらない質問にもちゃんと回答してくれてて。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えいきち（男性）",
+      "text": "質問と回答のやり取りが面白くて笑っちゃうよ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "むねひろ（男性）",
+      "text": "そうそう、面白い。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "えいきち（男性）",
+      "text": "Yahoo知恵袋でなにか質問したことある？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "むねひろ（男性）",
+      "text": "学生の時に数学の問題が解けなくて質問したことあるよ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "えいきち（男性）",
+      "text": "それで、どうだった？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "むねひろ（男性）",
+      "text": "割とすぐに回答が来て助かったよ。頑張れってコメントもあって。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "えいきち（男性）",
+      "text": "そういうの嬉しいね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "こゆき（女性）",
+      "text": "ごめん、ちょっと遅れちゃった。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きみのぶ（男性）",
+      "text": "戻ったよ。Yahoo!の話まだ続いている？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "むねひろ（男性）",
+      "text": "うん。まだ話してるよ。こゆきはYahoo!のサービスって使ってる？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "こゆき（女性）",
+      "text": "あー、Yahoo!メールは使ってるよ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えいきち（男性）",
+      "text": "無料で作れるから便利だよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "こゆき（女性）",
+      "text": "うん。登録用のメールはずっとこれにしてるな。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きみのぶ（男性）",
+      "text": "サブ用として使ってる感じなの？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "こゆき（女性）",
+      "text": "そう。迷惑メールとかが多いからね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えいきち（男性）",
+      "text": "確かに、登録用に使うのはちょうどいいよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むねひろ（男性）",
+      "text": "俺は結構見てるかも。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみのぶ（男性）",
+      "text": "メインで使ってるの？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むねひろ（男性）",
+      "text": "うん、なんとなくそのまま使い続けてる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "こゆき（女性）",
+      "text": "アドレス変えるの面倒だしね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "むねひろ（男性）",
+      "text": "そうそう。いろんなところ登録してるし。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みつやす（男性）",
+      "text": "遅くなった。今仕事終わった。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "えいきち（男性）",
+      "text": "お疲れ。忙しそうだね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "みつやす（男性）",
+      "text": "まあね。家電探してるけどお店に行く暇がなくてさ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "むねひろ（男性）",
+      "text": "ネットで買えば？俺よくYahoo!ショッピング利用してるよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "こゆき（女性）",
+      "text": "何買うの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "むねひろ（男性）",
+      "text": "最近買ったのは米かなあ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きみのぶ（男性）",
+      "text": "俺もたまに利用するよ。ポイント付くときだけだけどね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "えいきち（男性）",
+      "text": "あー、ポイント狙いか。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きみのぶ（男性）",
+      "text": "安くなるときもあるよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "むねひろ（男性）",
+      "text": "そうそう。たまにすごい安くなる。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みつやす（男性）",
+      "text": "それはお得だね。ちょっと見てみようかな？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "こゆき（女性）",
+      "text": "私も見てみよう。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みつやすは、むねひろが利用する検索エンジンがYahoo!検索であると思っているのか。",
+      "correct_answer": "みつやすは、むねひろが利用する検索エンジンがYahoo!検索であることを知らない。",
+      "wrong_answer": "むねひろが利用する検索エンジンはYahoo!検索である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "こゆきは、むねひろが利用する検索エンジンがYahoo!検索であると思っているのか。",
+      "correct_answer": "こゆきは、むねひろが利用する検索エンジンがYahoo!検索であることを知らない。",
+      "wrong_answer": "こゆきは、むねひろが利用する検索エンジンがYahoo!検索であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みつやすは、きみのぶが最初に使った検索エンジンがYahoo!だったと思っているのか。",
+      "correct_answer": "みつやすは、きみのぶが最初に使った検索エンジンがYahoo!だったことを知らない。",
+      "wrong_answer": "きみのぶが最初に使った検索エンジンはYahoo!だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えいきちは、きみのぶが最初に使った検索エンジンがYahoo!だったと思っているのか。",
+      "correct_answer": "えいきちは、きみのぶが最初に使った検索エンジンがYahoo!だったと思っている。",
+      "wrong_answer": "えいきちは、きみのぶが最初に使った検索エンジンがYahoo!だったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きみのぶは、えいきちがYahoo!知恵袋でニュースのこと調べていると思っているか。",
+      "correct_answer": "きみのぶは、えいきちがYahoo!知恵袋でニュースのこと調べていることを知らない。",
+      "wrong_answer": "えいきちはYahoo!知恵袋でニュースのこと調べている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "むねひろは、えいきちがYahoo!知恵袋でニュースのこと調べていると思っているか。",
+      "correct_answer": "むねひろは、えいきちがYahoo!知恵袋でニュースのこと調べていると思っている。",
+      "wrong_answer": "むねひろは、えいきちがYahoo!知恵袋でニュースのこと調べていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きみのぶは、むねひろが学生の時にYahoo!知恵袋で数学の問題について質問したことがあると思っているか。",
+      "correct_answer": "きみのぶは、むねひろが学生の時にYahoo!知恵袋で数学の問題について質問したことがあることを知らない。",
+      "wrong_answer": "むねひろは学生の時にYahoo!知恵袋で数学の問題について質問したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "むねひろは、むねひろが学生の時にYahoo!知恵袋で数学の問題について質問したことがあると思っているか。",
+      "correct_answer": "むねひろは、むねひろが学生の時にYahoo!知恵袋で数学の問題について質問したことがあると思っている。",
+      "wrong_answer": "むねひろは、むねひろが学生の時にYahoo!知恵袋で数学の問題について質問したことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "みつやすは、こゆきが登録用のメールアドレスとしてYahoo!メールを使っていると思っているか。",
+      "correct_answer": "みつやすは、こゆきが登録用のメールアドレスとしてYahoo!メールを使っていることを知らない。",
+      "wrong_answer": "こゆきは登録用のメールアドレスとしてYahoo!メールを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "むねひろは、こゆきが登録用のメールアドレスとしてYahoo!メールを使っていると思っているか。",
+      "correct_answer": "むねひろは、こゆきが登録用のメールアドレスとしてYahoo!メールを使っていると思っている。",
+      "wrong_answer": "むねひろは、こゆきが登録用のメールアドレスとしてYahoo!メールを使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "むねひろが利用する検索エンジンは何か。",
+        "answer": "むねひろが利用する検索エンジンはYahoo!検索である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "きみのぶが最初に使った検索エンジンは何か。",
+        "answer": "きみのぶが最初に使った検索エンジンはYahoo!だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "えいきちがYahoo!知恵袋で調べているものは何か。",
+        "answer": "えいきちはYahoo!知恵袋でニュースのこと調べている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "むねひろは学生の時にYahoo!知恵袋で何について質問したのか。",
+        "answer": "むねひろは学生の時にYahoo!知恵袋で数学の問題について質問したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "こゆきがYahoo!メールを使っているのは何用か。",
+        "answer": "こゆきは登録用のメールアドレスとしてYahoo!メールを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "こゆき",
+        "むねひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "むねひろが利用する検索エンジンは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "きみのぶが最初に使った検索エンジンは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "えいきちがYahoo!知恵袋で調べているものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "むねひろは学生の時にYahoo!知恵袋で何について質問したのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "こゆきがYahoo!メールを使っているのは何用か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいきち",
+        "きみのぶ",
+        "こゆき",
+        "むねひろ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "id": 346,
+  "pattern": "3->2->3",
+  "topic": "スマホアプリ",
+  "subtopics": [
+    "カードゲーム",
+    "シミュレーションゲーム",
+    "パズルゲーム",
+    "ミュージック",
+    "ロールプレイングゲーム",
+    "写真、ビデオ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "そうや（男性）",
+    "よしひろ（男性）",
+    "すずの（女性）",
+    "けんや（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "すずの",
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "すずの"
+        ]
+      },
+      "members": [
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "けんや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "そうや（男性）",
+      "text": "どんなスマホアプリ使ってる？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしひろ（男性）",
+      "text": "パズドラ永遠にやってる。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "すずの（女性）",
+      "text": "まだやってんの？去年もそんなこと言ってなかった？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "そうや（男性）",
+      "text": "僕も一時期はまってたけど、最近はもう開いてないな。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "よしひろ（男性）",
+      "text": "いやいや。奥深いの知らないの？一生飽きない気がする。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "すずの（女性）",
+      "text": "昔から一度はまると抜け出せないもんね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "よしひろ（男性）",
+      "text": "まーね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "そうや（男性）",
+      "text": "パズルゲームってやりすぎると脳裏に映像が焼き付かない？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "よしひろ（男性）",
+      "text": "そうそう。寝る前にやると、目をつぶってもなんか映像が見える気がするんだよね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "すずの（女性）",
+      "text": "さすがにゲームのしすぎでしょ。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "そうや（男性）",
+      "text": "わかるわー。上から降ってくるパズルが見えるんだよね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしひろ（男性）",
+      "text": "さすが！そうやは分かってくれるねー。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "すずの（女性）",
+      "text": "昔、ぷよぷよで遊んでた。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "そうや（男性）",
+      "text": "ぷよぷよって...いつの話よ？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "すずの（女性）",
+      "text": "子供の時。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしひろ（男性）",
+      "text": "昔はやったよねー。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "そうや（男性）",
+      "text": "なんか久しぶりにやってみたくなったな。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "すずの（女性）",
+      "text": "あっ、こんな時間！バイト行かなくちゃ。またね！",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "そうや（男性）",
+      "text": "何かおすすめのアプリある？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしひろ（男性）",
+      "text": "んー、写真加工したいって言ってたっけ？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "そうや（男性）",
+      "text": "そうそう。スマホ買ったばっかでどれ入れればいいかわかんない。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よしひろ（男性）",
+      "text": "今いっぱいあるからなー。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "そうや（男性）",
+      "text": "聞いたことある。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしひろ（男性）",
+      "text": "ソフト買ったらプロ並みの事できるけど、アプリでも十分いろいろできる。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "そうや（男性）",
+      "text": "SNSにアップするぐらいだからね。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしひろ（男性）",
+      "text": "ちょっとした編集だとphotoshop expressってのでいける。簡単だし。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "そうや（男性）",
+      "text": "ちゃんとしたアプリっぽいけど高い？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしひろ（男性）",
+      "text": "いやいや無料。一部課金するオプションあるっぽいけど、全然いらない。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "そうや（男性）",
+      "text": "良さそうだね。入れてみよっかな。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしひろ（男性）",
+      "text": "是非是非。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "そうや（男性）",
+      "text": "canvaって最近よく聞くけどどう？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "よしひろ（男性）",
+      "text": "使ったことないけど、良いみたいだよ。テンプレートとか一杯あったり、直感的に使えるとか。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "そうや（男性）",
+      "text": "それもよさそうだな。どっちにしよう。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしひろ（男性）",
+      "text": "多分どっちも無料だからどっちも入れてみれば？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "そうや（男性）",
+      "text": "そうする！",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "けんや（男性）",
+      "text": "お待たせー！何の話？",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしひろ（男性）",
+      "text": "お疲れー。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "そうや（男性）",
+      "text": "スマホアプリのこと。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けんや（男性）",
+      "text": "ほとんど入れてないわ。メールとネット以外は音楽くらいかな。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしひろ（男性）",
+      "text": "どういうやつ？",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けんや（男性）",
+      "text": "spotifyとか。流し聞きに使ってる。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "そうや（男性）",
+      "text": "僕も使ってる。作業する時にいいよね。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "けんや（男性）",
+      "text": "おすすめとかで新しいグループ知れるのいいよね。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしひろ（男性）",
+      "text": "映像付きのやつもあるし。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "そうや（男性）",
+      "text": "たまに特別番組で新しい曲聞けたりする。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けんや（男性）",
+      "text": "ただで聞けるっていいよね。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしひろ（男性）",
+      "text": "僕はいつも気に入ったグループの特定のアルバムリピートするから、何気にitunes一番使ってる。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けんや（男性）",
+      "text": "曲買った時は一番使いやすいかもね。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしひろ（男性）",
+      "text": "そうそう。昔から使ってるアプリが一番落ち着くわ。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "そうや（男性）",
+      "text": "わかる。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "けんや（男性）",
+      "text": "今度おすすめの曲教えてよ。久しぶりに曲ダウンロードしてみる。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしひろ（男性）",
+      "text": "おっけー。",
+      "subtopic": "ミュージック",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "すずのは、そうやがスマホを買ったばかりであると思っているか。",
+      "correct_answer": "すずのは、そうやがスマホを買ったばかりであることを知らない。",
+      "wrong_answer": "そうやは、スマホを買ったばかりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしひろは、そうやがスマホを買ったばかりであると思っているか。",
+      "correct_answer": "よしひろは、そうやがスマホを買ったばかりであると思っている。",
+      "wrong_answer": "よしひろは、そうやがスマホを買ったばかりであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "すずのは、よしひろがphotoshop expressでの編集が、簡単だと考えていると思っているか。",
+      "correct_answer": "すずのは、よしひろがphotoshop expressでの編集が、簡単だと思っていることを知らない。",
+      "wrong_answer": "よしひろは、photoshop expressでの編集が簡単だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よしひろは、よしひろがphotoshop expressでの編集が、簡単だと考えていると思っているか。",
+      "correct_answer": "よしひろは、よしひろがphotoshop expressでの編集が、簡単だと思っていると思っている。",
+      "wrong_answer": "よしひろは、よしひろがphotoshop expressでの編集が、簡単だと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "すずのは、けんやがメールとネット以外だと、音楽のスマホアプリくらいしか入れていないと思っているか。",
+      "correct_answer": "すずのは、けんやがメールとネット以外だと、音楽のスマホアプリくらいしか入れていないことを知らない。",
+      "wrong_answer": "けんやは、メールとネット以外だと、音楽のスマホアプリくらいしか入れていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "けんやは、けんやがメールとネット以外だと、音楽のスマホアプリくらいしか入れていないと思っているか。",
+      "correct_answer": "けんやは、けんやがメールとネット以外だと、音楽のスマホアプリくらいしか入れていないと思っている。",
+      "wrong_answer": "けんやは、けんやがメールとネット以外だと、音楽のスマホアプリくらいしか入れていないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "すずのは、けんやがアプリのspotifyを流し聞きに使ってると思っているか。",
+      "correct_answer": "すずのは、けんやがアプリのspotifyを流し聞きに使ってることを知らない。",
+      "wrong_answer": "けんやは、アプリのspotifyを流し聞きに使ってる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしひろは、けんやがアプリのspotifyを流し聞きに使ってると思っているか。",
+      "correct_answer": "よしひろは、けんやがアプリのspotifyを流し聞きに使ってると思っている。",
+      "wrong_answer": "よしひろは、けんやがアプリのspotifyを流し聞きに使ってることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "すずのは、よしひろがアルバムリピートするため、itunesを一番使っていると思っているか。",
+      "correct_answer": "すずのは、よしひろがアルバムリピートするため、itunesを一番使っていることを知らない。",
+      "wrong_answer": "よしひろは、アルバムリピートするため、itunesを一番使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "よしひろは、よしひろがアルバムリピートするため、itunesを一番使っていると思っているか。",
+      "correct_answer": "よしひろは、よしひろがアルバムリピートするため、itunesを一番使っていると思っている。",
+      "wrong_answer": "よしひろは、よしひろがアルバムリピートするため、itunesを一番使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "そうやは、何を買ったばかりか。",
+        "answer": "そうやは、スマホを買ったばかりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "よしひろは、photoshop expressでの何が簡単だと思っているか。",
+        "answer": "よしひろは、photoshop expressでの編集が簡単だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "けんやは、メールとネット以外だと、何のスマホアプリくらいしか入れていないか。",
+        "answer": "けんやは、メールとネット以外だと、音楽のスマホアプリくらいしか入れていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "けんやは、どのアプリを流し聞きに使ってるか。",
+        "answer": "けんやは、アプリのspotifyを流し聞きに使ってる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしひろは、アルバムリピートするため、何を一番使っているか。",
+        "answer": "よしひろは、アルバムリピートするため、itunesを一番使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "そうやは、何を買ったばかりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "よしひろは、photoshop expressでの何が簡単だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "けんやは、メールとネット以外だと、何のスマホアプリくらいしか入れていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "けんやは、どのアプリを流し聞きに使ってるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしひろは、アルバムリピートするため、何を一番使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "そうや",
+        "よしひろ"
+      ]
+    }
+  ]
+}

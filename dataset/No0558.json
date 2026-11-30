@@ -1,0 +1,661 @@
+{
+  "id": 558,
+  "pattern": "2->4->5->3",
+  "topic": "ブログサービス",
+  "subtopics": [
+    "FC2ブログ",
+    "Yahoo!ブログ",
+    "アメーバブログ",
+    "ライブドアブログ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "さとこ（女性）",
+    "たつのり（男性）",
+    "ただかず（男性）",
+    "まさあき（男性）",
+    "よしつぐ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さとこ",
+        "まさあき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たつのり",
+          "よしつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さとこ",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ただかず"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さとこ",
+        "ただかず",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ただかず",
+          "たつのり"
+        ]
+      },
+      "members": [
+        "さとこ",
+        "まさあき",
+        "よしつぐ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さとこ（女性）",
+      "text": "最近ブログって見る？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まさあき（男性）",
+      "text": "俺の友達がブログやってて、それはたまに見るな。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さとこ（女性）",
+      "text": "どこのブログでやってるの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まさあき（男性）",
+      "text": "アメーバブログ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さとこ（女性）",
+      "text": "あー、アメーバブログって有名だよね。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まさあき（男性）",
+      "text": "芸能人が多いイメージある。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さとこ（女性）",
+      "text": "確かに。よく名前見る。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まさあき（男性）",
+      "text": "スマホでも簡単に書けるらしいよ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さとこ（女性）",
+      "text": "それは便利そう。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まさあき（男性）",
+      "text": "昔よりブログも気軽にできるようになったよね。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さとこ（女性）",
+      "text": "そうだね。ちょっとやってみたくなるなあ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たつのり（男性）",
+      "text": "お待たせ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "よしつぐ（男性）",
+      "text": "遅くなってごめん。何の話？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まさあき（男性）",
+      "text": "ブログの話してた。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たつのり（男性）",
+      "text": "ブログ？懐かしいな。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さとこ（女性）",
+      "text": "やってたことある？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たつのり（男性）",
+      "text": "あるよ。FC2ブログ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしつぐ（男性）",
+      "text": "あー、聞いたことある。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まさあき（男性）",
+      "text": "昔使ってる人多かったよね。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たつのり（男性）",
+      "text": "うん、まわりも結構やってた。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さとこ（女性）",
+      "text": "どんな内容書いてたの？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たつのり（男性）",
+      "text": "ただの日記だよ。学校のこととか。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "よしつぐ（男性）",
+      "text": "どれくらい続けてた？",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たつのり（男性）",
+      "text": "半年くらいかな？長くは続かなかったよ。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まさあき（男性）",
+      "text": "俺だったら3日くらいでやめそう。",
+      "subtopic": "FC2ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ただかず（男性）",
+      "text": "みんな揃ってたんだね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしつぐ（男性）",
+      "text": "お疲れ。ただかずはブログって見る？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ただかず（男性）",
+      "text": "ライブドアブログ見てるよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さとこ（女性）",
+      "text": "見る専門？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ただかず（男性）",
+      "text": "うん。面白いの結構あるよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさあき（男性）",
+      "text": "確かに、人気の人多いよね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "よしつぐ（男性）",
+      "text": "有名な人のブログとか？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ただかず（男性）",
+      "text": "そうそう。毎日更新してる人もいるし。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まさあき（男性）",
+      "text": "毎日更新ってすごいよね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしつぐ（男性）",
+      "text": "大変だと思うよ。読むのは楽しいけどな。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さとこ（女性）",
+      "text": "そうだね。ちょっと久しぶりに見たくなってきたな。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ただかず（男性）",
+      "text": "ごめん、用事思い出したから抜けるわ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たつのり（男性）",
+      "text": "あ、俺も用事あるんだった。また今度。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "よしつぐ（男性）",
+      "text": "2人とも気をつけてな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さとこ（女性）",
+      "text": "そういえば昔Yahoo!ブログってあったよね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まさあき（男性）",
+      "text": "あったあった。懐かしいな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さとこ（女性）",
+      "text": "私の友達がやってて、写真いっぱい載せてたな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしつぐ（男性）",
+      "text": "そうなんだ。いつの間にか見なくなったけど。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まさあき（男性）",
+      "text": "もう終了したんでしょ？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さとこ（女性）",
+      "text": "えっ、そうなの？知らなかった。また見てみようかなと思ったのに。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしつぐ（男性）",
+      "text": "もう見られないのかな？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさあき（男性）",
+      "text": "見られないかもね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さとこ（女性）",
+      "text": "昔の写真、ブログにしか残ってないものがあったんだよな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしつぐ（男性）",
+      "text": "残念だね。でも昔の写真って今見たら恥ずかしいものってない？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさあき（男性）",
+      "text": "あるね～。この前写真整理してたらいろいろ出てきてさ。人には見せられないよ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さとこ（女性）",
+      "text": "私も恥ずかしい写真あると思うけど、それも思い出なんだよね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしつぐ（男性）",
+      "text": "ブログは写真だけじゃなくて文章もあるしね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "さとこ（女性）",
+      "text": "ほんとに。もう一回だけでも見られたらいいのにな。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ただかずは、まさあきの友達がアメーバブログをやっていると思っているか。",
+      "correct_answer": "ただかずは、まさあきの友達がアメーバブログをやっていることを知らない。",
+      "wrong_answer": "まさあきの友達はアメーバブログをやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たつのりは、まさあきの友達がアメーバブログをやっていると思っているか。",
+      "correct_answer": "たつのりは、まさあきの友達がアメーバブログをやっていることを知らない。",
+      "wrong_answer": "たつのりは、まさあきの友達がアメーバブログをやっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ただかずは、たつのりがFC2ブログに学校のことを書いていたと思っているか。",
+      "correct_answer": "ただかずは、たつのりがFC2ブログに学校のことを書いていたことを知らない。",
+      "wrong_answer": "たつのりはFC2ブログに学校のことを書いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さとこは、たつのりがFC2ブログに学校のことを書いていたと思っているか。",
+      "correct_answer": "さとこは、たつのりがFC2ブログに学校のことを書いていたと思っている。",
+      "wrong_answer": "さとこは、たつのりがFC2ブログに学校のことを書いていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ただかずは、たつのりがFC2ブログを半年くらい続けていたと思っているか。",
+      "correct_answer": "ただかずは、たつのりがFC2ブログを半年くらい続けていたことを知らない。",
+      "wrong_answer": "たつのりはFC2ブログを半年くらい続けていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしつぐは、たつのりがFC2ブログを半年くらい続けていたと思っているか。",
+      "correct_answer": "よしつぐは、たつのりがFC2ブログを半年くらい続けていたと思っている。",
+      "wrong_answer": "よしつぐは、たつのりがFC2ブログを半年くらい続けていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ただかずは、さとこの友達が、Yahoo!ブログをやっていたと思っているか。",
+      "correct_answer": "ただかずは、さとこの友達が、Yahoo!ブログをやっていたことを知らない。",
+      "wrong_answer": "さとこの友達は、Yahoo!ブログをやっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしつぐは、さとこの友達が、Yahoo!ブログをやっていたと思っているか。",
+      "correct_answer": "よしつぐは、さとこの友達が、Yahoo!ブログをやっていたと思っている。",
+      "wrong_answer": "よしつぐは、さとこの友達が、Yahoo!ブログをやっていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ただかずは、まさあきがこの前写真を整理したと思っているか。",
+      "correct_answer": "ただかずは、まさあきがこの前写真を整理したことを知らない。",
+      "wrong_answer": "まさあきはこの前写真を整理した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まさあきは、まさあきがこの前写真を整理したと思っているか。",
+      "correct_answer": "まさあきは、まさあきがこの前写真を整理したと思っている。",
+      "wrong_answer": "まさあきは、まさあきがこの前写真を整理したことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まさあきの友達はどこでブログをやっているか。",
+        "answer": "まさあきの友達はアメーバブログをやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たつのりはFC2ブログに何のことを書いていたか。",
+        "answer": "たつのりはFC2ブログに学校のことを書いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たつのりはFC2ブログをどれくらい続けていたか。",
+        "answer": "たつのりはFC2ブログを半年くらい続けていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さとこの友達は、どこでブログをやっていたか。",
+        "answer": "さとこの友達は、Yahoo!ブログをやっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まさあきはこの前何を整理したか。",
+        "answer": "まさあきはこの前写真を整理した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき",
+        "よしつぐ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まさあきの友達はどこでブログをやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たつのりはFC2ブログに何のことを書いていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たつのりはFC2ブログをどれくらい続けていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "たつのり",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さとこの友達は、どこでブログをやっていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき",
+        "よしつぐ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まさあきはこの前何を整理したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとこ",
+        "まさあき",
+        "よしつぐ"
+      ]
+    }
+  ]
+}

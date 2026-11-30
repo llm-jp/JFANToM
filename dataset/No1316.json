@@ -1,0 +1,643 @@
+{
+  "id": 1316,
+  "pattern": "2->4",
+  "topic": "ゲーム",
+  "subtopics": [
+    "Wii",
+    "WiiU",
+    "Xbox",
+    "ゲームセンター",
+    "テレビゲーム全般",
+    "トレーディングカード",
+    "ドラゴンクエスト",
+    "ニンテンドー3DS",
+    "ニンテンドーDS",
+    "バトルスピリッツ",
+    "ファイナルファンタジー",
+    "プレイステーション3",
+    "プレイステーション4",
+    "プレイステーションVita",
+    "プレイステーション・ポータブル",
+    "ポケットモンスター",
+    "モンスターハンター",
+    "リズム、音楽ゲーム",
+    "ヴァンガード",
+    "将棋、囲碁",
+    "携帯型ゲーム全般",
+    "遊戯王",
+    "麻雀"
+  ],
+  "character_count": 4,
+  "characters": [
+    "けんと（男性）",
+    "せつこ（女性）",
+    "りえ（女性）",
+    "あつまさ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "せつこ",
+          "りえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつまさ",
+        "けんと",
+        "せつこ",
+        "りえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "けんと（男性）",
+      "text": "小さい頃ってどんなゲームをよくやってた？",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あつまさ（男性）",
+      "text": "ファイナルファンタジーかな。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "けんと（男性）",
+      "text": "ファイナルファンタジーいいよね。どのシリーズが好き？",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あつまさ（男性）",
+      "text": "一番覚えてるのはファイナルファンタジー10。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "けんと（男性）",
+      "text": "ファイナルファンタジー10ってストーリーがいいってよく聞くね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あつまさ（男性）",
+      "text": "うん、すごく印象に残ってる。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "けんと（男性）",
+      "text": "どのゲーム機でやってたの？",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あつまさ（男性）",
+      "text": "プレイステーション2かな。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けんと（男性）",
+      "text": "結構長くかかるゲームだったよね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あつまさ（男性）",
+      "text": "そうそう、クリアまでかなり時間かかった。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "けんと（男性）",
+      "text": "途中でレベル上げもいっぱいした。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あつまさ（男性）",
+      "text": "RPGってレベル上げしてると時間忘れるよね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "けんと（男性）",
+      "text": "気づいたら夜遅くなってたりしてた。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あつまさ（男性）",
+      "text": "好きなキャラクターとかいた？",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "けんと（男性）",
+      "text": "ユウナが好きだったな。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あつまさ（男性）",
+      "text": "召喚士のキャラだよね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "けんと（男性）",
+      "text": "そうそう、ストーリーでも大事な役だった。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あつまさ（男性）",
+      "text": "FFって、音楽もよかったよね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けんと（男性）",
+      "text": "今でも覚えてる曲があるよ。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あつまさ（男性）",
+      "text": "意外と記憶に残るんだよね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "けんと（男性）",
+      "text": "フィールドの曲とかよく覚えてる。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あつまさ（男性）",
+      "text": "学校で友達とFFの話とかしてた？",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "けんと（男性）",
+      "text": "してたよ。休み時間によく攻略の話してた。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あつまさ（男性）",
+      "text": "どこでレベル上げするかとかね。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "けんと（男性）",
+      "text": "懐かしいね、またやりたくなってきた。",
+      "subtopic": "ファイナルファンタジー",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あつまさ（男性）",
+      "text": "あ、ちょうど来たね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "せつこ（女性）",
+      "text": "こんばんは、遅れてごめん。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "けんと（男性）",
+      "text": "大丈夫だよ、今ちょうどゲームの話してたところ。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りえ（女性）",
+      "text": "そうなんだ！私も遅れてごめんね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あつまさ（男性）",
+      "text": "Wiiとかはやったことある？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りえ（女性）",
+      "text": "ああ、Wiiね、あるよ。懐かしいー。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "けんと（男性）",
+      "text": "マリオカートとか？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "せつこ（女性）",
+      "text": "あるある、友達の家でやってた。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りえ（女性）",
+      "text": "みんなでやると盛り上がるよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "せつこ（女性）",
+      "text": "そうそう、盛り上がる！順位すぐ変わるし。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りえ（女性）",
+      "text": "アイテムで逆転できたりするよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "せつこ（女性）",
+      "text": "それが面白いのよねー。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "けんと（男性）",
+      "text": "俺、マリオテニスにハマってたなぁ。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りえ（女性）",
+      "text": "タイミング合わせるの、意外と難しかったよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あつまさ（男性）",
+      "text": "慣れてくるとラリー、めちゃくちゃ続く！",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "せつこ（女性）",
+      "text": "そうそう、続くと楽しくなってくるの。次の日筋肉痛になるけど。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あつまさ（男性）",
+      "text": "マリオカートはどのコースよくやってた？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りえ（女性）",
+      "text": "レインボーロードが印象に残ってる。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "けんと（男性）",
+      "text": "あそこ落ちやすいよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りえ（女性）",
+      "text": "何回も落ちた記憶あるわー。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あつまさ（男性）",
+      "text": "誰とやってたの？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りえ（女性）",
+      "text": "正月に帰省したとき、いとこ全員でやってたよ。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けんと（男性）",
+      "text": "それ、かなり盛り上がりそう。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りえ（女性）",
+      "text": "順番にプレイして順位を競ってたよ。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "せつこ（女性）",
+      "text": "負けると悔しくて何回もやったりとか？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りえ（女性）",
+      "text": "大人げなく小さい子を負かしてたりしてた！",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あつまさ（男性）",
+      "text": "久しぶりにまたやりたくなるね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "せつこ（女性）",
+      "text": "大人数で遊べるゲームっていいよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 54,
+      "speaker": "けんと（男性）",
+      "text": "今度みんなでマリオカートやろうよ！",
+      "subtopic": "Wii",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "せつこは、あつまさがファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えていると思っているか。",
+      "correct_answer": "せつこは、あつまさがファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えていることを知らない。",
+      "wrong_answer": "あつまさはファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けんとは、あつまさがファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えていると思っているか。",
+      "correct_answer": "けんとは、あつまさがファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えていると思っている。",
+      "wrong_answer": "けんとは、あつまさがファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "せつこは、あつまさがファイナルファンタジーをプレイステーション2でやっていたと思っているか。",
+      "correct_answer": "せつこは、あつまさがファイナルファンタジーをプレイステーション2でやっていたことを知らない。",
+      "wrong_answer": "あつまさはファイナルファンタジーをプレイステーション2でやっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "けんとは、あつまさがファイナルファンタジーをプレイステーション2でやっていたと思っているか。",
+      "correct_answer": "けんとは、あつまさがファイナルファンタジーをプレイステーション2でやっていたと思っている。",
+      "wrong_answer": "けんとは、あつまさがファイナルファンタジーをプレイステーション2でやっていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "せつこは、けんとがユウナが好きだったと思っているか。",
+      "correct_answer": "せつこは、けんとがユウナが好きだったことを知らない。",
+      "wrong_answer": "けんとはユウナが好きだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "けんとは、けんとがユウナが好きだったと思っているか。",
+      "correct_answer": "けんとは、けんとがユウナが好きだったと思っている。",
+      "wrong_answer": "けんとは、けんとがユウナが好きだったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "せつこは、けんとが今でもフィールドの曲をよく覚えていると思っているか。",
+      "correct_answer": "せつこは、けんとが今でもフィールドの曲をよく覚えていることを知らない。",
+      "wrong_answer": "けんとは今でもフィールドの曲をよく覚えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けんとは、けんとが今でもフィールドの曲をよく覚えていると思っているか。",
+      "correct_answer": "けんとは、けんとが今でもフィールドの曲をよく覚えていると思っている。",
+      "wrong_answer": "けんとは、けんとが今でもフィールドの曲をよく覚えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "せつこは、けんとが学校で友達と休み時間によく攻略の話をしていたと思っているか。",
+      "correct_answer": "せつこは、けんとが学校で友達と休み時間によく攻略の話をしていたことを知らない。",
+      "wrong_answer": "けんとは学校で友達と休み時間によく攻略の話をしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "りえは、けんとが学校で友達と休み時間によく攻略の話をしていたと思っているか。",
+      "correct_answer": "りえは、けんとが学校で友達と休み時間によく攻略の話をしていたことを知らない。",
+      "wrong_answer": "りえは、けんとが学校で友達と休み時間によく攻略の話をしていたと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あつまさはファイナルファンタジーシリーズでどの作品を一番覚えているか。",
+        "answer": "あつまさはファイナルファンタジーシリーズでファイナルファンタジー10を一番覚えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あつまさはファイナルファンタジーをどのゲーム機でやっていたか。",
+        "answer": "あつまさはファイナルファンタジーをプレイステーション2でやっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "けんとはどのキャラクターが好きだったか。",
+        "answer": "けんとはユウナが好きだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "けんとは今でもどこの曲をよく覚えているか。",
+        "answer": "けんとは今でもフィールドの曲をよく覚えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "けんとは学校で誰と休み時間によく攻略の話をしていたか。",
+        "answer": "けんとは学校で友達と休み時間によく攻略の話をしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あつまさはファイナルファンタジーシリーズでどの作品を一番覚えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あつまさはファイナルファンタジーをどのゲーム機でやっていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "けんとはどのキャラクターが好きだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "けんとは今でもどこの曲をよく覚えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "けんとは学校で誰と休み時間によく攻略の話をしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "けんと"
+      ]
+    }
+  ]
+}

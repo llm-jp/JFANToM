@@ -1,0 +1,625 @@
+{
+  "id": 1047,
+  "pattern": "3->4",
+  "topic": "インターネットショッピング",
+  "subtopics": [
+    "Amazon",
+    "楽天市場"
+  ],
+  "character_count": 4,
+  "characters": [
+    "よしのり（男性）",
+    "しんじ（男性）",
+    "かずよし（男性）",
+    "ひとみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひとみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずよし",
+        "しんじ",
+        "ひとみ",
+        "よしのり"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずよし（男性）",
+      "text": "しんじとよしのりはさ、ネットで買い物ってする？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しんじ（男性）",
+      "text": "あー、俺はアマゾンよく使ってるよ？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "よしのり（男性）",
+      "text": "僕はネットで買い物したことないな。ちゃんと届くのか心配だからね。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずよし（男性）",
+      "text": "そーなんだ。よしのりは心配性だな！しんじ、アマゾンってどう？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "よしのり（男性）",
+      "text": "なんか、あんまりよくない評判聞くこともあるよね。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しんじ（男性）",
+      "text": "んー、俺は使い勝手いいよ！会員だと配送も早いし。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずよし（男性）",
+      "text": "会員になるメリットがあるってこと？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しんじ（男性）",
+      "text": "そっ。送料無料だし、ついでに音楽とか動画のサービスもあるぞ！",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "よしのり（男性）",
+      "text": "会費とかあるの？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しんじ（男性）",
+      "text": "年に六千円くらい払ってるかな？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "よしのり（男性）",
+      "text": "そんなに払うだけの価値があるのかな。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずよし（男性）",
+      "text": "送料無料は魅力的だなー！俺、送料払いたくなくて、余計なもの買っちゃったりするもんな。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しんじ（男性）",
+      "text": "だよな？アマゾンの会員だと金額気にしないで買い物できるぞ？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしのり（男性）",
+      "text": "でもさ、僕は実物見てないのに買うのが不安なんだよね。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずよし（男性）",
+      "text": "まーなー。その気持ち、少し分かる。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しんじ（男性）",
+      "text": "アマゾンは、ちゃんと返品受け付けてくれるぞ。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずよし（男性）",
+      "text": "マジで？しんじも返品したことある？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しんじ（男性）",
+      "text": "おう！写真立て買ったらガラスが割れててさ。簡単だった！",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしのり（男性）",
+      "text": "そっか、それなら少しは安心かな。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しんじ（男性）",
+      "text": "よしのり、常に店まわって買い物するの大変じゃないか？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずよし（男性）",
+      "text": "それ、俺も思った。ネットだと探すのラクだよな。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よしのり（男性）",
+      "text": "んー。もちろん大変なこともあるけど。僕、クレジットカードも持ってないしね。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずよし（男性）",
+      "text": "えっ、買い物は全部現金払いなのか？",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしのり（男性）",
+      "text": "そう。使い過ぎも怖いし。手元にあるお金で堅実に生活しないとね。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しんじ（男性）",
+      "text": "よしのりすげーな！俺、最近ほぼ現金使ってねーわ！",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かずよし（男性）",
+      "text": "俺も！クレカがないと、ネットショッピングは代引きとかコンビニ払いになっちまうか。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しんじ（男性）",
+      "text": "だよな。そういうの、手数料必要だからなー。",
+      "subtopic": "Amazon",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひとみ（女性）",
+      "text": "ごめーん！ネットのタイムセールに夢中になってた！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずよし（男性）",
+      "text": "よー！ひとみ、どこでタイムセールやってたの？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしのり（男性）",
+      "text": "ひとみもネットショッピングするんだね。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しんじ（男性）",
+      "text": "今日だと、楽天市場か？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひとみ（女性）",
+      "text": "しんじ正解！楽天だよ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしのり（男性）",
+      "text": "どんなものを買ったの？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひとみ（女性）",
+      "text": "今回は食品！半額以下なんだよ？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しんじ（男性）",
+      "text": "おっ、すげーお得だな！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かずよし（男性）",
+      "text": "うわー、俺もチェックしとけばよかった！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひとみ（女性）",
+      "text": "まだお得な商品残ってるかもよ？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしのり（男性）",
+      "text": "ひとみは楽天市場を利用することが多いのかな？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひとみ（女性）",
+      "text": "そだね！私、楽天モバイル使ってるからさ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしのり（男性）",
+      "text": "えっ、それ、関係あるの？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しんじ（男性）",
+      "text": "あるでしょ！もらえるポイント、全然違うだろ？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひとみ（女性）",
+      "text": "そうなの！ポイントアップの日狙えば、ザックザクだよ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずよし（男性）",
+      "text": "だよな。俺は楽天モバイルじゃないから、ポイントの旨味はねーんだよなー。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しんじ（男性）",
+      "text": "ポイントはともかく、値段が安いと惹かれるな。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしのり（男性）",
+      "text": "そっか。なんか僕もネットショッピングが気になってきたよ。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずよし（男性）",
+      "text": "よしのりは今欲しいもんとかねーの？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしのり（男性）",
+      "text": "うーん、半額以下の食品っていうのは気になるかな。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひとみ（女性）",
+      "text": "えっ、気になるなら、急いだほうがいいよ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しんじ（男性）",
+      "text": "今見てみるか？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずよし（男性）",
+      "text": "俺も見てーわ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしのり（男性）",
+      "text": "僕、魚料理が好きなんだけど。海産物とかどうかな？",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "しんじ（男性）",
+      "text": "ほら、ページ開いたから、いいものあるか探してみろよ。",
+      "subtopic": "楽天市場",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ひとみ（女性）",
+      "text": "しんじ、しごはやっ！",
+      "subtopic": "楽天市場",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひとみは、しんじがアマゾンでよく買い物をすると思っているか。",
+      "correct_answer": "ひとみは、しんじがアマゾンでよく買い物をすることを知らない。",
+      "wrong_answer": "しんじは、アマゾンでよく買い物をする。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずよしは、しんじがアマゾンでよく買い物をすると思っているか。",
+      "correct_answer": "かずよしは、しんじがアマゾンでよく買い物をすると思っている。",
+      "wrong_answer": "かずよしは、しんじがアマゾンでよく買い物をすることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひとみは、しんじがアマゾンの会員だと思っているか。",
+      "correct_answer": "ひとみは、しんじがアマゾンの会員だということを知らない。",
+      "wrong_answer": "しんじは、アマゾンの会員だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しんじは、しんじがアマゾンの会員だと思っているか。",
+      "correct_answer": "しんじは、しんじがアマゾンの会員だというと思っている。",
+      "wrong_answer": "しんじは、しんじがアマゾンの会員だということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひとみは、しんじがアマゾンの会費として年六千円くらい払っていると思っているか。",
+      "correct_answer": "ひとみは、しんじがアマゾンの会費として年六千円くらい払っていることを知らない。",
+      "wrong_answer": "しんじは、アマゾンの会費として年六千円くらい払っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしのりは、しんじがアマゾンの会費として年六千円くらい払っていると思っているか。",
+      "correct_answer": "よしのりは、しんじがアマゾンの会費として年六千円くらい払っていると思っている。",
+      "wrong_answer": "よしのりは、しんじがアマゾンの会費として年六千円くらい払っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひとみは、アマゾン会員の場合、送料が無料になるのは魅力的だとかずよしが考えていると思っているか。",
+      "correct_answer": "ひとみは、アマゾン会員の場合、送料が無料になるのは魅力的だとかずよしが考えていることを知らない。",
+      "wrong_answer": "かずよしは、アマゾン会員の場合、送料が無料になるのは魅力的だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずよしは、アマゾン会員の場合、送料が無料になるのは魅力的だとかずよしが考えていると思っているか。",
+      "correct_answer": "かずよしは、アマゾン会員の場合、送料が無料になるのは魅力的だとかずよしが考えていると思っている。",
+      "wrong_answer": "かずよしは、アマゾン会員の場合、送料が無料になるのは魅力的だとかずよしが考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひとみは、よしのりが、ネットショッピングで実物を見ていないのに買うのが不安だと感じていると思っているか。",
+      "correct_answer": "ひとみは、よしのりが、ネットショッピングで実物を見ていないのに買うのが不安だと感じていることを知らない。",
+      "wrong_answer": "よしのりは、ネットショッピングで実物を見ていないのに買うのが不安だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しんじは、よしのりが、ネットショッピングで実物を見ていないのに買うのが不安だと感じていると思っているか。",
+      "correct_answer": "しんじは、よしのりが、ネットショッピングで実物を見ていないのに買うのが不安だと感じていると思っている。",
+      "wrong_answer": "しんじは、よしのりが、ネットショッピングで実物を見ていないのに買うのが不安だと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しんじは、どのショッピングサイトでよく買い物をするか。",
+        "answer": "しんじは、アマゾンでよく買い物をする。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しんじは、どのショッピングサイトの会員か。",
+        "answer": "しんじは、アマゾンの会員だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しんじは、アマゾンの会費として年いくらくらい払っているか。",
+        "answer": "しんじは、アマゾンの会費として年六千円くらい払っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずよしは、アマゾン会員の場合、何が無料になるのは魅力的だと考えているか。",
+        "answer": "かずよしは、アマゾン会員の場合、送料が無料になるのは魅力的だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしのりは、ネットショッピングで何を見ていないのに買うのが不安だと感じているのか。",
+        "answer": "よしのりは、ネットショッピングで実物を見ていないのに買うのが不安だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しんじは、どのショッピングサイトでよく買い物をするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しんじは、どのショッピングサイトの会員か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しんじは、アマゾンの会費として年いくらくらい払っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずよしは、アマゾン会員の場合、何が無料になるのは魅力的だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしのりは、ネットショッピングで何を見ていないのに買うのが不安だと感じているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "しんじ",
+        "よしのり"
+      ]
+    }
+  ]
+}

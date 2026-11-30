@@ -1,0 +1,667 @@
+{
+  "id": 321,
+  "pattern": "3->5->3->2",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 5,
+  "characters": [
+    "かおり（女性）",
+    "ねんじ（男性）",
+    "そうま（男性）",
+    "せいじ（男性）",
+    "まほ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かおり",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "せいじ",
+          "そうま"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かおり",
+        "せいじ",
+        "そうま",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "せいじ",
+          "ねんじ"
+        ]
+      },
+      "members": [
+        "かおり",
+        "そうま",
+        "まほ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かおり"
+        ]
+      },
+      "members": [
+        "そうま",
+        "まほ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かおり（女性）",
+      "text": "昨日、久しぶりにPhotoshop触ったの。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ねんじ（男性）",
+      "text": "仕事で？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かおり（女性）",
+      "text": "ううん、プライベート。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まほ（女性）",
+      "text": "なにかのデザイン？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かおり（女性）",
+      "text": "いえ、古い写真の修正をしたくて。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ねんじ（男性）",
+      "text": "へえ。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かおり（女性）",
+      "text": "実家のアルバムに、ちょっと色あせた家族写真があってさ。亡くなったおじいちゃんも写ってるやつで。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まほ（女性）",
+      "text": "そういうのって直せるもの？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かおり（女性）",
+      "text": "うん。完全じゃないけど、だいぶきれいになった。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ねんじ（男性）",
+      "text": "それすごいね。職人みたいじゃないか。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かおり（女性）",
+      "text": "私がすごいんじゃないよ。ソフトがすごいの。傷みたいな線も消せたし。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まほ（女性）",
+      "text": "へえ。背景削除とか、そういう機能しかないのかと思ってた。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かおり（女性）",
+      "text": "それもあるよね。今回やったのは昔の写真だけど、なんだか記憶までよみがえった感じでちょっと感動したわ。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ねんじ（男性）",
+      "text": "家族も喜びそうだな。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "せいじ（男性）",
+      "text": "打ち合わせまで時間あるから、ここ居させて。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "そうま（男性）",
+      "text": "俺も俺も。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まほ（女性）",
+      "text": "いいよ。今かおりが写真の加工をしたって話してた。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "そうま（男性）",
+      "text": "ああ、画像加工ね。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "せいじ（男性）",
+      "text": "俺はどっちかというとイラレのほう使うな。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かおり（女性）",
+      "text": "Illustrator？あれって難しくない？",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "せいじ（男性）",
+      "text": "最初はね。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ねんじ（男性）",
+      "text": "せいじってそういう仕事だっけ？",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "せいじ（男性）",
+      "text": "うん。会社のホームページのバナー作ったり。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "そうま（男性）",
+      "text": "俺の娘も使ってて、ベクターだのラスターだの言ってたけど、こっちはなんのこっちゃだったよ。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "せいじ（男性）",
+      "text": "娘さん、デザイン系の学校なの？",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "そうま（男性）",
+      "text": "そう。今年、専門に入ったんだ。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まほ（女性）",
+      "text": "そういうのが使いこなせるようになったらきっと便利だよね。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "せいじ（男性）",
+      "text": "うん。スキルの一つだと思う。娘さんにも頑張ってって伝えてくれ。じゃ、俺先行くわ。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ねんじ（男性）",
+      "text": "俺もそろそろ戻る。",
+      "subtopic": "Illustrator",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "そうま（男性）",
+      "text": "そうだ、今朝、圧縮ファイルでちょっと困ったんだよね。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まほ（女性）",
+      "text": "困ったって？",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "そうま（男性）",
+      "text": "取引先から送られてきたファイルが解凍できなくてさ。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かおり（女性）",
+      "text": "壊れてたの？",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "そうま（男性）",
+      "text": "いや、RARって形式で。なんだよ、ラーって。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まほ（女性）",
+      "text": "聞いたことない。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "そうま（男性）",
+      "text": "専用のソフトがいるらしくて。でもそれ知らなくて10分くらい悩んでからGeminiに聞いた。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かおり（女性）",
+      "text": "送る方も、zipじゃないならひとこと添えてくれたらいいのにね。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "そうま（男性）",
+      "text": "向こうはシステム屋さんだから、これくらい当たり前って思ってるんじゃない？",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まほ（女性）",
+      "text": "えー。私、そんなの来たら、速攻で電話して聞いちゃう。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かおり（女性）",
+      "text": "私も。じゃ、私ももう席に戻るね。",
+      "subtopic": "圧縮、解凍",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まほ（女性）",
+      "text": "うん。じゃあとでね。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "そうま（男性）",
+      "text": "そうだそうだ、ちょっと聞いて。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まほ（女性）",
+      "text": "うん、何？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "そうま（男性）",
+      "text": "動画編集ちょっとやってるんだよね、ここだけの話だけど。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まほ（女性）",
+      "text": "え？もしかしてYouTuber？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "そうま（男性）",
+      "text": "いやいやそんなだいそれたことはできないよ。あくまでも自分の旅行の記録。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まほ（女性）",
+      "text": "思い出ムービーか。公開はしてないの？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "そうま（男性）",
+      "text": "してないよ。単にパソコンで自分で見る用。でもスマホで撮った動画つなげてさ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "まほ（女性）",
+      "text": "楽しそう。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "そうま（男性）",
+      "text": "BGM入れたら、なんか本格的な映画みたいになって。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "まほ（女性）",
+      "text": "エモそう。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "そうま（男性）",
+      "text": "それ！出来上がったの家族に見せたら、意外と好評だった。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "まほ（女性）",
+      "text": "それうれしいね。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "そうま（男性）",
+      "text": "次はもう少し凝って作ろうかなって思ってる。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "せいじは、かおりが昨日Photoshopで修正した写真に亡くなったおじいちゃんが写っていたと思っているか。",
+      "correct_answer": "せいじは、かおりが昨日Photoshopで修正した写真に亡くなったおじいちゃんが写っていたことを知らない。",
+      "wrong_answer": "かおりが昨日Photoshopで修正した写真には、亡くなったおじいちゃんが写っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ねんじは、かおりが昨日Photoshopで修正した写真に亡くなったおじいちゃんが写っていたと思っているか。",
+      "correct_answer": "ねんじは、かおりが昨日Photoshopで修正した写真に亡くなったおじいちゃんが写っていたと思っている。",
+      "wrong_answer": "ねんじは、かおりが昨日Photoshopで修正した写真に亡くなったおじいちゃんが写っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "せいじは、かおりがPhotoshopで傷みたいな線を消せたことがすごいと感じていると思っているか。",
+      "correct_answer": "せいじは、かおりがPhotoshopで傷みたいな線を消せたことがすごいと感じているのを知らない。",
+      "wrong_answer": "かおりは、Photoshopで傷みたいな線を消せたことがすごいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ねんじは、かおりがPhotoshopで傷みたいな線を消せたことがすごいと感じていると思っているか。",
+      "correct_answer": "ねんじは、かおりがPhotoshopで傷みたいな線を消せたことがすごいと感じていると思っている。",
+      "wrong_answer": "ねんじは、かおりがPhotoshopで傷みたいな線を消せたことがすごいと感じているのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "せいじは、そうまが取引先から送られてきたファイルを解凍できなかったと思っているか。",
+      "correct_answer": "せいじは、そうまが取引先から送られてきたファイルを解凍できなかったことを知らない。",
+      "wrong_answer": "そうまは、取引先から送られてきたファイルが解凍できなかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "そうまは、そうまが取引先から送られてきたファイルを解凍できなかったと思っているか。",
+      "correct_answer": "そうまは、そうまが取引先から送られてきたファイルを解凍できなかったと思っている。",
+      "wrong_answer": "そうまは、そうまが取引先から送られてきたファイルを解凍できなかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "せいじは、そうまがファイルを解凍するソフトが必要なことをGeminiに聞いたと思っているか。",
+      "correct_answer": "せいじは、そうまがファイルを解凍するソフトが必要なことをGeminiに聞いたことを知らない。",
+      "wrong_answer": "そうまは、ファイルを解凍するソフトが必要なことをGeminiに聞いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ねんじは、そうまがファイルを解凍するソフトが必要なことをGeminiに聞いたと思っているか。",
+      "correct_answer": "ねんじは、そうまがファイルを解凍するソフトが必要なことをGeminiに聞いたことを知らない。",
+      "wrong_answer": "ねんじは、そうまがファイルを解凍するソフトが必要なことをGeminiに聞いたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "せいじは、そうまがスマホで撮った動画にBGMを入れたら映画みたいになったと感じていると思っているか。",
+      "correct_answer": "せいじは、そうまがスマホで撮った動画にBGMを入れたら映画みたいになったと感じていることを知らない。",
+      "wrong_answer": "そうまは、スマホで撮った動画にBGMを入れたら映画みたいになったと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まほは、そうまがスマホで撮った動画にBGMを入れたら映画みたいになったと感じていると思っているか。",
+      "correct_answer": "まほは、そうまがスマホで撮った動画にBGMを入れたら映画みたいになったと感じていると思っている。",
+      "wrong_answer": "まほは、そうまがスマホで撮った動画にBGMを入れたら映画みたいになったと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かおりが昨日Photoshopで修正した写真には、亡くなった誰が写っていたか。",
+        "answer": "かおりが昨日Photoshopで修正した写真には、亡くなったおじいちゃんが写っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かおりは、Photoshopで傷みたいな何を消せたことがすごいと感じているか。",
+        "answer": "かおりは、Photoshopで傷みたいな線を消せたことがすごいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "そうまは、取引先から送られてきた何が解凍できなかったのか。",
+        "answer": "そうまは、取引先から送られてきたファイルが解凍できなかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "そうま",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "そうまは、ファイルを解凍するソフトが必要なことを誰に聞いたか。",
+        "answer": "そうまは、ファイルを解凍するソフトが必要なことをGeminiに聞いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "そうま",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "そうまは、スマホで撮った動画に何を入れたら映画みたいになったと感じているのか。",
+        "answer": "そうまは、スマホで撮った動画にBGMを入れたら映画みたいになったと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "まほ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かおりが昨日Photoshopで修正した写真には、亡くなった誰が写っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かおりは、Photoshopで傷みたいな何を消せたことがすごいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "ねんじ",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "そうまは、取引先から送られてきた何が解凍できなかったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "そうま",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "そうまは、ファイルを解凍するソフトが必要なことを誰に聞いたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおり",
+        "そうま",
+        "まほ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "そうまは、スマホで撮った動画に何を入れたら映画みたいになったと感じているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "まほ"
+      ]
+    }
+  ]
+}

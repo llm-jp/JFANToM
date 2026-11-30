@@ -1,0 +1,649 @@
+{
+  "id": 1739,
+  "pattern": "2->3->5->4",
+  "topic": "メンタルヘルス",
+  "subtopics": [
+    "うつ病",
+    "カウンセリング、治療",
+    "ストレス",
+    "発達障害"
+  ],
+  "character_count": 5,
+  "characters": [
+    "こうや（男性）",
+    "そうた（男性）",
+    "しずか（女性）",
+    "ゆずる（男性）",
+    "ちなつ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "こうや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こうや",
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "そうた",
+          "ちなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こうや",
+        "しずか",
+        "そうた",
+        "ちなつ",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "こうや"
+        ]
+      },
+      "members": [
+        "しずか",
+        "そうた",
+        "ちなつ",
+        "ゆずる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しずか（女性）",
+      "text": "発達障害って、最近よく聞くよね。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆずる（男性）",
+      "text": "んー、そうだな。米津玄師も公表してなかったっけ？",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しずか（女性）",
+      "text": "多分そうだと思う。でも、そんなの関係なく、私は米津玄師の曲好きだよ！",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆずる（男性）",
+      "text": "俺も！でも、子どもの頃は生きづらさを感じてたのかな。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しずか（女性）",
+      "text": "そうだね。周りの理解を得られないと、きっと辛いよね。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ゆずる（男性）",
+      "text": "でもさ、得手不得手って、誰にでもあるよな？",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しずか（女性）",
+      "text": "ほんとそう思う！私は運動が苦手で苦労したよ！",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆずる（男性）",
+      "text": "俺は運動得意だったけど、勉強が嫌いだった！",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しずか（女性）",
+      "text": "でも、困ったときは周りがサポートしてくれたよね。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ゆずる（男性）",
+      "text": "確かに。困ってるとき助け合えたらいいよな！",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しずか（女性）",
+      "text": "うん！今は昔に比べて発達障害に対する理解が深まってる気がするし。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆずる（男性）",
+      "text": "そうだな。個性として認められるようになってるのかも。",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しずか（女性）",
+      "text": "だね！みんな違っていいんだもんね！",
+      "subtopic": "発達障害",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "こうや（男性）",
+      "text": "ゆずる、しずか、助けてくれー！",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ゆずる（男性）",
+      "text": "こうや、どうした？",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しずか（女性）",
+      "text": "なに？こうや、大丈夫？",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "こうや（男性）",
+      "text": "大丈夫じゃない。ストレスマックスすぎる！",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しずか（女性）",
+      "text": "やばっ！どうしてそんなストレス貯め込んでるの？",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "こうや（男性）",
+      "text": "職場の人間関係に疲れ果てた！これから仕事だから憂鬱だよ。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ゆずる（男性）",
+      "text": "そんなに人間関係ひどいのか？",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "こうや（男性）",
+      "text": "そうだよ。もう仕事辞めたいと思うこともたくさんある。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しずか（女性）",
+      "text": "辞めてもいいんじゃない？",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆずる（男性）",
+      "text": "そんな簡単なことじゃないだろうけど。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しずか（女性）",
+      "text": "私、ストレスで体調崩したことあるから、心配だよ。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "こうや（男性）",
+      "text": "それでも、自分で選んだ仕事だから。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆずる（男性）",
+      "text": "ま、体壊したら仕事もできなくなるけどな。",
+      "subtopic": "ストレス",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ちなつ（女性）",
+      "text": "あれっ、みんな、やほー！",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "そうた（男性）",
+      "text": "よう！なにしてんだ？",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しずか（女性）",
+      "text": "ちなつ、そうた！ちょっとおしゃべりしてたんだー！",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆずる（男性）",
+      "text": "二人はどっか行ってきたのか？",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ちなつ（女性）",
+      "text": "うん。うつ病の講演会行ってきた。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "こうや（男性）",
+      "text": "うつ病のことが知りたかった？",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "そうた（男性）",
+      "text": "んー、うちの父ちゃん、うつ病かもって思って。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆずる（男性）",
+      "text": "そっか。家族の関わり方を知っとくのって大切だよな。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しずか（女性）",
+      "text": "なんか、励ましたらダメとか聞いたことあるかも。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちなつ（女性）",
+      "text": "そうなんだよね。私知らなかったから、タメになったよ。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ゆずる（男性）",
+      "text": "そうたもムリすんなよ！",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "そうた（男性）",
+      "text": "そうだな。ま、気長にやってくよ。",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "こうや（男性）",
+      "text": "それがいいよ。あっ、俺もう行くわ！ごめんな！",
+      "subtopic": "うつ病",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "そうた（男性）",
+      "text": "こうや、またな！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しずか（女性）",
+      "text": "またねー！",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ちなつ（女性）",
+      "text": "ね、気持ちが落ち込んだ時、カウンセリングとか受けたらラクになるかな？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆずる（男性）",
+      "text": "ちなつ、落ち込んでんのか？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ちなつ（女性）",
+      "text": "ついね、悩みを抱え込んじゃうんだよね。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "そうた（男性）",
+      "text": "そっか。俺で良かったら話聞くよ？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しずか（女性）",
+      "text": "うん。私も聞く！でも、専門家のカウンセリングって、やっぱ違うから。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ゆずる（男性）",
+      "text": "ん？しずかはカウンセリング受けたことあんの？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しずか（女性）",
+      "text": "まーね。なんか、自分の気持ちを整理できたよ。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちなつ（女性）",
+      "text": "そうなんだ。しずかはどこでカウンセリング受けたの？",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しずか（女性）",
+      "text": "私はオンライン。相性のよさそうなカウンセラーとマッチングしてくれるんだ。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "そうた（男性）",
+      "text": "へー、オンラインだったら病院に行くより利用しやすいね。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆずる（男性）",
+      "text": "確かに。病院でカウンセリング、ってなんか行きにくいよな。",
+      "subtopic": "カウンセリング、治療",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "そうたは、しずかが米津玄師の曲が好きだと思っているか。",
+      "correct_answer": "そうたは、しずかが米津玄師の曲が好きなことを知らない。",
+      "wrong_answer": "しずかは米津玄師の曲が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しずかは、しずかが米津玄師の曲が好きだと思っているか。",
+      "correct_answer": "しずかは、しずかが米津玄師の曲が好きなと思っている。",
+      "wrong_answer": "しずかは、しずかが米津玄師の曲が好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "そうたは、しずかが運動が苦手で苦労したと思っているか。",
+      "correct_answer": "そうたは、しずかが運動が苦手で苦労したことを知らない。",
+      "wrong_answer": "しずかは運動が苦手で苦労した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちなつは、しずかが運動が苦手で苦労したと思っているか。",
+      "correct_answer": "ちなつは、しずかが運動が苦手で苦労したことを知らない。",
+      "wrong_answer": "ちなつは、しずかが運動が苦手で苦労したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "そうたは、こうやが職場の人間関係に疲れ果てたと思っているか。",
+      "correct_answer": "そうたは、こうやが職場の人間関係に疲れ果てたことを知らない。",
+      "wrong_answer": "こうやは職場の人間関係に疲れ果てた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちなつは、こうやが職場の人間関係に疲れ果てたと思っているか。",
+      "correct_answer": "ちなつは、こうやが職場の人間関係に疲れ果てたことを知らない。",
+      "wrong_answer": "ちなつは、こうやが職場の人間関係に疲れ果てたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "そうたは、しずかがストレスで体調を崩したことがあると思っているか。",
+      "correct_answer": "そうたは、しずかがストレスで体調を崩したことがあることを知らない。",
+      "wrong_answer": "しずかはストレスで体調を崩したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しずかは、しずかがストレスで体調を崩したことがあると思っているか。",
+      "correct_answer": "しずかは、しずかがストレスで体調を崩したことがあると思っている。",
+      "wrong_answer": "しずかは、しずかがストレスで体調を崩したことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "こうやは、しずかがオンラインでカウンセリングを受けたことがあると思っているか。",
+      "correct_answer": "こうやは、しずかがオンラインでカウンセリングを受けたことがあることを知らない。",
+      "wrong_answer": "しずかはオンラインでカウンセリングを受けたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ちなつは、しずかがオンラインでカウンセリングを受けたことがあると思っているか。",
+      "correct_answer": "ちなつは、しずかがオンラインでカウンセリングを受けたことがあると思っている。",
+      "wrong_answer": "ちなつは、しずかがオンラインでカウンセリングを受けたことがあることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しずかは誰の曲が好きか。",
+        "answer": "しずかは米津玄師の曲が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しずかは何が苦手で苦労したか。",
+        "answer": "しずかは運動が苦手で苦労した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "こうやは職場の何に疲れ果てたか。",
+        "answer": "こうやは職場の人間関係に疲れ果てた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "しずかはなぜ体調を崩したことがあるか。",
+        "answer": "しずかはストレスで体調を崩したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "しずかはどこでカウンセリングを受けたことがあるか。",
+        "answer": "しずかはオンラインでカウンセリングを受けたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "そうた",
+        "ちなつ",
+        "ゆずる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しずかは誰の曲が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しずかは何が苦手で苦労したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "こうやは職場の何に疲れ果てたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "しずかはなぜ体調を崩したことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "しずか",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "しずかはどこでカウンセリングを受けたことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "そうた",
+        "ちなつ",
+        "ゆずる"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "id": 207,
+  "pattern": "3->2->4->2",
+  "topic": "ブログサービス",
+  "subtopics": [
+    "FC2ブログ",
+    "Yahoo!ブログ",
+    "アメーバブログ",
+    "ライブドアブログ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "れんじ（男性）",
+    "ともみち（男性）",
+    "もえ（女性）",
+    "ますみ（女性）",
+    "けい（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ともみち",
+        "もえ",
+        "れんじ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "れんじ"
+        ]
+      },
+      "members": [
+        "ともみち",
+        "もえ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "けい",
+          "ますみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けい",
+        "ともみち",
+        "ますみ",
+        "もえ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ともみち",
+          "ますみ"
+        ]
+      },
+      "members": [
+        "けい",
+        "もえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ともみち（男性）",
+      "text": "この前さ、久しぶりにブログ書いたんだよ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "もえ（女性）",
+      "text": "ブログ？ともみちってブログやってたの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "れんじ（男性）",
+      "text": "どこのサービス？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ともみち（男性）",
+      "text": "アメブロ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "れんじ（男性）",
+      "text": "あぁ、あそこか。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "もえ（女性）",
+      "text": "芸能人も多いよね。だいたひかるさんの読むこと結構あるよ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "れんじ（男性）",
+      "text": "ともみちはどんなこと書いてるの？",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ともみち（男性）",
+      "text": "主に料理の写真かな。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "もえ（女性）",
+      "text": "え、意外なんだけど。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ともみち（男性）",
+      "text": "この前、手作りのカレー載せたらコメント来てさ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "れんじ（男性）",
+      "text": "反応あるとうれしいね。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ともみち（男性）",
+      "text": "うん。誰かが見てくれてると思うと、また書きたいって思えるね。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "もえ（女性）",
+      "text": "お料理はいつもYouTubeで見てたけど、ブログで見るのも良さそうな気がしてきたわ。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ともみち（男性）",
+      "text": "俺のは見ないで！流石に知り合いに見られると思うと恥ずかしい。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "れんじ（男性）",
+      "text": "なんだ、URL聞く流れかと思ってたのに。じゃ、俺そろそろ出る時間だから。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もえ（女性）",
+      "text": "うん、またね。",
+      "subtopic": "アメーバブログ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ともみち（男性）",
+      "text": "そういえば昔、ヤフーでもやってたんだよね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "もえ（女性）",
+      "text": "あ、懐かしい。まだブログのサービスって続いてる？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ともみち（男性）",
+      "text": "最近見ないから、ちょっと分からない。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "もえ（女性）",
+      "text": "昔っていつ頃やってた？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ともみち（男性）",
+      "text": "多分10年くらい前。最初にブログ書いたのそれだったから。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "もえ（女性）",
+      "text": "そっちもお料理？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ともみち（男性）",
+      "text": "いや、当時は旅行の記録とか。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もえ（女性）",
+      "text": "写真載せたりして？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ともみち（男性）",
+      "text": "そう。当時はインスタやってなくて。ブログで使った写真、どこやったかなぁ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もえ（女性）",
+      "text": "昔の写真って、見返すとその時のこと思い出すんだよね。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ともみち（男性）",
+      "text": "もえもブログやってたの？",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "もえ（女性）",
+      "text": "ううん、私はインスタ。非公開だから完全に自分用のアルバムって感じだよ。",
+      "subtopic": "Yahoo!ブログ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けい（女性）",
+      "text": "隣の席って空いてる？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ますみ（女性）",
+      "text": "ここ、座らせて。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "もえ（女性）",
+      "text": "いいよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ともみち（男性）",
+      "text": "今、もえとブログの話してたんだ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ますみ（女性）",
+      "text": "懐かしいな。私も昔やってた。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ともみち（男性）",
+      "text": "どこ？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ますみ（女性）",
+      "text": "ライブドアブログで。入社前の話だよ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "けい（女性）",
+      "text": "あー、ライブドアって昔いろいろニュースになってたところ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ますみ（女性）",
+      "text": "そうそう、まさにあの当時。自炊のこととか節約術とかを書いてたの。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "もえ（女性）",
+      "text": "どのくらい続いた？",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ますみ（女性）",
+      "text": "学生の頃は毎日書いてたけど、会社入って忙しくなって、だんだん間が空いて。結局、社会人1年目の途中で辞めちゃった。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともみち（男性）",
+      "text": "ブログあるあるだよなぁ。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けい（女性）",
+      "text": "でもいま読み返したらきっと面白そう。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ますみ（女性）",
+      "text": "そうなの、当時の生活がそのまま残ってる感じだから。ポエムしてるところとかもありそう。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ともみち（男性）",
+      "text": "いいね、青春の1ページだよ。じゃあ、俺もそろそろ行くね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ますみ（女性）",
+      "text": "うん。頑張ってね。",
+      "subtopic": "ライブドアブログ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "けい（女性）",
+      "text": "最近ブログ、全然読んでないな。一時期はめちゃくちゃ流行ってたよね。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "もえ（女性）",
+      "text": "そうだね。FC2ブログっていうのもあったの、覚えてる？",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "けい（女性）",
+      "text": "聞いたことあるけど、見たことない。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "もえ（女性）",
+      "text": "大学のサークルの友達がまだそれ使ってるよ。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けい（女性）",
+      "text": "へぇ。じゃ、サークル関係のこと書いてるの？",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もえ（女性）",
+      "text": "うん。演劇サークルだったから、いまも観に行ったお芝居の情報を定期的にアップしてるみたい。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "けい（女性）",
+      "text": "楽しそう。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "もえ（女性）",
+      "text": "この前見たら、劇団の人の打ち上げに参加させてもらってる写真が載ってて。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "けい（女性）",
+      "text": "えー。自分は出てないのに？",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "もえ（女性）",
+      "text": "そうそう。すごい人懐っこい子だから、観に行って意気投合しちゃったんじゃないかな。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "けい（女性）",
+      "text": "なんだかその子の生活、垣間見えて面白いね。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "もえ（女性）",
+      "text": "そうだよね。もう直接はほとんど連絡とってないんだけど、たまに読んでは元気してるんだなーって思ってほっこりさせてもらってる。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "けい（女性）",
+      "text": "そういうの聞くと、ちょっと始めてみたくなっちゃった。",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "もえ（女性）",
+      "text": "分かる。でも私、絶対三日坊主になる！",
+      "subtopic": "FC2ブログ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ますみは、ともみちがアメーバブログで主に料理の写真を載せていると思っているか。",
+      "correct_answer": "ますみは、ともみちがアメーバブログで主に料理の写真を載せていることを知らない。",
+      "wrong_answer": "ともみちは、アメーバブログで主に料理の写真を載せている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいは、ともみちがアメーバブログで主に料理の写真を載せていると思っているか。",
+      "correct_answer": "けいは、ともみちがアメーバブログで主に料理の写真を載せていることを知らない。",
+      "wrong_answer": "けいは、ともみちがアメーバブログで主に料理の写真を載せていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "れんじは、ともみちがブログを最初に書いたのが10年くらい前だと思っているか。",
+      "correct_answer": "れんじは、ともみちがブログを最初に書いたのが10年くらい前だということを知らない。",
+      "wrong_answer": "ともみちがブログを最初に書いたのは、10年くらい前だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ますみは、ともみちがブログを最初に書いたのが10年くらい前だと思っているか。",
+      "correct_answer": "ますみは、ともみちがブログを最初に書いたのが10年くらい前だということを知らない。",
+      "wrong_answer": "ますみは、ともみちがブログを最初に書いたのが10年くらい前だというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "れんじは、ともみちがYahoo!ブログで旅行の記録を載せていたと思っているか。",
+      "correct_answer": "れんじは、ともみちがYahoo!ブログで旅行の記録を載せていたことを知らない。",
+      "wrong_answer": "ともみちは、Yahoo!ブログで旅行の記録を載せていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もえは、ともみちがYahoo!ブログで旅行の記録を載せていたと思っているか。",
+      "correct_answer": "もえは、ともみちがYahoo!ブログで旅行の記録を載せていたと思っている。",
+      "wrong_answer": "もえは、ともみちがYahoo!ブログで旅行の記録を載せていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "れんじは、ますみが学生の頃に毎日ブログを書いていたと思っているか。",
+      "correct_answer": "れんじは、ますみが学生の頃に毎日ブログを書いていたことを知らない。",
+      "wrong_answer": "ますみは、学生の頃に毎日ブログを書いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もえは、ますみが学生の頃に毎日ブログを書いていたと思っているか。",
+      "correct_answer": "もえは、ますみが学生の頃に毎日ブログを書いていたと思っている。",
+      "wrong_answer": "もえは、ますみが学生の頃に毎日ブログを書いていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "れんじは、もえの友達がFC2ブログにお芝居の情報をアップしていると思っているか。",
+      "correct_answer": "れんじは、もえの友達がFC2ブログにお芝居の情報をアップしていることを知らない。",
+      "wrong_answer": "もえの友達は、FC2ブログにお芝居の情報をアップしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ともみちは、もえの友達がFC2ブログにお芝居の情報をアップしていると思っているか。",
+      "correct_answer": "ともみちは、もえの友達がFC2ブログにお芝居の情報をアップしていることを知らない。",
+      "wrong_answer": "ともみちは、もえの友達がFC2ブログにお芝居の情報をアップしていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ともみちは、アメーバブログで主に料理の何を載せているか。",
+        "answer": "ともみちは、アメーバブログで主に料理の写真を載せている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ともみちがブログを最初に書いたのは、何年くらい前か。",
+        "answer": "ともみちがブログを最初に書いたのは、10年くらい前だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともみちが旅行の記録を載せていたのは、どのブログサービスか。",
+        "answer": "ともみちは、Yahoo!ブログで旅行の記録を載せていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ますみが毎日ブログを書いていたのは、いつの頃か。",
+        "answer": "ますみは、学生の頃に毎日ブログを書いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けい",
+        "ともみち",
+        "ますみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もえの友達がお芝居の情報をアップしているのは、どのブログサービスか。",
+        "answer": "もえの友達は、FC2ブログにお芝居の情報をアップしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けい",
+        "もえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ともみちは、アメーバブログで主に料理の何を載せているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ともみちがブログを最初に書いたのは、何年くらい前か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともみちが旅行の記録を載せていたのは、どのブログサービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみち",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ますみが毎日ブログを書いていたのは、いつの頃か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けい",
+        "ともみち",
+        "ますみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もえの友達がお芝居の情報をアップしているのは、どのブログサービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けい",
+        "もえ"
+      ]
+    }
+  ]
+}

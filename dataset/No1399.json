@@ -1,0 +1,633 @@
+{
+  "id": 1399,
+  "pattern": "2->3->5->3",
+  "topic": "就職、転職",
+  "subtopics": [
+    "公務員試験",
+    "就職活動",
+    "転職",
+    "退職"
+  ],
+  "character_count": 5,
+  "characters": [
+    "かずし（男性）",
+    "よしかつ（男性）",
+    "のぞみ（女性）",
+    "さちよ（女性）",
+    "なおこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "さちよ",
+          "のぞみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "さちよ",
+        "なおこ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずし",
+          "なおこ"
+        ]
+      },
+      "members": [
+        "さちよ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なおこ（女性）",
+      "text": "商社に就職しようと思ってるんだ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなの？どこが第一志望？",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なおこ（女性）",
+      "text": "三菱商事が第一志望だよ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなんだ。僕はゲーム系の会社に就職したいな。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なおこ（女性）",
+      "text": "どこ志望してるの？",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしかつ（男性）",
+      "text": "任天堂に入りたいと思ってる。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なおこ（女性）",
+      "text": "大企業だね。がんばらないとだね。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしかつ（男性）",
+      "text": "うん。なんでそこに行きたいの？",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なおこ（女性）",
+      "text": "兄が働いてて、楽しそうだからだよ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしかつ（男性）",
+      "text": "いいね。すてきな志望動機だと思う。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なおこ（女性）",
+      "text": "でも、最近体調不良続いてるし頑張らないとだわ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなんだ、無理しないでね。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なおこ（女性）",
+      "text": "無理しても頑張るよ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずし（男性）",
+      "text": "ごめん、就活で遅くなったよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "なおこ（女性）",
+      "text": "ちょうどいま就活の話してたよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かずし（男性）",
+      "text": "そうなんだ、僕公務員になりたいんだよね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "よしかつ（男性）",
+      "text": "試験受けるの？",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずし（男性）",
+      "text": "そうだよ、国家公務員になりたくて。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なおこ（女性）",
+      "text": "めっちゃ大変そうだね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずし（男性）",
+      "text": "かなり大変だね。狭き門だよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしかつ（男性）",
+      "text": "何が一番大変だと思う？",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずし（男性）",
+      "text": "試験科目の多さと、倍率の高さかな。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "なおこ（女性）",
+      "text": "どのくらい勉強してるの。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずし（男性）",
+      "text": "毎日9時間は勉強してるよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしかつ（男性）",
+      "text": "すごいな。体壊さないでね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さちよ（女性）",
+      "text": "お待たせ。仕事忙しくて。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "のぞみ（女性）",
+      "text": "私も！最近激務なんだ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしかつ（男性）",
+      "text": "今ちょうど就活の話してたところ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さちよ（女性）",
+      "text": "そうなの。私転職考えてるんだよね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なおこ（女性）",
+      "text": "え！そうなの？何か不満あったの？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さちよ（女性）",
+      "text": "給料が安くてさ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぞみ（女性）",
+      "text": "わかる、辛いよね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずし（男性）",
+      "text": "給料どれくらいなの？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "さちよ（女性）",
+      "text": "手取り20万くらいかな。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずし（男性）",
+      "text": "それはちょっと少ないね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さちよ（女性）",
+      "text": "生活が苦しいよ！",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしかつ（男性）",
+      "text": "どういうとこに転職したいの。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さちよ（女性）",
+      "text": "人材系かな。給料いいところがいいよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずし（男性）",
+      "text": "頑張ってね。ES書いてくるよ。それじゃ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なおこ（女性）",
+      "text": "私も手伝うよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さちよ（女性）",
+      "text": "頑張ってね！",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぞみ（女性）",
+      "text": "私、退職しようか迷ってるんだ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなの。今どういうところで働いてるの。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "のぞみ（女性）",
+      "text": "保育士だよ。激務すぎてしんどいんだ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さちよ（女性）",
+      "text": "大変だね。次はどういうとこ行くか決めてるの？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぞみ（女性）",
+      "text": "営業したいと思ってるんだよね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなんだ。退職上手くいくといいね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぞみ（女性）",
+      "text": "職場の人が足りてないから無事に退職出来るか不安だよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さちよ（女性）",
+      "text": "自分の体が一番だよ！私、3年前に前の会社退職したけどスムーズにいったよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぞみ（女性）",
+      "text": "そうなんだ、頑張ってみるね。",
+      "subtopic": "退職",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のぞみは、兄が働いている三菱商事がなおこの第一志望であると思っているか。",
+      "correct_answer": "のぞみは、兄が働いている三菱商事がなおこの第一志望であることを知らない。",
+      "wrong_answer": "なおこは、兄が働いている三菱商事が第一志望である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さちよは、兄が働いている三菱商事がなおこの第一志望であると思っているか。",
+      "correct_answer": "さちよは、兄が働いている三菱商事がなおこの第一志望であることを知らない。",
+      "wrong_answer": "さちよは、兄が働いている三菱商事がなおこの第一志望であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のぞみは、よしかつが任天堂に入りたいと考えていると思っているか。",
+      "correct_answer": "のぞみは、よしかつが任天堂に入りたいと思っていることを知らない。",
+      "wrong_answer": "よしかつは、任天堂に入りたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さちよは、よしかつが任天堂に入りたいと考えていると思っているか。",
+      "correct_answer": "さちよは、よしかつが任天堂に入りたいと思っていることを知らない。",
+      "wrong_answer": "さちよは、よしかつが任天堂に入りたいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のぞみは、かずしが国家公務員の試験を受けるつもりだと思っているか。",
+      "correct_answer": "のぞみは、かずしが国家公務員の試験を受けるつもりなことを知らない。",
+      "wrong_answer": "かずしは国家公務員の試験を受けるつもりだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なおこは、かずしが国家公務員の試験を受けるつもりだと思っているか。",
+      "correct_answer": "なおこは、かずしが国家公務員の試験を受けるつもりなと思っている。",
+      "wrong_answer": "なおこは、かずしが国家公務員の試験を受けるつもりなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かずしは、のぞみが保育士の仕事を退職しようかどうかで迷っていると思っているか。",
+      "correct_answer": "かずしは、のぞみが保育士の仕事を退職しようかどうかで迷っていることを知らない。",
+      "wrong_answer": "のぞみは保育士の仕事を退職しようかどうかで迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしかつは、のぞみが保育士の仕事を退職しようかどうかで迷っていると思っているか。",
+      "correct_answer": "よしかつは、のぞみが保育士の仕事を退職しようかどうかで迷っていると思っている。",
+      "wrong_answer": "よしかつは、のぞみが保育士の仕事を退職しようかどうかで迷っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずしは、さちよが3年前に前の会社を退職したと思っているか。",
+      "correct_answer": "かずしは、さちよが3年前に前の会社を退職したことを知らない。",
+      "wrong_answer": "さちよは3年前に前の会社を退職した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なおこは、さちよが3年前に前の会社を退職したと思っているか。",
+      "correct_answer": "なおこは、さちよが3年前に前の会社を退職したことを知らない。",
+      "wrong_answer": "なおこは、さちよが3年前に前の会社を退職したと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なおこは、誰が働いている三菱商事が第一志望か。",
+        "answer": "なおこは、兄が働いている三菱商事が第一志望である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "よしかつは、どの会社に入りたいと思っているか。",
+        "answer": "よしかつは、任天堂に入りたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずしは何の試験を受けるつもりか。",
+        "answer": "かずしは国家公務員の試験を受けるつもりだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぞみは何の仕事を退職しようかどうかで迷っているか。",
+        "answer": "のぞみは保育士の仕事を退職しようかどうかで迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さちよは何年前に前の会社を退職したか。",
+        "answer": "さちよは3年前に前の会社を退職した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なおこは、誰が働いている三菱商事が第一志望か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "よしかつは、どの会社に入りたいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずしは何の試験を受けるつもりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "なおこ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぞみは何の仕事を退職しようかどうかで迷っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さちよは何年前に前の会社を退職したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "のぞみ",
+        "よしかつ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": 928,
+  "pattern": "2->3->5",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 5,
+  "characters": [
+    "はるやす（男性）",
+    "たかね（女性）",
+    "さおり（女性）",
+    "よしとも（男性）",
+    "このは（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "よしとも"
+        ],
+        "exit": []
+      },
+      "members": [
+        "このは",
+        "たかね",
+        "よしとも"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "さおり",
+          "はるやす"
+        ],
+        "exit": []
+      },
+      "members": [
+        "このは",
+        "さおり",
+        "たかね",
+        "はるやす",
+        "よしとも"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "このは（女性）",
+      "text": "PayPayって使ってる？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たかね（女性）",
+      "text": "うん。5年くらい前から。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "このは（女性）",
+      "text": "どう？便利？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかね（女性）",
+      "text": "スマホだけで払えるの楽だよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "このは（女性）",
+      "text": "やっぱり現金いらない感じ？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たかね（女性）",
+      "text": "そうそう、財布出さなくていいし。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "このは（女性）",
+      "text": "ちょっと気になってるんだよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たかね（女性）",
+      "text": "最初は抵抗あったけどすぐ慣れるよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "このは（女性）",
+      "text": "チャージとか面倒じゃないの？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかね（女性）",
+      "text": "銀行からでも簡単にできるから大丈夫。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "このは（女性）",
+      "text": "ポイントとかもつく？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかね（女性）",
+      "text": "つくつく、還元あるとお得感あるよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "このは（女性）",
+      "text": "それいいね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかね（女性）",
+      "text": "キャンペーンのときは結構戻ってくるよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "このは（女性）",
+      "text": "じゃあ使ってみようかな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかね（女性）",
+      "text": "最初は少額から試してみてもいいと思う。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "このは（女性）",
+      "text": "コンビニとかでも使える？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかね（女性）",
+      "text": "ほとんど使えるよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "このは（女性）",
+      "text": "それなら安心だね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかね（女性）",
+      "text": "一回使うと戻れなくなるよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしとも（男性）",
+      "text": "やっとゼミ終わったー。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかね（女性）",
+      "text": "お疲れ様、長かったんだね。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "このは（女性）",
+      "text": "そうそう、みんなってクレジットカード持ってる？",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかね（女性）",
+      "text": "私はまだ持ってないんだよね。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしとも（男性）",
+      "text": "一枚あると便利だよね。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかね（女性）",
+      "text": "どんなときに使ってる？",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしとも（男性）",
+      "text": "ネットで買い物するときとかかな。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "このは（女性）",
+      "text": "あとSuicaついてるやつもいいよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかね（女性）",
+      "text": "どういうこと？",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしとも（男性）",
+      "text": "Suica一体型のカードがあるんだよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "このは（女性）",
+      "text": "一枚で電車も乗れるし支払いもできるの。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかね（女性）",
+      "text": "へえ、それ便利そう。使ってみたいな。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "このは（女性）",
+      "text": "改札もスムーズだし。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしとも（男性）",
+      "text": "チャージもまとめてできるらしいよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "このは（女性）",
+      "text": "そうそう、Suicaの残高減ると、改札でオートチャージしてくれるよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかね（女性）",
+      "text": "でも使いすぎたりしない？",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしとも（男性）",
+      "text": "明細見れば管理できるよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "このは（女性）",
+      "text": "ポイントも貯まるし、お得だよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかね（女性）",
+      "text": "それちょっと魅力的だな。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしとも（男性）",
+      "text": "最初は限度額低めにすると安心だよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たかね（女性）",
+      "text": "ありがと。検討してみるよ。",
+      "subtopic": "クレジットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はるやす（男性）",
+      "text": "やあ。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さおり（女性）",
+      "text": "あれ、何の話してるの？",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかね（女性）",
+      "text": "ちょうど支払い方法の話してた。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はるやす（男性）",
+      "text": "聞いてみたかったんだけど、デビットカードって使ってる？",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしとも（男性）",
+      "text": "俺使ってるよ。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "このは（女性）",
+      "text": "クレカと何が違うの？",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よしとも（男性）",
+      "text": "使ったらすぐ口座から引き落とされる。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかね（女性）",
+      "text": "へえ、それなら使いすぎ防げそう。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "よしとも（男性）",
+      "text": "そうそう、残高以上は使えないし。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "このは（女性）",
+      "text": "安心感あるね。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしとも（男性）",
+      "text": "高校のときよく使ってたよ。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "さおり（女性）",
+      "text": "審査とかあるの？",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "よしとも（男性）",
+      "text": "基本的にクレカよりは簡単に作れるよ。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "はるやす（男性）",
+      "text": "それいいね。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "よしとも（男性）",
+      "text": "アプリで利用履歴もすぐ見れるし。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "さおり（女性）",
+      "text": "管理しやすそう。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "よしとも（男性）",
+      "text": "現金感覚で使えるのがいいんだよね。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "はるやす（男性）",
+      "text": "確かにそれなら始めやすいかも。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "よしとも（男性）",
+      "text": "最初の一枚としてはありだと思う。",
+      "subtopic": "デビットカード",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "はるやすは、たかねがPayPayはポイントの還元があるとお得感を感じると思っているか。",
+      "correct_answer": "はるやすは、たかねがPayPayはポイントの還元があるとお得感を感じることを知らない。",
+      "wrong_answer": "たかねは、PayPayはポイントの還元があるとお得感を感じる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかねは、たかねがPayPayはポイントの還元があるとお得感を感じると思っているか。",
+      "correct_answer": "たかねは、たかねがPayPayはポイントの還元があるとお得感を感じると思っている。",
+      "wrong_answer": "たかねは、たかねがPayPayはポイントの還元があるとお得感を感じることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "はるやすは、たかねがPayPayを一回使うと戻れなくなると考えていると思っているか。",
+      "correct_answer": "はるやすは、たかねがPayPayを一回使うと戻れなくなると考えていることを知らない。",
+      "wrong_answer": "たかねは、PayPayを一回使うと戻れなくなると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さおりは、たかねがPayPayを一回使うと戻れなくなると考えていると思っているか。",
+      "correct_answer": "さおりは、たかねがPayPayを一回使うと戻れなくなると考えていることを知らない。",
+      "wrong_answer": "さおりは、たかねがPayPayを一回使うと戻れなくなると考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "はるやすは、たかねがPayPayを5年くらい前から使っていると思っているか。",
+      "correct_answer": "はるやすは、たかねがPayPayを5年くらい前から使っていることを知らない。",
+      "wrong_answer": "たかねは、PayPayを5年くらい前から使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかねは、たかねがPayPayを5年くらい前から使っていると思っているか。",
+      "correct_answer": "たかねは、たかねがPayPayを5年くらい前から使っていると思っている。",
+      "wrong_answer": "たかねは、たかねがPayPayを5年くらい前から使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "はるやすは、よしともがクレジットカードをネットで買い物するときに使っていると思っているか。",
+      "correct_answer": "はるやすは、よしともがクレジットカードをネットで買い物するときに使っていることを知らない。",
+      "wrong_answer": "よしともは、クレジットカードをネットで買い物するときに使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "このはは、よしともがクレジットカードをネットで買い物するときに使っていると思っているか。",
+      "correct_answer": "このはは、よしともがクレジットカードをネットで買い物するときに使っていると思っている。",
+      "wrong_answer": "このはは、よしともがクレジットカードをネットで買い物するときに使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "はるやすは、Suica一体型のクレジットカードが便利そうなので検討してみようとたかねが考えていると思っているか。",
+      "correct_answer": "はるやすは、Suica一体型のクレジットカードが便利そうなので検討してみようとたかねが考えていることを知らない。",
+      "wrong_answer": "たかねは、Suica一体型のクレジットカードが便利そうなので検討してみようと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たかねは、Suica一体型のクレジットカードが便利そうなので検討してみようとたかねが考えていると思っているか。",
+      "correct_answer": "たかねは、Suica一体型のクレジットカードが便利そうなので検討してみようとたかねが考えていると思っている。",
+      "wrong_answer": "たかねは、Suica一体型のクレジットカードが便利そうなので検討してみようとたかねが考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "たかねは、PayPayは何の還元があるとお得感を感じるのか。",
+        "answer": "たかねは、PayPayはポイントの還元があるとお得感を感じる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかねは、何を一回使うと戻れなくなると考えているか。",
+        "answer": "たかねは、PayPayを一回使うと戻れなくなると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかねは、PayPayを何年くらい前から使っているか。",
+        "answer": "たかねは、PayPayを5年くらい前から使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "よしともは、クレジットカードをどこで買い物するときに使っているか。",
+        "answer": "よしともは、クレジットカードをネットで買い物するときに使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね",
+        "よしとも"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかねは、何と一体型のクレジットカードが便利そうなので検討してみようと考えているか。",
+        "answer": "たかねは、Suica一体型のクレジットカードが便利そうなので検討してみようと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね",
+        "よしとも"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "たかねは、PayPayは何の還元があるとお得感を感じるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかねは、何を一回使うと戻れなくなると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかねは、PayPayを何年くらい前から使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "よしともは、クレジットカードをどこで買い物するときに使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね",
+        "よしとも"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかねは、何と一体型のクレジットカードが便利そうなので検討してみようと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "たかね",
+        "よしとも"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "id": 1245,
+  "pattern": "2->3->2",
+  "topic": "スマートデバイス、ガラケー",
+  "subtopics": [
+    "Android",
+    "SIMフリー端末",
+    "iPhone",
+    "ウェアラブル端末",
+    "ガラケー",
+    "スマートフォン",
+    "スマートフォンアクセサリー",
+    "タブレット端末",
+    "格安スマホ"
+  ],
+  "character_count": 3,
+  "characters": [
+    "あい（女性）",
+    "たかつぐ（男性）",
+    "のぶまさ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あい",
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかつぐ"
+        ]
+      },
+      "members": [
+        "あい",
+        "のぶまさ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかつぐ（男性）",
+      "text": "最近最新のiPhoneを買ったんだよね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶまさ（男性）",
+      "text": "そうなの？なんてやつ？",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかつぐ（男性）",
+      "text": "iPhone17だよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶまさ（男性）",
+      "text": "奇遇だな。僕はiPhone17eを購入したよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかつぐ（男性）",
+      "text": "いいな。それも欲しかったんだよね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶまさ（男性）",
+      "text": "動画編集が趣味だから、高性能なのが欲しくてさ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかつぐ（男性）",
+      "text": "僕は最近ゲームにハマってるから、サクサクなのが欲しくて買ったよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶまさ（男性）",
+      "text": "いい選択肢だと思うよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかつぐ（男性）",
+      "text": "他にもブログ書くのが趣味だから、買ってよかったよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶまさ（男性）",
+      "text": "そうなんだ、動作快適？",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかつぐ（男性）",
+      "text": "前のやつと比べるとかなり快適だね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶまさ（男性）",
+      "text": "だよね。結構変わるよね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかつぐ（男性）",
+      "text": "iPhone大好きだよ。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "のぶまさ（男性）",
+      "text": "あのフォルムがたまらないよね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たかつぐ（男性）",
+      "text": "大きさもちょうどいいし。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のぶまさ（男性）",
+      "text": "欠点が見つからないよね。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たかつぐ（男性）",
+      "text": "唯一、バッテリー持ちには不満かも。",
+      "subtopic": "iPhone",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あい（女性）",
+      "text": "お待たせ。実家の手伝いしてたら遅くなった。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかつぐ（男性）",
+      "text": "やあ。今携帯の話してたところ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あい（女性）",
+      "text": "そうなの？私最近Android買ったんだ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のぶまさ（男性）",
+      "text": "そうなんだ、何買ったの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あい（女性）",
+      "text": "galaxy買ったよ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかつぐ（男性）",
+      "text": "あれもいいらしいね。どう？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あい（女性）",
+      "text": "画面綺麗だし、バッテリー持ちいいよ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のぶまさ（男性）",
+      "text": "めっちゃいいじゃん。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あい（女性）",
+      "text": "不満全然ないね。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たかつぐ（男性）",
+      "text": "動作はどうなの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あい（女性）",
+      "text": "ほんとにサクサクだよ！",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぶまさ（男性）",
+      "text": "いいな、欲しくなってきたよ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あい（女性）",
+      "text": "結構おすすめ。使ってる人多いよ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかつぐ（男性）",
+      "text": "最近増えてるらしいよね。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぶまさ（男性）",
+      "text": "Androidも選択肢増えたもんね。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たかつぐ（男性）",
+      "text": "ごめん、用事思い出したからちょっと行ってくるね。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶまさ（男性）",
+      "text": "いってらっしゃい。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あい（女性）",
+      "text": "そういえば、スマホリングも最近買ったんだよね。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のぶまさ（男性）",
+      "text": "そうなんだ、あれいいの？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あい（女性）",
+      "text": "操作しやすくなるよ！",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "のぶまさ（男性）",
+      "text": "いいな。そういえば僕もMoftっていうアクセサリー最近買ったよ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あい（女性）",
+      "text": "どんなやつ？",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶまさ（男性）",
+      "text": "携帯の裏に貼り付けて、カードしまえるんだ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あい（女性）",
+      "text": "めっちゃ便利そう！",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぶまさ（男性）",
+      "text": "いいよ。後、モバイルバッテリーもずっと欲しかったから買ったんだ。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あい（女性）",
+      "text": "あったら便利だよね。私も今一番欲しいかも。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "のぶまさ（男性）",
+      "text": "便利だよ、絶対買った方がいいと思う。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あい（女性）",
+      "text": "欲しいけど、今バイトしてなくて金欠なんだよね。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶまさ（男性）",
+      "text": "そうなんだ、それは辛いね。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あい（女性）",
+      "text": "リゾートバイトしてみたいんだよね。探してみようかな。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぶまさ（男性）",
+      "text": "それでお金貯めてバッテリー買おうか。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あい（女性）",
+      "text": "そうする！頑張るね。",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶまさ（男性）",
+      "text": "応援してるよ！",
+      "subtopic": "スマートフォンアクセサリー",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あいは、たかつぐが、最近最新のiPhoneの機種であるiPhone17買ったと思っているか。",
+      "correct_answer": "あいは、たかつぐが、最近最新のiPhoneの機種であるiPhone17買ったことを知らない。",
+      "wrong_answer": "たかつぐは、最近最新のiPhoneの機種であるiPhone17買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかつぐは、たかつぐが、最近最新のiPhoneの機種であるiPhone17買ったと思っているか。",
+      "correct_answer": "たかつぐは、たかつぐが、最近最新のiPhoneの機種であるiPhone17買ったと思っている。",
+      "wrong_answer": "たかつぐは、たかつぐが、最近最新のiPhoneの機種であるiPhone17買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あいは、のぶまさが、動画編集が趣味であると思っているか。",
+      "correct_answer": "あいは、のぶまさが、動画編集が趣味であることを知らない。",
+      "wrong_answer": "のぶまさは、動画編集が趣味である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たかつぐは、のぶまさが、動画編集が趣味であると思っているか。",
+      "correct_answer": "たかつぐは、のぶまさが、動画編集が趣味であると思っている。",
+      "wrong_answer": "たかつぐは、のぶまさが、動画編集が趣味であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あいは、たかつぐが、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っていると思っているか。",
+      "correct_answer": "あいは、たかつぐが、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っていることを知らない。",
+      "wrong_answer": "たかつぐは、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかつぐは、たかつぐが、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っていると思っているか。",
+      "correct_answer": "たかつぐは、たかつぐが、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っていると思っている。",
+      "wrong_answer": "たかつぐは、たかつぐが、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかつぐは、のぶまさが、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買ったと思っているか。",
+      "correct_answer": "たかつぐは、のぶまさが、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買ったことを知らない。",
+      "wrong_answer": "のぶまさは、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あいは、のぶまさが、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買ったと思っているか。",
+      "correct_answer": "あいは、のぶまさが、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買ったと思っている。",
+      "wrong_answer": "あいは、のぶまさが、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかつぐは、あいが、モバイルバッテリーが欲しいと考えているが、今バイトをしておらず金欠で買えないと思っているか。",
+      "correct_answer": "たかつぐは、あいが、モバイルバッテリーが欲しいと思っているが、今バイトをしておらず金欠で買えないことを知らない。",
+      "wrong_answer": "あいは、モバイルバッテリーが欲しいと思っているが、今バイトをしていないので金欠で買えない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のぶまさは、あいが、モバイルバッテリーが欲しいと考えているが、今バイトをしておらず金欠で買えないと思っているか。",
+      "correct_answer": "のぶまさは、あいが、モバイルバッテリーが欲しいと思っているが、今バイトをしておらず金欠で買えないと思っている。",
+      "wrong_answer": "のぶまさは、あいが、モバイルバッテリーが欲しいと思っているが、今バイトをしておらず金欠で買えないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "たかつぐは、最近最新のiPhoneの機種である何を買ったか。",
+        "answer": "たかつぐは、最近最新のiPhoneの機種であるiPhone17買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "のぶまさの趣味は何の編集か。",
+        "answer": "のぶまさは、動画編集が趣味である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかつぐは、iPhoneが大好きだが、唯一何の持ちに不満を持っているか。",
+        "answer": "たかつぐは、iPhoneが大好きだが、唯一バッテリーの持ちには不満を持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぶまさは、Moftという携帯の裏に貼り付けて何がしまえるスマホアクセサリーを買ったか。",
+        "answer": "のぶまさは、Moftという携帯の裏に貼り付けてカードしまえるスマホアクセサリーを買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あいは、モバイルバッテリーが欲しいと思っているが、今何をしていないから金欠で買えないのか。",
+        "answer": "あいは、モバイルバッテリーが欲しいと思っているが、今バイトをしていないので金欠で買えない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい",
+        "のぶまさ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "たかつぐは、最近最新のiPhoneの機種である何を買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "のぶまさの趣味は何の編集か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかつぐは、iPhoneが大好きだが、唯一何の持ちに不満を持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかつぐ",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぶまさは、Moftという携帯の裏に貼り付けて何がしまえるスマホアクセサリーを買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい",
+        "のぶまさ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あいは、モバイルバッテリーが欲しいと思っているが、今何をしていないから金欠で買えないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい",
+        "のぶまさ"
+      ]
+    }
+  ]
+}

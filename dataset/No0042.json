@@ -1,0 +1,618 @@
+{
+  "id": 42,
+  "pattern": "3->2",
+  "topic": "芸能人",
+  "subtopics": [
+    "あの人は今",
+    "お笑い芸人",
+    "グラビアアイドル",
+    "ミュージシャン",
+    "俳優、女優",
+    "女性アイドル",
+    "男性アイドル",
+    "話題の人物"
+  ],
+  "character_count": 3,
+  "characters": [
+    "のぶえ（女性）",
+    "ひろふみ（男性）",
+    "しげみつ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しげみつ",
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "しげみつ"
+        ]
+      },
+      "members": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "のぶえ（女性）",
+      "text": "最近テレビ見た？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろふみ（男性）",
+      "text": "全然。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しげみつ（男性）",
+      "text": "俺も基本動画。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶえ（女性）",
+      "text": "私も私も。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひろふみ（男性）",
+      "text": "Youtube？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しげみつ（男性）",
+      "text": "うん。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "のぶえ（女性）",
+      "text": "私はAbema。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しげみつ（男性）",
+      "text": "Abemaってどんな番組やってる？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のぶえ（女性）",
+      "text": "私はオーディション番組が好き。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろふみ（男性）",
+      "text": "どんなの？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "のぶえ（女性）",
+      "text": "韓国のやつばっか見てる。選抜された女の子たちが最終的にガールズバンド組むの。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろふみ（男性）",
+      "text": "あーASAYANみたいなやつか。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげみつ（男性）",
+      "text": "古っ。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろふみ（男性）",
+      "text": "どうせ俺だけ昭和生まれだよ。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶえ（女性）",
+      "text": "懐かしいね！モー娘。しか知らんけど。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しげみつ（男性）",
+      "text": "そういえば辻ちゃん、最近出産したって？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "のぶえ（女性）",
+      "text": "そうそう。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろふみ（男性）",
+      "text": "え、何人目？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しげみつ（男性）",
+      "text": "5人目だったんじゃないかな。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろふみ（男性）",
+      "text": "すごっ。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のぶえ（女性）",
+      "text": "でも相変わらず可愛い。娘さんも親そっくりで超可愛い。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しげみつ（男性）",
+      "text": "そうなんだ？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひろふみ（男性）",
+      "text": "えー見てみよ。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "のぶえ（女性）",
+      "text": "辻ちゃんと加護ちゃんで組んでたのってなんてやつだっけ？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろふみ（男性）",
+      "text": "ぷっちもに？",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しげみつ（男性）",
+      "text": "違うし！あ、ごめん。親から電話きたからちょっと向こう行くわ。",
+      "subtopic": "女性アイドル",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "のぶえ（女性）",
+      "text": "はーい。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひろふみ（男性）",
+      "text": "おう。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぶえ（女性）",
+      "text": "で何だっけ？",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひろふみ（男性）",
+      "text": "プッチモニ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "のぶえ（女性）",
+      "text": "違くって。えーとね、アレ、アレだよ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろふみ（男性）",
+      "text": "俺も最近、芸能人の名前、すっかり思い出せなくなってる。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "のぶえ（女性）",
+      "text": "ダブルユーだ！私、韓流アイドル以外は全然詳しくないんだよね。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろふみ（男性）",
+      "text": "俺はガッキー一筋。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "のぶえ（女性）",
+      "text": "あー！俳優さんねー。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろふみ（男性）",
+      "text": "そう、何を隠そう俺はポッキーのCMでノックアウトされたクチ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぶえ（女性）",
+      "text": "踊ってたやつね。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろふみ（男性）",
+      "text": "あれで一目惚れした。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のぶえ（女性）",
+      "text": "逃げ恥も良かったよね。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうそう。結局あの二人、本当に結婚したんだよな。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のぶえ（女性）",
+      "text": "ねー！",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひろふみ（男性）",
+      "text": "あれはズルい。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "のぶえ（女性）",
+      "text": "いやいや、星野源には誰も勝たん。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひろふみ（男性）",
+      "text": "まーな。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶえ（女性）",
+      "text": "とはいっても私は山田孝之派だけど。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろふみ（男性）",
+      "text": "真逆行くなあ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぶえ（女性）",
+      "text": "しぶいのが良いのよ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひろふみ（男性）",
+      "text": "どんなドラマとか映画出てたっけ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "のぶえ（女性）",
+      "text": "白夜行とか。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろふみ（男性）",
+      "text": "へー。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "のぶえ（女性）",
+      "text": "綾瀬はるかとW主演。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ひろふみ（男性）",
+      "text": "あれ？セカチュウじゃなくて？",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "のぶえ（女性）",
+      "text": "あっドラマ版のね！あれは私史上、一番泣けたドラマだよ。",
+      "subtopic": "俳優、女優",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しげみつは、ひろふみが最近、芸能人の名前を思い出せなくなってると感じていると思っているか。",
+      "correct_answer": "しげみつは、ひろふみが最近、芸能人の名前を思い出せなくなってると感じていることを知らない。",
+      "wrong_answer": "ひろふみは最近、芸能人の名前を思い出せなくなってると感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろふみは、ひろふみが最近、芸能人の名前を思い出せなくなってると感じていると思っているか。",
+      "correct_answer": "ひろふみは、ひろふみが最近、芸能人の名前を思い出せなくなってると感じていると思っている。",
+      "wrong_answer": "ひろふみは、ひろふみが最近、芸能人の名前を思い出せなくなってると感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しげみつは、ひろふみがガッキー一筋だと思っているか。",
+      "correct_answer": "しげみつは、ひろふみがガッキー一筋なことを知らない。",
+      "wrong_answer": "ひろふみはガッキー一筋だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぶえは、ひろふみがガッキー一筋だと思っているか。",
+      "correct_answer": "のぶえは、ひろふみがガッキー一筋なと思っている。",
+      "wrong_answer": "のぶえは、ひろふみがガッキー一筋なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しげみつは、ひろふみがポッキーのCMでガッキーに一目惚れしたと思っているか。",
+      "correct_answer": "しげみつは、ひろふみがポッキーのCMでガッキーに一目惚れしたことを知らない。",
+      "wrong_answer": "ひろふみはポッキーのCMでガッキーに一目惚れした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "のぶえは、ひろふみがポッキーのCMでガッキーに一目惚れしたと思っているか。",
+      "correct_answer": "のぶえは、ひろふみがポッキーのCMでガッキーに一目惚れしたと思っている。",
+      "wrong_answer": "のぶえは、ひろふみがポッキーのCMでガッキーに一目惚れしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しげみつは、のぶえが俳優の山田孝之派だと思っているか。",
+      "correct_answer": "しげみつは、のぶえが俳優の山田孝之派だということを知らない。",
+      "wrong_answer": "のぶえは俳優の山田孝之派だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひろふみは、のぶえが俳優の山田孝之派だと思っているか。",
+      "correct_answer": "ひろふみは、のぶえが俳優の山田孝之派だというと思っている。",
+      "wrong_answer": "ひろふみは、のぶえが俳優の山田孝之派だということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しげみつは、のぶえがドラマ版のセカチュウが一番泣けたドラマだと考えていると思っているか。",
+      "correct_answer": "しげみつは、のぶえがドラマ版のセカチュウが一番泣けたドラマだと考えていることを知らない。",
+      "wrong_answer": "のぶえはドラマ版のセカチュウが一番泣けたドラマだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のぶえは、のぶえがドラマ版のセカチュウが一番泣けたドラマだと考えていると思っているか。",
+      "correct_answer": "のぶえは、のぶえがドラマ版のセカチュウが一番泣けたドラマだと考えていると思っている。",
+      "wrong_answer": "のぶえは、のぶえがドラマ版のセカチュウが一番泣けたドラマだと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろふみは最近、何を思い出せなくなってると感じているか。",
+        "answer": "ひろふみは最近、芸能人の名前を思い出せなくなってると感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろふみは誰一筋か。",
+        "answer": "ひろふみはガッキー一筋だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひろふみは何のCMでガッキーに一目惚れしたか。",
+        "answer": "ひろふみはポッキーのCMでガッキーに一目惚れした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぶえは俳優の誰派か。",
+        "answer": "のぶえは俳優の山田孝之派だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぶえはドラマ版の何の番組が一番泣けたドラマだと考えているか。",
+        "answer": "のぶえはドラマ版のセカチュウが一番泣けたドラマだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろふみは最近、何を思い出せなくなってると感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろふみは誰一筋か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひろふみは何のCMでガッキーに一目惚れしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぶえは俳優の誰派か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぶえはドラマ版の何の番組が一番泣けたドラマだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶえ",
+        "ひろふみ"
+      ]
+    }
+  ]
+}

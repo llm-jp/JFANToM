@@ -1,0 +1,704 @@
+{
+  "id": 579,
+  "pattern": "3->4->3",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ゆいか（女性）",
+    "まひろ（女性）",
+    "しゅうへい（男性）",
+    "あきお（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あきお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきお",
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まひろ"
+        ]
+      },
+      "members": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "まひろ（女性）",
+      "text": "最近ブラウザ変えようか迷ってるんだけど、みんな何使ってる？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆいか（女性）",
+      "text": "私はFirefoxが多いかな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しゅうへい（男性）",
+      "text": "俺もFirefoxだな、動作が軽い気がする。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まひろ（女性）",
+      "text": "やっぱり軽いよね。Chrome使ってたけど乗り換えたんだ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ゆいか（女性）",
+      "text": "Firefoxって拡張機能も多いよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しゅうへい（男性）",
+      "text": "うん、俺は広告ブロックの拡張入れてる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "まひろ（女性）",
+      "text": "それあるとサイト見るのかなり楽になるよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しゅうへい（男性）",
+      "text": "あとプライバシー保護が強いのも好きなんだよな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "まひろ（女性）",
+      "text": "確かにトラッキング防止機能あるよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ゆいか（女性）",
+      "text": "私はスマホでもFirefox使ってるよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しゅうへい（男性）",
+      "text": "同期できるから便利だよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆいか（女性）",
+      "text": "ブックマークも共有できるから助かる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まひろ（女性）",
+      "text": "仕事で調べ物するときもFirefox使ってるの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ゆいか（女性）",
+      "text": "うん、会社でも家でも同じブラウザにしてる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まひろ（女性）",
+      "text": "私も最近はずっとFirefox。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しゅうへい（男性）",
+      "text": "慣れると他のブラウザに戻れないよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ゆいか（女性）",
+      "text": "あ、そういえばテーマ変えられるのも好き。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しゅうへい（男性）",
+      "text": "見た目カスタマイズできるの地味に楽しいよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まひろ（女性）",
+      "text": "確かに、自分好みにできるのいいよな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しゅうへい（男性）",
+      "text": "なんかFirefoxの話してたらまた設定いじりたくなってきた。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あきお（男性）",
+      "text": "お、みんな何の話してるの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まひろ（女性）",
+      "text": "ブラウザの話だよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆいか（女性）",
+      "text": "そうそう、最近どれ使ってるかって話。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきお（男性）",
+      "text": "俺はGoogle Chromeかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆいか（女性）",
+      "text": "Chrome使ってる人多いよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しゅうへい（男性）",
+      "text": "やっぱり拡張機能が多いのが理由かな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あきお（男性）",
+      "text": "あとGoogleアカウントで同期できるの便利なんだよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まひろ（女性）",
+      "text": "ログインしておけばブックマークも共有されるよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あきお（男性）",
+      "text": "会社のPCと家のPCで同じ環境にできるの助かる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しゅうへい（男性）",
+      "text": "それいいね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ゆいか（女性）",
+      "text": "私Chromeだとタブ開きすぎちゃうんだよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あきお（男性）",
+      "text": "それわかる、気づいたら10個以上開いてる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まひろ（女性）",
+      "text": "メモリ結構使うって聞くけど大丈夫なの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あきお（男性）",
+      "text": "確かに重くなることはあるかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ゆいか（女性）",
+      "text": "でも翻訳機能はかなり便利そう。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきお（男性）",
+      "text": "あー、確かに。海外サイト見るとき助かってるね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まひろ（女性）",
+      "text": "あと拡張でパスワード管理もできるって聞いたよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しゅうへい（男性）",
+      "text": "それは便利そうだな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ゆいか（女性）",
+      "text": "Chromeって更新も自動でしてくれるんだよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あきお（男性）",
+      "text": "うん、特に何もしなくても最新版になるよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まひろ（女性）",
+      "text": "あ、私次会議あるから、先戻るね",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しゅうへい（男性）",
+      "text": "了解、またあとで。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆいか（女性）",
+      "text": "そういえばMac使ってる人ってSafari利用者多いよね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しゅうへい（男性）",
+      "text": "俺は家のMacだとSafari使ってるよ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ゆいか（女性）",
+      "text": "やっぱりMacだとSafariが一番軽い？",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しゅうへい（男性）",
+      "text": "体感だけどバッテリー持ちがいい気がする。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あきお（男性）",
+      "text": "それ聞いたことある。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しゅうへい（男性）",
+      "text": "あとAppleの端末だと同期が楽なんだよ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あきお（男性）",
+      "text": "iPhoneとブックマーク共有できるんだっけ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しゅうへい（男性）",
+      "text": "そうそう、履歴も連携される。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "あきお（男性）",
+      "text": "それは便利だな。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆいか（女性）",
+      "text": "Safariってデザインもシンプルだよね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "しゅうへい（男性）",
+      "text": "余計な表示が少なくて見やすい気がする。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ゆいか（女性）",
+      "text": "Macユーザーだと自然とSafari使う人多そう。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しゅうへい（男性）",
+      "text": "確かに最初から入ってるしね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "あきお（男性）",
+      "text": "端末との相性もあるんだろうな。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ゆいか（女性）",
+      "text": "ブラウザも使う環境で変わるよね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "しゅうへい（男性）",
+      "text": "結局自分に合うのが一番だよな。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "ゆいか（女性）",
+      "text": "ブラウザもアップデートで結構変わるよね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "しゅうへい（男性）",
+      "text": "確かに、気づいたら機能増えてたりする。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "あきお（男性）",
+      "text": "Safariも最近は拡張機能増えてきたって聞いたよ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "しゅうへい（男性）",
+      "text": "そうなんだ、今度ちょっと試してみようかな。",
+      "subtopic": "Safari",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきおは、しゅうへいがFirefoxに広告ブロックの拡張機能を入れていると思っているか。",
+      "correct_answer": "あきおは、しゅうへいがFirefoxに広告ブロックの拡張機能を入れていることを知らない。",
+      "wrong_answer": "しゅうへいはFirefoxに、広告ブロックの拡張機能を入れている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しゅうへいは、しゅうへいがFirefoxに広告ブロックの拡張機能を入れていると思っているか。",
+      "correct_answer": "しゅうへいは、しゅうへいがFirefoxに広告ブロックの拡張機能を入れていると思っている。",
+      "wrong_answer": "しゅうへいは、しゅうへいがFirefoxに広告ブロックの拡張機能を入れていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきおは、ゆいかがFirefoxでテーマを変えられるのが好きだと思っているか。",
+      "correct_answer": "あきおは、ゆいかがFirefoxでテーマを変えられるのが好きなことを知らない。",
+      "wrong_answer": "ゆいかはFirefoxで、テーマを変えられるのが好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ゆいかは、ゆいかがFirefoxでテーマを変えられるのが好きだと思っているか。",
+      "correct_answer": "ゆいかは、ゆいかがFirefoxでテーマを変えられるのが好きなと思っている。",
+      "wrong_answer": "ゆいかは、ゆいかがFirefoxでテーマを変えられるのが好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まひろは、ゆいかがMacを使ってる人にSafari利用者多いイメージがあると考えていると思っているか。",
+      "correct_answer": "まひろは、ゆいかがMacを使ってる人にSafari利用者多いイメージがあることを知らない。",
+      "wrong_answer": "ゆいかは、Macを使ってる人にSafari利用者多いイメージがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ゆいかは、ゆいかがMacを使ってる人にSafari利用者多いイメージがあると考えていると思っているか。",
+      "correct_answer": "ゆいかは、ゆいかがMacを使ってる人にSafari利用者多いイメージがあると思っている。",
+      "wrong_answer": "ゆいかは、ゆいかがMacを使ってる人にSafari利用者多いイメージがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まひろは、しゅうへいがSafariだとAppleの端末で同期が楽だと感じていると思っているか。",
+      "correct_answer": "まひろは、しゅうへいがSafariだとAppleの端末で同期が楽だと感じていることを知らない。",
+      "wrong_answer": "しゅうへいは、SafariだとAppleの端末で同期が楽だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あきおは、しゅうへいがSafariだとAppleの端末で同期が楽だと感じていると思っているか。",
+      "correct_answer": "あきおは、しゅうへいがSafariだとAppleの端末で同期が楽だと感じていると思っている。",
+      "wrong_answer": "あきおは、しゅうへいがSafariだとAppleの端末で同期が楽だと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まひろは、しゅうへいがSafariは余計な表示が少なくて見やすいと考えていると思っているか。",
+      "correct_answer": "まひろは、しゅうへいがSafariは余計な表示が少なくて見やすいと思っていることを知らない。",
+      "wrong_answer": "しゅうへいは、Safariは余計な表示が少なくて見やすいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆいかは、しゅうへいがSafariは余計な表示が少なくて見やすいと考えていると思っているか。",
+      "correct_answer": "ゆいかは、しゅうへいがSafariは余計な表示が少なくて見やすいと思っていると思っている。",
+      "wrong_answer": "ゆいかは、しゅうへいがSafariは余計な表示が少なくて見やすいと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しゅうへいはFirefoxに、どんな拡張機能を入れているか。",
+        "answer": "しゅうへいはFirefoxに、広告ブロックの拡張機能を入れている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ゆいかはFirefoxで、何を変えられるのが好きか。",
+        "answer": "ゆいかはFirefoxで、テーマを変えられるのが好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ゆいかは、何を使ってる人にSafari利用者多いイメージがあるか。",
+        "answer": "ゆいかは、Macを使ってる人にSafari利用者多いイメージがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "しゅうへいは、Safariだとどの端末で同期が楽だと感じているか。",
+        "answer": "しゅうへいは、SafariだとAppleの端末で同期が楽だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "しゅうへいは、Safariは余計な何が少なくて見やすいと思っているか。",
+        "answer": "しゅうへいは、Safariは余計な表示が少なくて見やすいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しゅうへいはFirefoxに、どんな拡張機能を入れているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ゆいかはFirefoxで、何を変えられるのが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "まひろ",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ゆいかは、何を使ってる人にSafari利用者多いイメージがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "しゅうへいは、Safariだとどの端末で同期が楽だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "しゅうへいは、Safariは余計な何が少なくて見やすいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "しゅうへい",
+        "ゆいか"
+      ]
+    }
+  ]
+}

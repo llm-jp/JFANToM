@@ -1,0 +1,651 @@
+{
+  "id": 1368,
+  "pattern": "3->4->2->3",
+  "topic": "スマホアプリ",
+  "subtopics": [
+    "カードゲーム",
+    "シミュレーションゲーム",
+    "パズルゲーム",
+    "ミュージック",
+    "ロールプレイングゲーム",
+    "写真、ビデオ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "としゆき（男性）",
+    "ゆずる（男性）",
+    "けんや（男性）",
+    "さくら（女性）",
+    "ひなつ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "けんや",
+        "としゆき",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けんや",
+        "としゆき",
+        "ひなつ",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "としゆき",
+          "ゆずる"
+        ]
+      },
+      "members": [
+        "けんや",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "さくら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けんや",
+        "さくら",
+        "ひなつ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "けんや（男性）",
+      "text": "なー、ロイヤルマッチってパズルゲーム知ってる？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "としゆき（男性）",
+      "text": "なんか、スマホの広告でよく出てくるよな？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ゆずる（男性）",
+      "text": "僕はプレイしてるよ！",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "けんや（男性）",
+      "text": "俺もやってんだけど。あれ、どんどん難しくなってくな。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ゆずる（男性）",
+      "text": "アイテム使わないと無理な時あるよね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "としゆき（男性）",
+      "text": "面白いのか？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "けんや（男性）",
+      "text": "んー、なんかクリアできると嬉しいんだよな。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆずる（男性）",
+      "text": "僕はイベントのチーム戦とか燃えちゃうよ。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "としゆき（男性）",
+      "text": "王様助けるやつだよな？",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ゆずる（男性）",
+      "text": "そう。王様のリアクションも笑えるんだよね。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "けんや（男性）",
+      "text": "おれ、つい課金しそうになって焦る。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "としゆき（男性）",
+      "text": "マジか！俺、ゲームに課金したことねーよ。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ゆずる（男性）",
+      "text": "課金したくなる気持ち、わかるな。",
+      "subtopic": "パズルゲーム",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひなつ（女性）",
+      "text": "みんな、なにしてるのー？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "としゆき（男性）",
+      "text": "おー、ひなつ！俺らも偶然会って、話してたんだよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひなつ（女性）",
+      "text": "そうなんだ。ね、誰かSNOW使ってるかな？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "けんや（男性）",
+      "text": "なんだそれ？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ゆずる（男性）",
+      "text": "写真とか加工できるアプリだっけ？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひなつ（女性）",
+      "text": "そう！なんかいまいち使い方わかんなくて。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "としゆき（男性）",
+      "text": "実は俺使ってるぞ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひなつ（女性）",
+      "text": "えっ、としゆき美顔機能で加工してるの？",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けんや（男性）",
+      "text": "美顔機能って！",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "としゆき（男性）",
+      "text": "いや、俺は消しゴムでいらないもの消してんだよ！",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ゆずる（男性）",
+      "text": "なんだ。ちょっとビックリしちゃったよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "としゆき（男性）",
+      "text": "美顔機能は使わねーよ！おっ、時間だ！ゆずる、行こうぜ！",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆずる（男性）",
+      "text": "ほんとだ、もう行かなきゃ。みんな、またね！",
+      "subtopic": "写真、ビデオ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けんや（男性）",
+      "text": "おー、二人ともまたなー！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひなつ（女性）",
+      "text": "またねー！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けんや（男性）",
+      "text": "ひなつはカードゲームはしないの？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひなつ（女性）",
+      "text": "ディズニーソリティアやってるよ！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "けんや（男性）",
+      "text": "ん？普通のソリティアとは違う？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひなつ（女性）",
+      "text": "ディズニーのキャラクターが出てくるからかわいいんだ！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けんや（男性）",
+      "text": "へー。ゲーム自体はソリティアと同じなのか？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひなつ（女性）",
+      "text": "多分。けっこう難しくて、すぐアイテム使っちゃう！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "けんや（男性）",
+      "text": "ゲームのアイテムってすぐなくなるよな。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひなつ（女性）",
+      "text": "わかるー！そしたら数日放置して、ログインボーナスとかでアイテム貯めるんだ！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "けんや（男性）",
+      "text": "そんな方法があんのか！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひなつ（女性）",
+      "text": "あと、一時間に一回ログインして、コインを稼ぐ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けんや（男性）",
+      "text": "んー、それはちょっと面倒だな！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さくら（女性）",
+      "text": "あー、ひなつとけんや！ね、ちょっと聞いてもいい？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひなつ（女性）",
+      "text": "さくら、やほっ！どうした？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "けんや（男性）",
+      "text": "おー、なんだよ？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さくら（女性）",
+      "text": "Amazon Musicってどう思う？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "けんや（男性）",
+      "text": "俺はアマプラ会員だから時々使ってる。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひなつ（女性）",
+      "text": "私は使ったことないけど、曲数が多いって聞いたよ。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さくら（女性）",
+      "text": "Spotifyとかと比べてどうなんだろ？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひなつ（女性）",
+      "text": "んー、Spotifyは無料だと広告が気になるんだよね。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けんや（男性）",
+      "text": "Amazon Musicは広告はないな。ま、アマプラの会費は払ってんだけどな。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さくら（女性）",
+      "text": "えっ、会費っていくらくらい？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "けんや（男性）",
+      "text": "年払いで六千円くらいだな。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひなつ（女性）",
+      "text": "ちょいちょいAmazonで買い物するなら払ってもいいよね。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "けんや（男性）",
+      "text": "まーな。動画も見れるしな。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひなつは、ゆずるがロイヤルマッチのイベントのチーム戦で燃えると思っているか。",
+      "correct_answer": "ひなつは、ゆずるがロイヤルマッチのイベントのチーム戦で燃えることを知らない。",
+      "wrong_answer": "ゆずるはロイヤルマッチのイベントのチーム戦で燃える。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けんやは、ゆずるがロイヤルマッチのイベントのチーム戦で燃えると思っているか。",
+      "correct_answer": "けんやは、ゆずるがロイヤルマッチのイベントのチーム戦で燃えると思っている。",
+      "wrong_answer": "けんやは、ゆずるがロイヤルマッチのイベントのチーム戦で燃えることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひなつは、としゆきがゲームに課金したことがないと思っているか。",
+      "correct_answer": "ひなつは、としゆきがゲームに課金したことがないことを知らない。",
+      "wrong_answer": "としゆきはゲームに課金したことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さくらは、としゆきがゲームに課金したことがないと思っているか。",
+      "correct_answer": "さくらは、としゆきがゲームに課金したことがないことを知らない。",
+      "wrong_answer": "さくらは、としゆきがゲームに課金したことがないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さくらは、としゆきがSNOWの消しゴムで写真のいらないものを消していると思っているか。",
+      "correct_answer": "さくらは、としゆきがSNOWの消しゴムで写真のいらないものを消していることを知らない。",
+      "wrong_answer": "としゆきはSNOWの消しゴムで写真のいらないものを消している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "としゆきは、としゆきがSNOWの消しゴムで写真のいらないものを消していると思っているか。",
+      "correct_answer": "としゆきは、としゆきがSNOWの消しゴムで写真のいらないものを消していると思っている。",
+      "wrong_answer": "としゆきは、としゆきがSNOWの消しゴムで写真のいらないものを消していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "としゆきは、ひなつがログインボーナスでゲームのアイテムを貯めると思っているか。",
+      "correct_answer": "としゆきは、ひなつがログインボーナスでゲームのアイテムを貯めることを知らない。",
+      "wrong_answer": "ひなつはログインボーナスでゲームのアイテムを貯める。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ゆずるは、ひなつがログインボーナスでゲームのアイテムを貯めると思っているか。",
+      "correct_answer": "ゆずるは、ひなつがログインボーナスでゲームのアイテムを貯めることを知らない。",
+      "wrong_answer": "ゆずるは、ひなつがログインボーナスでゲームのアイテムを貯めると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ゆずるは、けんやがAmazon Musicをアマプラ会員だから時々使っていると思っているか。",
+      "correct_answer": "ゆずるは、けんやがAmazon Musicをアマプラ会員だから時々使っていることを知らない。",
+      "wrong_answer": "けんやはAmazon Musicをアマプラ会員だから時々使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "けんやは、けんやがAmazon Musicをアマプラ会員だから時々使っていると思っているか。",
+      "correct_answer": "けんやは、けんやがAmazon Musicをアマプラ会員だから時々使っていると思っている。",
+      "wrong_answer": "けんやは、けんやがAmazon Musicをアマプラ会員だから時々使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ゆずるはロイヤルマッチの何で燃えるか。",
+        "answer": "ゆずるはロイヤルマッチのイベントのチーム戦で燃える。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "としゆきは何をしたことがないか。",
+        "answer": "としゆきはゲームに課金したことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "としゆきはSNOWの消しゴムで何を消しているか。",
+        "answer": "としゆきはSNOWの消しゴムで写真のいらないものを消している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ひなつ",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひなつは何でゲームのアイテムを貯めるか。",
+        "answer": "ひなつはログインボーナスでゲームのアイテムを貯める。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "けんやはAmazon Musicをどうして時々使っているか。",
+        "answer": "けんやはAmazon Musicをアマプラ会員だから時々使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "さくら",
+        "ひなつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ゆずるはロイヤルマッチの何で燃えるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "としゆきは何をしたことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "としゆきはSNOWの消しゴムで何を消しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "としゆき",
+        "ひなつ",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひなつは何でゲームのアイテムを貯めるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "けんやはAmazon Musicをどうして時々使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんや",
+        "さくら",
+        "ひなつ"
+      ]
+    }
+  ]
+}

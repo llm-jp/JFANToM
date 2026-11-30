@@ -1,0 +1,642 @@
+{
+  "id": 1592,
+  "pattern": "3->5->4->3",
+  "topic": "オークション、フリマサービス",
+  "subtopics": [
+    "Fril",
+    "メルカリ",
+    "モバオク",
+    "楽天オークション"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ようじ（男性）",
+    "かずは（女性）",
+    "せいじ（男性）",
+    "しほこ（女性）",
+    "もえみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しほこ",
+        "せいじ",
+        "もえみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずは",
+          "ようじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "もえみ",
+        "ようじ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "もえみ"
+        ]
+      },
+      "members": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "しほこ"
+        ]
+      },
+      "members": [
+        "かずは",
+        "せいじ",
+        "ようじ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しほこ（女性）",
+      "text": "最近メルカリで変なもの売ってる人いるよね。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "せいじ（男性）",
+      "text": "どんなものだ？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もえみ（女性）",
+      "text": "私も気になる！",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しほこ（女性）",
+      "text": "使いかけの化粧品とかさ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "せいじ（男性）",
+      "text": "えー、それは嫌だな。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "もえみ（女性）",
+      "text": "衛生的にちょっとね。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しほこ（女性）",
+      "text": "でも意外と売れてるのよ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "せいじ（男性）",
+      "text": "マジかよ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "もえみ（女性）",
+      "text": "私は新品しか買わないかな。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しほこ（女性）",
+      "text": "もえみは慎重派よね。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "せいじ（男性）",
+      "text": "俺も中古は抵抗あるわ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "もえみ（女性）",
+      "text": "安全第一だもん。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しほこ（女性）",
+      "text": "まあそれが一番よね。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずは（女性）",
+      "text": "みんなお疲れ様！",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "せいじ（男性）",
+      "text": "おお、かずはとようじ！",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ようじ（男性）",
+      "text": "何の話してた？",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しほこ（女性）",
+      "text": "メルカリの話よ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずは（女性）",
+      "text": "そういえば、私も昔、Frilで洋服とか売ってた。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "もえみ（女性）",
+      "text": "あー、あったね、Fril。最近聞かないね。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ようじ（男性）",
+      "text": "たしか、ラクマと統合したんだよな。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "せいじ（男性）",
+      "text": "ラクマって、楽天のフリマだよな。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずは（女性）",
+      "text": "そうなの。フリルのアカウントがそのまま移行されたよ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しほこ（女性）",
+      "text": "へー、そうだったんだ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もえみ（女性）",
+      "text": "私、楽天ユーザーだし、ラクマ挑戦してみようかな。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ようじ（男性）",
+      "text": "俺はフリマより、オークションの方が好きかな。ラクマよりヤフオクとか。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もえみ（女性）",
+      "text": "そうなんだ。あ、そろそろ時間だから帰るね。また続き話そう。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "せいじ（男性）",
+      "text": "了解！またな。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ようじ（男性）",
+      "text": "楽天オークションって知ってる？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずは（女性）",
+      "text": "あー昔あったよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しほこ（女性）",
+      "text": "え、知らない、私。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かずは（女性）",
+      "text": "私はすごい昔に一回だけ、落札したことある。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ようじ（男性）",
+      "text": "俺は結構つかってたんだけどな。いつだったか、なくなってしまった。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "せいじ（男性）",
+      "text": "そうなんだ。オークションと言えば、ヤフオクが強そうだもんな。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずは（女性）",
+      "text": "そうね、登録数が多い方が、入札も多いだろうしね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しほこ（女性）",
+      "text": "私、楽天では普通の買い物しかしたことないわ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ようじ（男性）",
+      "text": "ネットのサービスって、本当にどんどん変わるんだな。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しほこ（女性）",
+      "text": "私もそろそろ帰るわ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずは（女性）",
+      "text": "うん、じゃあね、気をつけてね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ようじ（男性）",
+      "text": "オークションと言えばさ、モバオクもあるよね。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "せいじ（男性）",
+      "text": "なんか、聞いたことあるな。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずは（女性）",
+      "text": "そういや、あったわね。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ようじ（男性）",
+      "text": "最近、モバオクにも時々出品してるんだ。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "せいじ（男性）",
+      "text": "へーそうなの。ヤフオクと何か違うの？",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ようじ（男性）",
+      "text": "手数料が安いから、使い分けてる。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずは（女性）",
+      "text": "そうなんだ。それはいいわね。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ようじ（男性）",
+      "text": "あと、携帯での出品がしやすいんだ。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "せいじ（男性）",
+      "text": "へー、さすがにオークション好きだなあ。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かずは（女性）",
+      "text": "落札されたら、うれしいもんよ。せいじは、何か売ったりしないの。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "せいじ（男性）",
+      "text": "俺は出品するのは面倒だから、買う方だけでいいよ。",
+      "subtopic": "モバオク",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずは（女性）",
+      "text": "まあ、せいじらしいわね。",
+      "subtopic": "モバオク",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずはは、もえみが化粧品は新品しか買わないと思っているか。",
+      "correct_answer": "かずはは、もえみが化粧品は新品しか買わないことを知らない。",
+      "wrong_answer": "もえみは化粧品は新品しか買わない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "もえみは、もえみが化粧品は新品しか買わないと思っているか。",
+      "correct_answer": "もえみは、もえみが化粧品は新品しか買わないと思っている。",
+      "wrong_answer": "もえみは、もえみが化粧品は新品しか買わないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "もえみは、かずはがすごく昔に一回だけ落札したことがあると思っているか。",
+      "correct_answer": "もえみは、かずはがすごく昔に一回だけ落札したことがあることを知らない。",
+      "wrong_answer": "かずははすごく昔に一回だけ落札したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "せいじは、かずはがすごく昔に一回だけ落札したことがあると思っているか。",
+      "correct_answer": "せいじは、かずはがすごく昔に一回だけ落札したことがあると思っている。",
+      "wrong_answer": "せいじは、かずはがすごく昔に一回だけ落札したことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "もえみは、せいじがオークションと言えばヤフオクが強そうだと考えていると思っているか。",
+      "correct_answer": "もえみは、せいじがオークションと言えばヤフオクが強そうだと考えていることを知らない。",
+      "wrong_answer": "せいじはオークションと言えばヤフオクが強そうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しほこは、せいじがオークションと言えばヤフオクが強そうだと考えていると思っているか。",
+      "correct_answer": "しほこは、せいじがオークションと言えばヤフオクが強そうだと考えていると思っている。",
+      "wrong_answer": "しほこは、せいじがオークションと言えばヤフオクが強そうだと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "もえみは、ようじが最近モバオクに時々出品していると思っているか。",
+      "correct_answer": "もえみは、ようじが最近モバオクに時々出品していることを知らない。",
+      "wrong_answer": "ようじは最近モバオクに時々出品している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ようじは、ようじが最近モバオクに時々出品していると思っているか。",
+      "correct_answer": "ようじは、ようじが最近モバオクに時々出品していると思っている。",
+      "wrong_answer": "ようじは、ようじが最近モバオクに時々出品していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "もえみは、ようじがモバオクは携帯での出品がしやすいと考えていると思っているか。",
+      "correct_answer": "もえみは、ようじがモバオクは携帯での出品がしやすいと考えていることを知らない。",
+      "wrong_answer": "ようじはモバオクは携帯での出品がしやすいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しほこは、ようじがモバオクは携帯での出品がしやすいと考えていると思っているか。",
+      "correct_answer": "しほこは、ようじがモバオクは携帯での出品がしやすいと考えていることを知らない。",
+      "wrong_answer": "しほこは、ようじがモバオクは携帯での出品がしやすいと考えていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "もえみは化粧品はどんなものしか買わないか。",
+        "answer": "もえみは化粧品は新品しか買わない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "せいじ",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずははすごく昔に何回だけ落札したことがあるか。",
+        "answer": "かずははすごく昔に一回だけ落札したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "せいじはオークションと言えばどこが強そうだと考えているか。",
+        "answer": "せいじはオークションと言えばヤフオクが強そうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ようじは最近どのオークションサイトに時々出品しているか。",
+        "answer": "ようじは最近モバオクに時々出品している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ようじはモバオクは何の媒体での出品がしやすいと考えているか。",
+        "answer": "ようじはモバオクは携帯での出品がしやすいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "せいじ",
+        "ようじ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "もえみは化粧品はどんなものしか買わないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "せいじ",
+        "もえみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずははすごく昔に何回だけ落札したことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "せいじはオークションと言えばどこが強そうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "しほこ",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ようじは最近どのオークションサイトに時々出品しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "せいじ",
+        "ようじ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ようじはモバオクは何の媒体での出品がしやすいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "せいじ",
+        "ようじ"
+      ]
+    }
+  ]
+}

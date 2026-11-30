@@ -1,0 +1,644 @@
+{
+  "id": 1518,
+  "pattern": "2->4->5->3",
+  "topic": "料理、レシピ",
+  "subtopics": [
+    "お酒、ドリンク",
+    "カフェ、喫茶",
+    "ファミリーレストラン",
+    "ファーストフード",
+    "レシピ",
+    "料理、食材",
+    "菓子、スイーツ",
+    "飲食店"
+  ],
+  "character_count": 5,
+  "characters": [
+    "けいた（男性）",
+    "むねひさ（男性）",
+    "りかこ（女性）",
+    "きみあき（男性）",
+    "もとやす（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きみあき",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "むねひさ",
+          "もとやす"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみあき",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "けいた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみあき",
+        "けいた",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいた",
+          "むねひさ"
+        ]
+      },
+      "members": [
+        "きみあき",
+        "もとやす",
+        "りかこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きみあき（男性）",
+      "text": "料理したりする？",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りかこ（女性）",
+      "text": "私、料理苦手だからしたことないんだよね。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きみあき（男性）",
+      "text": "そうなんだ、最近料理ハマっててさ。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りかこ（女性）",
+      "text": "どんなの作るの？",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみあき（男性）",
+      "text": "中華が多いかな。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りかこ（女性）",
+      "text": "いいね！中華好き。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きみあき（男性）",
+      "text": "チャーハン作るの大好きなんだ。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りかこ（女性）",
+      "text": "美味しそう、食べたいな。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きみあき（男性）",
+      "text": "今度作ってあげるよ。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りかこ（女性）",
+      "text": "え！いいの。楽しみ。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみあき（男性）",
+      "text": "簡単だしね。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りかこ（女性）",
+      "text": "難しそうだけどな。",
+      "subtopic": "料理、食材",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "むねひさ（男性）",
+      "text": "待たせちゃったごめん。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "もとやす（男性）",
+      "text": "遅くなってごめんね。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "きみあき（男性）",
+      "text": "今チャーハンの話してたよ！",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "むねひさ（男性）",
+      "text": "チャーハン作れるの？中華大好きだから羨ましいな。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きみあき（男性）",
+      "text": "うん、最近いいレシピ見つけたんだ。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "もとやす（男性）",
+      "text": "どんなレシピ！",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きみあき（男性）",
+      "text": "有名なシェフのレシピだよ。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "りかこ（女性）",
+      "text": "すごい！プロなんだね。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "きみあき（男性）",
+      "text": "簡単でわかりやすいレシピなんだ。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "もとやす（男性）",
+      "text": "僕も料理が趣味だから作ってみようかな。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りかこ（女性）",
+      "text": "そうなんだ！すごいね。",
+      "subtopic": "レシピ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けいた（男性）",
+      "text": "お待たせ！",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 25,
+      "speaker": "もとやす（男性）",
+      "text": "結構遅かったね。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "けいた（男性）",
+      "text": "さっきまで飲んでたからね。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りかこ（女性）",
+      "text": "そうなんだ。お酒？",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "けいた（男性）",
+      "text": "そうそう。お酒飲むの最近趣味でさ。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きみあき（男性）",
+      "text": "けいたって強そうだもんね。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "けいた（男性）",
+      "text": "お酒は強い方かも。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "むねひさ（男性）",
+      "text": "いいな、僕弱いから羨ましいよ。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "けいた（男性）",
+      "text": "こればかりは体質だからね。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きみあき（男性）",
+      "text": "僕も強いけど、人それぞれだよ。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "むねひさ（男性）",
+      "text": "そっか。お酒いっぱい飲みたいんだよね。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "けいた（男性）",
+      "text": "飲みたいお酒があるの？",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むねひさ（男性）",
+      "text": "うん、テキーラが飲みたくて。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "もとやす（男性）",
+      "text": "結構強いお酒だっけ？",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むねひさ（男性）",
+      "text": "そうなんだよ、でも美味しいらしい！",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けいた（男性）",
+      "text": "ちょっと忘れ物したから行ってくるわ。",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "むねひさ（男性）",
+      "text": "僕もついて行くよ！",
+      "subtopic": "お酒、ドリンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きみあき（男性）",
+      "text": "また後でね！",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "もとやす（男性）",
+      "text": "お酒飲みたくなってくるね。",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りかこ（女性）",
+      "text": "ほんとにね。おすすめの飲食店ある？",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きみあき（男性）",
+      "text": "家の近くの居酒屋おすすめだよ。一番通ってるお店かも。",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "もとやす（男性）",
+      "text": "そうなんだ、なんのお店？",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きみあき（男性）",
+      "text": "焼き鳥屋さんだね。",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りかこ（女性）",
+      "text": "私焼き鳥大好き！行ってみたい！",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きみあき（男性）",
+      "text": "今日行く？",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "もとやす（男性）",
+      "text": "めっちゃいいね！行きたい！",
+      "subtopic": "飲食店",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りかこ（女性）",
+      "text": "すぐ予約しよう！",
+      "subtopic": "飲食店",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "けいたは、りかこが料理をしたことがないと思っているか。",
+      "correct_answer": "けいたは、りかこが料理をしたことがないことを知らない。",
+      "wrong_answer": "りかこは料理をしたことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きみあきは、りかこが料理をしたことがないと思っているか。",
+      "correct_answer": "きみあきは、りかこが料理をしたことがないと思っている。",
+      "wrong_answer": "きみあきは、りかこが料理をしたことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "けいたは、きみあきが、最近、チャーハンのレシピを見つけたと思っているか。",
+      "correct_answer": "けいたは、きみあきが、最近、チャーハンのレシピを見つけたことを知らない。",
+      "wrong_answer": "きみあきは、最近、チャーハンのレシピを見つけた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "もとやすは、きみあきが、最近、チャーハンのレシピを見つけたと思っているか。",
+      "correct_answer": "もとやすは、きみあきが、最近、チャーハンのレシピを見つけたと思っている。",
+      "wrong_answer": "もとやすは、きみあきが、最近、チャーハンのレシピを見つけたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "けいたは、もとやすの趣味が料理だと思っているか。",
+      "correct_answer": "けいたは、もとやすの趣味が料理だと知らない。",
+      "wrong_answer": "もとやすは料理が趣味だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もとやすは、もとやすの趣味が料理だと思っているか。",
+      "correct_answer": "もとやすは、もとやすの趣味が料理だと思っている。",
+      "wrong_answer": "もとやすは、もとやすの趣味が料理だと知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けいたは、きみあきのお勧めの飲食店が家の近くの居酒屋だと思っているか。",
+      "correct_answer": "けいたは、きみあきのお勧めの飲食店が家の近くの居酒屋であることを知らない。",
+      "wrong_answer": "きみあきのお勧めの飲食店は家の近くの居酒屋だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "むねひさは、きみあきのお勧めの飲食店が家の近くの居酒屋だと思っているか。",
+      "correct_answer": "むねひさは、きみあきのお勧めの飲食店が家の近くの居酒屋であることを知らない。",
+      "wrong_answer": "むねひさは、きみあきのお勧めの飲食店が家の近くの居酒屋であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいたは、りかこが中華と焼き鳥が好きだと思っているか。",
+      "correct_answer": "けいたは、りかこが中華と焼き鳥が好きなことを知らない。",
+      "wrong_answer": "りかこは中華と焼き鳥が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "もとやすは、りかこが中華と焼き鳥が好きだと思っているか。",
+      "correct_answer": "もとやすは、りかこが中華と焼き鳥が好きなと思っている。",
+      "wrong_answer": "もとやすは、りかこが中華と焼き鳥が好きなことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りかこは何をしたことがないか。",
+        "answer": "りかこは料理をしたことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "きみあきは、最近、何のレシピを見つけたか。",
+        "answer": "きみあきは、最近、チャーハンのレシピを見つけた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "もとやすは何が趣味か。",
+        "answer": "もとやすは料理が趣味だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きみあきのお勧めの飲食店は何処の近くの居酒屋か。",
+        "answer": "きみあきのお勧めの飲食店は家の近くの居酒屋だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りかこは中華の他に何が好きか。",
+        "answer": "りかこは中華と焼き鳥が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "もとやす",
+        "りかこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りかこは何をしたことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "きみあきは、最近、何のレシピを見つけたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "もとやすは何が趣味か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "むねひさ",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きみあきのお勧めの飲食店は何処の近くの居酒屋か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "もとやす",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りかこは中華の他に何が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "もとやす",
+        "りかこ"
+      ]
+    }
+  ]
+}

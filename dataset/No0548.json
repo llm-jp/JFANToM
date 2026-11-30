@@ -1,0 +1,643 @@
+{
+  "id": 548,
+  "pattern": "2->3->4->5",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきのぶ（男性）",
+    "さいこ（女性）",
+    "りょうご（男性）",
+    "ひろつぐ（男性）",
+    "のぶよし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきのぶ",
+        "のぶよし"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "りょうご"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきのぶ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "さいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ひろつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "ひろつぐ",
+        "りょうご"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきのぶ（男性）",
+      "text": "ブラウザって何使ってる？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶよし（男性）",
+      "text": "Google Chrome。ずっとそれ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきのぶ（男性）",
+      "text": "やっぱりGoogle Chrome使ってる人多いよね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶよし（男性）",
+      "text": "うん。使いやすいと思う。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あきのぶ（男性）",
+      "text": "でも動画見ると重く感じる時があるけど、俺だけかな？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶよし（男性）",
+      "text": "俺もあるよ。特に動画見ながら調べ物するとすぐ重くなる。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきのぶ（男性）",
+      "text": "やっぱりそうだよね。でも使いやすいから他のブラウザには変えられないんだよ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶよし（男性）",
+      "text": "うん。Googleのサービスとも連携してて便利だし。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あきのぶ（男性）",
+      "text": "ブックマークも全部入ってるからなー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶよし（男性）",
+      "text": "まあ、少し重くても今のままGoogle Chromeでいいか。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきのぶ（男性）",
+      "text": "うん。今さら変えるのめんどくさいし。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りょうご（男性）",
+      "text": "お待たせ。自販機並んでて遅れた。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきのぶ（男性）",
+      "text": "お疲れ。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "のぶよし（男性）",
+      "text": "今ブラウザの話してた。りょうごは何使ってる？",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "りょうご（男性）",
+      "text": "俺はFirefox使ってるよ。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あきのぶ（男性）",
+      "text": "Firefoxってどうなの？",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りょうご（男性）",
+      "text": "軽いから結構いいよ。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "のぶよし（男性）",
+      "text": "Google Chromeより軽い？",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りょうご（男性）",
+      "text": "うん。タブ多くてもそこまで重くならない。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あきのぶ（男性）",
+      "text": "それはいいなあ。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りょうご（男性）",
+      "text": "昔よりだいぶ使いやすくなってるよ。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "のぶよし（男性）",
+      "text": "ちょっと気になってきた。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りょうご（男性）",
+      "text": "インストールもすぐできるし、試してみれば？",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきのぶ（男性）",
+      "text": "軽いならちょっと変えたくなるな。",
+      "subtopic": "Firefox",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さいこ（女性）",
+      "text": "ごめん、ちょっと仕事の電話してた。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あきのぶ（男性）",
+      "text": "大丈夫だよ。今ブラウザの話してたんだ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さいこ（女性）",
+      "text": "私はSafariだなあ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶよし（男性）",
+      "text": "Safariってことは、パソコンはMac使ってるの？",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さいこ（女性）",
+      "text": "うん。スマホもAppleだからね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あきのぶ（男性）",
+      "text": "Safariって使いやすい？",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さいこ（女性）",
+      "text": "シンプルで使いやすいよ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りょうご（男性）",
+      "text": "Apple使ってる人はSafari多いよね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さいこ（女性）",
+      "text": "うん。スマホと連動できるのが便利。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶよし（男性）",
+      "text": "ブックマークも同じになるの？",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "さいこ（女性）",
+      "text": "うん、全部そのまま使えるよ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りょうご（男性）",
+      "text": "それ便利だなあ。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぶよし（男性）",
+      "text": "ちょっと使ってみたくなるね。",
+      "subtopic": "Safari",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろつぐ（男性）",
+      "text": "ごめん、コンビニ寄ってたら遅くなった。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りょうご（男性）",
+      "text": "お疲れ。今ブラウザの話してるよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろつぐ（男性）",
+      "text": "そういえば昔はInternet Explorerばっかり使ってたよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のぶよし（男性）",
+      "text": "あー、懐かしい。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さいこ（女性）",
+      "text": "学校のパソコン全部それだった。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひろつぐ（男性）",
+      "text": "見なくなったよなあ。今もあるの？",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りょうご（男性）",
+      "text": "サポートが終了したって聞いたけど。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶよし（男性）",
+      "text": "今はMicrosoft Edgeに切り替わったんじゃないの？",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきのぶ（男性）",
+      "text": "そうかー。まあ時代も変わるよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さいこ（女性）",
+      "text": "今はブラウザもいろいろあるしね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りょうご（男性）",
+      "text": "うん。昔より便利になった。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろつぐ（男性）",
+      "text": "たまに昔のパソコン使うとびっくりする。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶよし（男性）",
+      "text": "遅すぎてイライラするよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さいこ（女性）",
+      "text": "ほんとに技術が発展してよかった。今の環境って恵まれてるね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひろつぐは、のぶよしがずっと使っているブラウザがGoogle Chromeであると思っているか。",
+      "correct_answer": "ひろつぐは、のぶよしがずっと使っているブラウザがGoogle Chromeであることを知らない。",
+      "wrong_answer": "のぶよしがずっと使っているブラウザは、Google Chromeである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さいこは、のぶよしがずっと使っているブラウザがGoogle Chromeであると思っているか。",
+      "correct_answer": "さいこは、のぶよしがずっと使っているブラウザがGoogle Chromeであることを知らない。",
+      "wrong_answer": "さいこは、のぶよしがずっと使っているブラウザがGoogle Chromeであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひろつぐは、あきのぶが動画を見ると、Google Chromeが重く感じる時があると思っているか。",
+      "correct_answer": "ひろつぐは、あきのぶが動画を見ると、Google Chromeが重く感じる時があることを知らない。",
+      "wrong_answer": "あきのぶは、動画を見るとGoogle Chromeが重く感じる時がある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さいこは、あきのぶが動画を見ると、Google Chromeが重く感じる時があると思っているか。",
+      "correct_answer": "さいこは、あきのぶが動画を見ると、Google Chromeが重く感じる時があることを知らない。",
+      "wrong_answer": "さいこは、あきのぶが動画を見ると、Google Chromeが重く感じる時があると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひろつぐは、りょうごがFirefoxは軽くて良いと考えていると思っているか。",
+      "correct_answer": "ひろつぐは、りょうごがFirefoxは軽くて良いと思っていることを知らない。",
+      "wrong_answer": "りょうごは、Firefoxは軽くて良いと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "りょうごは、りょうごがFirefoxは軽くて良いと考えていると思っているか。",
+      "correct_answer": "りょうごは、りょうごがFirefoxは軽くて良いと思っていると思っている。",
+      "wrong_answer": "りょうごは、りょうごがFirefoxは軽くて良いと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひろつぐは、さいこのスマホがAppleで、Safariを使っていると思っているか。",
+      "correct_answer": "ひろつぐは、さいこのスマホがAppleで、Safariを使っていることを知らない。",
+      "wrong_answer": "さいこのスマホはAppleで、Safariを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りょうごは、さいこのスマホがAppleで、Safariを使っていると思っているか。",
+      "correct_answer": "りょうごは、さいこのスマホがAppleで、Safariを使っていると思っている。",
+      "wrong_answer": "りょうごは、さいこのスマホがAppleで、Safariを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひろつぐは、さいこがSafariはシンプルだから使いやすいと感じていると思っているか。",
+      "correct_answer": "ひろつぐは、さいこがSafariはシンプルだから使いやすいと感じていることを知らない。",
+      "wrong_answer": "さいこはSafariはシンプルだから使いやすいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきのぶは、さいこがSafariはシンプルだから使いやすいと感じていると思っているか。",
+      "correct_answer": "あきのぶは、さいこがSafariはシンプルだから使いやすいと感じていると思っている。",
+      "wrong_answer": "あきのぶは、さいこがSafariはシンプルだから使いやすいと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶよしがずっと使っているブラウザは、何か。",
+        "answer": "のぶよしがずっと使っているブラウザは、Google Chromeである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきのぶは、何を見るとGoogle Chromeが重く感じる時があるか。",
+        "answer": "あきのぶは、動画を見るとGoogle Chromeが重く感じる時がある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "りょうごは、どのブラウザは軽くて良いと思っているか。",
+        "answer": "りょうごは、Firefoxは軽くて良いと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さいこのスマホはAppleで、どのブラウザを使っているか。",
+        "answer": "さいこのスマホはAppleで、Safariを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さいこはSafariはどうだから使いやすいと感じているか。",
+        "answer": "さいこはSafariはシンプルだから使いやすいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "りょうご"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶよしがずっと使っているブラウザは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきのぶは、何を見るとGoogle Chromeが重く感じる時があるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "りょうごは、どのブラウザは軽くて良いと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さいこのスマホはAppleで、どのブラウザを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さいこはSafariはどうだから使いやすいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "さいこ",
+        "のぶよし",
+        "りょうご"
+      ]
+    }
+  ]
+}

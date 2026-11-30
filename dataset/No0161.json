@@ -1,0 +1,666 @@
+{
+  "id": 161,
+  "pattern": "3->4->3->2",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 4,
+  "characters": [
+    "しおん（男性）",
+    "きょうこ（女性）",
+    "くりす（女性）",
+    "しげみつ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "くりす",
+        "しおん",
+        "しげみつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きょうこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きょうこ",
+        "くりす",
+        "しおん",
+        "しげみつ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "しおん"
+        ]
+      },
+      "members": [
+        "きょうこ",
+        "くりす",
+        "しげみつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "しげみつ"
+        ]
+      },
+      "members": [
+        "きょうこ",
+        "くりす"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "くりす（女性）",
+      "text": "ねぇ、Illustratorって使ったことある？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しおん（男性）",
+      "text": "いや、俺はない。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しげみつ（男性）",
+      "text": "俺あるよ。無料体験だけやったけど、もう使ってない。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "くりす（女性）",
+      "text": "そっか。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しげみつ（男性）",
+      "text": "なんか描くの？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "くりす（女性）",
+      "text": "ううん。私じゃなくて、うちの子がパソコンに入れてって言ってきたの。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しおん（男性）",
+      "text": "あれ？そんな大きなお子さんいたんだ。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "くりす（女性）",
+      "text": "うん、高校生と中学生。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しげみつ（男性）",
+      "text": "えっ、もうそんな？早いね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "くりす（女性）",
+      "text": "あっという間に大きくなりました。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しおん（男性）",
+      "text": "やっぱ今の子はデジタルに強い？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "くりす（女性）",
+      "text": "う～ん、私より詳しいけど、なんか絵描くんだって。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげみつ（男性）",
+      "text": "あぁ、だからIllustratorね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きょうこ（女性）",
+      "text": "おつかれ～。何の話してんの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "くりす（女性）",
+      "text": "あっ、きょうこはIllustrator使ってる？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きょうこ（女性）",
+      "text": "ううん。使ったことない。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しげみつ（男性）",
+      "text": "くりすの子が使いたいんだって。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きょうこ（女性）",
+      "text": "へぇ～、今どきの子は動画編集とかじゃないんだ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しおん（男性）",
+      "text": "俺も思った。映像じゃなくて絵って珍しいなって。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "くりす（女性）",
+      "text": "そう？動画とか全然だよ。見るだけ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しげみつ（男性）",
+      "text": "うちは動画撮って投稿してるらしいよ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しおん（男性）",
+      "text": "そうだよな。中学生のYouTubeとかもあるもんな。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "きょうこ（女性）",
+      "text": "すごい時代だよね。私たちの頃とは全然違う。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "くりす（女性）",
+      "text": "うちの子たちは、自分たちの顔をさらすなんて絶対いやなんだって。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しげみつ（男性）",
+      "text": "うちはダンス動画を顔見えないように撮ってるよ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しおん（男性）",
+      "text": "えっ？どうやんの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しげみつ（男性）",
+      "text": "カメラの方を暗くして、バックを明るくして、シルエットだけ見えるようにしてた。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きょうこ（女性）",
+      "text": "ほぇ～おしゃれだね～！",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しおん（男性）",
+      "text": "あっ、電話だ。ちょっと出てくる。また！",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くりす（女性）",
+      "text": "またね！",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きょうこ（女性）",
+      "text": "今の子どもってネットで何でも詳しいもんね。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しげみつ（男性）",
+      "text": "画像処理とか上手いもんだよ。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "くりす（女性）",
+      "text": "分かる！うちの子も学校の行事とかでもタブレットで動画制作とかスライド制作してるもんね。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きょうこ（女性）",
+      "text": "時代の流れについて行けない…。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しげみつ（男性）",
+      "text": "学校の先生たちもたいへんそうだよな。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きょうこ（女性）",
+      "text": "先生が教えてるのかな？",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くりす（女性）",
+      "text": "ICTの先生って言ってた。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "きょうこ（女性）",
+      "text": "専門家がいるんだ。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しげみつ（男性）",
+      "text": "まっ、うちの会社はSE部門が簡単なやつ作ってくれてるから助かるよな。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きょうこ（女性）",
+      "text": "うん。私みたいなデジタル音痴でもなんとかやれてるもんね。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "くりす（女性）",
+      "text": "私も変わんないよ。ほんと、SE様さま。",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しげみつ（男性）",
+      "text": "SE部門の連中喜ぶだろうな。俺、この後新しいソフトの打合せするから、伝えとくよ。じゃ！",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きょうこ（女性）",
+      "text": "よろしくお伝えください。お疲れ！",
+      "subtopic": "画像処理、制作",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くりす（女性）",
+      "text": "しげみつ、忙しそうだね。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きょうこ（女性）",
+      "text": "私、デジタルに強かったら営業職になって色んなとこ飛び回りたかったな。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "くりす（女性）",
+      "text": "それはただ出張に行きたいだけじゃん。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きょうこ（女性）",
+      "text": "ばれたか。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "くりす（女性）",
+      "text": "そういえば、この間の旅行の写真、データ重くて送れないんだけど、どうしたらいい？",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きょうこ（女性）",
+      "text": "それ、私に聞く？圧縮すればいいんだよ。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "くりす（女性）",
+      "text": "だからどうやって圧縮するの？",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きょうこ（女性）",
+      "text": "圧縮とか解凍とか何でもネットでできるっしょ。よく分かんないけど。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "くりす（女性）",
+      "text": "女２人旅の写真、ネットで流出とかしないよね？",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "きょうこ（女性）",
+      "text": "怖い事言わないでよ。こっそり有給取って行ったんだから。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "くりす（女性）",
+      "text": "お土産代ケチってね。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "きょうこ（女性）",
+      "text": "少しでも旅行代に回したかったんだもん。仕方ないよ。",
+      "subtopic": "圧縮、解凍",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しおんは、くりすの子がタブレットで動画制作やスライド制作をしていると思っているか。",
+      "correct_answer": "しおんは、くりすの子がタブレットで動画制作やスライド制作をしていることを知らない。",
+      "wrong_answer": "くりすの子は、タブレットで動画制作やスライド制作をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "くりすは、くりすの子がタブレットで動画制作やスライド制作をしていると思っているか。",
+      "correct_answer": "くりすは、くりすの子がタブレットで動画制作やスライド制作をしていると思っている。",
+      "wrong_answer": "くりすは、くりすの子がタブレットで動画制作やスライド制作をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しおんは、くりすの子がICTの先生に動画制作やスライド制作を教わっていると思っているか。",
+      "correct_answer": "しおんは、くりすの子がICTの先生に動画制作やスライド制作を教わっていることを知らない。",
+      "wrong_answer": "くりすの子は、ICTの先生に動画制作やスライド制作を教わっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しげみつは、くりすの子がICTの先生に動画制作やスライド制作を教わっていると思っているか。",
+      "correct_answer": "しげみつは、くりすの子がICTの先生に動画制作やスライド制作を教わっていると思っている。",
+      "wrong_answer": "しげみつは、くりすの子がICTの先生に動画制作やスライド制作を教わっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しおんは、くりすがしげみつについて忙しそうだと考えていると思っているか。",
+      "correct_answer": "しおんは、くりすがしげみつについて忙しそうだと思っていることを知らない。",
+      "wrong_answer": "くりすは、しげみつが忙しそうだと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "くりすは、くりすがしげみつについて忙しそうだと考えていると思っているか。",
+      "correct_answer": "くりすは、くりすがしげみつについて忙しそうだと思っていると思っている。",
+      "wrong_answer": "くりすは、くりすがしげみつについて忙しそうだと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しおんは、きょうこがデジタルに強かったら営業職になって色んなところを飛び回りたかったと思っているか。",
+      "correct_answer": "しおんは、きょうこがデジタルに強かったら営業職になって色んなところを飛び回りたかったことを知らない。",
+      "wrong_answer": "きょうこは、デジタルに強かったら営業職になって色んなところを飛び回りたかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きょうこは、きょうこがデジタルに強かったら営業職になって色んなところを飛び回りたかったと思っているか。",
+      "correct_answer": "きょうこは、きょうこがデジタルに強かったら営業職になって色んなところを飛び回りたかったと思っている。",
+      "wrong_answer": "きょうこは、きょうこがデジタルに強かったら営業職になって色んなところを飛び回りたかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しおんは、くりすが女２人旅の写真についてネットで流出しないかを心配していると思っているか。",
+      "correct_answer": "しおんは、くりすが女２人旅の写真についてネットで流出しないかを心配していることを知らない。",
+      "wrong_answer": "くりすは、女２人旅の写真がネットで流出しないかを心配している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しげみつは、くりすが女２人旅の写真についてネットで流出しないかを心配していると思っているか。",
+      "correct_answer": "しげみつは、くりすが女２人旅の写真についてネットで流出しないかを心配していることを知らない。",
+      "wrong_answer": "しげみつは、くりすが女２人旅の写真についてネットで流出しないかを心配していると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "くりすの子は、何で動画制作やスライド制作をしているか。",
+        "answer": "くりすの子は、タブレットで動画制作やスライド制作をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす",
+        "しげみつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くりすの子は、誰に動画制作やスライド制作を教わっているか。",
+        "answer": "くりすの子は、ICTの先生に動画制作やスライド制作を教わっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす",
+        "しげみつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くりすは、誰が忙しそうだと思っているか。",
+        "answer": "くりすは、しげみつが忙しそうだと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きょうこは、デジタルに強かったら何の職種になって色んなところを飛び回りたかったか。",
+        "answer": "きょうこは、デジタルに強かったら営業職になって色んなところを飛び回りたかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "くりすは、何の写真がネットで流出しないかを心配しているか。",
+        "answer": "くりすは、女２人旅の写真がネットで流出しないかを心配している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "くりすの子は、何で動画制作やスライド制作をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす",
+        "しげみつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くりすの子は、誰に動画制作やスライド制作を教わっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす",
+        "しげみつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くりすは、誰が忙しそうだと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きょうこは、デジタルに強かったら何の職種になって色んなところを飛び回りたかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "くりすは、何の写真がネットで流出しないかを心配しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "くりす"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "id": 1522,
+  "pattern": "3->4->2->3",
+  "topic": "生物、動物、植物",
+  "subtopics": [
+    "ヒト",
+    "動物",
+    "昆虫",
+    "植物",
+    "水の生物"
+  ],
+  "character_count": 5,
+  "characters": [
+    "わかば（女性）",
+    "しおり（女性）",
+    "かずとも（男性）",
+    "はつね（女性）",
+    "すずね（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しおり",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "すずね"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しおり",
+        "すずね",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "しおり",
+          "すずね"
+        ]
+      },
+      "members": [
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かずとも"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずとも",
+        "はつね",
+        "わかば"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "はつね（女性）",
+      "text": "わー、お花がきれいだね。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しおり（女性）",
+      "text": "そうね、最近暖かくなってきたし、そろそろ春本番って感じ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "わかば（女性）",
+      "text": "あ！みて、クサイチゴだ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "はつね（女性）",
+      "text": "苺？どこどこ？",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しおり（女性）",
+      "text": "花しかないよ？",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "わかば（女性）",
+      "text": "うん、この白いのが、クサイチゴの花。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "はつね（女性）",
+      "text": "そうなんだ！じゃあこの後苺ができるの？",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わかば（女性）",
+      "text": "そうだよー。スーパーの苺とはちょっと違うけど。野いちごがなるはずだよ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しおり（女性）",
+      "text": "へー！花も可愛いね。わかば、植物に詳しいね。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "わかば（女性）",
+      "text": "ちょっとだけね。おばあちゃんが昔色々教えてくれたから、植物は好きだよ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はつね（女性）",
+      "text": "いいね。名前もわかばだし、ピッタリ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "わかば（女性）",
+      "text": "たしかに、それもあるかも。子どもの時、春になると周りの大人が、わかばちゃん、わかばが出てきてるよ！って、たくさん嬉しそうに言ってきたからなあ。",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しおり（女性）",
+      "text": "何それかわいいー！",
+      "subtopic": "植物",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "すずね（女性）",
+      "text": "何なに？なんか盛り上がってるね。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はつね（女性）",
+      "text": "すずね、やっほー。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しおり（女性）",
+      "text": "わかばに植物のこと教えてもらってた！",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "すずね（女性）",
+      "text": "へえー可愛いことしてるね。……あっ、そこ見て！",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はつね（女性）",
+      "text": "なに？お花？",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "すずね（女性）",
+      "text": "ううん、テントウムシ。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "わかば（女性）",
+      "text": "わ！本当だ、気づかなかった。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しおり（女性）",
+      "text": "可愛いねー。あれ、はつね大丈夫？",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "わかば（女性）",
+      "text": "もしかして、虫苦手？",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はつね（女性）",
+      "text": "うん、そうなの。子どものときは全然平気だったのに、いつの間にかダメになっちゃって。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "すずね（女性）",
+      "text": "あら、そっか。ごめんね、別の場所に移そうか。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しおり（女性）",
+      "text": "え！すずね触れるの！すごい、私も触るのはちょっと苦手かな。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "わかば（女性）",
+      "text": "私もー。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "すずね（女性）",
+      "text": "えーそうなの？こんなに可愛いのに。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "はつね（女性）",
+      "text": "すずねは虫が好きなんだね。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "すずね（女性）",
+      "text": "うん。特に昆虫が好き。小さいときは昆虫採集とか、標本作りとかしてたよ。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "わかば（女性）",
+      "text": "そうなの！？すごい、ちょっと見てみたい！うーん、でもやっぱり標本は怖いかも。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "すずね（女性）",
+      "text": "見たかったらいつでも見せるから言ってよ。そうだ、しおり、私たちそろそろバイトの時間じゃない？",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しおり（女性）",
+      "text": "本当だ！2人とも、またね！",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "はつね（女性）",
+      "text": "うん、またねー。",
+      "subtopic": "昆虫",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "わかば（女性）",
+      "text": "はつねは何が好き？動物とか？",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "はつね（女性）",
+      "text": "うん、動物はすごく好きだよー。",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "わかば（女性）",
+      "text": "そうなんだ！特に何が好き？",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "はつね（女性）",
+      "text": "何でも好きだけど、特に好きなのは馬かな！",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "わかば（女性）",
+      "text": "へえー、そうなんだ！何で？",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "はつね（女性）",
+      "text": "私の行ってた高校に、乗馬部があったんだ。",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "わかば（女性）",
+      "text": "乗馬部！？すごいね！",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "はつね（女性）",
+      "text": "北海道の高校だったの。私はその部には入ってなかったんだけど、友達は入ってて、よく馬小屋とか、走ってるところとかを見せてもらってたの。カッコよかったなー。",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "わかば（女性）",
+      "text": "馬を近くで見た経験なんてほとんどないよ。はつねの好きな動物も、犬とか猫とか、もっと身近な動物かと思った。",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "はつね（女性）",
+      "text": "もちろん好きだよ！おじいちゃんの家に猫が2匹いるんだけど、とっても可愛いの！",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "わかば（女性）",
+      "text": "へえー！人懐っこい？",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はつね（女性）",
+      "text": "全然！でもおじいちゃんにはべったり甘えてて、そこもすごく可愛いよ。",
+      "subtopic": "動物",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずとも（男性）",
+      "text": "おっす、何話してんの？",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "わかば（女性）",
+      "text": "かずとも、久しぶりー。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はつね（女性）",
+      "text": "動物の話してた。かずともは動物すき？",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずとも（男性）",
+      "text": "好きだよ。でも特に好きなのは、水族館にいる動物たち！",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "わかば（女性）",
+      "text": "へえーそうなんだ！",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はつね（女性）",
+      "text": "魚は？",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "かずとも（男性）",
+      "text": "魚も好き。だから、水の中にいる生き物が好きなのかな。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "わかば（女性）",
+      "text": "そうなんだ。なんで？",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "かずとも（男性）",
+      "text": "俺が泳げないから。みんな早く泳げてすごい！って思う。だから水族館って、水の中の生活を見せてくれる特別な場所って感じで、すごく好きなんだ。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "はつね（女性）",
+      "text": "泳げる生き物へのリスペクト。",
+      "subtopic": "水の生物",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "わかば（女性）",
+      "text": "そういう理由もあるんだ。なんか面白いね。",
+      "subtopic": "水の生物",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "すずねは、わかばが、おばあちゃんから植物について色々と教わったと思っているか。",
+      "correct_answer": "すずねは、わかばが、おばあちゃんから植物について色々と教わったことを知らない。",
+      "wrong_answer": "わかばは、おばあちゃんから植物について色々と教わった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずともは、わかばが、おばあちゃんから植物について色々と教わったと思っているか。",
+      "correct_answer": "かずともは、わかばが、おばあちゃんから植物について色々と教わったことを知らない。",
+      "wrong_answer": "かずともは、わかばが、おばあちゃんから植物について色々と教わったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かずともは、はつねが虫が苦手だと思っているか。",
+      "correct_answer": "かずともは、はつねが虫が苦手なことを知らない。",
+      "wrong_answer": "はつねは虫が苦手だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "わかばは、はつねが虫が苦手だと思っているか。",
+      "correct_answer": "わかばは、はつねが虫が苦手なと思っている。",
+      "wrong_answer": "わかばは、はつねが虫が苦手なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かずともは、すずねがテントウムシを別の場所に移そうとしたと思っているか。",
+      "correct_answer": "かずともは、すずねがテントウムシを別の場所に移そうとしたことを知らない。",
+      "wrong_answer": "すずねはテントウムシを別の場所に移そうとした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しおりは、すずねがテントウムシを別の場所に移そうとしたと思っているか。",
+      "correct_answer": "しおりは、すずねがテントウムシを別の場所に移そうとしたと思っている。",
+      "wrong_answer": "しおりは、すずねがテントウムシを別の場所に移そうとしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しおりは、はつねの高校の友達が、乗馬部に入っていたと思っているか。",
+      "correct_answer": "しおりは、はつねの高校の友達が、乗馬部に入っていたことを知らない。",
+      "wrong_answer": "はつねの高校の友達は、乗馬部に入っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "わかばは、はつねの高校の友達が、乗馬部に入っていたと思っているか。",
+      "correct_answer": "わかばは、はつねの高校の友達が、乗馬部に入っていたと思っている。",
+      "wrong_answer": "わかばは、はつねの高校の友達が、乗馬部に入っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しおりは、かずともが泳げないと思っているか。",
+      "correct_answer": "しおりは、かずともが泳げないことを知らない。",
+      "wrong_answer": "かずともは泳げない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "すずねは、かずともが泳げないと思っているか。",
+      "correct_answer": "すずねは、かずともが泳げないことを知らない。",
+      "wrong_answer": "すずねは、かずともが泳げないと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "わかばは、誰から植物について色々と教わったか。",
+        "answer": "わかばは、おばあちゃんから植物について色々と教わった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はつねは何が苦手か。",
+        "answer": "はつねは虫が苦手だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "すずね",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "すずねは何を別の場所に移そうとしたか。",
+        "answer": "すずねはテントウムシを別の場所に移そうとした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "すずね",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "はつねの高校の友達は、何部に入っていたか。",
+        "answer": "はつねの高校の友達は、乗馬部に入っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "誰が泳げないのか。",
+        "answer": "かずともは泳げない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "はつね",
+        "わかば"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "わかばは、誰から植物について色々と教わったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はつねは何が苦手か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "すずね",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "すずねは何を別の場所に移そうとしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおり",
+        "すずね",
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "はつねの高校の友達は、何部に入っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はつね",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "誰が泳げないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "はつね",
+        "わかば"
+      ]
+    }
+  ]
+}

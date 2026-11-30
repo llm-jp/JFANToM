@@ -1,0 +1,652 @@
+{
+  "id": 34,
+  "pattern": "2->3->4",
+  "topic": "災害",
+  "subtopics": [
+    "仮設住宅",
+    "原子力災害",
+    "台風",
+    "地震",
+    "火山",
+    "災害ボランティア",
+    "避難所",
+    "防災"
+  ],
+  "character_count": 4,
+  "characters": [
+    "あかね（女性）",
+    "ももえ（女性）",
+    "むねよし（男性）",
+    "わかこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "むねよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あかね",
+        "むねよし",
+        "わかこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ももえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あかね",
+        "むねよし",
+        "ももえ",
+        "わかこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あかね（女性）",
+      "text": "最近って異常気象が多いね。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "わかこ（女性）",
+      "text": "ほんとだよね。大雨とか洪水とか。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あかね（女性）",
+      "text": "だね。わかこはちゃんと防災グッズ用意してる？",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "わかこ（女性）",
+      "text": "私は全然。あかねは？",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あかね（女性）",
+      "text": "私は東日本大震災のあと、玄関に防災リュックを置くようになったよ。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "わかこ（女性）",
+      "text": "えらーい。何が入ってるの？",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あかね（女性）",
+      "text": "軍手とかラップとか。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わかこ（女性）",
+      "text": "ラップなんて何に使うの？",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あかね（女性）",
+      "text": "色々使えるんだよ。お皿の上に敷いたら皿洗いの水を節約できるし。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "わかこ（女性）",
+      "text": "賢い。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あかね（女性）",
+      "text": "あとトイレットペーパーも入れてる。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "わかこ（女性）",
+      "text": "それ大事！災害時のトイレ事情は私の中で一番心配なことだよ。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あかね（女性）",
+      "text": "わかるわかる。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "わかこ（女性）",
+      "text": "やっぱ私も防災リュック準備しとこっかなあ。",
+      "subtopic": "防災",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "むねよし（男性）",
+      "text": "遅くなってごめんごめん。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あかね（女性）",
+      "text": "おー、久しぶりじゃん。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "わかこ（女性）",
+      "text": "元気だった？",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "むねよし（男性）",
+      "text": "体力だけは子供の頃から自信ある！",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わかこ（女性）",
+      "text": "そっかそっか。ずいぶん日に焼けたみたいだけど、どっか行ってたの？",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "むねよし（男性）",
+      "text": "そうそう。昨日まで被災地の復興ボランティアに行ってた。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あかね（女性）",
+      "text": "えらーい！",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "むねよし（男性）",
+      "text": "自分も被災経験あるからさ、恩返ししたくて。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わかこ（女性）",
+      "text": "え？そうだったの？",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "むねよし（男性）",
+      "text": "うん。東日本大震災のとき、たまたま福島県に出張してて。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あかね（女性）",
+      "text": "そうだったんだ。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "わかこ（女性）",
+      "text": "それは大変だったね。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あかね（女性）",
+      "text": "で、今回行ってたのも福島？",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "むねよし（男性）",
+      "text": "ううん。昨日まで行ってたところは 熊本県。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "わかこ（女性）",
+      "text": "結構遠いとこまで行ってたんだね。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あかね（女性）",
+      "text": "あちこちで災害が起きてるもんね。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "むねよし（男性）",
+      "text": "うん。行って思ったけど、やっぱ日頃の備えはホント大事だよ。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "わかこ（女性）",
+      "text": "あー、それ、さっきもあかねと話してたんだ。",
+      "subtopic": "災害ボランティア",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ももえ（女性）",
+      "text": "あ、ここにいたんだー？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "わかこ（女性）",
+      "text": "ももえ、おそーい。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "むねよし（男性）",
+      "text": "おつかれー。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ももえ（女性）",
+      "text": "ごめんごめん。迷子になっちゃって。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あかね（女性）",
+      "text": "ここ来るの初めてだっけ？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ももえ（女性）",
+      "text": "違うけど、私、超絶方向音痴なの。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "むねよし（男性）",
+      "text": "えー知らなかった。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "わかこ（女性）",
+      "text": "そういえば小学校の時の遠足でも迷子になってたね。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ももえ（女性）",
+      "text": "やだ、恥ずかしすぎる！早く忘れてよ！",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あかね（女性）",
+      "text": "でもさ、いま、災害の話を3人でしてたんだけど。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ももえ（女性）",
+      "text": "そうなんだ？それで？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あかね（女性）",
+      "text": "ももえ、避難所までちゃんとたどり着けるか不安になってきた。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "わかこ（女性）",
+      "text": "たしかにー。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ももえ（女性）",
+      "text": "否定できない自分がいるー。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "むねよし（男性）",
+      "text": "住んでるところの避難場所マップはないの？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "わかこ（女性）",
+      "text": "何それ？何それ？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "むねよし（男性）",
+      "text": "地域で配られたりしてない？",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あかね（女性）",
+      "text": "うちは回覧で回ってきたよ。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ももえ（女性）",
+      "text": "そう言われるとそんなのがあった記憶も。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "わかこ（女性）",
+      "text": "やばい、うち記憶なし！",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "むねよし（男性）",
+      "text": "いざという時は慌てるから、ちゃんとすぐわかる場所に置いといたほうがいいよ。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "あかね（女性）",
+      "text": "そうだね、玄関にでも貼っとこうかな。",
+      "subtopic": "避難所",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ももえ（女性）",
+      "text": "私は何回かリハーサルして、避難所に行く道を覚えなきゃだ。",
+      "subtopic": "避難所",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ももえは、あかねが最近、異常気象が多いと感じていると思っているか。",
+      "correct_answer": "ももえは、あかねが最近、異常気象が多いと感じていることを知らない。",
+      "wrong_answer": "あかねは最近、異常気象が多いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あかねは、あかねが最近、異常気象が多いと感じていると思っているか。",
+      "correct_answer": "あかねは、あかねが最近、異常気象が多いと感じていると思っている。",
+      "wrong_answer": "あかねは、あかねが最近、異常気象が多いと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ももえは、あかねが東日本大震災のあと、玄関に防災リュックを置くようになったと思っているか。",
+      "correct_answer": "ももえは、あかねが東日本大震災のあと、玄関に防災リュックを置くようになったことを知らない。",
+      "wrong_answer": "あかねは東日本大震災のあと、玄関に防災リュックを置くようになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "わかこは、あかねが東日本大震災のあと、玄関に防災リュックを置くようになったと思っているか。",
+      "correct_answer": "わかこは、あかねが東日本大震災のあと、玄関に防災リュックを置くようになったと思っている。",
+      "wrong_answer": "わかこは、あかねが東日本大震災のあと、玄関に防災リュックを置くようになったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ももえは、わかこが災害時のトイレ事情が一番心配だと考えていると思っているか。",
+      "correct_answer": "ももえは、わかこが災害時のトイレ事情が一番心配だと考えていることを知らない。",
+      "wrong_answer": "わかこは災害時のトイレ事情が一番心配だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "むねよしは、わかこが災害時のトイレ事情が一番心配だと考えていると思っているか。",
+      "correct_answer": "むねよしは、わかこが災害時のトイレ事情が一番心配だと考えていることを知らない。",
+      "wrong_answer": "むねよしは、わかこが災害時のトイレ事情が一番心配だと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ももえは、むねよしが昨日まで熊本県の復興ボランティアに行っていたと思っているか。",
+      "correct_answer": "ももえは、むねよしが昨日まで熊本県の復興ボランティアに行っていたことを知らない。",
+      "wrong_answer": "むねよしは昨日まで熊本県の復興ボランティアに行っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "むねよしは、むねよしが昨日まで熊本県の復興ボランティアに行っていたと思っているか。",
+      "correct_answer": "むねよしは、むねよしが昨日まで熊本県の復興ボランティアに行っていたと思っている。",
+      "wrong_answer": "むねよしは、むねよしが昨日まで熊本県の復興ボランティアに行っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ももえは、むねよしが東日本大震災のとき、福島県にいたと思っているか。",
+      "correct_answer": "ももえは、むねよしが東日本大震災のとき、福島県にいたことを知らない。",
+      "wrong_answer": "むねよしは東日本大震災のとき、福島県にいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "むねよしは、むねよしが東日本大震災のとき、福島県にいたと思っているか。",
+      "correct_answer": "むねよしは、むねよしが東日本大震災のとき、福島県にいたと思っている。",
+      "wrong_answer": "むねよしは、むねよしが東日本大震災のとき、福島県にいたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あかねは最近、何が多いと感じているか。",
+        "answer": "あかねは最近、異常気象が多いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あかねは東日本大震災のあと、どこに防災リュックを置くようになったか。",
+        "answer": "あかねは東日本大震災のあと、玄関に防災リュックを置くようになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "わかこは災害時の何が一番心配だと考えているか。",
+        "answer": "わかこは災害時のトイレ事情が一番心配だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "むねよしは昨日熊本県の何に行っていたか。",
+        "answer": "むねよしは昨日まで熊本県の復興ボランティアに行っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "むねよし",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "むねよしは東日本大震災のとき、何県にいたか。",
+        "answer": "むねよしは東日本大震災のとき、福島県にいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "むねよし",
+        "わかこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あかねは最近、何が多いと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あかねは東日本大震災のあと、どこに防災リュックを置くようになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "わかこは災害時の何が一番心配だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "むねよしは昨日熊本県の何に行っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "むねよし",
+        "わかこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "むねよしは東日本大震災のとき、何県にいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかね",
+        "むねよし",
+        "わかこ"
+      ]
+    }
+  ]
+}

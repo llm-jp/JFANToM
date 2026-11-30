@@ -1,0 +1,682 @@
+{
+  "id": 1758,
+  "pattern": "3->4->3->4",
+  "topic": "趣味",
+  "subtopics": [
+    "アマチュア無線",
+    "サバイバルゲーム",
+    "ダンス",
+    "バレエ",
+    "ミリタリー",
+    "工芸",
+    "手芸",
+    "絵画",
+    "鉄道ファン"
+  ],
+  "character_count": 5,
+  "characters": [
+    "じゅんな（女性）",
+    "かずき（男性）",
+    "きよひと（男性）",
+    "のぶはる（男性）",
+    "みさと（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずき",
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "きよひと"
+        ]
+      },
+      "members": [
+        "かずき",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "みさと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずき",
+        "じゅんな",
+        "のぶはる",
+        "みさと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きよひと（男性）",
+      "text": "俺、最近は工芸にハマってるんだ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅんな（女性）",
+      "text": "工芸ってどんなものを作ってるの？",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "のぶはる（男性）",
+      "text": "俺も気になるな。江戸切子とか？",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きよひと（男性）",
+      "text": "そうそう、江戸切子！冷酒グラスを作ってみたよ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅんな（女性）",
+      "text": "いいなー、そういうの体験できるんだ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶはる（男性）",
+      "text": "俺は不器用だから尊敬しちゃうよ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きよひと（男性）",
+      "text": "集中すると無心になれるからお勧めだ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "じゅんな（女性）",
+      "text": "私は手芸で刺繍を始めたところだよ。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のぶはる（男性）",
+      "text": "刺繍か。浴衣に合わせる小物かな。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "きよひと（男性）",
+      "text": "なんか和っぽくていいよな。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅんな（女性）",
+      "text": "今度、私の作品も見てもらいたいな。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶはる（男性）",
+      "text": "ぜひ見せてよ。俺も何か始めよう。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きよひと（男性）",
+      "text": "みんなで展示会とか行くのもアリだね。",
+      "subtopic": "工芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずき（男性）",
+      "text": "遅れてごめん。何の話をしていたの？",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じゅんな（女性）",
+      "text": "かずき、お疲れ。趣味の話だよ。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のぶはる（男性）",
+      "text": "かずきは鉄道ファンだったよね？",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずき（男性）",
+      "text": "俺、寝台特急乗るの好きなんだよね。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きよひと（男性）",
+      "text": "豪華な列車の旅は憧れるなあ。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "じゅんな（女性）",
+      "text": "景色めっちゃ良さそうだね。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずき（男性）",
+      "text": "駅弁を食べながらのんびり移動するよ。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のぶはる（男性）",
+      "text": "北陸とか行ってみたいな。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きよひと（男性）",
+      "text": "新幹線もいいけど、在来線も風情があるよね。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんな（女性）",
+      "text": "写真を撮るのも鉄道ファンの楽しみ？",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずき（男性）",
+      "text": "俺は乗るのが専門の乗り鉄だよ。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のぶはる（男性）",
+      "text": "色々な楽しみ方があって面白いよね。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きよひと（男性）",
+      "text": "俺は次の予定があるから失礼するよ。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "じゅんな（女性）",
+      "text": "そっか。またね、きよひと。",
+      "subtopic": "鉄道ファン",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶはる（男性）",
+      "text": "ところで、俺は最近絵画を始めたんだ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずき（男性）",
+      "text": "絵を描くの？",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "じゅんな（女性）",
+      "text": "どんな絵を描いているのか気になるわ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "のぶはる（男性）",
+      "text": "水彩画で日本の風景を描いているよ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずき（男性）",
+      "text": "へえ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "じゅんな（女性）",
+      "text": "水彩の淡い色使いは落ち着くよね。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶはる（男性）",
+      "text": "俺はまだ初心者だから、趣味の範囲さ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずき（男性）",
+      "text": "俺も昔、油絵を描いていたことがあるよ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんな（女性）",
+      "text": "二人ともすごいね。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぶはる（男性）",
+      "text": "じゅんなも一緒に描いてみないか？",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずき（男性）",
+      "text": "道具そろえるのも楽しいよな。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "じゅんな（女性）",
+      "text": "私には少しハードルが高いかも。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶはる（男性）",
+      "text": "まずはスケッチから始めれば大丈夫。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずき（男性）",
+      "text": "また良い絵が描けたら教えてくれよ。",
+      "subtopic": "絵画",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みさと（女性）",
+      "text": "お待たせ。やっと合流できたわ。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じゅんな（女性）",
+      "text": "みさと、待ってたよ。今趣味の話なの。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずき（男性）",
+      "text": "みさとは何か新しいこと始めた？",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶはる（男性）",
+      "text": "最近のみさとは忙しそうだったよね。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みさと（女性）",
+      "text": "実は、よさこいダンスをやってるの。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅんな（女性）",
+      "text": "よさこいかー、みさとらしいね。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぶはる（男性）",
+      "text": "結構動きが激しいよね。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みさと（女性）",
+      "text": "そうそう、それが楽しくて。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずき（男性）",
+      "text": "よさこい祭にも参加するの？",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みさと（女性）",
+      "text": "たぶんね。入ったチームは毎年出てるみたいだから。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "じゅんな（女性）",
+      "text": "踊っているところ見てみたいね。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "のぶはる（男性）",
+      "text": "俺、カメラ持って応援に行くよ。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "かずき（男性）",
+      "text": "俺も楽しみ。みんなで遊びに行こうよ。",
+      "subtopic": "ダンス",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "みさと（女性）",
+      "text": "うわーそれはうれしいわ。",
+      "subtopic": "ダンス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みさとは、じゅんなが手芸で刺繍を始めたところであると思っているか。",
+      "correct_answer": "みさとは、じゅんなが手芸で刺繍を始めたところであることを知らない。",
+      "wrong_answer": "じゅんなは手芸で刺繍を始めたところである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "じゅんなは、じゅんなが手芸で刺繍を始めたところであると思っているか。",
+      "correct_answer": "じゅんなは、じゅんなが手芸で刺繍を始めたところであると思っている。",
+      "wrong_answer": "じゅんなは、じゅんなが手芸で刺繍を始めたところであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みさとは、かずきが寝台特急に乗るのが好きだと思っているか。",
+      "correct_answer": "みさとは、かずきが寝台特急に乗るのが好きなことを知らない。",
+      "wrong_answer": "かずきは寝台特急に乗るのが好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きよひとは、かずきが寝台特急に乗るのが好きだと思っているか。",
+      "correct_answer": "きよひとは、かずきが寝台特急に乗るのが好きなと思っている。",
+      "wrong_answer": "きよひとは、かずきが寝台特急に乗るのが好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "みさとは、かずきが昔、油絵を描いていたことがあると思っているか。",
+      "correct_answer": "みさとは、かずきが昔、油絵を描いていたことがあることを知らない。",
+      "wrong_answer": "かずきは昔、油絵を描いていたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずきは、かずきが昔、油絵を描いていたことがあると思っているか。",
+      "correct_answer": "かずきは、かずきが昔、油絵を描いていたことがあると思っている。",
+      "wrong_answer": "かずきは、かずきが昔、油絵を描いていたことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きよひとは、みさとがよさこいダンスをやっていると思っているか。",
+      "correct_answer": "きよひとは、みさとがよさこいダンスをやっていることを知らない。",
+      "wrong_answer": "みさとはよさこいダンスをやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みさとは、みさとがよさこいダンスをやっていると思っているか。",
+      "correct_answer": "みさとは、みさとがよさこいダンスをやっていると思っている。",
+      "wrong_answer": "みさとは、みさとがよさこいダンスをやっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きよひとは、みさとがよさこい祭にたぶん参加すると思っているか。",
+      "correct_answer": "きよひとは、みさとがよさこい祭にたぶん参加することを知らない。",
+      "wrong_answer": "みさとはよさこい祭にたぶん参加する。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のぶはるは、みさとがよさこい祭にたぶん参加すると思っているか。",
+      "correct_answer": "のぶはるは、みさとがよさこい祭にたぶん参加すると思っている。",
+      "wrong_answer": "のぶはるは、みさとがよさこい祭にたぶん参加することを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅんなは手芸で何を始めたところか。",
+        "answer": "じゅんなは手芸で刺繍を始めたところである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずきはどんな電車に乗るのが好きか。",
+        "answer": "かずきは寝台特急に乗るのが好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずきは昔、どんな絵を描いていたことがあるか。",
+        "answer": "かずきは昔、油絵を描いていたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みさとはどんなダンスをやっているか。",
+        "answer": "みさとはよさこいダンスをやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる",
+        "みさと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みさとは何の祭にたぶん参加するか。",
+        "answer": "みさとはよさこい祭にたぶん参加する。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる",
+        "みさと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅんなは手芸で何を始めたところか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずきはどんな電車に乗るのが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "きよひと",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずきは昔、どんな絵を描いていたことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みさとはどんなダンスをやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる",
+        "みさと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みさとは何の祭にたぶん参加するか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "じゅんな",
+        "のぶはる",
+        "みさと"
+      ]
+    }
+  ]
+}

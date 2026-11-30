@@ -1,0 +1,658 @@
+{
+  "id": 1644,
+  "pattern": "2->4->2->3",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "わかな（女性）",
+    "のりよし（男性）",
+    "みお（女性）",
+    "ともみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ともみ",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "のりよし",
+          "みお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ともみ",
+        "のりよし",
+        "みお",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "みお",
+          "わかな"
+        ]
+      },
+      "members": [
+        "ともみ",
+        "のりよし"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "みお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ともみ",
+        "のりよし",
+        "みお"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ともみ（女性）",
+      "text": "昔のガラケーってさ、マジで壊れなかったよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "わかな（女性）",
+      "text": "あー、わかる！今のスマホは画面割れそうで怖い。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ともみ（女性）",
+      "text": "私、前のガラケーを10年も使い続けてたんだよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "わかな（女性）",
+      "text": "え、10年？それはすごいね！物持ち良すぎ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ともみ（女性）",
+      "text": "ボタンの押し心地とか、あのシンプルさが最高だった。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "わかな（女性）",
+      "text": "私のスマホはケースで気分変えてるけどね、3つ持ってて毎日変えてる。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ともみ（女性）",
+      "text": "ガラケー、バッテリーも1週間くらい持ってた記憶があるなぁ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わかな（女性）",
+      "text": "今は毎日充電しないと不安で仕方ないよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ともみ（女性）",
+      "text": "機能が少ない分、迷わなくて良かった気がする。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "わかな（女性）",
+      "text": "確かに。たまに昔の操作感が恋しくなるよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみ（女性）",
+      "text": "便利になったけど、ちょっと複雑になりすぎたかも。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "わかな（女性）",
+      "text": "そうだね。使い勝手って人それぞれだしなぁ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "のりよし（男性）",
+      "text": "遅れてごめん！やっと仕事終わったわ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "みお（女性）",
+      "text": "遅くなっちゃたー。なんか盛り上がってるね。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "わかな（女性）",
+      "text": "お疲れ！今さガラケーの懐かしい話してたんだ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ともみ（女性）",
+      "text": "そう。今のデバイスは便利だけど難しいよねって。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "のりよし（男性）",
+      "text": "それ、中身のOSが進化しすぎてるせいかもね。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "みお（女性）",
+      "text": "OSが変わると、中身が別物みたいになるもんね。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のりよし（男性）",
+      "text": "不具合怖くてさ、昨日のアプデ深夜3時に手動でやったよ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "わかな（女性）",
+      "text": "え、深夜3時？それはすごすぎるわ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みお（女性）",
+      "text": "私は新しい操作に慣れるまで、毎回パニックだよ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ともみ（女性）",
+      "text": "勝手にボタンの位置が変わるのが、一番困るんだよね。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "のりよし（男性）",
+      "text": "便利にするためなんだろうけど、慣れが必要だよ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "みお（女性）",
+      "text": "たまに、前のバージョンに戻したくならない？",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ともみ（女性）",
+      "text": "わかる！昔の方がシンプルで使いやすかったよ。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みお（女性）",
+      "text": "私ちょっと電話かかってきたから外に出るね。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "わかな（女性）",
+      "text": "あ、私そろそろ用事あるから帰る。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ともみ（女性）",
+      "text": "うん、気を付けてー。",
+      "subtopic": "OS",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のりよし（男性）",
+      "text": "使い勝手といえば、PCの操作も全然違うよね。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ともみ（女性）",
+      "text": "PCはキーボードがあるから、まだマシかな。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "のりよし（男性）",
+      "text": "俺、ショートカットキーを50個暗記してるんだ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ともみ（女性）",
+      "text": "え、50個も？それはすごいね。私には無理だ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "のりよし（男性）",
+      "text": "マウス使わない方が、作業がめちゃくちゃ早くなるよ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ともみ（女性）",
+      "text": "スマホのフリック入力よりは、確かに確実かも。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "のりよし（男性）",
+      "text": "デカい画面でソフトを並べる快感は、PCならでは。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ともみ（女性）",
+      "text": "私は動画見るくらいだけど、画面は大きい方がいい。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のりよし（男性）",
+      "text": "スマホで資料作るのは、俺にはちょっとしんどいな。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ともみ（女性）",
+      "text": "そうだね。やっぱりPCは作業ツールって感じ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のりよし（男性）",
+      "text": "慣れるまでは大変だけど、使いこなすと戻れないよ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともみ（女性）",
+      "text": "私には、一生使いこなせる気がしないけど。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みお（女性）",
+      "text": "ただいま、なんか楽しそうだね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のりよし（男性）",
+      "text": "おかえり、みお。今PCの話をしてたんだ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ともみ（女性）",
+      "text": "PCの画面は大きい方がいいよねって。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みお（女性）",
+      "text": "あ、画面といえば、最近の家電の進化もすごくない？",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ともみ（女性）",
+      "text": "私はテレビの録画予約すら、一回もしたことないんだけど。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のりよし（男性）",
+      "text": "マジで？俺、スマホから予約してるよ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みお（女性）",
+      "text": "私、家の照明を全部音声操作に変えちゃった。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともみ（女性）",
+      "text": "え、声で電気がつくの？それはすごいね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "のりよし（男性）",
+      "text": "スマート家電って、あると生活がガラッと変わる。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みお（女性）",
+      "text": "お掃除ロボットとか、一度使うと手放せないよ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ともみ（女性）",
+      "text": "機械に任せすぎるのも、なんだか落ち着かないな。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のりよし（男性）",
+      "text": "まあ、自分が一番リラックスできるのが一番だよね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "みお（女性）",
+      "text": "スピーカーの音質とかにこだわるのも、楽しいよ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ともみ（女性）",
+      "text": "デジタル家電、私も調べてみよっかな。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みおは、ともみがガラケーを10年使い続けていたと思っているか。",
+      "correct_answer": "みおは、ともみがガラケーを10年使い続けていたことを知らない。",
+      "wrong_answer": "ともみはガラケーを10年使い続けていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "わかなは、ともみがガラケーを10年使い続けていたと思っているか。",
+      "correct_answer": "わかなは、ともみがガラケーを10年使い続けていたと思っている。",
+      "wrong_answer": "わかなは、ともみがガラケーを10年使い続けていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みおは、わかながスマホケースを３つ持っていて、毎日変えていると思っているか。",
+      "correct_answer": "みおは、わかながスマホケースを３つ持っていて、毎日変えていることを知らない。",
+      "wrong_answer": "わかなはスマホケースを３つ持っていて、毎日変えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ともみは、わかながスマホケースを３つ持っていて、毎日変えていると思っているか。",
+      "correct_answer": "ともみは、わかながスマホケースを３つ持っていて、毎日変えていると思っている。",
+      "wrong_answer": "ともみは、わかながスマホケースを３つ持っていて、毎日変えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "わかなは、のりよしがショートカットキーを50個暗記していると思っているか。",
+      "correct_answer": "わかなは、のりよしがショートカットキーを50個暗記していることを知らない。",
+      "wrong_answer": "のりよしはショートカットキーを50個暗記している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "みおは、のりよしがショートカットキーを50個暗記していると思っているか。",
+      "correct_answer": "みおは、のりよしがショートカットキーを50個暗記していることを知らない。",
+      "wrong_answer": "みおは、のりよしがショートカットキーを50個暗記していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "わかなは、ともみがパソコンで動画を観ると思っているか。",
+      "correct_answer": "わかなは、ともみがパソコンで動画を観ることを知らない。",
+      "wrong_answer": "ともみはパソコンで動画を観る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "のりよしは、ともみがパソコンで動画を観ると思っているか。",
+      "correct_answer": "のりよしは、ともみがパソコンで動画を観ると思っている。",
+      "wrong_answer": "のりよしは、ともみがパソコンで動画を観ることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "わかなは、のりよしがテレビの録画予約をスマホでしていると思っているか。",
+      "correct_answer": "わかなは、のりよしがテレビの録画予約をスマホでしていることを知らない。",
+      "wrong_answer": "のりよしは、テレビの録画予約をスマホでしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みおは、のりよしがテレビの録画予約をスマホでしていると思っているか。",
+      "correct_answer": "みおは、のりよしがテレビの録画予約をスマホでしていると思っている。",
+      "wrong_answer": "みおは、のりよしがテレビの録画予約をスマホでしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ともみはガラケーを何年使い続けていたか。",
+        "answer": "ともみはガラケーを10年使い続けていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "わかなはスマホケースをいくつ持っていて、毎日変えているか。",
+        "answer": "わかなはスマホケースを３つ持っていて、毎日変えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のりよしは何を50個暗記しているか。",
+        "answer": "のりよしはショートカットキーを50個暗記している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ともみはパソコンで何を観るか。",
+        "answer": "ともみはパソコンで動画を観る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のりよしは、テレビの録画予約をどのデバイスでしているか。",
+        "answer": "のりよしは、テレビの録画予約をスマホでしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし",
+        "みお"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ともみはガラケーを何年使い続けていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "わかなはスマホケースをいくつ持っていて、毎日変えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のりよしは何を50個暗記しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ともみはパソコンで何を観るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のりよしは、テレビの録画予約をどのデバイスでしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともみ",
+        "のりよし",
+        "みお"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "id": 694,
+  "pattern": "2->3->2->4",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 5,
+  "characters": [
+    "えいじ（男性）",
+    "ともひで（男性）",
+    "ともゆき（男性）",
+    "くみこ（女性）",
+    "やすかず（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えいじ",
+        "やすかず"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ともゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいじ",
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "えいじ"
+        ]
+      },
+      "members": [
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "くみこ",
+          "ともひで"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くみこ",
+        "ともひで",
+        "ともゆき",
+        "やすかず"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えいじ（男性）",
+      "text": "俺、最近Yahoo！検索にハマってるんだよね。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "やすかず（男性）",
+      "text": "どんな感じ？俺そこ使ったことないなー。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えいじ（男性）",
+      "text": "意外と便利。トップページにニュースとか天気とかまとまってるし。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "やすかず（男性）",
+      "text": "へえ、検索以外の情報もあるってこと？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えいじ（男性）",
+      "text": "そうそう、しかも検索結果もシンプルで見やすいんだよね。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "やすかず（男性）",
+      "text": "ちゃんと欲しい情報出てくる？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えいじ（男性）",
+      "text": "全然困らなかったよ。あとリアルタイム検索で話題のネタもすぐ分かる。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "やすかず（男性）",
+      "text": "リアルタイム検索って何？SNSみたいなやつ？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えいじ（男性）",
+      "text": "そう、今みんなが話してることを一覧で見れるやつ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "やすかず（男性）",
+      "text": "へぇ、それちょっと面白そうだな。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えいじ（男性）",
+      "text": "あと画像検索も地味に使いやすいよ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "やすかず（男性）",
+      "text": "画像検索ってどんな違いあるの？",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "えいじ（男性）",
+      "text": "サイズとか色で絞り込みできるから、欲しい画像探しやすいよ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "やすかず（男性）",
+      "text": "あー、それはレポート作るとき便利そうだね。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えいじ（男性）",
+      "text": "でしょ？あとショッピング検索もあるから、そのまま商品探せるんだ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やすかず（男性）",
+      "text": "え、検索からそのまま買い物までいけるの？便利じゃん！",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "えいじ（男性）",
+      "text": "余裕でいける、価格比較も出る。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "やすかず（男性）",
+      "text": "それは知らなかったわ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "えいじ（男性）",
+      "text": "あと知恵袋とかも連携してるから、疑問もすぐ解決できる。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "やすかず（男性）",
+      "text": "なるほどね、俺もYahoo！検索使ってみるわ。",
+      "subtopic": "Yahoo!検索",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ともゆき（男性）",
+      "text": "おはよう。何の話してたの？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "えいじ（男性）",
+      "text": "おはよう。ヤフーの話だよ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ともゆき（男性）",
+      "text": "俺はヤフー知恵袋よく使ってるよ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "やすかず（男性）",
+      "text": "あー、あそこって似たような質問たくさん出てくるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "えいじ（男性）",
+      "text": "あるある、見たことあるやつだ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ともゆき（男性）",
+      "text": "なんか同じこと考えてる人多いんだなって安心しちゃう。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えいじ（男性）",
+      "text": "わかる。答えもいろいろあって面白いよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "やすかず（男性）",
+      "text": "ちゃんとしてるのもあるけど、微妙なのもあるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えいじ（男性）",
+      "text": "確かに。それ見極めるの結構難しい。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ともゆき（男性）",
+      "text": "俺は一応いくつか比べて見るようにしてるかな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "やすかず（男性）",
+      "text": "それは大事だね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ともゆき（男性）",
+      "text": "書き方でだいぶ印象変わるし。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やすかず（男性）",
+      "text": "ちょっとした違いで違う答えになったりするよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ともゆき（男性）",
+      "text": "そうそう、結局は自分で判断しないとって感じ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えいじ（男性）",
+      "text": "でもヒントになるときもあるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やすかず（男性）",
+      "text": "そうだね。完全な答えじゃなくても参考になったりするね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ともゆき（男性）",
+      "text": "ちょっとした疑問にはちょうどいいのかな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "えいじ（男性）",
+      "text": "気づいたら結構あれこれ見ちゃってるし。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "やすかず（男性）",
+      "text": "時間つぶしにはなるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "えいじ（男性）",
+      "text": "あ、俺バイトだから先帰るね！",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "やすかず（男性）",
+      "text": "おー、また明日！",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ともゆき（男性）",
+      "text": "そういえばさ、ヤフオクとか使ったことある？",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすかず（男性）",
+      "text": "あるよ、ちゃんと落札できたよ。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともゆき（男性）",
+      "text": "マジで？何落としたの？",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やすかず（男性）",
+      "text": "ポケカのフシギバナ。前から欲しくてさ。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ともゆき（男性）",
+      "text": "へぇ、ちゃんと届いた？",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすかず（男性）",
+      "text": "普通に届いたよ、折り目とかもなかった。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともゆき（男性）",
+      "text": "よかったね。ヤフオクってちょっと怖いイメージあったわ。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "やすかず（男性）",
+      "text": "俺も。いろいろ口コミみてからやってみた。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ともゆき（男性）",
+      "text": "入札ってどんな感じ？",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "やすかず（男性）",
+      "text": "時間近づくとだんだん値段が上がっていくんだ。結構ワクワクするよ。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ともゆき（男性）",
+      "text": "それちょっと面白そうだな。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "やすかず（男性）",
+      "text": "でも上限設定しとかないと際限なく上がることあるよ。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ともゆき（男性）",
+      "text": "それは怖いね。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "やすかず（男性）",
+      "text": "設定とかしてないと、マジでやばい。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ともゆき（男性）",
+      "text": "俺、限定販売のとき買えなかったスニーカー、探してるんだよね。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "やすかず（男性）",
+      "text": "ヤフオクで探してみたら？",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "ともゆき（男性）",
+      "text": "そうだね。あったら上限30000とかにして入札してみようかな。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "やすかず（男性）",
+      "text": "出品者の評価と送料はちゃんと見なよ！いい状態のやつ落とせるといいね。",
+      "subtopic": "ヤフオク!",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "ともひで（男性）",
+      "text": "ここ、空いてる？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "やすかず（男性）",
+      "text": "空いてるよ、どうぞどうぞ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "くみこ（女性）",
+      "text": "みんな集まって何話してたの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "ともゆき（男性）",
+      "text": "買い物の話だよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "くみこ（女性）",
+      "text": "買い物かぁ。私、最近はヤフーショッピング使ってるかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "ともひで（男性）",
+      "text": "俺も結構そっちで買ってる。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "くみこ（女性）",
+      "text": "最近何買った？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "ともひで（男性）",
+      "text": "iPhoneのケース。クーポン使って。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 68,
+      "speaker": "ともゆき（男性）",
+      "text": "ペイペイ使えるのもいいよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 69,
+      "speaker": "やすかず（男性）",
+      "text": "わかる。ペイペイ使うとポイントバンバンつくの地味にありがたい。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 70,
+      "speaker": "ともゆき（男性）",
+      "text": "5のつく日になると、ついつい服とか検索しちゃうよねー。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 71,
+      "speaker": "ともひで（男性）",
+      "text": "そうそう、セールのとき狙うのが大事！",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 72,
+      "speaker": "やすかず（男性）",
+      "text": "レビュー見てる？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 73,
+      "speaker": "くみこ（女性）",
+      "text": "見るけど、全部は信じてないかな。まぁ、一応は確認するけどね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 74,
+      "speaker": "ともひで（男性）",
+      "text": "分かる、参考程度だよね。でも、悪い口コミは結構大事かも。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 75,
+      "speaker": "やすかず（男性）",
+      "text": "で、評価高いと安心する。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 76,
+      "speaker": "ともゆき（男性）",
+      "text": "そうそう、あと写真もチェックする。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 77,
+      "speaker": "くみこ（女性）",
+      "text": "色とか質感とか実物と違うことあったりするし。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 78,
+      "speaker": "ともひで（男性）",
+      "text": "送料とか気にならない？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 79,
+      "speaker": "くみこ（女性）",
+      "text": "無料だとつい買っちゃうよねー。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 80,
+      "speaker": "やすかず（男性）",
+      "text": "気づいたら一応カートに入れちゃうやつ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 81,
+      "speaker": "ともひで（男性）",
+      "text": "それな。合計見てビビッて何個か削除するんだよな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    },
+    {
+      "utt_id": 82,
+      "speaker": "くみこ（女性）",
+      "text": "見てるだけでも楽しいんだけどね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ともひでは、えいじがYahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えていると思っているか。",
+      "correct_answer": "ともひでは、えいじがYahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えていることを知らない。",
+      "wrong_answer": "えいじは、Yahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ともゆきは、えいじがYahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えていると思っているか。",
+      "correct_answer": "ともゆきは、えいじがYahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えていることを知らない。",
+      "wrong_answer": "ともゆきは、えいじがYahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ともひでは、やすかずがYahoo!検索の画像検索機能はレポートを作るときに便利そうだと考えていると思っているか。",
+      "correct_answer": "ともひでは、やすかずがYahoo!検索の画像検索機能はレポートを作るときに便利そうだと考えていることを知らない。",
+      "wrong_answer": "やすかずは、Yahoo!検索の画像検索機能がレポートを作るときに便利そうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ともゆきは、やすかずがYahoo!検索の画像検索機能はレポートを作るときに便利そうだと考えていると思っているか。",
+      "correct_answer": "ともゆきは、やすかずがYahoo!検索の画像検索機能はレポートを作るときに便利そうだと考えていることを知らない。",
+      "wrong_answer": "ともゆきは、やすかずがYahoo!検索の画像検索機能はレポートを作るときに便利そうだと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ともひでは、ともゆきがヤフー知恵袋をよく使っていると思っているか。",
+      "correct_answer": "ともひでは、ともゆきがヤフー知恵袋をよく使っていることを知らない。",
+      "wrong_answer": "ともゆきは、ヤフー知恵袋をよく使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "えいじは、ともゆきがヤフー知恵袋をよく使っていると思っているか。",
+      "correct_answer": "えいじは、ともゆきがヤフー知恵袋をよく使っていると思っている。",
+      "wrong_answer": "えいじは、ともゆきがヤフー知恵袋をよく使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ともひでは、やすかずがヤフオク!でポケカのフシギバナを落札したことがあると思っているか。",
+      "correct_answer": "ともひでは、やすかずがヤフオク!でポケカのフシギバナを落札したことがあるのを知らない。",
+      "wrong_answer": "やすかずは、ヤフオク!でポケカのフシギバナを落札したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともゆきは、やすかずがヤフオク!でポケカのフシギバナを落札したことがあると思っているか。",
+      "correct_answer": "ともゆきは、やすかずがヤフオク!でポケカのフシギバナを落札したことがあると思っている。",
+      "wrong_answer": "ともゆきは、やすかずがヤフオク!でポケカのフシギバナを落札したことがあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "えいじは、ともひでがヤフーショッピングでiPhoneのケースをクーポンを使って買ったと思っているか。",
+      "correct_answer": "えいじは、ともひでがヤフーショッピングでiPhoneのケースをクーポンを使って買ったことを知らない。",
+      "wrong_answer": "ともひでは、ヤフーショッピングでiPhoneのケースをクーポンを使って買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ともひでは、ともひでがヤフーショッピングでiPhoneのケースをクーポンを使って買ったと思っているか。",
+      "correct_answer": "ともひでは、ともひでがヤフーショッピングでiPhoneのケースをクーポンを使って買ったと思っている。",
+      "wrong_answer": "ともひでは、ともひでがヤフーショッピングでiPhoneのケースをクーポンを使って買ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えいじは、Yahoo!検索はどこにニュースや天気がまとまっていて意外と便利と考えているか。",
+        "answer": "えいじは、Yahoo!検索はトップページにニュースや天気がまとまっていて意外と便利と考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やすかずは、Yahoo!検索の画像検索機能が何を作るときに便利そうだと考えているか。",
+        "answer": "やすかずは、Yahoo!検索の画像検索機能がレポートを作るときに便利そうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともゆきがよく使っているナレッジコミュニティサイトは、どこか。",
+        "answer": "ともゆきは、ヤフー知恵袋をよく使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "やすかずは、ヤフオク!でポケカの何を落札したことがあるか。",
+        "answer": "やすかずは、ヤフオク!でポケカのフシギバナを落札したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ともひでは、ヤフーショッピングでiPhoneのケースを何を使って買ったか。",
+        "answer": "ともひでは、ヤフーショッピングでiPhoneのケースをクーポンを使って買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "ともひで",
+        "ともゆき",
+        "やすかず"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えいじは、Yahoo!検索はどこにニュースや天気がまとまっていて意外と便利と考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やすかずは、Yahoo!検索の画像検索機能が何を作るときに便利そうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともゆきがよく使っているナレッジコミュニティサイトは、どこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいじ",
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "やすかずは、ヤフオク!でポケカの何を落札したことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともゆき",
+        "やすかず"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ともひでは、ヤフーショッピングでiPhoneのケースを何を使って買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "ともひで",
+        "ともゆき",
+        "やすかず"
+      ]
+    }
+  ]
+}

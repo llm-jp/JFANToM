@@ -1,0 +1,663 @@
+{
+  "id": 68,
+  "pattern": "3->4->3->4",
+  "topic": "インターネットサービス",
+  "subtopics": [
+    "ウイルス対策、セキュリティ対策",
+    "サービス、探しています",
+    "ホームページ作成",
+    "メール"
+  ],
+  "character_count": 4,
+  "characters": [
+    "てるゆき（男性）",
+    "すずえ（女性）",
+    "まんぞう（男性）",
+    "じゅんや（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まんぞう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき",
+        "まんぞう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まんぞう"
+        ]
+      },
+      "members": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "まんぞう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき",
+        "まんぞう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅんや（男性）",
+      "text": "みんなスマホで撮った写真ってどこに保管してる？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "すずえ（女性）",
+      "text": "スマホに入れっぱなしだよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "てるゆき（男性）",
+      "text": "俺はクラウドに移してる。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "じゅんや（男性）",
+      "text": "俺、すずえと同じなんだけど、もうスマホが容量いっぱいで。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "すずえ（女性）",
+      "text": "そんなにあるの？何撮ってるの？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "じゅんや（男性）",
+      "text": "家で飼ってる猫のミーちゃん！",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てるゆき（男性）",
+      "text": "スマホに入れっぱだったら、機種変のときはどうすんの？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "じゅんや（男性）",
+      "text": "都度都度、データを引っ越ししてるよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "すずえ（女性）",
+      "text": "ねー。これが結構面倒くさいんだわ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "てるゆき（男性）",
+      "text": "そりゃそうだろ。クラウドに置いとけばいいのに。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅんや（男性）",
+      "text": "そのクラウドってのは何？美味しいの？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "すずえ（女性）",
+      "text": "食うな食うな。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "てるゆき（男性）",
+      "text": "Google フォトとか聞いたことない？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "じゅんや（男性）",
+      "text": "あ、ある！けど使ったことない。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "てるゆき（男性）",
+      "text": "写真保管してくれるインターネットサービスなんだけど。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "すずえ（女性）",
+      "text": "私も使えるのかな？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "てるゆき（男性）",
+      "text": "じゅんやとすずえって、スマホはiPhoneだっけ？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅんや（男性）",
+      "text": "俺はAndroidを5年使ってるよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "すずえ（女性）",
+      "text": "私iPhone。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "てるゆき（男性）",
+      "text": "AndroidならGoogle フォトがおすすめだけど、iPhoneだったらiCloudがいいんじゃないかな。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まんぞう（男性）",
+      "text": "なんだよ、みんなここに居たのか！探したじゃんよー。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "すずえ（女性）",
+      "text": "どうしたの？なんか用あった？",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まんぞう（男性）",
+      "text": "今日のサークル、場所変更になったって伝えたくて。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "すずえ（女性）",
+      "text": "そうなんだ、ありがと。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "じゅんや（男性）",
+      "text": "そういうのってさ、サークルのホームページに書けばいいのにな。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "てるゆき（男性）",
+      "text": "噂に聞いたが、このサークルのホームページってゴリゴリに手で書いてあるらしいぞ。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まんぞう（男性）",
+      "text": "えー！今どきそんなことある？",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "すずえ（女性）",
+      "text": "あるある。ペライチとか使えばいいのにね。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じゅんや（男性）",
+      "text": "ペライチ！俺のバイト先のホームページもそこ。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "まんぞう（男性）",
+      "text": "俺だったらWordPressがおすすめかな。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "すずえ（女性）",
+      "text": "使ったことあるの？",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "まんぞう（男性）",
+      "text": "うん、自分のブログサイトもやってるよ。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "てるゆき（男性）",
+      "text": "ていうか、サークルのはそもそもどこのプロバイダ使ってるんだろう？",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まんぞう（男性）",
+      "text": "わからん。おっ、あそこに先輩いるからちょっくら聞いてくるわ。",
+      "subtopic": "ホームページ作成",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "すずえ（女性）",
+      "text": "まんぞうフットワーク軽いねー。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんや（男性）",
+      "text": "軽いといえばさ、Gmailは昔に比べて随分軽くなったよな。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "すずえ（女性）",
+      "text": "そうなの？",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "じゅんや（男性）",
+      "text": "うん。俺、高校1年生でスマホデビューするまでパソコンでメールしてたのよ。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "てるゆき（男性）",
+      "text": "あそうなんだ？",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "じゅんや（男性）",
+      "text": "でさ、特に小学校の頃はパソコンのブラウザでGmail開くとすっごく重くて。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "すずえ（女性）",
+      "text": "当時はアプリとかなかったの？",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "じゅんや（男性）",
+      "text": "あったかもだけど、ブラウザ使ってた。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "てるゆき（男性）",
+      "text": "Gmailって、いまでも画像を表示しない設定できるけど、その頃の名残なのかな？",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "じゅんや（男性）",
+      "text": "おー、そうかもしれねー。",
+      "subtopic": "メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まんぞう（男性）",
+      "text": "待った？いま聞いてきたんだけどさー。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "すずえ（女性）",
+      "text": "うんうん。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まんぞう（男性）",
+      "text": "なんかよくわかんないって。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "じゅんや（男性）",
+      "text": "適当すぎるな。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "てるゆき（男性）",
+      "text": "だなー。セキュリティとかも心配になってきた。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "すずえ（女性）",
+      "text": "たしかに！名簿情報とか載ってなかったっけ？",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "まんぞう（男性）",
+      "text": "いまの時代、それはないんじゃない？",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "じゅんや（男性）",
+      "text": "いや、わからんぞ。そもそも誰が管理してるのかもはっきりせんし。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "まんぞう（男性）",
+      "text": "さすがに名簿をネット上に置いたりはしてないと信じたい！",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "てるゆき（男性）",
+      "text": "不安だから俺、あとでちゃんと調べてみるわ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まんぞうは、てるゆきがスマホで撮った写真をクラウドに移していると思っているか。",
+      "correct_answer": "まんぞうは、てるゆきがスマホで撮った写真をクラウドに移していることを知らない。",
+      "wrong_answer": "てるゆきは、スマホで撮った写真をクラウドに移している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "すずえは、てるゆきがスマホで撮った写真をクラウドに移していると思っているか。",
+      "correct_answer": "すずえは、てるゆきがスマホで撮った写真をクラウドに移していると思っている。",
+      "wrong_answer": "すずえは、てるゆきがスマホで撮った写真をクラウドに移していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まんぞうは、じゅんやの家で飼ってる猫の名前が、ミーちゃんであると思っているか。",
+      "correct_answer": "まんぞうは、じゅんやの家で飼ってる猫の名前が、ミーちゃんであることを知らない。",
+      "wrong_answer": "じゅんやの家で飼ってる猫の名前は、ミーちゃんである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じゅんやは、じゅんやの家で飼ってる猫の名前が、ミーちゃんであると思っているか。",
+      "correct_answer": "じゅんやは、じゅんやの家で飼ってる猫の名前が、ミーちゃんであると思っている。",
+      "wrong_answer": "じゅんやは、じゅんやの家で飼ってる猫の名前が、ミーちゃんであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まんぞうは、じゅんやがAndroidを5年使っていると思っているか。",
+      "correct_answer": "まんぞうは、じゅんやがAndroidを5年使っていることを知らない。",
+      "wrong_answer": "じゅんやは、Androidを5年使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "てるゆきは、じゅんやがAndroidを5年使っていると思っているか。",
+      "correct_answer": "てるゆきは、じゅんやがAndroidを5年使っていると思っている。",
+      "wrong_answer": "てるゆきは、じゅんやがAndroidを5年使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まんぞうは、じゅんやが高校1年生でスマホデビューしたと思っているか。",
+      "correct_answer": "まんぞうは、じゅんやが高校1年生でスマホデビューしたことを知らない。",
+      "wrong_answer": "じゅんやは、高校1年生でスマホデビューした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "てるゆきは、じゅんやが高校1年生でスマホデビューしたと思っているか。",
+      "correct_answer": "てるゆきは、じゅんやが高校1年生でスマホデビューしたと思っている。",
+      "wrong_answer": "てるゆきは、じゅんやが高校1年生でスマホデビューしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まんぞうは、じゅんやが小学校の頃、パソコンのブラウザでGmailを開いていたと思っているか。",
+      "correct_answer": "まんぞうは、じゅんやが小学校の頃、パソコンのブラウザでGmailを開いていたことを知らない。",
+      "wrong_answer": "じゅんやは小学校の頃、パソコンのブラウザでGmailを開いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "すずえは、じゅんやが小学校の頃、パソコンのブラウザでGmailを開いていたと思っているか。",
+      "correct_answer": "すずえは、じゅんやが小学校の頃、パソコンのブラウザでGmailを開いていたと思っている。",
+      "wrong_answer": "すずえは、じゅんやが小学校の頃、パソコンのブラウザでGmailを開いていたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "てるゆきは、スマホで撮った写真をどこに移しているか。",
+        "answer": "てるゆきは、スマホで撮った写真をクラウドに移している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "じゅんやの家で飼ってる猫の名前は、何ちゃんか。",
+        "answer": "じゅんやの家で飼ってる猫の名前は、ミーちゃんである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "じゅんやは、Androidを何年使っているか。",
+        "answer": "じゅんやは、Androidを5年使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅんやは、高校何年生でスマホデビューしたか。",
+        "answer": "じゅんやは、高校1年生でスマホデビューした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "じゅんやは小学校の頃、何のブラウザでGmailを開いていたか。",
+        "answer": "じゅんやは小学校の頃、パソコンのブラウザでGmailを開いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "てるゆきは、スマホで撮った写真をどこに移しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "じゅんやの家で飼ってる猫の名前は、何ちゃんか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "じゅんやは、Androidを何年使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅんやは、高校何年生でスマホデビューしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "じゅんやは小学校の頃、何のブラウザでGmailを開いていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんや",
+        "すずえ",
+        "てるゆき"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "id": 529,
+  "pattern": "3->2->3->5",
+  "topic": "数学",
+  "subtopics": [
+    "中学数学",
+    "大学数学",
+    "算数",
+    "高校数学"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ちさと（女性）",
+    "あつよし（男性）",
+    "やすひこ（男性）",
+    "かな（女性）",
+    "まいか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かな",
+        "ちさと",
+        "まいか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちさと"
+        ]
+      },
+      "members": [
+        "かな",
+        "まいか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "やすひこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かな",
+        "まいか",
+        "やすひこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "あつよし",
+          "ちさと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつよし",
+        "かな",
+        "ちさと",
+        "まいか",
+        "やすひこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かな（女性）",
+      "text": "ねえ、ちさと。一次関数って結局なんだっけ。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちさと（女性）",
+      "text": "出た。中学で数学やるようになってから、それ毎回言ってない？",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まいか（女性）",
+      "text": "グラフが斜めのやつだよ。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かな（女性）",
+      "text": "それはなんとなく分かる。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まいか（女性）",
+      "text": "yイコールなんとかx足すなんとか、みたいな。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かな（女性）",
+      "text": "なんとかが多い。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ちさと（女性）",
+      "text": "計算はいいけど、私、文章問題になると急に無理になる。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まいか（女性）",
+      "text": "Aさんが時速何キロで歩くとってやつね。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちさと（女性）",
+      "text": "そうそう。歩くとき時速とか気にする？",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かな（女性）",
+      "text": "ちさとって、文章問題、リアルに置き換えて悩み始めるタイプ？",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちさと（女性）",
+      "text": "うん。だってイメージしたほうがわかりやすいし。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かな（女性）",
+      "text": "それやり始めたら、Aさんなんでそんな急いでるの、とか関係ないこと気になってきそう。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ちさと（女性）",
+      "text": "そう！でこの前の期末テスト、数学赤点だった。あ、チャイム鳴った。自分の席戻るね。",
+      "subtopic": "中学数学",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かな（女性）",
+      "text": "うん。まいかは、数学得意？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まいか（女性）",
+      "text": "嫌いではないかな。かなは？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かな（女性）",
+      "text": "超苦手。なんなら小学校の算数でつまずいたもん。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まいか（女性）",
+      "text": "どこらへんで？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かな（女性）",
+      "text": "分数。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まいか（女性）",
+      "text": "早くない？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かな（女性）",
+      "text": "いまだに分母と分子、どっちが上だっけってたまに迷う。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まいか（女性）",
+      "text": "上が分子じゃない？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かな（女性）",
+      "text": "ほら、まいかも曖昧じゃん。なんか安心した。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まいか（女性）",
+      "text": "九九とかは？",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かな（女性）",
+      "text": "歌って覚えた。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まいか（女性）",
+      "text": "歌？そんなのあるんだ。私、九九めちゃ苦労した。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かな（女性）",
+      "text": "でも今でも7の段は微妙だよ。",
+      "subtopic": "算数",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "やすひこ（男性）",
+      "text": "おい、そろそろ先生来るんじゃない？",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かな（女性）",
+      "text": "まだ来ないよ。いつも遅いもん、あの先生。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まいか（女性）",
+      "text": "やすひこって、塾行ってる？",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "やすひこ（男性）",
+      "text": "うん。進学塾だからすげえ先までやらされてる。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まいか（女性）",
+      "text": "そうなの？いまってどの辺やってる？",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "やすひこ（男性）",
+      "text": "高校の数学まで入ってるよ。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かな（女性）",
+      "text": "えー。変人。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やすひこ（男性）",
+      "text": "なんだよ、それ。三角関数とか知ってる？",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かな（女性）",
+      "text": "なにそれ。もう聞いただけで無理な気がしてきてるけど。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やすひこ（男性）",
+      "text": "サインとかコサインとか。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まいか（女性）",
+      "text": "初めて聞いた。呪文みたい。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かな（女性）",
+      "text": "すでに響きが怖いよー。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あつよし（男性）",
+      "text": "なあ、今日って自習？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "やすひこ（男性）",
+      "text": "だったらいいな。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちさと（女性）",
+      "text": "先生来ないからまたこっち来ちゃった。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まいか（女性）",
+      "text": "宿題のプリントやってきた？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かな（女性）",
+      "text": "私、お兄ちゃんにやってもらっちゃった。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まいか（女性）",
+      "text": "ズルい。お兄ちゃん、いくつ？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かな（女性）",
+      "text": "大学生。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "やすひこ（男性）",
+      "text": "大学の数学とかどうなるんだろうな。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ちさと（女性）",
+      "text": "もう数字じゃなさそうじゃない？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かな（女性）",
+      "text": "記号だらけって聞いた。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あつよし（男性）",
+      "text": "なんか証明ばっかりらしいよ。従兄弟が理数系の大学行ってるけど。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちさと（女性）",
+      "text": "え、証明ってことは正解ないの？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "あつよし（男性）",
+      "text": "答えはあるけど過程がメインっぽい。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "やすひこ（男性）",
+      "text": "黒板いっぱい使う感じだろ？かっこいい。そういうのやりたい。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "かな（女性）",
+      "text": "やすひこ、絶対理系行きなよ。なんちゃらハカセとかなりそう。",
+      "subtopic": "大学数学",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あつよしは、ちさとが一次関数の問題の中で文章問題が苦手だと思っているか。",
+      "correct_answer": "あつよしは、ちさとが一次関数の問題の中で文章問題が苦手なことを知らない。",
+      "wrong_answer": "一次関数の問題の中で、ちさとは文章問題が苦手だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "まいかは、ちさとが一次関数の問題の中で文章問題が苦手だと思っているか。",
+      "correct_answer": "まいかは、ちさとが一次関数の問題の中で文章問題が苦手なと思っている。",
+      "wrong_answer": "まいかは、ちさとが一次関数の問題の中で文章問題が苦手なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あつよしは、ちさとがこの前の期末テストで数学が赤点だったと思っているか。",
+      "correct_answer": "あつよしは、ちさとがこの前の期末テストで数学が赤点だったことを知らない。",
+      "wrong_answer": "ちさとはこの前の期末テストで、数学が赤点だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "やすひこは、ちさとがこの前の期末テストで数学が赤点だったと思っているか。",
+      "correct_answer": "やすひこは、ちさとがこの前の期末テストで数学が赤点だったことを知らない。",
+      "wrong_answer": "やすひこは、ちさとがこの前の期末テストで数学が赤点だったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あつよしは、かなが九九を歌で覚えたと思っているか。",
+      "correct_answer": "あつよしは、かなが九九を歌で覚えたことを知らない。",
+      "wrong_answer": "かなは九九を歌で覚えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かなは、かなが九九を歌で覚えたと思っているか。",
+      "correct_answer": "かなは、かなが九九を歌で覚えたと思っている。",
+      "wrong_answer": "かなは、かなが九九を歌で覚えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あつよしは、かなが今でも九九の7の段の記憶が微妙だと感じていると思っているか。",
+      "correct_answer": "あつよしは、かなが今でも九九の7の段の記憶が微妙だと感じていることを知らない。",
+      "wrong_answer": "かなは今でも、九九の7の段の記憶が微妙だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちさとは、かなが今でも九九の7の段の記憶が微妙だと感じていると思っているか。",
+      "correct_answer": "ちさとは、かなが今でも九九の7の段の記憶が微妙だと感じていることを知らない。",
+      "wrong_answer": "ちさとは、かなが今でも九九の7の段の記憶が微妙だと感じていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちさとは、まいかがサインとコサインという名前を聞いて呪文みたいと感じたと思っているか。",
+      "correct_answer": "ちさとは、まいかがサインとコサインという名前を聞いて呪文みたいと感じたことを知らない。",
+      "wrong_answer": "まいかは、サインとコサインという名前を聞いて呪文みたいと感じた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あつよしは、まいかがサインとコサインという名前を聞いて呪文みたいと感じたと思っているか。",
+      "correct_answer": "あつよしは、まいかがサインとコサインという名前を聞いて呪文みたいと感じたことを知らない。",
+      "wrong_answer": "あつよしは、まいかがサインとコサインという名前を聞いて呪文みたいと感じたと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "一次関数の問題の中で、ちさとが苦手な問題はどんな出題形式か。",
+        "answer": "一次関数の問題の中で、ちさとは文章問題が苦手だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ちさと",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ちさとがこの前の期末テストで赤点だったのは、どの教科か。",
+        "answer": "ちさとはこの前の期末テストで、数学が赤点だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ちさと",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かなは九九を何で覚えたか。",
+        "answer": "かなは九九を歌で覚えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かなは今でも、九九のいくつの段の記憶が微妙だと感じているか。",
+        "answer": "かなは今でも、九九の7の段の記憶が微妙だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まいかは、サインとコサインという名前を聞いて何みたいと感じたか。",
+        "answer": "まいかは、サインとコサインという名前を聞いて呪文みたいと感じた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか",
+        "やすひこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "一次関数の問題の中で、ちさとが苦手な問題はどんな出題形式か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ちさと",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ちさとがこの前の期末テストで赤点だったのは、どの教科か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ちさと",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かなは九九を何で覚えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かなは今でも、九九のいくつの段の記憶が微妙だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まいかは、サインとコサインという名前を聞いて何みたいと感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "まいか",
+        "やすひこ"
+      ]
+    }
+  ]
+}

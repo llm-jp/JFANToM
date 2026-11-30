@@ -1,0 +1,651 @@
+{
+  "id": 648,
+  "pattern": "3->4->5->4",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "やすひこ（男性）",
+    "けいた（男性）",
+    "ただお（男性）",
+    "なつみ（女性）",
+    "まき（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けいた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "まき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "まき",
+        "やすひこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "なつみ"
+        ]
+      },
+      "members": [
+        "けいた",
+        "ただお",
+        "まき",
+        "やすひこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ただお（男性）",
+      "text": "スマホの料金、先月多くてまいった。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なつみ（女性）",
+      "text": "国際通話とかした？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ただお（男性）",
+      "text": "いや普通に使ってただけだけど。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "やすひこ（男性）",
+      "text": "仕事でも使ってるとか？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ただお（男性）",
+      "text": "あーうん、それはそうなんだけど。あ、そうか、あれだ。客先のトラブルで2時間くらい通話してた。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なつみ（女性）",
+      "text": "それか！",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "やすひこ（男性）",
+      "text": "ただおはどこのキャリア？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ただお（男性）",
+      "text": "ドコモ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なつみ（女性）",
+      "text": "同じだー。私もだよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "やすひこ（男性）",
+      "text": "もう長い？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なつみ（女性）",
+      "text": "うん、20年くらいになると思う。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ただお（男性）",
+      "text": "昔は携帯といえばドコモって感じだったよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "やすひこ（男性）",
+      "text": "そうそう。パカパカのガラケー、皆同じの持ってた気がする。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なつみ（女性）",
+      "text": "懐かしい！私、大学のときはジャラジャラにストラップつけてたよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "けいた（男性）",
+      "text": "お疲れー。部長からコーヒーの差し入れ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やすひこ（男性）",
+      "text": "サンキュー。部長、ちょいちょい気が利くよな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なつみ（女性）",
+      "text": "とかいいつつ、うちらめっちゃ休憩してるけど。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ただお（男性）",
+      "text": "今さ、スマホのキャリアどこって話してたんだけど、けいたは？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けいた（男性）",
+      "text": "au。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なつみ（女性）",
+      "text": "auって、地方だとよく繋がるって聞くよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "けいた（男性）",
+      "text": "らしいね。俺、就職前まで九州の山の奥に住んでたから、みんなauじゃなきゃみたいな感じだった。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "やすひこ（男性）",
+      "text": "それってauになる前の時代じゃない？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "けいた（男性）",
+      "text": "うん、えーっとなんだっけな、あれだよあれ、そうそう、セルラーだ。て言って分かる？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ただお（男性）",
+      "text": "なんかうっすら？いや、わからん。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "やすひこ（男性）",
+      "text": "でも確かに、いろんな携帯会社が乱立してた時代はあったよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なつみ（女性）",
+      "text": "あったねー。沖縄に親戚がいるんだけど、昔ウィルコムとかだった気がする。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けいた（男性）",
+      "text": "ん？それ、携帯っていうかピッチじゃないかな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まき（女性）",
+      "text": "おつー。みんなまだ残ってくの？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "なつみ（女性）",
+      "text": "うん。てか今は仕事じゃなくて休憩中だけどね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "けいた（男性）",
+      "text": "いま携帯のキャリアの話でさ、昔話に発展してた。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まき（女性）",
+      "text": "へぇ。私この前、ソフトバンクに変えたよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なつみ（女性）",
+      "text": "変えたんだ？前はどこだったの？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まき（女性）",
+      "text": "au。でも家族で揃えたら安くなるかなーって。家族割でね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やすひこ（男性）",
+      "text": "一人ひとりの割引小さくても、家族皆ってなると大きいよな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ただお（男性）",
+      "text": "子どもの分もまだ親が払ってるなら尚更だよね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まき（女性）",
+      "text": "そう！うちもついに子どものスマホを契約したんだよ。で店員さんがプラン一個ずつ説明してくれてさ。結局どれが一番得なのか途中でわからなくなって、最後はおすすめでお願いしますって言っちゃった。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なつみ（女性）",
+      "text": "理解する努力、放棄してる！",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "やすひこ（男性）",
+      "text": "店員さんも、またかって思ってるんじゃない？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "なつみ（女性）",
+      "text": "だろうねー。じゃ、私そろそろ仕事戻るねー。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まき（女性）",
+      "text": "いま私、ソフトバンクって話してたけど、弟は違うんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいた（男性）",
+      "text": "どこ？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まき（女性）",
+      "text": "ワイモバ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすひこ（男性）",
+      "text": "あー、ソフトバンクの系列の格安スマホ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まき（女性）",
+      "text": "そうそう。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ただお（男性）",
+      "text": "最近、そこに変える人多くない？うちの部の後輩も変えたって言ってた。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "やすひこ（男性）",
+      "text": "やっぱ安いんでしょ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まき（女性）",
+      "text": "どうかなー。格安SIMの中では割高な印象もあるけどね。弟はそれでも実店舗あるのがありがたいって言ってた。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ただお（男性）",
+      "text": "興味あるなー。乗り換えも簡単なのかな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けいた（男性）",
+      "text": "最近はオンラインでできるって聞くけど。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ただお（男性）",
+      "text": "設定とか自分でやるのは、ちょっと不安。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "けいた（男性）",
+      "text": "ソフトバンクのお店に行けば、大体ワイモバも取り扱ってるんじゃないかな。Geminiに聞いてみなよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まきは、ただおが客先のトラブルで2時間くらい通話していたと思っているか。",
+      "correct_answer": "まきは、ただおが客先のトラブルで2時間くらい通話していたことを知らない。",
+      "wrong_answer": "ただおは客先のトラブルで2時間くらい通話していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "やすひこは、ただおが客先のトラブルで2時間くらい通話していたと思っているか。",
+      "correct_answer": "やすひこは、ただおが客先のトラブルで2時間くらい通話していたと思っている。",
+      "wrong_answer": "やすひこは、ただおが客先のトラブルで2時間くらい通話していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まきは、なつみがドコモを20年くらい使っていると思っているか。",
+      "correct_answer": "まきは、なつみがドコモを20年くらい使っていることを知らない。",
+      "wrong_answer": "なつみはドコモを20年くらい使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "けいたは、なつみがドコモを20年くらい使っていると思っているか。",
+      "correct_answer": "けいたは、なつみがドコモを20年くらい使っていることを知らない。",
+      "wrong_answer": "けいたは、なつみがドコモを20年くらい使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まきは、けいたのスマホのキャリアがauであると思っているか。",
+      "correct_answer": "まきは、けいたのスマホのキャリアがauであることを知らない。",
+      "wrong_answer": "けいたのスマホのキャリアはauである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なつみは、けいたのスマホのキャリアがauであると思っているか。",
+      "correct_answer": "なつみは、けいたのスマホのキャリアがauであると思っている。",
+      "wrong_answer": "なつみは、けいたのスマホのキャリアがauであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まきは、けいたが就職前まで九州の山の奥に住んでいたと思っているか。",
+      "correct_answer": "まきは、けいたが就職前まで九州の山の奥に住んでいたことを知らない。",
+      "wrong_answer": "けいたは就職前まで九州の山の奥に住んでいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいたは、けいたが就職前まで九州の山の奥に住んでいたと思っているか。",
+      "correct_answer": "けいたは、けいたが就職前まで九州の山の奥に住んでいたと思っている。",
+      "wrong_answer": "けいたは、けいたが就職前まで九州の山の奥に住んでいたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なつみは、まきの弟がワイモバであると思っているか。",
+      "correct_answer": "なつみは、まきの弟がワイモバであることを知らない。",
+      "wrong_answer": "まきの弟はワイモバである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "けいたは、まきの弟がワイモバであると思っているか。",
+      "correct_answer": "けいたは、まきの弟がワイモバであると思っている。",
+      "wrong_answer": "けいたは、まきの弟がワイモバであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ただおは客先のトラブルで何時間くらい通話していたか。",
+        "answer": "ただおは客先のトラブルで2時間くらい通話していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なつみはドコモを何年くらい使っているか。",
+        "answer": "なつみはドコモを20年くらい使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "けいたのスマホのキャリアはどこか。",
+        "answer": "けいたのスマホのキャリアはauである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "けいたはいつまで九州の山の奥に住んでいたか。",
+        "answer": "けいたは就職前まで九州の山の奥に住んでいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まきの弟はどこのキャリアか。",
+        "answer": "まきの弟はワイモバである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "まき",
+        "やすひこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ただおは客先のトラブルで何時間くらい通話していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なつみはドコモを何年くらい使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "けいたのスマホのキャリアはどこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "けいたはいつまで九州の山の奥に住んでいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "なつみ",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まきの弟はどこのキャリアか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいた",
+        "ただお",
+        "まき",
+        "やすひこ"
+      ]
+    }
+  ]
+}

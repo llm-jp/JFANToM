@@ -1,0 +1,669 @@
+{
+  "id": 294,
+  "pattern": "3->2->4->3",
+  "topic": "OS",
+  "subtopics": [
+    "Linux系",
+    "Macintosh（Mac)",
+    "Unix系",
+    "Windows 10",
+    "Windows 7",
+    "Windows 8",
+    "Windows Vista",
+    "Windows XP",
+    "Windows 全般",
+    "Windows系"
+  ],
+  "character_count": 4,
+  "characters": [
+    "しょうた（男性）",
+    "ちさと（女性）",
+    "ひろつぐ（男性）",
+    "りえこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しょうた",
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "しょうた"
+        ]
+      },
+      "members": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "しょうた",
+          "ひろつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しょうた",
+        "ちさと",
+        "ひろつぐ",
+        "りえこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちさと"
+        ]
+      },
+      "members": [
+        "しょうた",
+        "ひろつぐ",
+        "りえこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しょうた（男性）",
+      "text": "ねえ、今日のニュース見た？新しいMacbook Airが発表されたって。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちさと（女性）",
+      "text": "また出るんだ～。この前、M3搭載が出たばかりな気がするけど。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "りえこ（女性）",
+      "text": "私も見たよ。今回はM5だって。進化が早いね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ちさと（女性）",
+      "text": "そうなんだ。私の家にあるのなんてまだintelだよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しょうた（男性）",
+      "text": "それはそれですごいね。M1が搭載された時、Macが純粋にMacになった気がしたもんだよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りえこ（女性）",
+      "text": "今回のAirはAI処理性能がA4よりも4倍って出てた。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ちさと（女性）",
+      "text": "それはすごいね。それにしてもMacのOSって覚えにくいよね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しょうた（男性）",
+      "text": "確かにね。今の最新は「macOS Tahoe」だよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちさと（女性）",
+      "text": "「タホ」？どんな字？",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しょうた（男性）",
+      "text": "ティー、エー、エイチ、オー、イー。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちさと（女性）",
+      "text": "わあ、混乱してきた。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りえこ（女性）",
+      "text": "これもAIを意識した設計になっているだったよね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しょうた（男性）",
+      "text": "そうみたいね。購入資金がないので今回も見送りかな～。あっ、電話がかかってきた。ごめん。席外すね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ちさと（女性）",
+      "text": "行ってらっしゃ～い。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "りえこ（女性）",
+      "text": "私が使っているサブのパソコン。Windows10なんだけどついに今年の10月に延長サポートも切れてしまうんだよね～。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ちさと（女性）",
+      "text": "そっか。あと半年だね。どうするの？",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りえこ（女性）",
+      "text": "いや～、買い替え一択だけど。正直、Windows11に操作性にまだ馴染めてないんだよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ちさと（女性）",
+      "text": "それは分かる！タスクバーが真ん中寄りなのも違和感でしかなかったよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りえこ（女性）",
+      "text": "そうそう。サポート終了しちゃうとウイルス感染怖いからな～。Windows11に慣れていくしかないけど。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ちさと（女性）",
+      "text": "でもさ、Windows10が出た時、「これが最後のOSです。これからWindows10でのアップグレードのみです」みたいなこといってなかったっけ？",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りえこ（女性）",
+      "text": "そうだよね。何か詐欺にあった気分だわ～。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちさと（女性）",
+      "text": "Windows10、安定したよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りえこ（女性）",
+      "text": "そうだよね。私が社会人になってから一番長く付き合ってきたOSだから寂しくなるわ。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちさと（女性）",
+      "text": "Windows10側は無感情だけどね。でもりえこの気持ちはよく分かるわ。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りえこ（女性）",
+      "text": "Windows10の期間にHDDからSSDが主流になったり、メモリ8GB標準から今は16とか32GBが主流になったり、周りの進化もすごかったよね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちさと（女性）",
+      "text": "そう考えるとWindows10、よく時代の変化に対応してくれましたって感じだね。",
+      "subtopic": "Windows 10",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しょうた（男性）",
+      "text": "ただいま～。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちさと（女性）",
+      "text": "お帰り。あっ、ひろつぐも。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひろつぐ（男性）",
+      "text": "何かパソコンの話をしているっと聞いたからきちゃいました。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りえこ（女性）",
+      "text": "大歓迎！",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひろつぐ（男性）",
+      "text": "このパソコン見てよ。10年以上前のパソコンなんだけど、さくさく動いてるでしょ？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちさと（女性）",
+      "text": "本当だ。Windowsではないよね？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しょうた（男性）",
+      "text": "ひろつぐ、ChromeOS Flexを入れてみたんだって。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りえこ（女性）",
+      "text": "あっ、聞いたことある。Googleが無料でしているOSだっけ。Linuxベースの。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひろつぐ（男性）",
+      "text": "早々。Windows11の要件を満たしていないパソコンだったから遊び半分で入れてみた。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちさと（女性）",
+      "text": "使い勝手はどう？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひろつぐ（男性）",
+      "text": "それがインストールして大正解！まず電源を入れてみるよ。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しょうた（男性）",
+      "text": "もう起動したの？10秒もかかってないんじゃない？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひろつぐ（男性）",
+      "text": "そうなんだよ。起動のストレスがないのはいいよね。起動後の画面もシンプルでしょ。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りえこ（女性）",
+      "text": "困ることはないの？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひろつぐ（男性）",
+      "text": "もちろんあるよ。WindowsやAndroidのアプリが利用できなかったりするかね。でもブラウザさえ動作すればできることたくさんあるでしょ？",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りえこ（女性）",
+      "text": "確かにね。私もChromeOSを入れてみようかな。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちさと（女性）",
+      "text": "あっ、みんなごめん。私、これから仕事の打ち合わせだわ。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しょうた（男性）",
+      "text": "お疲れ～。",
+      "subtopic": "Linux系",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しょうた（男性）",
+      "text": "まあITの進歩と共にいろんなOSが出てくるのは当たり前だけど、僕はやっぱりWindowsXPが一番好きだったなあ。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろつぐ（男性）",
+      "text": "分かるわ～。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りえこ（女性）",
+      "text": "私も。自分が働きだした頃のOSっていうこともあるけど、無駄のないシンプルさがよかったよね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しょうた（男性）",
+      "text": "そうだよね。あと動作の軽さ。もちろん今は入っているソフト自体の処理がいったり、昔は無かった画像や動画の処理がたくさんあるからしょうがないけど、当時のWindowsXPの使用要件みたらびっくりするよ。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろつぐ（男性）",
+      "text": "メモリとか要件は今じゃ全く考えられないよね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りえこ（女性）",
+      "text": "SP2が出てからの安定感も抜群だったよね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しょうた（男性）",
+      "text": "まだネット回線が電話回線も主流だった時代だったからWindowsXPはアナログから本格的なデジタル化への最高の橋渡しをしたって感じだよね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "りえこ（女性）",
+      "text": "そうだったよね。周辺機器が変わる度に社内はてんやわんやだったけど、WindowsXPはついてきてくれたよね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ひろつぐ（男性）",
+      "text": "確かにそうだね。XP以上のものはもう出ないんじゃないかなって僕は思っている。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "しょうた（男性）",
+      "text": "ある意味そうかもね。ITが成熟期になっているから新しい技術が出てくるというより、ネットの速度が今より早くなるとか機能性があがるだけって感じだもんね。",
+      "subtopic": "Windows XP",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "りえこ（女性）",
+      "text": "じゃあやっぱりWindowsXP、最高！",
+      "subtopic": "Windows XP",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひろつぐは、しょうたが新しいMacbook Airが発表されたというニュースを見たと思っているか。",
+      "correct_answer": "ひろつぐは、しょうたが新しいMacbook Airが発表されたというニュースを見たことを知らない。",
+      "wrong_answer": "しょうたは、新しいMacbook Airが発表されたというニュースを見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちさとは、しょうたが新しいMacbook Airが発表されたというニュースを見たと思っているか。",
+      "correct_answer": "ちさとは、しょうたが新しいMacbook Airが発表されたというニュースを見たと思っている。",
+      "wrong_answer": "ちさとは、しょうたが新しいMacbook Airが発表されたというニュースを見たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しょうたは、りえこのサブパソコンのOSが、Windows10であると思っているか。",
+      "correct_answer": "しょうたは、りえこのサブパソコンのOSが、Windows10であることを知らない。",
+      "wrong_answer": "りえこのサブパソコンのOSは、Windows10である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りえこは、りえこのサブパソコンのOSが、Windows10であると思っているか。",
+      "correct_answer": "りえこは、りえこのサブパソコンのOSが、Windows10であると思っている。",
+      "wrong_answer": "りえこは、りえこのサブパソコンのOSが、Windows10であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひろつぐは、Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分だと思っているか。",
+      "correct_answer": "ひろつぐは、Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分であることを知らない。",
+      "wrong_answer": "Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちさとは、Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分だと思っているか。",
+      "correct_answer": "ちさとは、Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分であると思っている。",
+      "wrong_answer": "ちさとは、Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しょうたは、りえこが社会人になってから一番長く付き合ってきたOSが、Windows10であると思っているか。",
+      "correct_answer": "しょうたは、りえこが社会人になってから一番長く付き合ってきたOSが、Windows10であることを知らない。",
+      "wrong_answer": "りえこが社会人になってから一番長く付き合ってきたOSは、Windows10である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りえこは、りえこが社会人になってから一番長く付き合ってきたOSが、Windows10であると思っているか。",
+      "correct_answer": "りえこは、りえこが社会人になってから一番長く付き合ってきたOSが、Windows10であると思っている。",
+      "wrong_answer": "りえこは、りえこが社会人になってから一番長く付き合ってきたOSが、Windows10であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちさとは、ひろつぐがWindowsXP以上のOSは出ないと考えていると思っているか。",
+      "correct_answer": "ちさとは、ひろつぐがWindowsXP以上のOSは出ないと思っていることを知らない。",
+      "wrong_answer": "ひろつぐは、WindowsXP以上のOSは出ないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しょうたは、ひろつぐがWindowsXP以上のOSは出ないと考えていると思っているか。",
+      "correct_answer": "しょうたは、ひろつぐがWindowsXP以上のOSは出ないと思っていると思っている。",
+      "wrong_answer": "しょうたは、ひろつぐがWindowsXP以上のOSは出ないと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しょうたは、新しい何が発表されたというニュースを見たか。",
+        "answer": "しょうたは、新しいMacbook Airが発表されたというニュースを見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しょうた",
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りえこのサブパソコンのOSは、何であるか。",
+        "answer": "りえこのサブパソコンのOSは、Windows10である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "Windows10が最後のOSのはずがWindow11が販売されるので、りえこは何に遭ったような気分か。",
+        "answer": "Windows10が最後のOSのはずがWindow11が販売されるので、りえこは詐欺に遭ったような気分だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りえこが何になってから一番長く付き合ってきたOSが、Windows10か。",
+        "answer": "りえこが社会人になってから一番長く付き合ってきたOSは、Windows10である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひろつぐは、Windows何以上のOSは出ないと思っているか。",
+        "answer": "ひろつぐは、WindowsXP以上のOSは出ないと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しょうた",
+        "ひろつぐ",
+        "りえこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しょうたは、新しい何が発表されたというニュースを見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しょうた",
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りえこのサブパソコンのOSは、何であるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "Windows10が最後のOSのはずがWindow11が販売されるので、りえこは何に遭ったような気分か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りえこが何になってから一番長く付き合ってきたOSが、Windows10か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちさと",
+        "りえこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひろつぐは、Windows何以上のOSは出ないと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しょうた",
+        "ひろつぐ",
+        "りえこ"
+      ]
+    }
+  ]
+}

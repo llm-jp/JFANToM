@@ -1,0 +1,642 @@
+{
+  "id": 1750,
+  "pattern": "2->4->5->4",
+  "topic": "ペット",
+  "subtopics": [
+    "げっ歯類、ウサギ",
+    "アクアリウム",
+    "イヌ",
+    "ネコ",
+    "爬虫類、両生類",
+    "鳥類"
+  ],
+  "character_count": 5,
+  "characters": [
+    "さつき（女性）",
+    "のりよし（男性）",
+    "ひでたか（男性）",
+    "しゅう（男性）",
+    "りか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さつき",
+        "のりよし"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しゅう",
+          "りか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "りか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひでたか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "ひでたか",
+        "りか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "りか"
+        ]
+      },
+      "members": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "ひでたか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さつき（女性）",
+      "text": "最近うさぎ飼い始めたんだ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のりよし（男性）",
+      "text": "絶対可愛いじゃん！いいなー。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さつき（女性）",
+      "text": "なんか急に飼いたくなってさ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のりよし（男性）",
+      "text": "そういうときあるよね。おれもペット飼いたいな。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さつき（女性）",
+      "text": "何も飼ってないの？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のりよし（男性）",
+      "text": "今は何も飼ってないね。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さつき（女性）",
+      "text": "今はってことは昔は？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のりよし（男性）",
+      "text": "昔はハムスター3匹飼ってたよ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さつき（女性）",
+      "text": "かわいいだろうねー。大きめだった？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のりよし（男性）",
+      "text": "うちのは小さかったね。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さつき（女性）",
+      "text": "かわいかっただろうなぁ。ハムスターって育てやすいの？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のりよし（男性）",
+      "text": "うん、育てやすかったよ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しゅう（男性）",
+      "text": "なんの話してたの？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りか（女性）",
+      "text": "ちょっと聞こえてたよ！",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さつき（女性）",
+      "text": "そうそう、ペットの話してたんだよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のりよし（男性）",
+      "text": "二人はペット飼ってる？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りか（女性）",
+      "text": "うちは犬飼ってるよー。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しゅう（男性）",
+      "text": "僕も犬飼ってる！サクラっていう雌犬だよ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さつき（女性）",
+      "text": "そうなんだ、犬も可愛いよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しゅう（男性）",
+      "text": "うんうん。すごく人懐っこいんだよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のりよし（男性）",
+      "text": "ふたりの犬に会ってみたいなぁ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りか（女性）",
+      "text": "ごめん、うちの子は吠えるんだよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さつき（女性）",
+      "text": "そうなんだ。警戒心強い？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りか（女性）",
+      "text": "結構強めだね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のりよし（男性）",
+      "text": "犬にも色んな性格があるんだね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひでたか（男性）",
+      "text": "盛り上がってるね！",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "のりよし（男性）",
+      "text": "ひでたかはなにかペット飼ってる？",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひでたか（男性）",
+      "text": "うちは猫。一匹だけどね。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りか（女性）",
+      "text": "猫か！ちょっと苦手かも。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひでたか（男性）",
+      "text": "そうなんだ！なんで？",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りか（女性）",
+      "text": "昔噛まれたことがあってさ。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さつき（女性）",
+      "text": "私と一緒じゃん！",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りか（女性）",
+      "text": "結構トラウマなんだよね。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しゅう（男性）",
+      "text": "一回そういうのあると結構怖くなるよね。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りか（女性）",
+      "text": "そうなんだよね。ひでたかの猫はどう？",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひでたか（男性）",
+      "text": "噛まれたことないよ！うちのこは甘えんぼなんだ。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りか（女性）",
+      "text": "それはかわいいかも。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さつき（女性）",
+      "text": "いつかトラウマなくなったらいいよね。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りか（女性）",
+      "text": "そうなんだよ。おっと、塾だしそろそろいくね。",
+      "subtopic": "ネコ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さつき（女性）",
+      "text": "またねー！",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のりよし（男性）",
+      "text": "他になにか飼ってるペットがいる人は？",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひでたか（男性）",
+      "text": "うち爬虫類も飼ってるよ。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しゅう（男性）",
+      "text": "すごい！何飼ってるの？",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひでたか（男性）",
+      "text": "トカゲを飼ってるんだ。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しゅう（男性）",
+      "text": "すごい！大きい？",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひでたか（男性）",
+      "text": "結構大型な方かも。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のりよし（男性）",
+      "text": "珍しいよね。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さつき（女性）",
+      "text": "確かに。飼ってる人少ないイメージ。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひでたか（男性）",
+      "text": "確かにそうかもね。同じペット仲間はいるっちゃいるけどね。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さつき（女性）",
+      "text": "そうなんだ。今度トカゲ、触ってみたいな。",
+      "subtopic": "爬虫類、両生類",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひでたかは、さつきが最近うさぎを飼い始めたと思っているか。",
+      "correct_answer": "ひでたかは、さつきが最近うさぎを飼い始めたことを知らない。",
+      "wrong_answer": "さつきは最近、うさぎを飼い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さつきは、さつきが最近うさぎを飼い始めたと思っているか。",
+      "correct_answer": "さつきは、さつきが最近うさぎを飼い始めたと思っている。",
+      "wrong_answer": "さつきは、さつきが最近うさぎを飼い始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひでたかは、のりよしが昔ハムスターを3匹飼っていたと思っているか。",
+      "correct_answer": "ひでたかは、のりよしが昔ハムスターを3匹飼っていたことを知らない。",
+      "wrong_answer": "のりよしは昔、ハムスターを3匹飼っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のりよしは、のりよしが昔ハムスターを3匹飼っていたと思っているか。",
+      "correct_answer": "のりよしは、のりよしが昔ハムスターを3匹飼っていたと思っている。",
+      "wrong_answer": "のりよしは、のりよしが昔ハムスターを3匹飼っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひでたかは、しゅうがサクラという名前の雌犬を飼っていると思っているか。",
+      "correct_answer": "ひでたかは、しゅうがサクラという名前の雌犬を飼っていることを知らない。",
+      "wrong_answer": "しゅうはサクラという名前の雌犬を飼っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "のりよしは、しゅうがサクラという名前の雌犬を飼っていると思っているか。",
+      "correct_answer": "のりよしは、しゅうがサクラという名前の雌犬を飼っていると思っている。",
+      "wrong_answer": "のりよしは、しゅうがサクラという名前の雌犬を飼っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひでたかは、りかが飼っている犬が警戒心が強くて吠えると思っているか。",
+      "correct_answer": "ひでたかは、りかが飼っている犬は警戒心が強くて吠えることを知らない。",
+      "wrong_answer": "りかが飼っている犬は、警戒心が強くて吠える。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "さつきは、りかが飼っている犬が警戒心が強くて吠えると思っているか。",
+      "correct_answer": "さつきは、りかが飼っている犬は警戒心が強くて吠えると思っている。",
+      "wrong_answer": "さつきは、りかが飼っている犬は警戒心が強くて吠えることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "りかは、ひでたかが大型のトカゲを飼っていると思っているか。",
+      "correct_answer": "りかは、ひでたかが大型のトカゲを飼っていることを知らない。",
+      "wrong_answer": "ひでたかは大型のトカゲを飼っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のりよしは、ひでたかが大型のトカゲを飼っていると思っているか。",
+      "correct_answer": "のりよしは、ひでたかが大型のトカゲを飼っていると思っている。",
+      "wrong_answer": "のりよしは、ひでたかが大型のトカゲを飼っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さつきは最近、どの動物を飼い始めたか。",
+        "answer": "さつきは最近、うさぎを飼い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "のりよしは昔、ハムスターを何匹飼っていたか。",
+        "answer": "のりよしは昔、ハムスターを3匹飼っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しゅうは何という名前の雌犬を飼っているか。",
+        "answer": "しゅうはサクラという名前の雌犬を飼っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りかが飼っている犬は、警戒心が強くてどうするか。",
+        "answer": "りかが飼っている犬は、警戒心が強くて吠える。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひでたかは大型のどの爬虫類を飼っているか。",
+        "answer": "ひでたかは大型のトカゲを飼っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "ひでたか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さつきは最近、どの動物を飼い始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "のりよしは昔、ハムスターを何匹飼っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "のりよし"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しゅうは何という名前の雌犬を飼っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りかが飼っている犬は、警戒心が強くてどうするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひでたかは大型のどの爬虫類を飼っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さつき",
+        "しゅう",
+        "のりよし",
+        "ひでたか"
+      ]
+    }
+  ]
+}

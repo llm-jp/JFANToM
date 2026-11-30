@@ -1,0 +1,688 @@
+{
+  "id": 1542,
+  "pattern": "2->4->5",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 5,
+  "characters": [
+    "しの（女性）",
+    "ひろのぶ（男性）",
+    "まき（女性）",
+    "すぐる（男性）",
+    "りゅうと（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しの",
+          "ひろのぶ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しの",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "すぐる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しの",
+        "すぐる",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "まき（女性）",
+      "text": "やっと、学祭で上映する映画のシーン全部撮り終わったね。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りゅうと（男性）",
+      "text": "長かったけど、いい感じに撮れたと思う。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まき（女性）",
+      "text": "あとは編集だね、どのソフト使う？",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りゅうと（男性）",
+      "text": "俺はAdobe Premiere Pro使うつもり。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まき（女性）",
+      "text": "やっぱそれ使うよね、学校でも触ったし。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りゅうと（男性）",
+      "text": "カット編集とかタイムライン操作がやりやすいんだよね。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "まき（女性）",
+      "text": "iMovieでもできるけど、細かい調整はちょっと大変だった。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りゅうと（男性）",
+      "text": "色味とかも調整したいしね。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "まき（女性）",
+      "text": "今回、夕方のシーンちょっと暗かったよね。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りゅうと（男性）",
+      "text": "うん、カラー補正で明るくできると思う。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まき（女性）",
+      "text": "カットのつなぎもテンポよくしたいな。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りゅうと（男性）",
+      "text": "無駄な間はカットして、流れ重視でいこう。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まき（女性）",
+      "text": "オープニングもちゃんと作りたい。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りゅうと（男性）",
+      "text": "テロップ入れるならAfter Effectsも使う？",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まき（女性）",
+      "text": "そこまで凝る？でもちょっとやってみたいかも。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りゅうと（男性）",
+      "text": "学祭で流すなら、最初の掴み大事だしね。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まき（女性）",
+      "text": "確かに、最初で興味持ってもらいたい。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "りゅうと（男性）",
+      "text": "編集、今週中には一回形にしたいな。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まき（女性）",
+      "text": "じゃあラフ版作って、みんなでチェックしよ。",
+      "subtopic": "画像処理、制作",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しの（女性）",
+      "text": "お疲れー、進んでる？",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まき（女性）",
+      "text": "ちょうど今、どうするか話してた。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひろのぶ（男性）",
+      "text": "音声と音楽の話もそろそろ詰めたいね。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りゅうと（男性）",
+      "text": "いいタイミング、どんな感じにする？",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひろのぶ（男性）",
+      "text": "セリフのノイズはAudacityで処理する予定。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りゅうと（男性）",
+      "text": "あれ使いやすいよね。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しの（女性）",
+      "text": "BGMは明るめのアコースティック系がいいかなと思ってる。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まき（女性）",
+      "text": "学祭っぽい雰囲気に合いそうだね。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しの（女性）",
+      "text": "フリー音源サイトから探す予定だよ。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まき（女性）",
+      "text": "YouTubeオーディオライブラリとか？",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しの（女性）",
+      "text": "あとDOVA-SYNDROMEも見てる。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まき（女性）",
+      "text": "シーンごとに曲変える感じ？",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しの（女性）",
+      "text": "メインは1曲で、場面によって少し変える感じかな。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りゅうと（男性）",
+      "text": "エンディングはちょっと印象残るやつがいいね。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しの（女性）",
+      "text": "そこは少ししっとり系にするつもり。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まき（女性）",
+      "text": "メリハリついて良さそう。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろのぶ（男性）",
+      "text": "音量バランスもちゃんと調整しないとね。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りゅうと（男性）",
+      "text": "セリフ聞こえないと意味ないし。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろのぶ（男性）",
+      "text": "一回仮で合わせてみるよ。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まき（女性）",
+      "text": "完成楽しみになってきた。",
+      "subtopic": "音声、音楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "すぐる（男性）",
+      "text": "バイト終わったー、進捗どう？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りゅうと（男性）",
+      "text": "ちょうど今、その話してたとこ。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "すぐる（男性）",
+      "text": "そろそろデータ共有どうするか決めない？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しの（女性）",
+      "text": "確かに。動画ファイル重いよね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まき（女性）",
+      "text": "USBで渡すのはちょっと面倒かも。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りゅうと（男性）",
+      "text": "クラウド使うのはどう？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "すぐる（男性）",
+      "text": "Googleドライブならみんな使えると思う。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひろのぶ（男性）",
+      "text": "共有フォルダ作れば一括管理できるしね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しの（女性）",
+      "text": "iPhoneでもそのまま見れる？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "すぐる（男性）",
+      "text": "アプリ入れれば問題ないよ。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りゅうと（男性）",
+      "text": "Dropboxも似た感じで使えるよね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひろのぶ（男性）",
+      "text": "iCloud Driveもありかも、Apple同士だし。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "すぐる（男性）",
+      "text": "でも容量考えるとGoogleドライブが無難かな。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "りゅうと（男性）",
+      "text": "確かに無料枠もそこそこあるし。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ひろのぶ（男性）",
+      "text": "P2Pで直接共有する方法もあるけど。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しの（女性）",
+      "text": "設定ちょっと面倒そうじゃない？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "まき（女性）",
+      "text": "そうだよね、今回はクラウドでいいと思う。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "すぐる（男性）",
+      "text": "じゃあフォルダ作ってリンク共有しよう。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "まき（女性）",
+      "text": "編集データもそこに入れていく感じで。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "りゅうと（男性）",
+      "text": "後でみんなアプリ入れておこう。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しのは、りゅうとが編集にAdobe Premiere Pro使うつもりであると思っているか。",
+      "correct_answer": "しのは、りゅうと編集にAdobe Premiere Pro使うつもりであることを知らない。",
+      "wrong_answer": "りゅうとは、編集にAdobe Premiere Pro使うつもりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "すぐるは、りゅうとが編集にAdobe Premiere Pro使うつもりであると思っているか。",
+      "correct_answer": "すぐるは、りゅうと編集にAdobe Premiere Pro使うつもりであることを知らない。",
+      "wrong_answer": "すぐるは、りゅうと編集にAdobe Premiere Pro使うつもりであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひろのぶは、まきが今回、夕方のシーンがちょっと暗かったと考えていると思っているか。",
+      "correct_answer": "ひろのぶは、まきが今回、夕方のシーンがちょっと暗かったと思っていることを知らない。",
+      "wrong_answer": "まきは、今回、夕方のシーンがちょっと暗かったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しのは、まきが今回、夕方のシーンがちょっと暗かったと考えていると思っているか。",
+      "correct_answer": "しのは、まきが今回、夕方のシーンがちょっと暗かったと思っていることを知らない。",
+      "wrong_answer": "しのは、まきが今回、夕方のシーンがちょっと暗かったと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "すぐるは、しのがBGMは明るめのアコースティック系がいいと考えていると思っているか。",
+      "correct_answer": "すぐるは、しのがBGMは明るめのアコースティック系がいいと思っていることを知らない。",
+      "wrong_answer": "しのは、BGMは明るめのアコースティック系がいいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まきは、しのがBGMは明るめのアコースティック系がいいと考えていると思っているか。",
+      "correct_answer": "まきは、しのがBGMは明るめのアコースティック系がいいと思っていると思っている。",
+      "wrong_answer": "まきは、しのがBGMは明るめのアコースティック系がいいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "すぐるは、りゅうとがエンディングはちょっと印象に残る曲がいいと考えていると思っているか。",
+      "correct_answer": "すぐるは、りゅうとがエンディングはちょっと印象に残る曲がいいと思っていることを知らない。",
+      "wrong_answer": "りゅうとは、エンディングはちょっと印象に残る曲がいいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひろのぶは、りゅうとがエンディングはちょっと印象に残る曲がいいと考えていると思っているか。",
+      "correct_answer": "ひろのぶは、りゅうとがエンディングはちょっと印象に残る曲がいいと思っていると思っている。",
+      "wrong_answer": "ひろのぶは、りゅうとがエンディングはちょっと印象に残る曲がいいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しのは、まきがオープニングもちゃんと作りたいと考えていると思っているか。",
+      "correct_answer": "しのは、まきがオープニングもちゃんと作りたいと思っていることを知らない。",
+      "wrong_answer": "まきは、オープニングもちゃんと作りたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "すぐるは、まきがオープニングもちゃんと作りたいと考えていると思っているか。",
+      "correct_answer": "すぐるは、まきがオープニングもちゃんと作りたいと思っていることを知らない。",
+      "wrong_answer": "すぐるは、まきがオープニングもちゃんと作りたいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りゅうとが、編集に使おうとしているのはなにか。",
+        "answer": "りゅうとは、編集にAdobe Premiere Pro使うつもりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まきが、今回、シーンでちょっと暗かったと思っているのは、どこか。",
+        "answer": "まきは、今回、夕方のシーンがちょっと暗かったと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しのが、明るめのアコースティック系がいいと思っているのはなにか。",
+        "answer": "しのは、BGMは明るめのアコースティック系がいいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しの",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りゅうとが、ちょっと印象に残る曲がいいと思っている場所はどこか。",
+        "answer": "りゅうとは、エンディングはちょっと印象に残る曲がいいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しの",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まきが、ちゃんと作りたいと思っている箇所はどこか。",
+        "answer": "まきは、オープニングもちゃんと作りたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りゅうとが、編集に使おうとしているのはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まきが、今回、シーンでちょっと暗かったと思っているのは、どこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しのが、明るめのアコースティック系がいいと思っているのはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しの",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りゅうとが、ちょっと印象に残る曲がいいと思っている場所はどこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しの",
+        "ひろのぶ",
+        "まき",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まきが、ちゃんと作りたいと思っている箇所はどこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "りゅうと"
+      ]
+    }
+  ]
+}

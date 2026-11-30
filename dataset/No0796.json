@@ -1,0 +1,698 @@
+{
+  "id": 796,
+  "pattern": "3->4->3",
+  "topic": "バイク",
+  "subtopics": [
+    "カスタマイズ",
+    "中古車",
+    "新車",
+    "車検、メンテナンス",
+    "運転免許"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ゆうま（男性）",
+    "たかあき（男性）",
+    "さとみ（女性）",
+    "さおり（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さおり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さおり",
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "さおり"
+        ]
+      },
+      "members": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかあき（男性）",
+      "text": "この前さ、中古のバイク買った友達がちょっと失敗したって言ってたよ。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さとみ（女性）",
+      "text": "どんな失敗？",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかあき（男性）",
+      "text": "納車してすぐエンジンかかりにくかったらしい。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆうま（男性）",
+      "text": "それ焦るよね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さとみ（女性）",
+      "text": "バッテリー弱ってたのかな。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たかあき（男性）",
+      "text": "そうみたい。結局バッテリー交換したって。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さとみ（女性）",
+      "text": "中古だとそういうこともあるんだね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆうま（男性）",
+      "text": "俺の知り合い、シートが合わなくて後悔してたよ。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さとみ（女性）",
+      "text": "サイズ合わないと長距離つらそう。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかあき（男性）",
+      "text": "試乗できないと分からない部分あるよね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ゆうま（男性）",
+      "text": "ライトが思ったより暗かったって人もいた。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかあき（男性）",
+      "text": "夜走るとき困るね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さとみ（女性）",
+      "text": "中古なら音も気になりそう。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかあき（男性）",
+      "text": "マフラー変わってたりすることあるしね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ゆうま（男性）",
+      "text": "前のカスタム残ってたりするし。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかあき（男性）",
+      "text": "でも掘り出し物あるって聞くよ。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ゆうま（男性）",
+      "text": "うんうん、状態いいのに安いのとかね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかあき（男性）",
+      "text": "タイミング良いとかなりお得らしいよ。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さとみ（女性）",
+      "text": "そういうの見つけられたら嬉しいね。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ゆうま（男性）",
+      "text": "中古は運もあるってことだな。",
+      "subtopic": "中古車",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さおり（女性）",
+      "text": "あれ、バイクの話してる？",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さとみ（女性）",
+      "text": "そうそう、ちょうどしてたところ。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さおり（女性）",
+      "text": "私さ、最近教習所通い始めたんだ。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかあき（男性）",
+      "text": "お、とうとう通い始めたか！何の免許？",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さおり（女性）",
+      "text": "普通二輪。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆうま（男性）",
+      "text": "教習どう？難しい？",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さおり（女性）",
+      "text": "最初クラッチ操作がちょっと難しかった。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかあき（男性）",
+      "text": "やっぱりそこ戸惑うんだね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さおり（女性）",
+      "text": "でもだいぶ慣れてきたよ。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆうま（男性）",
+      "text": "一本橋とかやった？",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さおり（女性）",
+      "text": "やった、やった。めっちゃ緊張した。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さとみ（女性）",
+      "text": "あれ落ちると焦るよね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さおり（女性）",
+      "text": "あとスラロームもスピードあって怖かった。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかあき（男性）",
+      "text": "慣れるまでは大変だよね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ゆうま（男性）",
+      "text": "教習、どのくらい通う予定？",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さおり（女性）",
+      "text": "順調なら来月には卒検だって。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ゆうま（男性）",
+      "text": "意外と早いね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さおり（女性）",
+      "text": "取れたらみんなでツーリング行きたいな。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さとみ（女性）",
+      "text": "行こう、行こう。楽しそう。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ゆうま（男性）",
+      "text": "免許取れたら世界広がるよね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さおり（女性）",
+      "text": "あ、私会議あるから、先に向かうね。",
+      "subtopic": "運転免許",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さとみ（女性）",
+      "text": "そういえばバイクって見た目のカスタムも楽しいよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆうま（男性）",
+      "text": "分かる。カラー変えるだけでも印象変わる。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかあき（男性）",
+      "text": "俺、デカール貼るの気になってる。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さとみ（女性）",
+      "text": "ステッカー系？",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たかあき（男性）",
+      "text": "そうそう、ワンポイントで入れるやつ。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さとみ（女性）",
+      "text": "タンクパッド付ける人も多いよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たかあき（男性）",
+      "text": "見た目ちょっとスポーティーになるよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ゆうま（男性）",
+      "text": "ミラー変えるのも人気らしいよ。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかあき（男性）",
+      "text": "丸ミラーからバーエンドミラーにする人もいるよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さとみ（女性）",
+      "text": "雰囲気かなり変わりそう。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆうま（男性）",
+      "text": "グリップも色付きとかあるよ。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たかあき（男性）",
+      "text": "小さい部分だけど意外と目立つよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "さとみ（女性）",
+      "text": "私、シートの色変えてみたいな。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "たかあき（男性）",
+      "text": "おしゃれになりそう。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ゆうま（男性）",
+      "text": "バイクって少し変えるだけで個性出るよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "たかあき（男性）",
+      "text": "そうそう、同じ車種でも全然違って見える。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "さとみ（女性）",
+      "text": "自分だけの感じ出せるのいいよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "ゆうま（男性）",
+      "text": "見た目カスタムは気軽にできるからいいね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "たかあき（男性）",
+      "text": "少しずつ変えていくの楽しそう。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "さとみ（女性）",
+      "text": "完成形想像するのも楽しいね。",
+      "subtopic": "カスタマイズ",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さおりは、たかあきの友達がこの前、中古のバイクを買ったと思っているか。",
+      "correct_answer": "さおりは、たかあきの友達がこの前、中古のバイクを買ったことを知らない。",
+      "wrong_answer": "たかあきの友達はこの前、中古のバイクを買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さとみは、たかあきの友達がこの前、中古のバイクを買ったと思っているか。",
+      "correct_answer": "さとみは、たかあきの友達がこの前、中古のバイクを買ったと思っている。",
+      "wrong_answer": "さとみは、たかあきの友達がこの前、中古のバイクを買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さおりは、たかあきの友達がバイクのバッテリーを交換したと思っているか。",
+      "correct_answer": "さおりは、たかあきの友達がバイクのバッテリーを交換したことを知らない。",
+      "wrong_answer": "たかあきの友達はバイクのバッテリーを交換した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たかあきは、たかあきの友達がバイクのバッテリーを交換したと思っているか。",
+      "correct_answer": "たかあきは、たかあきの友達がバイクのバッテリーを交換したと思っている。",
+      "wrong_answer": "たかあきは、たかあきの友達がバイクのバッテリーを交換したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さおりは、ゆうまの知り合いがシートが合わなくて後悔していたと思っているか。",
+      "correct_answer": "さおりは、ゆうまの知り合いがシートが合わなくて後悔していたことを知らない。",
+      "wrong_answer": "ゆうまの知り合いはシートが合わなくて後悔していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかあきは、ゆうまの知り合いがシートが合わなくて後悔していたと思っているか。",
+      "correct_answer": "たかあきは、ゆうまの知り合いがシートが合わなくて後悔していたと思っている。",
+      "wrong_answer": "たかあきは、ゆうまの知り合いがシートが合わなくて後悔していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さおりは、たかあきがワンポイントで入れるステッカー系のデカールを貼るのが気になっていると思っているか。",
+      "correct_answer": "さおりは、たかあきがワンポイントで入れるステッカー系のデカールを貼るのが気になっていることを知らない。",
+      "wrong_answer": "たかあきはワンポイントで入れるステッカー系のデカールを貼るのが気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ゆうまは、たかあきがワンポイントで入れるステッカー系のデカールを貼るのが気になっていると思っているか。",
+      "correct_answer": "ゆうまは、たかあきがワンポイントで入れるステッカー系のデカールを貼るのが気になっていると思っている。",
+      "wrong_answer": "ゆうまは、たかあきがワンポイントで入れるステッカー系のデカールを貼るのが気になっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さおりは、さとみがシートの色を変えてみたいと考えていると思っているか。",
+      "correct_answer": "さおりは、さとみがシートの色を変えてみたいと考えていることを知らない。",
+      "wrong_answer": "さとみはシートの色を変えてみたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さとみは、さとみがシートの色を変えてみたいと考えていると思っているか。",
+      "correct_answer": "さとみは、さとみがシートの色を変えてみたいと考えていると思っている。",
+      "wrong_answer": "さとみは、さとみがシートの色を変えてみたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "たかあきの友達はこの前、中古の何を買ったか。",
+        "answer": "たかあきの友達はこの前、中古のバイクを買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかあきの友達はバイクの何を交換したか。",
+        "answer": "たかあきの友達はバイクのバッテリーを交換した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ゆうまの知り合いは何が合わなくて後悔していたか。",
+        "answer": "ゆうまの知り合いはシートが合わなくて後悔していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかあきはワンポイントで入れる何系のデカールを貼るのが気になっているか。",
+        "answer": "たかあきはワンポイントで入れるステッカー系のデカールを貼るのが気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さとみはシートの何を変えてみたいと考えているか。",
+        "answer": "さとみはシートの色を変えてみたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "たかあきの友達はこの前、中古の何を買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかあきの友達はバイクの何を交換したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ゆうまの知り合いは何が合わなくて後悔していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかあきはワンポイントで入れる何系のデカールを貼るのが気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さとみはシートの何を変えてみたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "たかあき",
+        "ゆうま"
+      ]
+    }
+  ]
+}

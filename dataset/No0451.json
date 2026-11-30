@@ -1,0 +1,610 @@
+{
+  "id": 451,
+  "pattern": "3->5",
+  "topic": "データベース",
+  "subtopics": [
+    "Microsoft Access",
+    "MySQL",
+    "Oracle",
+    "PostgreSQL",
+    "SQL Server"
+  ],
+  "character_count": 5,
+  "characters": [
+    "そうや（男性）",
+    "まきこ（女性）",
+    "あきのぶ（男性）",
+    "みつや（男性）",
+    "あさひ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まきこ",
+          "みつや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきのぶ",
+        "あさひ",
+        "そうや",
+        "まきこ",
+        "みつや"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきのぶ（男性）",
+      "text": "だめだー、もうだめだー。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あさひ（男性）",
+      "text": "どうしたよ？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきのぶ（男性）",
+      "text": "聞いてくれる？今日さ、ORACLE MASTERを受験してきたのよ。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "そうや（男性）",
+      "text": "おー、おつかれ！どうだった？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あきのぶ（男性）",
+      "text": "落ちたー。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "そうや（男性）",
+      "text": "そりゃご愁傷さま。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あさひ（男性）",
+      "text": "どのランク受けたの？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あきのぶ（男性）",
+      "text": "ゴールド。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "そうや（男性）",
+      "text": "おー、頑張ってるじゃん。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あさひ（男性）",
+      "text": "今回、初めて受けたの？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきのぶ（男性）",
+      "text": "そうだけど。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あさひ（男性）",
+      "text": "そっかそっか。仕事しながらだと勉強時間とりづらいもんな。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきのぶ（男性）",
+      "text": "フォローありがとう、傷ついた心に染みるー。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あさひ（男性）",
+      "text": "そうやは受けたことある？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "そうや（男性）",
+      "text": "うん。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あさひ（男性）",
+      "text": "どこまでとった？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "そうや（男性）",
+      "text": "プラチナ。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あさひ（男性）",
+      "text": "すっげー。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきのぶ（男性）",
+      "text": "わお、後光がさして見える。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "そうや（男性）",
+      "text": "持ち上げても何も出んぞ。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あさひ（男性）",
+      "text": "いやいやいや、プラチナは間違いなしにすごいレベルだ。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あきのぶ（男性）",
+      "text": "そういうあさひはどうなん？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あさひ（男性）",
+      "text": "入社した年にシルバーSQLとったところで止まってる。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきのぶ（男性）",
+      "text": "一発合格できた？",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あさひ（男性）",
+      "text": "一応ね。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "そうや（男性）",
+      "text": "すごいじゃん。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あさひ（男性）",
+      "text": "当時、部門で資格取得補助が出たから、必死こいて勉強した。",
+      "subtopic": "Oracle",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まきこ（女性）",
+      "text": "ねー差し入れ買ってきたよー。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みつや（男性）",
+      "text": "残業お疲れさん！",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あきのぶ（男性）",
+      "text": "やった！差し入れ！",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あさひ（男性）",
+      "text": "サンキューな。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "みつや（男性）",
+      "text": "リポビタンＤだけどいい？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "そうや（男性）",
+      "text": "残業のお供に最高なやつ！",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まきこ（女性）",
+      "text": "それで、作業進んでるの？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あさひ（男性）",
+      "text": "まだ全然。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきのぶ（男性）",
+      "text": "SQL Serverってさ、MySQLよりもむずくない？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "みつや（男性）",
+      "text": "そうか？まきこもそう思う？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まきこ（女性）",
+      "text": "ごめん、私そもそもSQL Server自体触ったことないわ。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あさひ（男性）",
+      "text": "え、そうなの？データベースのスペシャリストじゃなかったっけ？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まきこ（女性）",
+      "text": "同じRDBMSでも、私、DB2のほうだから。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あきのぶ（男性）",
+      "text": "何が違うの？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みつや（男性）",
+      "text": "作ってる会社がそもそも違うよ。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まきこ（女性）",
+      "text": "そうそう、DB2はIBM。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "そうや（男性）",
+      "text": "SQL Serverはマイクロソフトな。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みつや（男性）",
+      "text": "大手のデータベース製品を比較したら、SQL ServerはGUIが比較的充実してて使いやすいってイメージだけどな。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきのぶ（男性）",
+      "text": "いやー、でもさ触るときにメーカーまで意識する？",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まきこ（女性）",
+      "text": "するよ、思想がそもそも違うからね。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あさひ（男性）",
+      "text": "思想！",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "そうや（男性）",
+      "text": "俺はそれ、すげーわかる。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あさひ（男性）",
+      "text": "そうやもデータベース強いもんな。",
+      "subtopic": "SQL Server",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まきこは、あきのぶが今日、ORACLE MASTERを受験して落ちたと思っているか。",
+      "correct_answer": "まきこは、あきのぶが今日、ORACLE MASTERを受験して落ちたことを知らない。",
+      "wrong_answer": "あきのぶは、ORACLE MASTERを受験して落ちた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あさひは、あきのぶが今日、ORACLE MASTERを受験して落ちたと思っているか。",
+      "correct_answer": "あさひは、あきのぶが今日、ORACLE MASTERを受験して落ちたと思っている。",
+      "wrong_answer": "あさひは、あきのぶが今日、ORACLE MASTERを受験して落ちたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まきこは、あきのぶが、ORACLE MASTERのゴールドランクを受けたと思っているか。",
+      "correct_answer": "まきこは、あきのぶが、ORACLE MASTERのゴールドランクを受けたことを知らない。",
+      "wrong_answer": "あきのぶは、ORACLE MASTERのゴールドランクを受けた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あさひは、あきのぶが、ORACLE MASTERのゴールドランクを受けたと思っているか。",
+      "correct_answer": "あさひは、あきのぶが、ORACLE MASTERのゴールドランクを受けたと思っている。",
+      "wrong_answer": "あさひは、あきのぶが、ORACLE MASTERのゴールドランクを受けたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まきこは、そうやが、ORACLE MASTERのプラチナランクをとっていると思っているか。",
+      "correct_answer": "まきこは、そうやが、ORACLE MASTERのプラチナランクをとっていることを知らない。",
+      "wrong_answer": "そうやは、ORACLE MASTERのプラチナランクをとっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "そうやは、そうやが、ORACLE MASTERのプラチナランクをとっていると思っているか。",
+      "correct_answer": "そうやは、そうやが、ORACLE MASTERのプラチナランクをとっていると思っている。",
+      "wrong_answer": "そうやは、そうやが、ORACLE MASTERのプラチナランクをとっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まきこは、あさひが、入社した年にORACLE MASTERのシルバーSQLとったと思っているか。",
+      "correct_answer": "まきこは、あさひが、入社した年にORACLE MASTERのシルバーSQLとったことを知らない。",
+      "wrong_answer": "あさひは、入社した年にORACLE MASTERのシルバーSQLとった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みつやは、あさひが、入社した年にORACLE MASTERのシルバーSQLとったと思っているか。",
+      "correct_answer": "みつやは、あさひが、入社した年にORACLE MASTERのシルバーSQLとったことを知らない。",
+      "wrong_answer": "みつやは、あさひが、入社した年にORACLE MASTERのシルバーSQLとったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まきこは、あさひが、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をしたと思っているか。",
+      "correct_answer": "まきこは、あさひが、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をしたことを知らない。",
+      "wrong_answer": "あさひは、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あさひは、あさひが、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をしたと思っているか。",
+      "correct_answer": "あさひは、あさひが、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をしたと思っている。",
+      "wrong_answer": "あさひは、あさひが、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をしたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきのぶが今日受験して落ちたのは何か。",
+        "answer": "あきのぶは、ORACLE MASTERを受験して落ちた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきのぶが受けたのは、ORACLE MASTERの何ランクか。",
+        "answer": "あきのぶは、ORACLE MASTERのゴールドランクを受けた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "そうやがとっているのは、ORACLE MASTERの何ランクか。",
+        "answer": "そうやは、ORACLE MASTERのプラチナランクをとっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あさひは、いつORACLE MASTERのシルバーSQLとったか。",
+        "answer": "あさひは、入社した年にORACLE MASTERのシルバーSQLとった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あさひが当時、必死にORACLE MASTERの勉強をしたのは、部門で何の補助が出たからか。",
+        "answer": "あさひは、当時、部門で資格取得補助が出たから、必死にORACLE MASTERの勉強をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきのぶが今日受験して落ちたのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきのぶが受けたのは、ORACLE MASTERの何ランクか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "そうやがとっているのは、ORACLE MASTERの何ランクか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あさひは、いつORACLE MASTERのシルバーSQLとったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あさひが当時、必死にORACLE MASTERの勉強をしたのは、部門で何の補助が出たからか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "あさひ",
+        "そうや"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": 599,
+  "pattern": "3->5->3",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "はやと（男性）",
+    "とうご（男性）",
+    "わこ（女性）",
+    "むねよし（男性）",
+    "ただお（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "とうご",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ただお",
+          "むねよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ただお",
+        "とうご",
+        "はやと",
+        "むねよし",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "とうご",
+          "むねよし"
+        ]
+      },
+      "members": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "とうご（男性）",
+      "text": "この間さ、同僚に、スマホのブラウザ何なんですか？って聞かれたんだ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "はやと（男性）",
+      "text": "ふーん。で、何使ってんの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "とうご（男性）",
+      "text": "俺のスマホiPhoneなんだけど、デフォルトで実装されてるやつ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "わこ（女性）",
+      "text": "ってことはSafariだね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "とうご（男性）",
+      "text": "その質問されるまで、ブラウザのことなんか考えたことなかったんだけどさ。Safariってどんなブラウザなの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "わこ（女性）",
+      "text": "Appleが開発してるから、iPhoneに最適化されてるんだよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "とうご（男性）",
+      "text": "へぇー。どんなとこが最適化されてるの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わこ（女性）",
+      "text": "動作が早くて軽かったり、iCloud連携の利便性が高いように設計されてるんだよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はやと（男性）",
+      "text": "そうなんだ！ブラウザって何でも一緒と思ってたけど、そんなことないんだね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "わこ（女性）",
+      "text": "私はパソコンがMacなのね。連携させることが多いから、Safari一択だなぁ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はやと（男性）",
+      "text": "ほぉー。デメリットはあるの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "わこ（女性）",
+      "text": "うーん。拡張機能が少し物足りなく感じるかなぁ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "とうご（男性）",
+      "text": "後輩にSafariはセキュリティとかプライバシーが強いのがいい点ですよね、って言われたんだけど、それはどういうこと？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "わこ（女性）",
+      "text": "トラッキング防止機能が標準でオンになってるからかな？オンにしてると広告を制限してくれたりするよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はやと（男性）",
+      "text": "へぇー。知らなかった！",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "わこ（女性）",
+      "text": "興味ないと違いを調べたりしないよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "とうご（男性）",
+      "text": "いやぁ、教えてくれてサンキュー！",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "わこ（女性）",
+      "text": "いえいえ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ただお（男性）",
+      "text": "お待たせー！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "むねよし（男性）",
+      "text": "遅れてごめん！今何の話してたの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "わこ（女性）",
+      "text": "大丈夫、ちょっとブラウザの話してただけだから。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ただお（男性）",
+      "text": "ブラウザかー。そういえば、俺、最近パソコンに合わせて、スマホのブラウザもGoogleChromeに設定し直したんだよな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わこ（女性）",
+      "text": "へぇ。どう？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ただお（男性）",
+      "text": "んー。バッテリーの持ちがちょっと悪くなった気がするかも。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はやと（男性）",
+      "text": "へぇ、やっぱ違うもんなんだね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "むねよし（男性）",
+      "text": "ただおはスマホはiPhoneだっけ？それともAndroid？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ただお（男性）",
+      "text": "俺はiPhone！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "むねよし（男性）",
+      "text": "なるほど。俺はAndroidだから、デフォルトでChrome搭載されてるから違和感なく使ってたわ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "とうご（男性）",
+      "text": "何でただおは、SafariからChromeに変えたの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ただお（男性）",
+      "text": "Googleのサービスをすっごい使ってるからかな。カレンダーもマップもドライブもヘビーユーザーでさ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "とうご（男性）",
+      "text": "そうなんだ。パソコンとiPhoneのブラウザを一緒にするといいことあるの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ただお（男性）",
+      "text": "そうだな。パスワード管理とかが楽なのと、家の中でも外出先でも、作業を途切れずにできるようにしたかったんだよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "とうご（男性）",
+      "text": "なるほどなぁ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "はやと（男性）",
+      "text": "俺も帰ったらちゃんとブラウザをどれにするか考えてみようかな…。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "とうご（男性）",
+      "text": "俺も。なんでもいいって思ってけど、そんなことない気がしてきた。はぁ、ちょっとお手洗い行ってくる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むねよし（男性）",
+      "text": "俺も一緒に行ってくるわ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "わこ（女性）",
+      "text": "はいはーい。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "はやと（男性）",
+      "text": "何かブラウザって色々あるんだな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ただお（男性）",
+      "text": "そうだよ。好きな人以外は、そんなに意識するもんでもないよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はやと（男性）",
+      "text": "昔、父さんのパソコンにさ、Internet Explorerって出てたけど、あれもブラウザ？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "わこ（女性）",
+      "text": "そうそう！めっちゃ懐かしい！家のパソコンのブラウザも昔はInternet Explorerだった。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ただお（男性）",
+      "text": "俺んとこも！2000年代はメインで使われてたよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "はやと（男性）",
+      "text": "へぇー。今はメジャーじゃないんだ？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "わこ（女性）",
+      "text": "うん。2022年にサポートが終了しちゃったからね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はやと（男性）",
+      "text": "え、ブラウザのサポートって終了しちゃうことあるの？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ただお（男性）",
+      "text": "うん、ある。今はね、Microsoft Edgeになった。Windowsが搭載してんのはこれ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "はやと（男性）",
+      "text": "ほぉー！俺、家のパソコンWindowsだから、家のブラウザはMicrosoftEdgeってことか。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ただお（男性）",
+      "text": "そうだと思うよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "はやと（男性）",
+      "text": "Internet ExplorerからMicrosoftEdgeになってどう変わったの？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "わこ（女性）",
+      "text": "エンジンが完全に変わったから、色々変わったよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ただお（男性）",
+      "text": "Internet Explorerは遅い！重い！って感じだったけど、MicrosoftEdgeになって起動もページの表示もサクサク動くようになったよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "わこ（女性）",
+      "text": "あと、表示崩れが起きなくなったのも嬉しいよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "はやと（男性）",
+      "text": "へぇー。色々変わってるんだなぁ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "むねよしは、とうごがiPhoneでSafariを使っていると思っているか。",
+      "correct_answer": "むねよしは、とうごがiPhoneでSafariを使っていることを知らない。",
+      "wrong_answer": "とうごはiPhoneでSafariを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "はやとは、とうごがiPhoneでSafariを使っていると思っているか。",
+      "correct_answer": "はやとは、とうごがiPhoneでSafariを使っていると思っている。",
+      "wrong_answer": "はやとは、とうごがiPhoneでSafariを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "むねよしは、わこのパソコンがMacだと思っているか。",
+      "correct_answer": "むねよしは、わこのパソコンがMacであることを知らない。",
+      "wrong_answer": "わこのパソコンはMacだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "わこは、わこのパソコンがMacだと思っているか。",
+      "correct_answer": "わこは、わこのパソコンがMacであると思っている。",
+      "wrong_answer": "わこは、わこのパソコンがMacであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "むねよしは、はやとの父親のパソコンにInternet Explorerが入っていたと思っているか。",
+      "correct_answer": "むねよしは、はやとの父親のパソコンにInternet Explorerが入っていたことを知らない。",
+      "wrong_answer": "はやとの父親のパソコンには、Internet Explorerが入っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "わこは、はやとの父親のパソコンにInternet Explorerが入っていたと思っているか。",
+      "correct_answer": "わこは、はやとの父親のパソコンにInternet Explorerが入っていたと思っている。",
+      "wrong_answer": "わこは、はやとの父親のパソコンにInternet Explorerが入っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "むねよしは、わこがInternet Explorerのサポートが2022年に終了したことを知っていると思っているか。",
+      "correct_answer": "むねよしは、わこがInternet Explorerのサポートが2022年に終了したことを知っていることを知らない。",
+      "wrong_answer": "わこは、Internet Explorerのサポートが2022年に終了したことを知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "わこは、わこがInternet Explorerのサポートが2022年に終了したことを知っていると思っているか。",
+      "correct_answer": "わこは、わこがInternet Explorerのサポートが2022年に終了したことを知っていると思っている。",
+      "wrong_answer": "わこは、わこがInternet Explorerのサポートが2022年に終了したことを知っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "むねよしは、ただおがMicrosoft EdgeはInternet Explorerより、サクサク動くと感じていると思っているか。",
+      "correct_answer": "むねよしは、ただおがMicrosoft EdgeはInternet Explorerより、サクサク動くと感じていることを知らない。",
+      "wrong_answer": "ただおは、Microsoft EdgeはInternet Explorerよりサクサク動くと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやとは、ただおがMicrosoft EdgeはInternet Explorerより、サクサク動くと感じていると思っているか。",
+      "correct_answer": "はやとは、ただおがMicrosoft EdgeはInternet Explorerより、サクサク動くと感じていると思っている。",
+      "wrong_answer": "はやとは、ただおがMicrosoft EdgeはInternet Explorerより、サクサク動くと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "とうごはiPhoneでどのブラウザを使っているか。",
+        "answer": "とうごはiPhoneでSafariを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とうご",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "わこのパソコンは何か。",
+        "answer": "わこのパソコンはMacだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とうご",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はやとの家族の誰のパソコンには、Internet Explorerが入っていたか。",
+        "answer": "はやとの父親のパソコンには、Internet Explorerが入っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "わこは、Internet Explorerのサポートが何年に終了したことを知っているか。",
+        "answer": "わこは、Internet Explorerのサポートが2022年に終了したことを知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ただおは、どのブラウザがInternet Explorerよりサクサク動くと感じているか。",
+        "answer": "ただおは、Microsoft EdgeはInternet Explorerよりサクサク動くと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "とうごはiPhoneでどのブラウザを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とうご",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "わこのパソコンは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とうご",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はやとの家族の誰のパソコンには、Internet Explorerが入っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "わこは、Internet Explorerのサポートが何年に終了したことを知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ただおは、どのブラウザがInternet Explorerよりサクサク動くと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ただお",
+        "はやと",
+        "わこ"
+      ]
+    }
+  ]
+}

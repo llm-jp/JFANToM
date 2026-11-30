@@ -1,0 +1,614 @@
+{
+  "id": 1607,
+  "pattern": "2->4->2",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "なほこ（女性）",
+    "ひなつ（女性）",
+    "すずか（女性）",
+    "わこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひなつ",
+          "わこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "すずか",
+        "なほこ",
+        "ひなつ",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひなつ",
+          "わこ"
+        ]
+      },
+      "members": [
+        "すずか",
+        "なほこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "すずか（女性）",
+      "text": "なほこはさ、LINEの返信ってどれくらいで返してる？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なほこ（女性）",
+      "text": "うーん、相手と内容によるかな。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "すずか（女性）",
+      "text": "私は、既読つけたらすぐ返さなきゃって思っちゃうんだよね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "なほこ（女性）",
+      "text": "そうなんだ。私は既読つけても、忙しいときは後回しにしちゃうことあるな。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "すずか（女性）",
+      "text": "それで返信忘れたりしない？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なほこ（女性）",
+      "text": "たまにある。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "すずか（女性）",
+      "text": "私、それが怖くて。一回既読スルーしちゃって彼氏に怒られたことあるし。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "なほこ（女性）",
+      "text": "え、彼氏きびしいね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "すずか（女性）",
+      "text": "あとさ、LINEって気軽に送れるから、会話が長くなる時あるよね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "なほこ（女性）",
+      "text": "わかる。特にグループLINEとか、気づいたら通知がすごい数になってることある。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "すずか（女性）",
+      "text": "あるね！あれ、会話を終えるタイミングが難しくない？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "なほこ（女性）",
+      "text": "私はスタンプ送っちゃう。またねーとか、バイバイとか。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "すずか（女性）",
+      "text": "それいいね。あんまり角が立たなそう。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なほこ（女性）",
+      "text": "たまに無視して会話続けてくる人もいるけどね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "すずか（女性）",
+      "text": "えー、それは困るね。そういう時はどうするの？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なほこ（女性）",
+      "text": "どんな会話にも、おつかれさまでしたっていうスタンプで返すかな。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "すずか（女性）",
+      "text": "なほこ、メンタル強っ！",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひなつ（女性）",
+      "text": "あれ？すずかとなほこ？",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わこ（女性）",
+      "text": "えー、偶然！",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なほこ（女性）",
+      "text": "わ。めっちゃ久しぶりだね。え、2人ってよく会ってるの？",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひなつ（女性）",
+      "text": "私たちも会うの5年ぶりなの。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "すずか（女性）",
+      "text": "そうなんだ！なんで会うことになったの？",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わこ（女性）",
+      "text": "ひなつがさ、Facebookでメッセージくれたんだよ。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なほこ（女性）",
+      "text": "Facebook？懐かしい！",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひなつ（女性）",
+      "text": "わこに連絡取りたかったんだけど、つながってるのFacebookしかなくて。思い切って連絡してみたの。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "わこ（女性）",
+      "text": "通知が来て、数年ぶりにFacebook開いたよ。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひなつ（女性）",
+      "text": "気づいてくれて本当によかった。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "すずか（女性）",
+      "text": "Facebookか。私もまだアカウント残ってるかも。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "なほこ（女性）",
+      "text": "私も。でも今見るの怖いかも。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひなつ（女性）",
+      "text": "えー？なんで？",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "なほこ（女性）",
+      "text": "当時、結構投稿してたからさ。黒歴史みたいで恥ずかしいじゃん。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "すずか（女性）",
+      "text": "そう言われると逆に見たくなっちゃう。",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "わこ（女性）",
+      "text": "たしかに！あ、うちら予約の時間あるから、そろそろ行くね！",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひなつ（女性）",
+      "text": "今度またゆっくり話そー！Facebookで連絡するね！",
+      "subtopic": "Facebook",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "なほこ（女性）",
+      "text": "2人行っちゃった。なんか懐かしかったね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "すずか（女性）",
+      "text": "インスタやってるか聞けばよかったな。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なほこ（女性）",
+      "text": "待って。私、すずかのインスタ知らないかも。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "すずか（女性）",
+      "text": "え、なほこ、インスタやってたの？初耳だよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "なほこ（女性）",
+      "text": "まあ、見る専門だけどね。すずかはなにか投稿してる？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "すずか（女性）",
+      "text": "してるよ！旅行の写真とかが多いかな。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なほこ（女性）",
+      "text": "おお、いいじゃん！",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "すずか（女性）",
+      "text": "でも最近は投稿するのちょっと疲れちゃって。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "なほこ（女性）",
+      "text": "そうなの？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "すずか（女性）",
+      "text": "なんかさ、インスタってキラキラした投稿しなきゃって雰囲気あるじゃん。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "なほこ（女性）",
+      "text": "あー、わかるわかる。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "すずか（女性）",
+      "text": "旅行中も映える写真が撮れるまで、粘っちゃったりするし。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "なほこ（女性）",
+      "text": "純粋に旅行を楽しめない的な？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "すずか（女性）",
+      "text": "そうなの！だから、私も見る専門に切り替えようかなって。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "なほこ（女性）",
+      "text": "そっか。でもそのくらいがちょうどいいかもね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "すずか（女性）",
+      "text": "うん！でもとりあえず、なほこのインスタアカウントは教えて！",
+      "subtopic": "Instagram",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひなつは、すずかがラインに既読をつけたらすぐに返さなければと思ってしまうと思っているか。",
+      "correct_answer": "ひなつは、すずかがラインに既読をつけたらすぐに返さなければと思ってしまうことを知らない。",
+      "wrong_answer": "すずかはラインに既読をつけたら、すぐに返さなければと思ってしまう。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "わこは、すずかがラインに既読をつけたらすぐに返さなければと思ってしまうと思っているか。",
+      "correct_answer": "わこは、すずかがラインに既読をつけたらすぐに返さなければと思ってしまうことを知らない。",
+      "wrong_answer": "わこは、すずかがラインに既読をつけたらすぐに返さなければと思ってしまうと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひなつは、なほこが特にグループラインで、通知がすごい数になっていることがあると思っているか。",
+      "correct_answer": "ひなつは、なほこが特にグループラインで、通知がすごい数になっていることがあることを知らない。",
+      "wrong_answer": "なほこは特にグループラインで、通知がすごい数になっていることがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "わこは、なほこが特にグループラインで、通知がすごい数になっていることがあると思っているか。",
+      "correct_answer": "わこは、なほこが特にグループラインで、通知がすごい数になっていることがあることを知らない。",
+      "wrong_answer": "わこは、なほこが特にグループラインで、通知がすごい数になっていることがあると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひなつは、なほこがすずかのインスタグラムアカウントを知らないと思っているか。",
+      "correct_answer": "ひなつは、なほこがすずかのインスタグラムアカウントを知らないことを知らない。",
+      "wrong_answer": "なほこは、すずかのインスタグラムアカウントを知らない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "すずかは、なほこがすずかのインスタグラムアカウントを知らないと思っているか。",
+      "correct_answer": "すずかは、なほこがすずかのインスタグラムアカウントを知らないと思っている。",
+      "wrong_answer": "すずかは、なほこがすずかのインスタグラムアカウントを知らないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひなつは、すずかがインスタグラムに、旅行の写真を投稿していると思っているか。",
+      "correct_answer": "ひなつは、すずかがインスタグラムに、旅行の写真を投稿していることを知らない。",
+      "wrong_answer": "すずかがインスタグラムに、旅行の写真を投稿している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "なほこは、すずかがインスタグラムに、旅行の写真を投稿していると思っているか。",
+      "correct_answer": "なほこは、すずかがインスタグラムに、旅行の写真を投稿していると思っている。",
+      "wrong_answer": "なほこは、すずかがインスタグラムに、旅行の写真を投稿していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひなつは、すずかがインスタグラムを見る専門に切り替えようと考えていると思っているか。",
+      "correct_answer": "ひなつは、すずかがインスタグラムを見る専門に切り替えようと思っていることを知らない。",
+      "wrong_answer": "すずかはインスタグラムを見る専門に切り替えようと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "すずかは、すずかがインスタグラムを見る専門に切り替えようと考えていると思っているか。",
+      "correct_answer": "すずかは、すずかがインスタグラムを見る専門に切り替えようと思っていると思っている。",
+      "wrong_answer": "すずかは、すずかがインスタグラムを見る専門に切り替えようと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "すずかはどのSNSに既読をつけたら、すぐに返さなければと思ってしまうか。",
+        "answer": "すずかはラインに既読をつけたら、すぐに返さなければと思ってしまう。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なほこは特にどのラインで、通知がすごい数になっていることがあるか。",
+        "answer": "なほこは特にグループラインで、通知がすごい数になっていることがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なほこは、誰のインスタグラムアカウントを知らないか。",
+        "answer": "なほこは、すずかのインスタグラムアカウントを知らない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "すずかがインスタグラムに、何の写真を投稿しているか。",
+        "answer": "すずかがインスタグラムに、旅行の写真を投稿している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "すずかはインスタグラムを、何専門に切り替えようと思っているか。",
+        "answer": "すずかはインスタグラムを見る専門に切り替えようと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "すずかはどのSNSに既読をつけたら、すぐに返さなければと思ってしまうか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なほこは特にどのラインで、通知がすごい数になっていることがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なほこは、誰のインスタグラムアカウントを知らないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "すずかがインスタグラムに、何の写真を投稿しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "すずかはインスタグラムを、何専門に切り替えようと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "なほこ"
+      ]
+    }
+  ]
+}

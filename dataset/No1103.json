@@ -1,0 +1,732 @@
+{
+  "id": 1103,
+  "pattern": "3->2->4->2",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "のぶよし（男性）",
+    "たつよし（男性）",
+    "むつみ（女性）",
+    "すずか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "すずか",
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "すずか"
+        ]
+      },
+      "members": [
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "すずか",
+          "のぶよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "すずか",
+        "たつよし",
+        "のぶよし",
+        "むつみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "すずか",
+          "のぶよし"
+        ]
+      },
+      "members": [
+        "たつよし",
+        "むつみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "すずか（女性）",
+      "text": "むつみ、電子決済といえば何？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "むつみ（女性）",
+      "text": "そりゃペイペイやろ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "すずか（女性）",
+      "text": "ペイペイの一人勝ちって感じしぃひん？違うん？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たつよし（男性）",
+      "text": "いや、俺は楽天ペイ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "むつみ（女性）",
+      "text": "なんでそれにしたん？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たつよし（男性）",
+      "text": "それはもう、俺は楽天のユーザーやから。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "すずか（女性）",
+      "text": "いや、私も同じ理由で楽天ペイ使っててんけど、使える場所が少なかってん。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たつよし（男性）",
+      "text": "確かに、最初のほうは使える場所限られてた。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "すずか（女性）",
+      "text": "今は？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たつよし（男性）",
+      "text": "今はそんなに不便を感じひんで。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "むつみ（女性）",
+      "text": "ペイペイはたいていどこでも使えるねんけどな、チャージがめんどいねん。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "すずか（女性）",
+      "text": "そう、そうやねん！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "むつみ（女性）",
+      "text": "口座やクレカのチャージやと指定があるねん。なので、私はいちいちコンビニでチャージしてる。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たつよし（男性）",
+      "text": "俺はそれが嫌やねん。いつでも気軽に決済できるのがメリットやのに、わざわざコンビニにチャージって。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "すずか（女性）",
+      "text": "そう、結局現金で支払ったり。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たつよし（男性）",
+      "text": "楽天カード持ってるんやったら、楽天ペイにしてみ。いいよ！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "すずか（女性）",
+      "text": "もう一回よく調べてみるわ。ちょっとお手洗い行ってくる！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たつよし（男性）",
+      "text": "交通系は何使ってる？",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "むつみ（女性）",
+      "text": "ICOCA。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たつよし（男性）",
+      "text": "ICOCAってJRやんな？",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "むつみ（女性）",
+      "text": "そやで。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たつよし（男性）",
+      "text": "俺交通系持ってないねん。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "むつみ（女性）",
+      "text": "えっ、超絶不便やん。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たつよし（男性）",
+      "text": "いや、移動はほぼ車やから作る機会なかってんけど、最近1つはあってもいいかなと。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "むつみ（女性）",
+      "text": "交通系持ってへん人初めて見たかも。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たつよし（男性）",
+      "text": "チャージってどうなってんの？機械でするん？",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "むつみ（女性）",
+      "text": "私はオートチャージ設定にしてる。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たつよし（男性）",
+      "text": "そんなん、できるんや。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "むつみ（女性）",
+      "text": "なかには、改札内の機械でチャージしている人いるけどな。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たつよし（男性）",
+      "text": "えっ、オートできるんやったら、オートにしたらいいのに。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "むつみ（女性）",
+      "text": "うん、たぶん知らんのかも。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たつよし（男性）",
+      "text": "あっ、これって新幹線のチケットとかって紐づけられるん？",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "むつみ（女性）",
+      "text": "できるできる！新幹線乗る機会があるんやったら、絶対作って！めちゃ便利やから。",
+      "subtopic": "ICOCA",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶよし（男性）",
+      "text": "待ったー？",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "すずか（女性）",
+      "text": "トイレ、めっちゃ混んでたから一旦戻ってきた。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むつみ（女性）",
+      "text": "そういえば、最近WAONのカード作ってん。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぶよし（男性）",
+      "text": "WAONって何なん？",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むつみ（女性）",
+      "text": "主にイオン系で使える電子マネー。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "すずか（女性）",
+      "text": "イオンで買い物すること多かったら、めちゃポイントたまるよな。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "むつみ（女性）",
+      "text": "そうそう。5倍デーとか10倍デーとかあるねん。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たつよし（男性）",
+      "text": "10倍とかエグイな。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "むつみ（女性）",
+      "text": "うん。ただあくまでもイオンで買った場合な。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "すずか（女性）",
+      "text": "そう。たまにオアシスで買い物したとき、WAONで払う気満々でおったら使われへんくて。あわてて現金用意したわ。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "むつみ（女性）",
+      "text": "そっか、あり得るな。近所にオアシスあるから支払いの時気を付けるわ。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たつよし（男性）",
+      "text": "俺、近所にイオンないし、まぁええわ。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶよし（男性）",
+      "text": "せやな、俺も敢えてWAON作る必要なさそうやな。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たつよし（男性）",
+      "text": "ってか、イオンだかワオンだか、名前が似ててよくわからんわ。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぶよし（男性）",
+      "text": "それなー。ほな、俺もう行くわ。用事忘れてた。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "すずか（女性）",
+      "text": "ほな、私はお手洗い、リベンジしてくるわ。",
+      "subtopic": "WAON",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たつよし（男性）",
+      "text": "なぁ、nanacoって知ってる？",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "むつみ（女性）",
+      "text": "うん、知ってるで。セブン系のやろ。私は使ってないけど。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "たつよし（男性）",
+      "text": "それぞれのコンビニで、色々あるやろ。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "むつみ（女性）",
+      "text": "アプリが増えすぎて大変やから、別に特に設定してない。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "たつよし（男性）",
+      "text": "俺、セブンによく行くんよ。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "むつみ（女性）",
+      "text": "ほな、ポイント貯めればいいやん。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "たつよし（男性）",
+      "text": "そっか、カードを使わんとあかん訳ちゃうか。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "むつみ（女性）",
+      "text": "うん、アプリにクーポンあるし、あと普通にポイント貯めたらいいんちゃう。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "たつよし（男性）",
+      "text": "今、実はなカード作ったら3000ポイントプレゼントって、チラシもらってな。めちゃ迷ってるねん。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "むつみ（女性）",
+      "text": "年会費は無料なん？",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "たつよし（男性）",
+      "text": "っぽい。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "むつみ（女性）",
+      "text": "ほなら、作って使わんかったらいいやん。ポイントだけもらって。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "たつよし（男性）",
+      "text": "ポイント目当てってなんか嫌やってんけど、まぁええか。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "むつみ（女性）",
+      "text": "ぐちゃぐちゃ言ってんと、今申込みや。",
+      "subtopic": "nanaco",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "たつよし（男性）",
+      "text": "ほんまやな。申し込むわ。",
+      "subtopic": "nanaco",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のぶよしは、すずかが楽天ペイは使える場所が少なかったと感じていると思っているか。",
+      "correct_answer": "のぶよしは、すずかが楽天ペイは使える場所が少なかったと感じていることを知らない。",
+      "wrong_answer": "すずかは、楽天ペイは使える場所が少なかったと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たつよしは、すずかが楽天ペイは使える場所が少なかったと感じていると思っているか。",
+      "correct_answer": "たつよしは、すずかが楽天ペイは使える場所が少なかったと感じていると思っている。",
+      "wrong_answer": "たつよしは、すずかが楽天ペイは使える場所が少なかったと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のぶよしは、むつみがペイペイのチャージをコンビニでしていると思っているか。",
+      "correct_answer": "のぶよしは、むつみがペイペイのチャージをコンビニでしていることを知らない。",
+      "wrong_answer": "むつみは、ペイペイのチャージをコンビニでしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "すずかは、むつみがペイペイのチャージをコンビニでしていると思っているか。",
+      "correct_answer": "すずかは、むつみがペイペイのチャージをコンビニでしていると思っている。",
+      "wrong_answer": "すずかは、むつみがペイペイのチャージをコンビニでしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のぶよしは、むつみが新幹線に乗る機会があるならICOCAが便利だと考えていると思っているか。",
+      "correct_answer": "のぶよしは、むつみが新幹線に乗る機会があるならICOCAが便利だと考えていることを知らない。",
+      "wrong_answer": "むつみは、新幹線に乗る機会があるならICOCAが便利だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "むつみは、むつみが新幹線に乗る機会があるならICOCAが便利だと考えていると思っているか。",
+      "correct_answer": "むつみは、むつみが新幹線に乗る機会があるならICOCAが便利だと考えていると思っている。",
+      "wrong_answer": "むつみは、むつみが新幹線に乗る機会があるならICOCAが便利だと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のぶよしは、たつよしが今、nanacoのカードを作るか迷っていると思っているか。",
+      "correct_answer": "のぶよしは、たつよしが今、nanacoのカードを作るか迷っていることを知らない。",
+      "wrong_answer": "たつよしは今、nanacoのカードを作るか迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "すずかは、たつよしが今、nanacoのカードを作るか迷っていると思っているか。",
+      "correct_answer": "すずかは、たつよしが今、nanacoのカードを作るか迷っていることを知らない。",
+      "wrong_answer": "すずかは、たつよしが今、nanacoのカードを作るか迷っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のぶよしは、たつよしがnanacoのカードを作るときにポイント目当てというのが嫌だったと思っているか。",
+      "correct_answer": "のぶよしは、たつよしがnanacoのカードを作るときにポイント目当てというのが嫌だったことを知らない。",
+      "wrong_answer": "たつよしは、nanacoのカードを作るときにポイント目当てというのが嫌だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "むつみは、たつよしがnanacoのカードを作るときにポイント目当てというのが嫌だったと思っているか。",
+      "correct_answer": "むつみは、たつよしがnanacoのカードを作るときにポイント目当てというのが嫌だったと思っている。",
+      "wrong_answer": "むつみは、たつよしがnanacoのカードを作るときにポイント目当てというのが嫌だったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "すずかが使える場所が少なかったと感じている電子決済は、何か。",
+        "answer": "すずかは、楽天ペイは使える場所が少なかったと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "むつみは、ペイペイのチャージをどこでしているか。",
+        "answer": "むつみは、ペイペイのチャージをコンビニでしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "むつみは、新幹線に乗る機会があるなら、どの交通系ICカードが便利だと考えているか。",
+        "answer": "むつみは、新幹線に乗る機会があるならICOCAが便利だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たつよしが今作るか迷っているカードは、何か。",
+        "answer": "たつよしは今、nanacoのカードを作るか迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たつよしは、nanacoのカードを作るときに何目当てというのが嫌だったのか。",
+        "answer": "たつよしは、nanacoのカードを作るときにポイント目当てというのが嫌だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "すずかが使える場所が少なかったと感じている電子決済は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "むつみは、ペイペイのチャージをどこでしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずか",
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "むつみは、新幹線に乗る機会があるなら、どの交通系ICカードが便利だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たつよしが今作るか迷っているカードは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たつよしは、nanacoのカードを作るときに何目当てというのが嫌だったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつよし",
+        "むつみ"
+      ]
+    }
+  ]
+}

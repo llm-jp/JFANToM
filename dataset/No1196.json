@@ -1,0 +1,636 @@
+{
+  "id": 1196,
+  "pattern": "2->3->2->3",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 4,
+  "characters": [
+    "まひろ（女性）",
+    "かおる（女性）",
+    "いぶき（女性）",
+    "くにこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かおる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かおる",
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かおる"
+        ]
+      },
+      "members": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "いぶき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いぶき",
+        "くにこ",
+        "まひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "くにこ（女性）",
+      "text": "ねぇ、まひろってイラストレーター使ってる？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まひろ（女性）",
+      "text": "うん、使ってるよー。くにこは？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "くにこ（女性）",
+      "text": "私まだ使ってないんだ。でも、同僚に勧められて、使おうと思ってるとこ。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まひろ（女性）",
+      "text": "そうなんだ。私仕事で使ってるんだけど、くにこも？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "くにこ（女性）",
+      "text": "ううん。副業のためなの。チラシ作成を請け負ってみようかなって思ってね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まひろ（女性）",
+      "text": "確かに、イラストレーターだと簡単にチラシ作成できるから、いいかもね！",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "くにこ（女性）",
+      "text": "うん、同僚もそう言ってた。すでにスキル売るサイトで稼いでるみたい。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まひろ（女性）",
+      "text": "へー、そうなんだね。でも有料だから、それを回収できるならやってみてもいいかも。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "くにこ（女性）",
+      "text": "だよねー。同僚によると需要はあるみたいなんだ。でも、ライバルも多いから実績が重要だって言ってた。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まひろ（女性）",
+      "text": "なるほどね。まずはお試しで使えるからそれでやってみて、活用できそうなら課金してみたら？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "くにこ（女性）",
+      "text": "そうだね。自分がちゃんと使えるかどうかわかんないし。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まひろ（女性）",
+      "text": "うんうん。ほかにもソフトあるし、比較してみたらいいかもね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "くにこ（女性）",
+      "text": "だよねー。たくさんあるから、よくわかんないのもある。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かおる（女性）",
+      "text": "おっはよー。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まひろ（女性）",
+      "text": "あ、かおる。おはよー。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "くにこ（女性）",
+      "text": "おはよう、かおる！ねえ、チラシ作れそうなパソコン向けのソフト、何か使ってる？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かおる（女性）",
+      "text": "うん、私フォトショ使ってる。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "くにこ（女性）",
+      "text": "え、フォトショ？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かおる（女性）",
+      "text": "あ、フォトショップのことね。生成AIが優秀だから、愛用してるの。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まひろ（女性）",
+      "text": "そうなんだね。毎月いくらくらい？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かおる（女性）",
+      "text": "私ね、仕事で利用してるからビジネス版なんだ。だから、自分では払ってないの。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "くにこ（女性）",
+      "text": "そっかー。個人でも使いやすそうかな？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かおる（女性）",
+      "text": "うん、もちろん。たしか個人だと、毎月3千円くらいかな？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "くにこ（女性）",
+      "text": "へー、それなりにかかるんだねぇ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かおる（女性）",
+      "text": "公式サイトで調べてみるといいよ。じゃ、私いくねー。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くにこ（女性）",
+      "text": "かおる、情報ありがとう！",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まひろ（女性）",
+      "text": "くにこ、かおるにも話聞けてよかったねー。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "くにこ（女性）",
+      "text": "うん。ちなみにさ、副業サイトに音楽制作の仕事もあるんだけど、いいソフト知ってる？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まひろ（女性）",
+      "text": "音楽制作は、難しそうだよねー。あ、Liveっていうの、弟が使ってるみたい。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くにこ（女性）",
+      "text": "へー、弟さんが？お仕事で使ってるの？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まひろ（女性）",
+      "text": "ううん、友達と趣味のバンドやってて、作曲もしてるみたいね。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くにこ（女性）",
+      "text": "そうなんだ！すごいねー。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まひろ（女性）",
+      "text": "趣味なのにさ、けっこう頑張ってるの。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くにこ（女性）",
+      "text": "それでそのソフトのLive、使いやすそう？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まひろ（女性）",
+      "text": "私は使ったことないけど、弟、けっこういい曲作ってるから役立ってると思う。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "くにこ（女性）",
+      "text": "そうなんだね。私、作曲はしたことないけど、単価が高そうだからちょっと興味あって。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まひろ（女性）",
+      "text": "そういうジャンルだと、競争相手も少ないかもねー。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "くにこ（女性）",
+      "text": "ね。ちょっと勉強してできるなら、やってみたいかな。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "いぶき（女性）",
+      "text": "くにこと、まひろー！",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにこ（女性）",
+      "text": "あ、いぶき。お疲れさま。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まひろ（女性）",
+      "text": "今さ、副業の話してたんだけど、いぶき何かやってる？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "いぶき（女性）",
+      "text": "私ね、実は動画編集してるの。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "くにこ（女性）",
+      "text": "へー、すごいね！どんなソフト使ってるの？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "いぶき（女性）",
+      "text": "今のところ、無料のClipchampを使ってるよー。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まひろ（女性）",
+      "text": "あれ？それ見たことあるかも。windowsに入ってない？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "いぶき（女性）",
+      "text": "うん、入ってるよー。そのブラウザ版もあってね、インストールしなくても使えるの。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "くにこ（女性）",
+      "text": "そうなんだ。無料でお仕事できるくらいのクオリティがあるの？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "いぶき（女性）",
+      "text": "そうね、AIも使えるから、自動でキャプションつけてくれたりもする。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "まひろ（女性）",
+      "text": "えー、そうなの？無料でそこまでできちゃうんだ！",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "いぶき（女性）",
+      "text": "うん、でも動画編集はじめてまだ数か月だから、いずれ有料のも使ってみたいなって思ってる。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "くにこ（女性）",
+      "text": "そっかー。やっぱり本格的に使いたいなら、有料のがいいのかなー。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かおるは、まひろが仕事でイラストレーターを使っていると思っているか。",
+      "correct_answer": "かおるは、まひろが仕事でイラストレーターを使っていることを知らない。",
+      "wrong_answer": "まひろは仕事でイラストレーターを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "いぶきは、まひろが仕事でイラストレーターを使っていると思っているか。",
+      "correct_answer": "いぶきは、まひろが仕事でイラストレーターを使っていることを知らない。",
+      "wrong_answer": "いぶきは、まひろが仕事でイラストレーターを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かおるは、くにこが同僚に勧められてイラストレーターを使おうと考えていると思っているか。",
+      "correct_answer": "かおるは、くにこが同僚に勧められてイラストレーターを使おうと考えていることを知らない。",
+      "wrong_answer": "くにこは同僚に勧められてイラストレーターを使おうと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まひろは、くにこが同僚に勧められてイラストレーターを使おうと考えていると思っているか。",
+      "correct_answer": "まひろは、くにこが同僚に勧められてイラストレーターを使おうと考えていると思っている。",
+      "wrong_answer": "まひろは、くにこが同僚に勧められてイラストレーターを使おうと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "いぶきは、かおるがフォトショップを生成AIが優秀だから愛用していると思っているか。",
+      "correct_answer": "いぶきは、かおるがフォトショップを生成AIが優秀だから愛用していることを知らない。",
+      "wrong_answer": "かおるはフォトショップを生成AIが優秀だから愛用している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かおるは、かおるがフォトショップを生成AIが優秀だから愛用していると思っているか。",
+      "correct_answer": "かおるは、かおるがフォトショップを生成AIが優秀だから愛用していると思っている。",
+      "wrong_answer": "かおるは、かおるがフォトショップを生成AIが優秀だから愛用していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "いぶきは、まひろの弟が友達と趣味でバンドをやっていると思っているか。",
+      "correct_answer": "いぶきは、まひろの弟が友達と趣味でバンドをやっていることを知らない。",
+      "wrong_answer": "まひろの弟は友達と趣味でバンドをやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まひろは、まひろの弟が友達と趣味でバンドをやっていると思っているか。",
+      "correct_answer": "まひろは、まひろの弟が友達と趣味でバンドをやっていると思っている。",
+      "wrong_answer": "まひろは、まひろの弟が友達と趣味でバンドをやっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かおるは、いぶきが副業で動画編集をしていると思っているか。",
+      "correct_answer": "かおるは、いぶきが副業で動画編集をしていることを知らない。",
+      "wrong_answer": "いぶきは副業で動画編集をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "いぶきは、いぶきが副業で動画編集をしていると思っているか。",
+      "correct_answer": "いぶきは、いぶきが副業で動画編集をしていると思っている。",
+      "wrong_answer": "いぶきは、いぶきが副業で動画編集をしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まひろは仕事で何というソフトを使っているか。",
+        "answer": "まひろは仕事でイラストレーターを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くにこは誰に勧められてイラストレーターを使おうと考えているか。",
+        "answer": "くにこは同僚に勧められてイラストレーターを使おうと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かおるはフォトショップを何が優秀だから愛用しているか。",
+        "answer": "かおるはフォトショップを生成AIが優秀だから愛用している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおる",
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "まひろの弟は誰と趣味でバンドをやっているか。",
+        "answer": "まひろの弟は友達と趣味でバンドをやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "いぶきは副業で何をしているか。",
+        "answer": "いぶきは副業で動画編集をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "くにこ",
+        "まひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まひろは仕事で何というソフトを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くにこは誰に勧められてイラストレーターを使おうと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かおるはフォトショップを何が優秀だから愛用しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおる",
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "まひろの弟は誰と趣味でバンドをやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにこ",
+        "まひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "いぶきは副業で何をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "くにこ",
+        "まひろ"
+      ]
+    }
+  ]
+}

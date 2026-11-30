@@ -1,0 +1,682 @@
+{
+  "id": 46,
+  "pattern": "2->3->2->3",
+  "topic": "データベース",
+  "subtopics": [
+    "Microsoft Access",
+    "MySQL",
+    "Oracle",
+    "PostgreSQL",
+    "SQL Server"
+  ],
+  "character_count": 4,
+  "characters": [
+    "よしなり（男性）",
+    "こうめ（女性）",
+    "まき（女性）",
+    "かずこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "こうめ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こうめ",
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まき"
+        ]
+      },
+      "members": [
+        "こうめ",
+        "よしなり"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かずこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずこ",
+        "こうめ",
+        "よしなり"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "まき（女性）",
+      "text": "最近、社内の管理ツールをMicrosoft Accessで作り直してるの。以前はExcelで無理やり運用していたんだけど、限界を感じてね。まずは身近なところから整備しようと思って着手したところ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしなり（男性）",
+      "text": "Accessってまだ現役で使えるんだね。正直もうあまり聞かないかと思ってたよ。でも小規模用途なら意外と現実的な選択肢かもしれないね。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まき（女性）",
+      "text": "フォーム作成が簡単だから、非エンジニアでも触りやすいのよ。GUIで直感的に作れるのがありがたいの。現場メンバーにも説明しやすいのが助かってるわ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしなり（男性）",
+      "text": "テーブル設計はどうしてるの。最初の設計で後々の運用がかなり変わるよね。ちゃんと構造を決めておかないと大変そうだ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まき（女性）",
+      "text": "最初に正規化だけきちんとやって、あとはクエリで調整してる。最低限の第三正規形までは意識してるよ。将来の移行も考えて、できるだけ癖のない設計にしてるの。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしなり（男性）",
+      "text": "レポート機能は便利だよね。帳票出力がすぐ作れるのは強みだと思う。現場向けの印刷物が多いなら相性良さそうだ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "まき（女性）",
+      "text": "うん、印刷レイアウトがすぐ作れるのが助かるの。プレビューで確認しながら微調整できるのも便利よ。小回りがきく感じがちょうどいいわ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしなり（男性）",
+      "text": "同時接続が増えると厳しくならない？人数が増えたときのパフォーマンスが少し心配だな。ファイル共有型だと限界が見えそうだ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "まき（女性）",
+      "text": "そこが悩みどころなのよね。今は利用者が少ないから問題ないけど、増えたら厳しいと思う。規模が大きくなったら別のDBに移行する前提で考えてるわ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしなり（男性）",
+      "text": "段階的な導入にはちょうどいいね。いきなり大規模DBを入れるよりリスクは低い。プロトタイプとしては理にかなってると思うよ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まき（女性）",
+      "text": "そうなの、まずは試作って位置づけで使ってるの。要件を固める意味でも役立ってるわ。現場の反応を見ながら改善できるのがいいのよ。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしなり（男性）",
+      "text": "設計思想を学ぶには悪くない選択だと思うよ。リレーショナルの基本はしっかり押さえられるしね。土台づくりとしては十分価値があると思う。",
+      "subtopic": "Microsoft Access",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "こうめ（女性）",
+      "text": "遅れてごめん、何の話してるの。途中からだけどついていけるかな。ちょっと興味ある話題っぽいね。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まき（女性）",
+      "text": "将来的な移行先どうするかって話になってたの。規模が大きくなったときの選択肢を考えててね。次のステップを模索しているところよ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "よしなり（男性）",
+      "text": "MySQLあたりが候補かなって話してたんだ。オープンソースだし実績も豊富だよね。まずは無難な選択肢として考えてる。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "こうめ（女性）",
+      "text": "なるほどね。確かに導入しやすいよね。情報も多いから困ったときに助かるのがいい。学習コストも比較的低い印象があるわ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まき（女性）",
+      "text": "レンタルサーバーでも標準で使えるし、環境構築が楽なのよね。まずは小さく始めやすいのが魅力だと思う。試験導入にはちょうどいいわ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしなり（男性）",
+      "text": "PHPとの相性もいいし、Web化を考えるなら自然な流れだね。LAMP構成は実績も多いし。拡張もしやすいと思うよ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "こうめ（女性）",
+      "text": "トランザクション管理はInnoDB前提だね。整合性を担保するなら必須だと思う。ストレージエンジンの選択は慎重にいきたいわ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まき（女性）",
+      "text": "バックアップ体制も整えないと不安よね。定期ダンプだけでなくリストア手順も確認したい。運用設計まで考えておかないと。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしなり（男性）",
+      "text": "レプリケーションも検討できるよね。冗長化すれば可用性も上がる。将来的な拡張も見据えられると思う。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "こうめ（女性）",
+      "text": "小から中規模なら十分対応できそうだよね。パフォーマンスも用途次第では問題なさそう。コスト面とのバランスも良いと思う。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まき（女性）",
+      "text": "まずはテスト環境立ててみようかな。本番前に検証しておきたいしね。移行リスクはできるだけ減らしたいわ。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしなり（男性）",
+      "text": "データ移行のスクリプトも準備しないとね。文字コードや型の違いも確認が必要だ。事前に洗い出しておこう。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "こうめ（女性）",
+      "text": "私も検証手伝うよ。負荷テストも一緒にやろうか。実際の運用を想定して確認したいね。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まき（女性）",
+      "text": "助かる、じゃあ一緒に進めよう。役割分担決めてスケジュール引こうか。具体的に動き出せそうね。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしなり（男性）",
+      "text": "方向性は見えてきたね。あとは実行あるのみだな。段階的に進めていこう。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まき（女性）",
+      "text": "ごめん、次の会議あるから抜けるね。続きはまた後で共有してほしいな。よろしくお願いします。",
+      "subtopic": "MySQL",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "こうめ（女性）",
+      "text": "またね、まき！そういえばOracleって実際どう思う？エンタープライズだとよく名前を聞くよね。選択肢としては気になってるの。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしなり（男性）",
+      "text": "大規模システムならやっぱり強いよね。実績も多いし安定感がある。金融系なんかでは定番だと思う。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "こうめ（女性）",
+      "text": "ライセンス費用は高めだけどね。そこが一番のハードルかも。コストとの相談になりそう。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "よしなり（男性）",
+      "text": "可用性やサポートは安心感あるよ。公式サポートが手厚いのは魅力だ。トラブル時の信頼性は高いと思う。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "こうめ（女性）",
+      "text": "RAC構成とか憧れるよね。冗長化の仕組みとしては理想的。実際に触ってみたい気持ちはあるな。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしなり（男性）",
+      "text": "でも運用チームがしっかりしてないと難しいよ。専門知識もかなり必要だしね。簡単に扱えるものではないと思う。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "こうめ（女性）",
+      "text": "エンタープライズ向けって印象が強いな。今の規模だと少し大げさかもしれない。将来的な話として考える感じかな。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "よしなり（男性）",
+      "text": "資格試験も難易度高いよね。DBAの道は奥深い。勉強しがいはありそうだけど。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "こうめ（女性）",
+      "text": "一度は触ってみたいけど、今の規模だとオーバースペックかもね。夢はあるけど現実的に判断しないと。段階を踏むのが大事かな。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしなり（男性）",
+      "text": "将来の拡張性を考えるなら選択肢には入るね。事業が拡大したときの候補だ。今は知識として押さえておこう。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "こうめ（女性）",
+      "text": "知識として学ぶ価値は十分あるよね。設計思想も参考になるはず。比較検討材料として覚えておきたいな。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしなり（男性）",
+      "text": "DBAの世界は本当に奥深いよ。パフォーマンスチューニングも専門領域だしね。尊敬する分野だと思う。",
+      "subtopic": "Oracle",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずこ（女性）",
+      "text": "遅くなってごめん。今どのあたりの話題かな。もし大丈夫なら参加させて。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "こうめ（女性）",
+      "text": "ちょうどPostgreSQLの話をしようとしてたところだよ。選択肢としてかなり有力だと思っててね。みんなの意見も聞きたいな。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしなり（男性）",
+      "text": "PostgreSQLは拡張性が魅力だよね。カスタム機能も多いし柔軟だ。技術志向の強いDBという印象がある。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずこ（女性）",
+      "text": "JSON型が扱えるの便利だよね。最近のアプリ構成にも合ってると思う。半構造化データに強いのはありがたい。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "こうめ（女性）",
+      "text": "堅牢性も高いって聞くよね。トランザクション管理もしっかりしてるし。安心して使えそうな印象がある。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしなり（男性）",
+      "text": "標準SQLに忠実なのも評価高いよ。移植性を考えると強みになる。設計もきれいに書ける印象だ。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずこ（女性）",
+      "text": "コミュニティも活発だよね。ドキュメントも充実しているし助かる。長期的に使うなら安心材料になるわ。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "こうめ（女性）",
+      "text": "分析用途にも向いてる印象があるな。拡張モジュールも豊富だしね。将来のデータ活用にもつなげられそう。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしなり（男性）",
+      "text": "将来的にクラウド移行するなら選びやすいね。マネージドサービスも多いし。インフラ面でも柔軟だと思う。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずこ（女性）",
+      "text": "SQL Serverと比べるとどうかな。Microsoft製品との親和性は気になるところ。運用のしやすさも大事だよね。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "こうめ（女性）",
+      "text": "Microsoft中心ならSQL Serverが楽かもね。でもコストや自由度を考えるとPostgreSQLも魅力的。環境次第で判断かな。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしなり（男性）",
+      "text": "コスト面ではPostgreSQL有利だね。ライセンス費用がないのは大きい。長期運用を考えると差が出そうだ。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "かずこ（女性）",
+      "text": "用途次第で最適解は変わるね。本当に要件次第だと思う。先に目的をはっきりさせないと。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "こうめ（女性）",
+      "text": "結局は要件定義が一番大事かもね。技術選定はその後だよね。順番を間違えないようにしたいな。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "よしなり（男性）",
+      "text": "まずは小さく試して経験積もう。実際に触るのが一番早い。検証しながら決めようか。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "かずこ（女性）",
+      "text": "今日の話かなり勉強になったよ。視野が広がった気がする。またこういう時間作りたいね。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "こうめ（女性）",
+      "text": "また定期的に情報共有しよう。進捗も報告し合えるといいね。チームで知識を積み上げていこう。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "よしなり（男性）",
+      "text": "次は実機触りながら話そうか。実践ベースで議論できると深まるよね。環境準備しておくよ。",
+      "subtopic": "PostgreSQL",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずこは、まきが社内の管理ツールをMicrosoft Accessで作り直していると思っているか。",
+      "correct_answer": "かずこは、まきが社内の管理ツールをMicrosoft Accessで作り直していることを知らない。",
+      "wrong_answer": "まきは社内の管理ツールをMicrosoft Accessで作り直している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "まきは、まきが社内の管理ツールをMicrosoft Accessで作り直していると思っているか。",
+      "correct_answer": "まきは、まきが社内の管理ツールをMicrosoft Accessで作り直していると思っている。",
+      "wrong_answer": "まきは、まきが社内の管理ツールをMicrosoft Accessで作り直していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "こうめは、まきがMicrosoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えていると思っているか。",
+      "correct_answer": "こうめは、まきがMicrosoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えていることを知らない。",
+      "wrong_answer": "まきは、Microsoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よしなりは、まきがMicrosoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えていると思っているか。",
+      "correct_answer": "よしなりは、まきがMicrosoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えていると思っている。",
+      "wrong_answer": "よしなりは、まきがMicrosoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かずこは、こうめがよしなりがMySQLの検証をするのを手伝うと思っているか。",
+      "correct_answer": "かずこは、こうめがよしなりがMySQLの検証をするのを手伝うことを知らない。",
+      "wrong_answer": "こうめは、よしなりがMySQLの検証をするのを手伝うと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしなりは、こうめがよしなりがMySQLの検証をするのを手伝うと思っているか。",
+      "correct_answer": "よしなりは、こうめがよしなりがMySQLの検証をするのを手伝うと思っている。",
+      "wrong_answer": "よしなりは、こうめがよしなりがMySQLの検証をするのを手伝うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まきは、こうめがOracleが今の規模だとオーバースペックだと考えていると思っているか。",
+      "correct_answer": "まきは、こうめがOracleが今の規模だとオーバースペックだと考えていることを知らない。",
+      "wrong_answer": "こうめは、Oracleが今の規模だとオーバースペックだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずこは、こうめがOracleが今の規模だとオーバースペックだと考えていると思っているか。",
+      "correct_answer": "かずこは、こうめがOracleが今の規模だとオーバースペックだと考えていることを知らない。",
+      "wrong_answer": "かずこは、こうめがOracleが今の規模だとオーバースペックだと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まきは、よしなりがコスト面ではPostgreSQLが有利だと感じていると思っているか。",
+      "correct_answer": "まきは、よしなりがコスト面ではPostgreSQLが有利だと感じていることを知らない。",
+      "wrong_answer": "よしなりは、コスト面ではPostgreSQLが有利だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "よしなりは、よしなりがコスト面ではPostgreSQLが有利だと感じていると思っているか。",
+      "correct_answer": "よしなりは、よしなりがコスト面ではPostgreSQLが有利だと感じていると思っている。",
+      "wrong_answer": "よしなりは、よしなりがコスト面ではPostgreSQLが有利だと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まきは社内のどのツールをMicrosoft Accessで作り直しているか。",
+        "answer": "まきは社内の管理ツールをMicrosoft Accessで作り直している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まきは、Microsoft Accessはフォーム作成が簡単だから、誰でも触りやすいと考えているか。",
+        "answer": "まきは、Microsoft Accessはフォーム作成が簡単だから、非エンジニアでも触りやすいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "こうめは、誰がMySQLの検証をするのを手伝うと思っているか。",
+        "answer": "こうめは、よしなりがMySQLの検証をするのを手伝うと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "こうめは、Oracleが今の規模だとどうだと考えているか。",
+        "answer": "こうめは、Oracleが今の規模だとオーバースペックだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしなりは、どの面ではPostgreSQLが有利だと感じているか。",
+        "answer": "よしなりは、コスト面ではPostgreSQLが有利だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずこ",
+        "こうめ",
+        "よしなり"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まきは社内のどのツールをMicrosoft Accessで作り直しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まきは、Microsoft Accessはフォーム作成が簡単だから、誰でも触りやすいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "こうめは、誰がMySQLの検証をするのを手伝うと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "まき",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "こうめは、Oracleが今の規模だとどうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしなりは、どの面ではPostgreSQLが有利だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずこ",
+        "こうめ",
+        "よしなり"
+      ]
+    }
+  ]
+}

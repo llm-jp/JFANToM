@@ -1,0 +1,734 @@
+{
+  "id": 1763,
+  "pattern": "2->3->5",
+  "topic": "受験、進学",
+  "subtopics": [
+    "中学受験",
+    "予備校、進学塾",
+    "大学受験",
+    "幼稚園・小学受験",
+    "高校受験"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきのぶ（男性）",
+    "ひろえ（女性）",
+    "れいら（女性）",
+    "よしひこ（男性）",
+    "のぶき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "のぶき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "のぶき",
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "あきのぶ",
+          "ひろえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきのぶ",
+        "のぶき",
+        "ひろえ",
+        "よしひこ",
+        "れいら"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "よしひこ（男性）",
+      "text": "久しぶりだね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "れいら（女性）",
+      "text": "本当ね、こうして会うの何年ぶりかしら。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "よしひこ（男性）",
+      "text": "最近は子どもの受験で落ち着かなくて。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れいら（女性）",
+      "text": "息子さんだったかな？",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "よしひこ（男性）",
+      "text": "そう、北大を目指していてね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れいら（女性）",
+      "text": "北大志望なの？",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "よしひこ（男性）",
+      "text": "うん。後期試験の時期が遅いんだ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "れいら（女性）",
+      "text": "遠いと準備も大変でしょう。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "よしひこ（男性）",
+      "text": "しかも私立は受けずに国立一本なんだよ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れいら（女性）",
+      "text": "それはなかなか思い切ったわね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "よしひこ（男性）",
+      "text": "動物の研究がしたいらしくてね、北大の獣医学部を目指してるんだ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れいら（女性）",
+      "text": "将来の目標があるのはいいわね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "よしひこ（男性）",
+      "text": "れいらさんのところはどうなの？",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "れいら（女性）",
+      "text": "うちは上の娘が音大を受けたのよ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "よしひこ（男性）",
+      "text": "楽器は何で受けたの？",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れいら（女性）",
+      "text": "ピアノ専攻なの。実技試験があったから準備が大変だったわ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "よしひこ（男性）",
+      "text": "そうなんだ！",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "れいら（女性）",
+      "text": "受験前は先生に特別レッスンもお願いしたの。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしひこ（男性）",
+      "text": "レッスン代、結構かかりそうだね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れいら（女性）",
+      "text": "一回一万円、親としてはなかなか大変だったわ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしひこ（男性）",
+      "text": "それでも続けたのはすごいね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "れいら（女性）",
+      "text": "おかげさまで合格したからほっとしたわ。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "よしひこ（男性）",
+      "text": "よかったね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "れいら（女性）",
+      "text": "ただ発表会の衣装代とか、これからもお金がかかりそうなの。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしひこ（男性）",
+      "text": "音楽の道は何かと大変そうだね。",
+      "subtopic": "大学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "のぶき（男性）",
+      "text": "みんな集まってるね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "れいら（女性）",
+      "text": "お久しぶり、元気にしてた？",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶき（男性）",
+      "text": "元気だよ、みんなも元気そうだね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしひこ（男性）",
+      "text": "今ちょうど子どもの話をしていたところなんだ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "のぶき（男性）",
+      "text": "うちはまだ小4。テニスばかりやってるよ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "れいら（女性）",
+      "text": "スポーツが得意なのね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぶき（男性）",
+      "text": "テニスの王子様のモデルになった学校に憧れてるみたいでね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしひこ（男性）",
+      "text": "ああ、あのテニス部が有名な学校ね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶき（男性）",
+      "text": "将来そこに入りたいって言ってるんだ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしひこ（男性）",
+      "text": "もうそんな目標があるのはいいね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "れいら（女性）",
+      "text": "でもその学校って確か私立よね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしひこ（男性）",
+      "text": "テニス部の強豪校は私立が多いんだよね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "れいら（女性）",
+      "text": "そうなると中学受験とかも考えないといけないよね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のぶき（男性）",
+      "text": "えっ、もうそんな時期なの？",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "れいら（女性）",
+      "text": "塾、小3の春休みから通い始める子が多いわよ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のぶき（男性）",
+      "text": "それはちょっと焦るなあ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れいら（女性）",
+      "text": "うちは下の娘を中高一貫の私立に通わせているの。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしひこ（男性）",
+      "text": "高校受験がないタイプの学校？",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "れいら（女性）",
+      "text": "そうなの、下の娘が高校受験はしたくないって言ってね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしひこ（男性）",
+      "text": "それで中学受験をしたの？",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "れいら（女性）",
+      "text": "4年生から塾に通わせて準備したのよ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぶき（男性）",
+      "text": "中学受験ってそんなに早いんだ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よしひこ（男性）",
+      "text": "うちは公立だったから想像つかないな。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "れいら（女性）",
+      "text": "最近はみんな結構早くから動くわよ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶき（男性）",
+      "text": "親のほうも勉強しないといけない感じだね。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "れいら（女性）",
+      "text": "ほんと、受験は親も大変よ。",
+      "subtopic": "中学受験",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あきのぶ（男性）",
+      "text": "あ、もうみんな来てたんだ",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ひろえ（女性）",
+      "text": "お久しぶり。この前の同窓会以来だね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "れいら（女性）",
+      "text": "ちょうど子供のことを話してたところよ。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "あきのぶ（男性）",
+      "text": "うちの息子、4月から予備校に通い始めるんだ。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "のぶき（男性）",
+      "text": "そうなの？",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "あきのぶ（男性）",
+      "text": "滑り止めには合格してるけど、どうしても早稲田に行きたいらしくて。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "れいら（女性）",
+      "text": "なるほど、本人の意思なのね。勇気がいるわね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "よしひこ（男性）",
+      "text": "宅浪よりは、予備校に通ったほうがいいよ。モチベーションも保てるし。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "あきのぶ（男性）",
+      "text": "友達も同じ予備校になったから、頑張れるみたい。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "のぶき（男性）",
+      "text": "自習室も使えたりするんでしょ？",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "あきのぶ（男性）",
+      "text": "そうそう、家にいるより静かで集中できそうだって。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "ひろえ（女性）",
+      "text": "教材や模試も整ってるから、予備校の利点は大きいわよね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 64,
+      "speaker": "よしひこ（男性）",
+      "text": "浪人って大変だけど、環境さえしっかりしていれば前向きになれるよ。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 65,
+      "speaker": "あきのぶ（男性）",
+      "text": "先生も、いろいろサポートしてくれるみたい。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 66,
+      "speaker": "れいら（女性）",
+      "text": "心配だけど、予備校に通うのなら安心ね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    },
+    {
+      "utt_id": 67,
+      "speaker": "ひろえ（女性）",
+      "text": "来年いい結果になるといいね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきのぶは、よしひこの息子が北大を目指していると思っているか。",
+      "correct_answer": "あきのぶは、よしひこの息子が北大を目指していることを知らない。",
+      "wrong_answer": "よしひこの息子は北大を目指している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "のぶきは、よしひこの息子が北大を目指していると思っているか。",
+      "correct_answer": "のぶきは、よしひこの息子が北大を目指していることを知らない。",
+      "wrong_answer": "のぶきは、よしひこの息子が北大を目指していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきのぶは、よしひこの息子が動物の研究がしたいらしいと思っているか。",
+      "correct_answer": "あきのぶは、よしひこの息子が動物の研究がしたいらしいことを知らない。",
+      "wrong_answer": "よしひこの息子は動物の研究がしたいらしい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひろえは、よしひこの息子が動物の研究がしたいらしいと思っているか。",
+      "correct_answer": "ひろえは、よしひこの息子が動物の研究がしたいらしいことを知らない。",
+      "wrong_answer": "ひろえは、よしひこの息子が動物の研究がしたいらしいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あきのぶは、れいらの上の娘がピアノ専攻で音大を受けたと思っているか。",
+      "correct_answer": "あきのぶは、れいらの上の娘がピアノ専攻で音大を受けたことを知らない。",
+      "wrong_answer": "れいらの上の娘はピアノ専攻で音大を受けた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろえは、れいらの上の娘がピアノ専攻で音大を受けたと思っているか。",
+      "correct_answer": "ひろえは、れいらの上の娘がピアノ専攻で音大を受けたことを知らない。",
+      "wrong_answer": "ひろえは、れいらの上の娘がピアノ専攻で音大を受けたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきのぶは、れいらの上の娘のレッスン代が一回一万円だったと思っているか。",
+      "correct_answer": "あきのぶは、れいらの上の娘のレッスン代が一回一万円だったことを知らない。",
+      "wrong_answer": "れいらの上の娘のレッスン代は一回一万円だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "のぶきは、れいらの上の娘のレッスン代が一回一万円だったと思っているか。",
+      "correct_answer": "のぶきは、れいらの上の娘のレッスン代が一回一万円だったことを知らない。",
+      "wrong_answer": "のぶきは、れいらの上の娘のレッスン代が一回一万円だったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきのぶは、のぶきの子どもが小4であると思っているか。",
+      "correct_answer": "あきのぶは、のぶきの子どもが小4であることを知らない。",
+      "wrong_answer": "のぶきの子どもは小4である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れいらは、のぶきの子どもが小4であると思っているか。",
+      "correct_answer": "れいらは、のぶきの子どもが小4であると思っている。",
+      "wrong_answer": "れいらは、のぶきの子どもが小4であることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしひこの息子はどこの大学を目指しているか。",
+        "answer": "よしひこの息子は北大を目指している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "よしひこの息子は何の研究がしたいらしいか。",
+        "answer": "よしひこの息子は動物の研究がしたいらしい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れいらの上の娘は何の専攻で音大を受けたか。",
+        "answer": "れいらの上の娘はピアノ専攻で音大を受けた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "れいらの上の娘のレッスン代は一回いくらだったか。",
+        "answer": "れいらの上の娘のレッスン代は一回一万円だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぶきの子どもは何年生か。",
+        "answer": "のぶきの子どもは小4である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "よしひこ",
+        "れいら"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしひこの息子はどこの大学を目指しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "よしひこの息子は何の研究がしたいらしいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れいらの上の娘は何の専攻で音大を受けたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "れいらの上の娘のレッスン代は一回いくらだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしひこ",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぶきの子どもは何年生か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "よしひこ",
+        "れいら"
+      ]
+    }
+  ]
+}

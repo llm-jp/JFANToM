@@ -1,0 +1,647 @@
+{
+  "id": 1492,
+  "pattern": "2->4->3->2",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ともこ（女性）",
+    "もとかず（男性）",
+    "あさひ（男性）",
+    "あくあ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あくあ",
+        "あさひ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ともこ",
+          "もとかず"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あくあ",
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あくあ"
+        ]
+      },
+      "members": [
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ともこ"
+        ]
+      },
+      "members": [
+        "あさひ",
+        "もとかず"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あさひ（男性）",
+      "text": "俺、最近クレジットカード作ったんだけどさ、あくあって、クレジットカード何枚持ってる？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あくあ（女性）",
+      "text": "私は3枚かな。用途ごとに使い分けてる。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あさひ（男性）",
+      "text": "やっぱそうだよなー。俺も、平均は3枚って聞いたことがあるよ。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あくあ（女性）",
+      "text": "あさひは何枚持ってるの？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あさひ（男性）",
+      "text": "数えてみたら、今回ので10枚あった。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あくあ（女性）",
+      "text": "10枚！？ちょっと多くない！？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あさひ（男性）",
+      "text": "うん。作るとポイント稼げるサイトがあって、それ目当てで作ってたらそんなことになってたんだよね。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あくあ（女性）",
+      "text": "それ、全部使ってるの？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あさひ（男性）",
+      "text": "いや、使ってるのはそのうち半分にも満たない。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あくあ（女性）",
+      "text": "だったら、それ、解約した方が良いんじゃない？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あさひ（男性）",
+      "text": "そうだよなー。毎回、今回がラスト今回がラストって思ってるんだけどね。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あくあ（女性）",
+      "text": "いやいや、もうそれ、中毒じゃん。悪用のリスクもあるし、考えた方が良いよ。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あさひ（男性）",
+      "text": "そうだよね。週末、整理してみるわ。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ともこ（女性）",
+      "text": "おはよう！",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "もとかず（男性）",
+      "text": "おはよう！ちょっと聞いてよ。",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あくあ（女性）",
+      "text": "おはよ。何？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "もとかず（男性）",
+      "text": "昨日、部屋の掃除してたら、引き出しの中から、古い財布が出てきたんだ。",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あさひ（男性）",
+      "text": "へー。お金でも入ってた？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "もとかず（男性）",
+      "text": "それが、お金は入ってなかったんだけど、昔使ってたnanacoカードが出てきてさ。",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あくあ（女性）",
+      "text": "nanacoカードって、セブンイレブンとかで買い物できるんだっけ？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もとかず（男性）",
+      "text": "うん。他にも、色んな契約店で使えるよ。",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ともこ（女性）",
+      "text": "ちなみに中身は入ってたの？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "もとかず（男性）",
+      "text": "入ってた。気になって、さっき、ここに来る途中にセブンで買い物したんだ。それで、レシート見てビックリ！",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あさひ（男性）",
+      "text": "お。いくら入ってた？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "もとかず（男性）",
+      "text": "1万円分チャージしてあった。すごくない！？",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あくあ（女性）",
+      "text": "まぁでもそれ、元々もとかずのお金のような気もするけどねー。あ、ちょっと呼ばれたから行ってくる。",
+      "subtopic": "nanaco",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ともこ（女性）",
+      "text": "いってらっしゃーい。そういえば、この前ニュースでやったけど、Suicaって、ペンギンじゃなくなるんでしょ？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "もとかず（男性）",
+      "text": "あ、それ、俺も聞いた！何になるんだろうね？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ともこ（女性）",
+      "text": "私、ICOCAのイコちゃんが好きだから、イコちゃんになれば良いと思うんだよね。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あさひ（男性）",
+      "text": "いや、その可能性はゼロだから。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ともこ（女性）",
+      "text": "えー。残念。変わるのって、キャラクターだけなのかな？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "もとかず（男性）",
+      "text": "あ、それだけじゃなくて、色々変わるみたいだよ。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ともこ（女性）",
+      "text": "へー。名前とか？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "もとかず（男性）",
+      "text": "そうそう！確かね、teppayになるんだよ。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ともこ（女性）",
+      "text": "げ。元カレの名前じゃん。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あさひ（男性）",
+      "text": "ともこ、テッペイって人と付き合ってたのか。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ともこ（女性）",
+      "text": "まぁそんなことはどうでも良いんだけど、なんでteppayなの？鉄道ペイ？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "もとかず（男性）",
+      "text": "そう思われがちだけど、公式の発表ではTravel、Easy、Partnershipの頭文字から取ってteppayなんだって。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あさひ（男性）",
+      "text": "鉄道ペイの方がしっくりくるのにな。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともこ（女性）",
+      "text": "あ！私宛ての電話かかってきたみたいだから、行ってくる。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "もとかず（男性）",
+      "text": "はーい。了解。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あさひ（男性）",
+      "text": "しかし、本当に世の中、現金払いからキャッシュレス決済に移り変わってきたな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "もとかず（男性）",
+      "text": "うんうん。コロナが拍車をかけたよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あさひ（男性）",
+      "text": "それもあるけど、やっぱり電子マネーで支払った方が、お得感が強いからなぁ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "もとかず（男性）",
+      "text": "確かに。ポイントも付くし、結構キャンペーンもやってるしね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あさひ（男性）",
+      "text": "俺、自動販売機で飲み物買う時、CokeOnアプリ使ってるんだけど、今10周年記念でキャンペーンしてるんだよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "もとかず（男性）",
+      "text": "へー、どんなキャンペーン？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あさひ（男性）",
+      "text": "キャッシュレス払いならスタンプが2倍になるキャンペーン。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "もとかず（男性）",
+      "text": "そうなんだ？あれって、全部で何スタンプで1本無料になるんだっけ？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あさひ（男性）",
+      "text": "15スタンプ。だから、今なら8本キャッシュレス払いしたら、1本貰える。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "もとかず（男性）",
+      "text": "へー！最近使ってなかったけど、俺もまた使おうかな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あさひ（男性）",
+      "text": "どうせ使うんなら、電子マネーでお得に購入したいよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ともこは、あくあがクレジットカードを3枚持っていると思っているか。",
+      "correct_answer": "ともこは、あくあがクレジットカードを3枚持っていることを知らない。",
+      "wrong_answer": "あくあはクレジットカードを3枚持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "もとかずは、あくあがクレジットカードを3枚持っていると思っているか。",
+      "correct_answer": "もとかずは、あくあがクレジットカードを3枚持っていることを知らない。",
+      "wrong_answer": "もとかずは、あくあがクレジットカードを3枚持っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ともこは、あさひがポイントが稼げるサイトが目当てでクレジットカードを作っていたと思っているか。",
+      "correct_answer": "ともこは、あさひがポイントが稼げるサイトが目当てでクレジットカードを作っていたことを知らない。",
+      "wrong_answer": "あさひはポイントが稼げるサイトが目当てでクレジットカードを作っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あくあは、あさひがポイントが稼げるサイトが目当てでクレジットカードを作っていたと思っているか。",
+      "correct_answer": "あくあは、あさひがポイントが稼げるサイトが目当てでクレジットカードを作っていたと思っている。",
+      "wrong_answer": "あくあは、あさひがポイントが稼げるサイトが目当てでクレジットカードを作っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あくあは、ともこがICOCAのイコちゃんが好きと思っているか。",
+      "correct_answer": "あくあは、ともこがICOCAのイコちゃんが好きことを知らない。",
+      "wrong_answer": "ともこはICOCAのイコちゃんが好き。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もとかずは、ともこがICOCAのイコちゃんが好きと思っているか。",
+      "correct_answer": "もとかずは、ともこがICOCAのイコちゃんが好きと思っている。",
+      "wrong_answer": "もとかずは、ともこがICOCAのイコちゃんが好きことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あくあは、あさひがteppayより鉄道ペイの方がしっくりくると考えていると思っているか。",
+      "correct_answer": "あくあは、あさひがteppayより鉄道ペイの方がしっくりくると考えていることを知らない。",
+      "wrong_answer": "あさひはteppayより鉄道ペイの方がしっくりくると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もとかずは、あさひがteppayより鉄道ペイの方がしっくりくると考えていると思っているか。",
+      "correct_answer": "もとかずは、あさひがteppayより鉄道ペイの方がしっくりくると考えていると思っている。",
+      "wrong_answer": "もとかずは、あさひがteppayより鉄道ペイの方がしっくりくると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あくあは、あさひが自動販売機で飲み物買う時、CokeOnアプリを使っていると思っているか。",
+      "correct_answer": "あくあは、あさひが自動販売機で飲み物買う時、CokeOnアプリを使っていることを知らない。",
+      "wrong_answer": "あさひは自動販売機で飲み物買う時、CokeOnアプリを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "もとかずは、あさひが自動販売機で飲み物買う時、CokeOnアプリを使っていると思っているか。",
+      "correct_answer": "もとかずは、あさひが自動販売機で飲み物買う時、CokeOnアプリを使っていると思っている。",
+      "wrong_answer": "もとかずは、あさひが自動販売機で飲み物買う時、CokeOnアプリを使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あくあはクレジットカードを何枚持っているか。",
+        "answer": "あくあはクレジットカードを3枚持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "あさひ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あさひは何が稼げるサイトが目当てでクレジットカードを作っていたか。",
+        "answer": "あさひはポイントが稼げるサイトが目当てでクレジットカードを作っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "あさひ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともこはICOCAの何というキャラクターが好きか。",
+        "answer": "ともこはICOCAのイコちゃんが好き。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あさひはteppayより何の方がしっくりくると考えているか。",
+        "answer": "あさひはteppayより鉄道ペイの方がしっくりくると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あさひは自動販売機で飲み物買う時、何のアプリを使っているか。",
+        "answer": "あさひは自動販売機で飲み物買う時、CokeOnアプリを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "もとかず"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あくあはクレジットカードを何枚持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "あさひ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あさひは何が稼げるサイトが目当てでクレジットカードを作っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "あさひ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともこはICOCAの何というキャラクターが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あさひはteppayより何の方がしっくりくると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "ともこ",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あさひは自動販売機で飲み物買う時、何のアプリを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あさひ",
+        "もとかず"
+      ]
+    }
+  ]
+}

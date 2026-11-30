@@ -1,0 +1,711 @@
+{
+  "id": 1306,
+  "pattern": "2->4->3",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 4,
+  "characters": [
+    "けいぞう（男性）",
+    "ななこ（女性）",
+    "さくら（女性）",
+    "ゆうぞう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さくら",
+        "ななこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けいぞう",
+          "ゆうぞう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいぞう",
+        "さくら",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "さくら"
+        ]
+      },
+      "members": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さくら（女性）",
+      "text": "昨日、Illustratorでチラシ作ってみたんだ。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ななこ（女性）",
+      "text": "へえ、どんなデザイン？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さくら（女性）",
+      "text": "趣味用で、小さなイベントの告知用。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ななこ（女性）",
+      "text": "操作慣れるまで大変じゃなかった？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さくら（女性）",
+      "text": "最初は戸惑ったけど、ショートカット覚えたら早かったよ。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ななこ（女性）",
+      "text": "私は名刺のデザインつくってる。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さくら（女性）",
+      "text": "へえ、どういう風に作るの？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ななこ（女性）",
+      "text": "色やフォントを工夫して、見栄え良くする感じ。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さくら（女性）",
+      "text": "レイヤーの使い方も意外と重要だよね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ななこ（女性）",
+      "text": "うん、整理しておくと後で修正しやすい。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さくら（女性）",
+      "text": "テキストの整列とかも大事だよね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ななこ（女性）",
+      "text": "ちゃんと揃えると見やすくなるね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さくら（女性）",
+      "text": "トンボやガイドもちゃんと使うと安心。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ななこ（女性）",
+      "text": "レイヤーの名前付けとかも重要だよね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さくら（女性）",
+      "text": "そうそう、作業効率が全然違う。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ななこ（女性）",
+      "text": "オブジェクトの整列機能も便利でよく使ってる。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さくら（女性）",
+      "text": "グループ化してまとめると作業しやすいよね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ななこ（女性）",
+      "text": "印刷用とWeb用で設定変えたりしてる？",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さくら（女性）",
+      "text": "うん、解像度とかカラーモードで調整してる。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ななこ（女性）",
+      "text": "テキストのアウトライン化も必要なことあるよね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さくら（女性）",
+      "text": "ああ、文字崩れ防ぐためにね。",
+      "subtopic": "Illustrator",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けいぞう（男性）",
+      "text": "会議、ちょっと長引いた。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆうぞう（男性）",
+      "text": "今日の会議、さすがに長かったね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けいぞう（男性）",
+      "text": "実は俺、最近、動画編集に挑戦してるんだ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ななこ（女性）",
+      "text": "どんな動画作ってるの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "けいぞう（男性）",
+      "text": "趣味で撮った旅行映像を編集してる感じ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さくら（女性）",
+      "text": "どんな編集するの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "けいぞう（男性）",
+      "text": "カット割りとBGM入れたりしてるよ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さくら（女性）",
+      "text": "プロっぽくて楽しそうだね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆうぞう（男性）",
+      "text": "ソフトは何使ってる？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "けいぞう（男性）",
+      "text": "Premiereが多いかな。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ななこ（女性）",
+      "text": "色味調整とかもやるの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けいぞう（男性）",
+      "text": "うん、見栄え良くなるようにね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "さくら（女性）",
+      "text": "短めの動画？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "けいぞう（男性）",
+      "text": "そう、テンポよく見せたいから。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さくら（女性）",
+      "text": "テロップとかも入れるの？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "けいぞう（男性）",
+      "text": "説明やコメントで便利だからね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ゆうぞう（男性）",
+      "text": "動画のファイルって結構大きいんだよね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けいぞう（男性）",
+      "text": "うん、クラウドにアップして管理してるよ。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ななこ（女性）",
+      "text": "バックアップもちゃんとしてる？",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいぞう（男性）",
+      "text": "もちろん、万が一のためにね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ゆうぞう（男性）",
+      "text": "素材整理も意外と重要だね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さくら（女性）",
+      "text": "あ、私次会議だから、先に戻るね。",
+      "subtopic": "動画、映像",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ゆうぞう（男性）",
+      "text": "はいはーい。実は最近、音声編集にハマってるんだ。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ななこ（女性）",
+      "text": "動画にBGM入れる感じ？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆうぞう（男性）",
+      "text": "そう、効果音とかも少し作ったりしてる。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "けいぞう（男性）",
+      "text": "ソフトは何を使ってるの？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ゆうぞう（男性）",
+      "text": "Audacityとか簡単なDAW使うことが多いかな。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けいぞう（男性）",
+      "text": "音声をどう処理してる？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ゆうぞう（男性）",
+      "text": "ノイズ除去したり音量調整したりしてる。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ななこ（女性）",
+      "text": "音楽ファイルはどんなのを作ってるの？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆうぞう（男性）",
+      "text": "簡単なBGMやジングルを作ったりするよ。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "けいぞう（男性）",
+      "text": "効果音入れた動画、この前プレゼンで使ったね。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ゆうぞう（男性）",
+      "text": "慣れると操作もスムーズになるよ。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "けいぞう（男性）",
+      "text": "複数トラックで編集することもある？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ゆうぞう（男性）",
+      "text": "うん、重ねると立体感出せるね。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ななこ（女性）",
+      "text": "テンポやリズムも大事だよね。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "ゆうぞう（男性）",
+      "text": "うん、聞きやすさが全然違う。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "けいぞう（男性）",
+      "text": "エフェクトも加えたりする？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "ゆうぞう（男性）",
+      "text": "リバーブやエコーで雰囲気変えられるんだ。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "けいぞう（男性）",
+      "text": "録音した音声はどう処理してる？",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "ゆうぞう（男性）",
+      "text": "ノイズ除去や音量調整をしてる。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "ななこ（女性）",
+      "text": "今度聞かせてほしいな。",
+      "subtopic": "音声、音楽",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "けいぞうは、さくらがillustratorでイベントの告知用のチラシを作ったと思っているか。",
+      "correct_answer": "けいぞうは、さくらがillustratorでイベントの告知用のチラシを作ったことを知らない。",
+      "wrong_answer": "さくらはillustratorでイベントの告知用のチラシを作った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さくらは、さくらがillustratorでイベントの告知用のチラシを作ったと思っているか。",
+      "correct_answer": "さくらは、さくらがillustratorでイベントの告知用のチラシを作ったと思っている。",
+      "wrong_answer": "さくらは、さくらがillustratorでイベントの告知用のチラシを作ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "けいぞうは、ななこがillustratorで名刺のデザインを作っていると思っているか。",
+      "correct_answer": "けいぞうは、ななこがillustratorで名刺のデザインを作っていることを知らない。",
+      "wrong_answer": "ななこはillustratorで名刺のデザインを作っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さくらは、ななこがillustratorで名刺のデザインを作っていると思っているか。",
+      "correct_answer": "さくらは、ななこがillustratorで名刺のデザインを作っていると思っている。",
+      "wrong_answer": "さくらは、ななこがillustratorで名刺のデザインを作っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さくらは、ゆうぞうが最近音声編集にハマっていると思っているか。",
+      "correct_answer": "さくらは、ゆうぞうが最近音声編集にハマっていることを知らない。",
+      "wrong_answer": "ゆうぞうは最近音声編集にハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ゆうぞうは、ゆうぞうが最近音声編集にハマっていると思っているか。",
+      "correct_answer": "ゆうぞうは、ゆうぞうが最近音声編集にハマっていると思っている。",
+      "wrong_answer": "ゆうぞうは、ゆうぞうが最近音声編集にハマっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さくらは、ゆうぞうが効果音を少しだけ作ったと思っているか。",
+      "correct_answer": "さくらは、ゆうぞうが効果音を少しだけ作ったことを知らない。",
+      "wrong_answer": "ゆうぞうは効果音を少しだけ作った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいぞうは、ゆうぞうが効果音を少しだけ作ったと思っているか。",
+      "correct_answer": "けいぞうは、ゆうぞうが効果音を少しだけ作ったと思っている。",
+      "wrong_answer": "けいぞうは、ゆうぞうが効果音を少しだけ作ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さくらは、ゆうぞうがAudacityやDAWを使うことが多いと思っているか。",
+      "correct_answer": "さくらは、ゆうぞうがAudacityやDAWを使うことが多いことを知らない。",
+      "wrong_answer": "ゆうぞうはAudacityやDAW使うことが多い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ななこは、ゆうぞうがAudacityやDAWを使うことが多いと思っているか。",
+      "correct_answer": "ななこは、ゆうぞうがAudacityやDAWを使うことが多いと思っている。",
+      "wrong_answer": "ななこは、ゆうぞうがAudacityやDAWを使うことが多いことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さくらはillustratorで何を作ったか。",
+        "answer": "さくらはillustratorでイベントの告知用のチラシを作った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくら",
+        "ななこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ななこがillustratorで作ったものは何か。",
+        "answer": "ななこはillustratorで名刺のデザインを作っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくら",
+        "ななこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ゆうぞうが最近ハマっていることは何か。",
+        "answer": "ゆうぞうは最近音声編集にハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ゆうぞうが少しだけ作ったものは何か。",
+        "answer": "ゆうぞうは効果音を少しだけ作った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ゆうぞうが使うことが多いものは何か。",
+        "answer": "ゆうぞうはAudacityやDAW使うことが多い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さくらはillustratorで何を作ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくら",
+        "ななこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ななこがillustratorで作ったものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくら",
+        "ななこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ゆうぞうが最近ハマっていることは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ゆうぞうが少しだけ作ったものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ゆうぞうが使うことが多いものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいぞう",
+        "ななこ",
+        "ゆうぞう"
+      ]
+    }
+  ]
+}

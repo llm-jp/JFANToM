@@ -1,0 +1,634 @@
+{
+  "id": 1576,
+  "pattern": "3->2->3->2",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 4,
+  "characters": [
+    "よしとも（男性）",
+    "ひでみ（女性）",
+    "ひろみち（男性）",
+    "ひろみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ひでみ",
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひでみ"
+        ]
+      },
+      "members": [
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "よしとも"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ひろみ",
+        "ひろみち",
+        "よしとも"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひろみ"
+        ]
+      },
+      "members": [
+        "ひろみち",
+        "よしとも"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひろみ（女性）",
+      "text": "ひでみは、Google Chrome使ってる？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひでみ（女性）",
+      "text": "うちはGoogle Workspaceを使ってるし、ないと業務に支障をきたすわ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひろみち（男性）",
+      "text": "うちもそうだね。スプレッドシートやドキュメントなんかもChromeブラウザで使用してれば、動作安定性や機能も保証されるしね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろみ（女性）",
+      "text": "そうだよね。Googleドライブ上でファイルを共有したり、共同編集したりもChrome上でやることになってるし。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひろみち（男性）",
+      "text": "ChromeウェブストアにはSlackなんかのビジネスツールと連携するアドオンも多いね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひでみ（女性）",
+      "text": "うん、私はDeepL翻訳を使ってるわよ。文脈を捉えて自然な訳をAIが生成するの。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひろみち（男性）",
+      "text": "僕はTodoistかな。結構、便利だよ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろみ（女性）",
+      "text": "Googleカレンダーじゃダメなの？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひろみち（男性）",
+      "text": "Googleカレンダーは時間ベース、Todoistはタスクベースの管理に特化してるからね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひでみ（女性）",
+      "text": "うんうん、Todoistのタスクをカレンダーに同期できるわね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひろみ（女性）",
+      "text": "そうなんだ！私はEvernote Web ClipperやSuperCopyを使ってプレゼン準備するのがルーチンかな。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひでみ（女性）",
+      "text": "へー。私はAdBlockで広告ブロックしてるからページがサクサク読み込めるわよ。あ、ごめん、買い物があるから行くわね！",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひろみ（女性）",
+      "text": "もう行っちゃうの？またね！",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろみち（男性）",
+      "text": "プライベートの携帯ってiPhone使ってる？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろみ（女性）",
+      "text": "うん、iPhone16だよ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろみち（男性）",
+      "text": "じゃあ、Safariは入ってるよね？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひろみ（女性）",
+      "text": "うん、純正ブラウザだからね。結構、Safariの方で検索してるよ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろみち（男性）",
+      "text": "やっぱりバッテリー消費が少ないよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひろみ（女性）",
+      "text": "電力効率がChromeに比べて25パーセントから60パーセント違うらしいよ。外出先だと1分でも多くもたせたいもんね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろみち（男性）",
+      "text": "僕もプライベートではSafariを使うことが多いんだ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひろみ（女性）",
+      "text": "追跡防止機能のITP標準搭載でプライバシー保護の面でも秀逸だよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひろみち（男性）",
+      "text": "しかも僕の場合、Macも使ってるからさ。Handoffが便利なんだよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひろみ（女性）",
+      "text": "iCloudでサインインしてたらできるよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひろみち（男性）",
+      "text": "アドレスバーのタップで簡単にページ内検索できるのも便利！",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしとも（男性）",
+      "text": "ふたりとも、元気そうだね！いま何の話してたの？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひろみ（女性）",
+      "text": "ブラウザの話。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしとも（男性）",
+      "text": "僕はもう20年、Firefox使ってるよ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひろみち（男性）",
+      "text": "広告やトラッカーを自動でブロックしてくれるよね。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしとも（男性）",
+      "text": "最近、Firefox Focusっていうプライバシー特化型のブラウザもできたしね。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひろみち（男性）",
+      "text": "1タップで履歴とクッキー、パスワードまで消去できるってやつ？",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "よしとも（男性）",
+      "text": "起動から終了までオンライントラッキングを自動でブロックするんだよ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろみ（女性）",
+      "text": "広告がたくさん出ることがないってのは助かるね。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひろみち（男性）",
+      "text": "モバイル専用で超軽量、53メガぐらいなんだよね。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしとも（男性）",
+      "text": "ステルスモードでアプリの使用状況を隠すこともできるよ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひろみち（男性）",
+      "text": "実はいま、Chromiumベースで広告トラッカーブロック搭載のBraveを使ってるんだ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "よしとも（男性）",
+      "text": "広告ブロックが強すぎて表示が乱れたりしない？Firefoxの方がカスタマイズが自由だよ。",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひろみ（女性）",
+      "text": "私はFocusなら、スマホに入れてもいいかも。あ、約束あったんだった！じゃあね！",
+      "subtopic": "Firefox",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろみち（男性）",
+      "text": "またね。連絡待ってるね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "よしとも（男性）",
+      "text": "実は、うちの社内システムで未だにインターネットエクスプローラー使ってるんだよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろみち（男性）",
+      "text": "え、もうサポート終わったんじゃなかった？",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "よしとも（男性）",
+      "text": "うん、2022年の6月にね。ただ古い社内システムや金融機関の法人用インターネットバンキングなんかでは使われてるんだ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひろみち（男性）",
+      "text": "もう、とっくにEdgeに移行してるのかと思ったよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしとも（男性）",
+      "text": "実はEdgeの互換機能のIEモードは2029年までサポートされる予定なんだけど。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひろみち（男性）",
+      "text": "IEは脆弱性が多いから最終的には移行せざるを得ないよね？",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしとも（男性）",
+      "text": "システムの大規模な改修には高額なコストがかかるから、暫定的な運用なんだけどね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろみち（男性）",
+      "text": "僕も基幹部分のアプリケーション設定やUIの設計やり直しを担当したことあるけど人的リソースやコストが半端なかったよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしとも（男性）",
+      "text": "IEは日本国内でまだ3パーセントもシェアがあるんだよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひろみち（男性）",
+      "text": "ActiveX、VBSスクリプト、JavaアプレットみたいなIE独自の技術が使われているシステムはChromeやEdgeでは動作しないんだよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしとも（男性）",
+      "text": "だいたいITベンダーが安定性のために古い技術を使い続けた結果が膨大なレガシーシステムだよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろみち（男性）",
+      "text": "ベンダー依存の企業の怠慢でもあるよね。クラウド移行とローコード開発がモダン化の課題だね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしとも（男性）",
+      "text": "まったく腹立たしいね。",
+      "subtopic": "Internet Explorer",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしともは、ひでみが、Google Chromeを使わないと業務に支障をきたすと思っているか。",
+      "correct_answer": "よしともは、ひでみが、Google Chromeを使わないと業務に支障をきたすことを知らない。",
+      "wrong_answer": "ひでみは、Google Chromeを使わないと業務に支障をきたす。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろみちは、ひでみが、Google Chromeを使わないと業務に支障をきたすと思っているか。",
+      "correct_answer": "ひろみちは、ひでみが、Google Chromeを使わないと業務に支障をきたすと思っている。",
+      "wrong_answer": "ひろみちは、ひでみが、Google Chromeを使わないと業務に支障をきたすことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしともは、ひろみちが、Todoistがタスクベースの管理に特化していて便利だと感じていると思っているか。",
+      "correct_answer": "よしともは、ひろみちが、Todoistがタスクベースの管理に特化していて便利だと感じていることを知らない。",
+      "wrong_answer": "ひろみちは、Todoistがタスクベースの管理に特化していて便利だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひろみちは、ひろみちが、Todoistがタスクベースの管理に特化していて便利だと感じていると思っているか。",
+      "correct_answer": "ひろみちは、ひろみちが、Todoistがタスクベースの管理に特化していて便利だと感じていると思っている。",
+      "wrong_answer": "ひろみちは、ひろみちが、Todoistがタスクベースの管理に特化していて便利だと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひでみは、ひろみが、iPhone16の純正ブラウザであるSafariで検索をしていると思っているか。",
+      "correct_answer": "ひでみは、ひろみが、iPhone16の純正ブラウザであるSafariで検索をしていることを知らない。",
+      "wrong_answer": "ひろみは、iPhone16の純正ブラウザであるSafariで検索をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろみは、ひろみが、iPhone16の純正ブラウザであるSafariで検索をしていると思っているか。",
+      "correct_answer": "ひろみは、ひろみが、iPhone16の純正ブラウザであるSafariで検索をしていると思っている。",
+      "wrong_answer": "ひろみは、ひろみが、iPhone16の純正ブラウザであるSafariで検索をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひでみは、ひろみちが、プライベートではSafariを使うことが多いと思っているか。",
+      "correct_answer": "ひでみは、ひろみちが、プライベートではSafariを使うことが多いのを知らない。",
+      "wrong_answer": "ひろみちは、プライベートではSafariを使うことが多い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしともは、ひろみちが、プライベートではSafariを使うことが多いと思っているか。",
+      "correct_answer": "よしともは、ひろみちが、プライベートではSafariを使うことが多いのを知らない。",
+      "wrong_answer": "よしともは、ひろみちが、プライベートではSafariを使うことが多いと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひでみは、よしともが、Firefoxはカスタマイズが自由だと考えていると思っているか。",
+      "correct_answer": "ひでみは、よしともが、Firefoxはカスタマイズが自由だと思っていることを知らない。",
+      "wrong_answer": "よしともは、Firefoxはカスタマイズが自由だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひろみちは、よしともが、Firefoxはカスタマイズが自由だと考えていると思っているか。",
+      "correct_answer": "ひろみちは、よしともが、Firefoxはカスタマイズが自由だと思っていると思っている。",
+      "wrong_answer": "ひろみちは、よしともが、Firefoxはカスタマイズが自由だと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひでみは、Google Chromeを使わないと何に支障をきたすか。",
+        "answer": "ひでみは、Google Chromeを使わないと業務に支障をきたす。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひでみ",
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろみちは、どのアプリがタスクベースの管理に特化していて便利だと感じているか。",
+        "answer": "ひろみちは、Todoistがタスクベースの管理に特化していて便利だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひでみ",
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひろみは、iPhone16の純正ブラウザである何で検索をしているか。",
+        "answer": "ひろみは、iPhone16の純正ブラウザであるSafariで検索をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひろみちは、プライベートではどのブラウザを使うことが多いか。",
+        "answer": "ひろみちは、プライベートではSafariを使うことが多い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしともは、Firefoxは何が自由だと思っているか。",
+        "answer": "よしともは、Firefoxはカスタマイズが自由だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち",
+        "よしとも"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひでみは、Google Chromeを使わないと何に支障をきたすか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひでみ",
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろみちは、どのアプリがタスクベースの管理に特化していて便利だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひでみ",
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひろみは、iPhone16の純正ブラウザである何で検索をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひろみちは、プライベートではどのブラウザを使うことが多いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしともは、Firefoxは何が自由だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろみ",
+        "ひろみち",
+        "よしとも"
+      ]
+    }
+  ]
+}

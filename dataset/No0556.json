@@ -1,0 +1,709 @@
+{
+  "id": 556,
+  "pattern": "2->3->5",
+  "topic": "オークション、フリマサービス",
+  "subtopics": [
+    "Fril",
+    "メルカリ",
+    "モバオク",
+    "楽天オークション"
+  ],
+  "character_count": 5,
+  "characters": [
+    "くらら（女性）",
+    "さちよ（女性）",
+    "さとこ（女性）",
+    "しょう（男性）",
+    "たつじ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "くらら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "さとこ",
+          "たつじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くらら",
+        "さちよ",
+        "さとこ",
+        "しょう",
+        "たつじ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さちよ（女性）",
+      "text": "モバオクって使ったことある？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しょう（男性）",
+      "text": "あるよ、たまに使ってる。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さちよ（女性）",
+      "text": "何か買ったことあるの？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しょう（男性）",
+      "text": "この前トレカのレアカード落札した。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さちよ（女性）",
+      "text": "え、どんなやつ？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しょう（男性）",
+      "text": "ポケモンカードのリーリエSRってやつ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さちよ（女性）",
+      "text": "聞いたことあるかも。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しょう（男性）",
+      "text": "だいたい3万から5万くらいで取引されてる。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さちよ（女性）",
+      "text": "結構高いね。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しょう（男性）",
+      "text": "状態いいやつだったから思い切って入札した。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さちよ（女性）",
+      "text": "ちゃんと届いた？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "しょう（男性）",
+      "text": "うん、出品者の評価も良かったし安心だった。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さちよ（女性）",
+      "text": "評価って大事だね。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しょう（男性）",
+      "text": "かなり見るポイントだよ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さちよ（女性）",
+      "text": "どうやって買うの？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しょう（男性）",
+      "text": "まずアカウント作って、欲しい商品探す。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さちよ（女性）",
+      "text": "それで入札する感じ？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しょう（男性）",
+      "text": "そうそう、金額入れて一番高い人が落札できる。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さちよ（女性）",
+      "text": "なんか楽しそう。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しょう（男性）",
+      "text": "タイミングで値段変わるのも面白いよ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くらら（女性）",
+      "text": "やっと会議終わったよー。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しょう（男性）",
+      "text": "結構長かったね。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "くらら（女性）",
+      "text": "ねえ聞いて、今度ライブ行くんだ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しょう（男性）",
+      "text": "いいじゃん、誰の？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "くらら（女性）",
+      "text": "大好きなM!LKの。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さちよ（女性）",
+      "text": "それ楽しみだね。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "くらら（女性）",
+      "text": "でもペンライト売り切れててさ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さちよ（女性）",
+      "text": "グッズってすぐなくなるよね。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "くらら（女性）",
+      "text": "メルカリで見たら「1回だけ使用しました」って書いてあるの見つけたの。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しょう（男性）",
+      "text": "それならほぼ新品だね。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "くらら（女性）",
+      "text": "でもメルカリやったことなくて。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さちよ（女性）",
+      "text": "私使ったことあるよ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "くらら（女性）",
+      "text": "どうやって買うの？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "さちよ（女性）",
+      "text": "アプリ入れて、欲しいの検索して購入するだけ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "くらら（女性）",
+      "text": "支払いとかは？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さちよ（女性）",
+      "text": "コンビニ払いとかも選べるよ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くらら（女性）",
+      "text": "それならできそう。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しょう（男性）",
+      "text": "でも気を付けないと。俺、一回トラブルあったよ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "くらら（女性）",
+      "text": "え、どんな？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しょう（男性）",
+      "text": "写真と状態違ったことがあった。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さちよ（女性）",
+      "text": "それ怖いね。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しょう（男性）",
+      "text": "だから評価と説明文ちゃんと見るの大事。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "くらら（女性）",
+      "text": "わかった。その辺しっかり見てみる。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さとこ（女性）",
+      "text": "うわー、エアコン効いてて生き返る！",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たつじ（男性）",
+      "text": "ほんとだ！汗がひく！",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "くらら（女性）",
+      "text": "二人とも出先から？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たつじ（男性）",
+      "text": "そう、外暑すぎてやばかった。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さとこ（女性）",
+      "text": "何の話してたの？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しょう（男性）",
+      "text": "オークションとかの話。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たつじ（男性）",
+      "text": "そういえば、昔楽天オークションってあったよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さとこ（女性）",
+      "text": "あったあった、よく使ってた。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "さちよ（女性）",
+      "text": "もう今は終わってるんだよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "くらら（女性）",
+      "text": "そうそう、サービス終了しちゃったね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "しょう（男性）",
+      "text": "あの頃は結構出品してたな。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "くらら（女性）",
+      "text": "何売ってたの？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "しょう（男性）",
+      "text": "ゲームとか本とかいろいろ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "さとこ（女性）",
+      "text": "入札形式が楽しかった記憶ある。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "たつじ（男性）",
+      "text": "今はラクマになったんだよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "さちよ（女性）",
+      "text": "時代変わったなって感じする。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "さとこ（女性）",
+      "text": "昔のほうが競り合い感あったよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "しょう（男性）",
+      "text": "確かにあれはあれで面白かった。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "さちよ（女性）",
+      "text": "またああいうのやりたいかも。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "たつじ（男性）",
+      "text": "分かる、ちょっと懐かしいね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さとこは、しょうがこの前モバオクでトレカのレアカードを落札したと思っているか。",
+      "correct_answer": "さとこは、しょうがこの前モバオクでトレカのレアカードを落札したことを知らない。",
+      "wrong_answer": "しょうはこの前、モバオクでトレカのレアカードを落札した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たつじは、しょうがこの前モバオクでトレカのレアカードを落札したと思っているか。",
+      "correct_answer": "たつじは、しょうがこの前モバオクでトレカのレアカードを落札したことを知らない。",
+      "wrong_answer": "たつじは、しょうがこの前モバオクでトレカのレアカードを落札したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さとこは、しょうがモバオクで落札するときに出品者の評価をかなり見ると思っているか。",
+      "correct_answer": "さとこは、しょうがモバオクで落札するときに出品者の評価をかなり見ることを知らない。",
+      "wrong_answer": "しょうは、モバオクで落札するときに出品者の評価をかなり見る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しょうは、しょうがモバオクで落札するときに出品者の評価をかなり見ると思っているか。",
+      "correct_answer": "しょうは、しょうがモバオクで落札するときに出品者の評価をかなり見ると思っている。",
+      "wrong_answer": "しょうは、しょうがモバオクで落札するときに出品者の評価をかなり見ることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さとこは、くららが今度M!LKのライブに行くと思っているか。",
+      "correct_answer": "さとこは、くららが今度M!LKのライブに行くことを知らない。",
+      "wrong_answer": "くららは今度、M!LKのライブに行く。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "くららは、くららが今度M!LKのライブに行くと思っているか。",
+      "correct_answer": "くららは、くららが今度M!LKのライブに行くと思っている。",
+      "wrong_answer": "くららは、くららが今度M!LKのライブに行くことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さとこは、さちよが使ったことのあるフリマサイトがメルカリだと思っているか。",
+      "correct_answer": "さとこは、さちよが使ったことのあるフリマサイトがメルカリだということを知らない。",
+      "wrong_answer": "さちよが使ったことのあるフリマサイトは、メルカリだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しょうは、さちよが使ったことのあるフリマサイトがメルカリだと思っているか。",
+      "correct_answer": "しょうは、さちよが使ったことのあるフリマサイトがメルカリだというと思っている。",
+      "wrong_answer": "しょうは、さちよが使ったことのあるフリマサイトがメルカリだということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さとこは、しょうがメルカリで一回トラブルにあったことがあると思っているか。",
+      "correct_answer": "さとこは、しょうがメルカリで一回トラブルにあったことがあるのを知らない。",
+      "wrong_answer": "しょうは、メルカリで一回トラブルにあったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さちよは、しょうがメルカリで一回トラブルにあったことがあると思っているか。",
+      "correct_answer": "さちよは、しょうがメルカリで一回トラブルにあったことがあると思っている。",
+      "wrong_answer": "さちよは、しょうがメルカリで一回トラブルにあったことがあるのを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しょうがこの前、トレカのレアカードを落札したのは、どのオークションサイトか。",
+        "answer": "しょうはこの前、モバオクでトレカのレアカードを落札した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しょうは、モバオクで落札するときに出品者の何をかなり見るのか。",
+        "answer": "しょうは、モバオクで落札するときに出品者の評価をかなり見る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くららは今度、誰のライブに行くのか。",
+        "answer": "くららは今度、M!LKのライブに行く。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さちよが使ったことのあるフリマサイトは、何か。",
+        "answer": "さちよが使ったことのあるフリマサイトは、メルカリだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "しょうは、メルカリで何回トラブルにあったことがあるか。",
+        "answer": "しょうは、メルカリで一回トラブルにあったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しょうがこの前、トレカのレアカードを落札したのは、どのオークションサイトか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しょうは、モバオクで落札するときに出品者の何をかなり見るのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くららは今度、誰のライブに行くのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さちよが使ったことのあるフリマサイトは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "しょうは、メルカリで何回トラブルにあったことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くらら",
+        "さちよ",
+        "しょう"
+      ]
+    }
+  ]
+}

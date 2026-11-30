@@ -1,0 +1,719 @@
+{
+  "id": 911,
+  "pattern": "2->4->5->4",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ひろえ（女性）",
+    "ひなつ（女性）",
+    "きよひと（男性）",
+    "まんぞう（男性）",
+    "こうめ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きよひと",
+          "ひなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよひと",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "こうめ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよひと",
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "きよひと"
+        ]
+      },
+      "members": [
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひろえ（女性）",
+      "text": "先月ぐらいからYouTube見すぎてちょっと時間無駄にしてる気がしてさ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まんぞう（男性）",
+      "text": "わかる、気づいたら1時間とか普通に経ってて、ちょっと焦るよな。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひろえ（女性）",
+      "text": "そうそう。最初は1本だけのつもりだったのに、気づいたら次々見ちゃう。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まんぞう（男性）",
+      "text": "おすすめに出てくるのがうまいんだよな。ついクリックしちゃう。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひろえ（女性）",
+      "text": "でもさ、たまにすごくいい動画に出会うと、見てよかったって思えるんだよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まんぞう（男性）",
+      "text": "それある。俺、前に見た動画でちょっと考え方変わったことあってさ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひろえ（女性）",
+      "text": "え、どんなの？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まんぞう（男性）",
+      "text": "なんか日常の過ごし方について話してるやつで、ちょっと心に刺さってさ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひろえ（女性）",
+      "text": "いいな、それ。そういうの見ると気持ちリセットされる感じあるよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まんぞう（男性）",
+      "text": "うん、ただの暇つぶしじゃなくなる瞬間っていうか。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひろえ（女性）",
+      "text": "私は逆に、ゆるい動画見て笑ってるときが一番好きかも。ちょっと元気出る。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まんぞう（男性）",
+      "text": "それも大事だよな。疲れてるときは何も考えずに見たいし。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひろえ（女性）",
+      "text": "そうなんだよね。だからやめられなくて、ちょっと複雑な気持ちになる。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まんぞう（男性）",
+      "text": "わかる、その気持ち。でも完全にやめるのも違う気がするし。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろえ（女性）",
+      "text": "うん、上手く付き合うしかないのかなって思ってる。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "まんぞう（男性）",
+      "text": "それしかないよね、難しいけど。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きよひと（男性）",
+      "text": "遅れてごめん、なんか最近新しくやりはじめたことないのー？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まんぞう（男性）",
+      "text": "お、2人ともおはよー！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひなつ（女性）",
+      "text": "おはよー！ツイキャスまたやり始めたんだけど、ちょっと楽しくてハマってる。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まんぞう（男性）",
+      "text": "え、配信する側？それとも見る側？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひろえ（女性）",
+      "text": "ひなつって配信とかやるタイプだったっけ？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひなつ（女性）",
+      "text": "最初は見るだけだったんだけど、この前試しに配信してみたの。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まんぞう（男性）",
+      "text": "すごいな、それ。緊張しなかった？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひなつ（女性）",
+      "text": "めちゃくちゃしたよ。最初声震えてて、自分でも笑いそうになった。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろえ（女性）",
+      "text": "想像できる。でもそれ乗り越えたのすごいね。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きよひと（男性）",
+      "text": "実際やってみてどうだった？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひなつ（女性）",
+      "text": "コメント来たときすごく嬉しくてさ、一気に楽しくなった。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まんぞう（男性）",
+      "text": "それいいな。リアルタイムで反応あるのってテンション上がりそう。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひろえ（女性）",
+      "text": "なんか聞いてたら私もちょっとやってみたくなってきた。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひなつ（女性）",
+      "text": "最初は短くてもいいし、慣れると気軽にできるよ。私もまだ初心者だけど。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きよひと（男性）",
+      "text": "そういう新しいこと挑戦してるの、ちょっと刺激になるな。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "こうめ（女性）",
+      "text": "来たよー！急な仕事の連絡ほどいやなものはないね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひなつ（女性）",
+      "text": "いらっしゃい！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きよひと（男性）",
+      "text": "オフ気分なときはほんとやだよね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "こうめ（女性）",
+      "text": "ちょっと生活リズム崩れててさ、その原因完全にHuluなんだよなあ。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろえ（女性）",
+      "text": "わかる、それ。続き気になって止まらなくなるやつでしょ。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "こうめ（女性）",
+      "text": "一話だけのつもりが気づいたら深夜、みたいな。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まんぞう（男性）",
+      "text": "どんなの見てるの？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "こうめ（女性）",
+      "text": "最近は海外ドラマ多いかな。展開早くてドキドキするのが好き。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろえ（女性）",
+      "text": "海外ドラマって長いイメージあるけど、疲れない？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "こうめ（女性）",
+      "text": "逆に長いからこそ没入できる感じで、現実忘れられてちょっと幸せなんだよね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きよひと（男性）",
+      "text": "それちょっとわかる。世界観に浸れるのいいよな。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひなつ（女性）",
+      "text": "それは寝不足になりそう。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "こうめ（女性）",
+      "text": "なる、次の日つらくて後悔するんだけど、また見ちゃうんだよね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まんぞう（男性）",
+      "text": "そのループ抜けられないやつだな。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "こうめ（女性）",
+      "text": "うん。でも今はこの時間も大事にしたいなって思ってる自分もいて、ちょっと複雑な気分。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きよひと（男性）",
+      "text": "おっと、ちょっと電話だ。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まんぞう（男性）",
+      "text": "電話いってらっしゃい！そういえばさ、久しぶりにニコニコ動画見たら、なんか懐かしさでちょっと感動したんだよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひなつ（女性）",
+      "text": "わかる！あのコメント流れる感じ、独特でいいよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "こうめ（女性）",
+      "text": "私も昔よく見てた。学生の頃、夜中にずっと見てた記憶ある。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひろえ（女性）",
+      "text": "最近はあんまり見てなかったけど、まだあの雰囲気残ってるの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まんぞう（男性）",
+      "text": "うん、残ってる。むしろそれが変わってなくて安心した。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ひなつ（女性）",
+      "text": "なんか一体感あるよね、コメントでみんな同じとこで笑ったりして。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まんぞう（男性）",
+      "text": "そうそう、それが楽しくてやめられなかったな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ひろえ（女性）",
+      "text": "YouTubeとはまた違う楽しさあるよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "まんぞう（男性）",
+      "text": "そうなんだよ。最初ちょっと戸惑ったけど、だんだんその空気にハマったりしてさ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ひろえ（女性）",
+      "text": "そういう文化好きなのわかるなあ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "まんぞう（男性）",
+      "text": "うん、学生の頃、友達と同じ動画見ながら盛り上がってたの思い出して、ちょっとエモくなった。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "こうめ（女性）",
+      "text": "いいね、その感じ。共有してる感覚って大事だよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "ひろえ（女性）",
+      "text": "なんか聞いてたら久しぶりに見たくなってきた。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "まんぞう（男性）",
+      "text": "ぜひ見てみてよ。たぶん懐かしさでちょっと嬉しくなると思う。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "こうめは、まんぞうがYouTubeを見ていると、1時間ほど経っていると思っているか。",
+      "correct_answer": "こうめは、まんぞうがYouTubeを見ていると、1時間ほど経っていることを知らない。",
+      "wrong_answer": "まんぞうは、YouTubeを見ていると1時間ほど経っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろえは、まんぞうがYouTubeを見ていると、1時間ほど経っていると思っているか。",
+      "correct_answer": "ひろえは、まんぞうがYouTubeを見ていると、1時間ほど経っていると思っている。",
+      "wrong_answer": "ひろえは、まんぞうがYouTubeを見ていると、1時間ほど経っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "こうめは、まんぞうがYouTubeで見た動画で、少し考え方が変わったと思っているか。",
+      "correct_answer": "こうめは、まんぞうがYouTubeで見た動画で、少し考え方が変わったことを知らない。",
+      "wrong_answer": "まんぞうは、YouTubeで見た動画で少し考え方が変わった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひなつは、まんぞうがYouTubeで見た動画で、少し考え方が変わったと思っているか。",
+      "correct_answer": "ひなつは、まんぞうがYouTubeで見た動画で、少し考え方が変わったことを知らない。",
+      "wrong_answer": "ひなつは、まんぞうがYouTubeで見た動画で、少し考え方が変わったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "こうめは、ひなつがツイキャスで試しに配信をしてみたと思っているか。",
+      "correct_answer": "こうめは、ひなつがツイキャスで試しに配信をしてみたことを知らない。",
+      "wrong_answer": "ひなつはツイキャスで試しに配信をしてみた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひなつは、ひなつがツイキャスで試しに配信をしてみたと思っているか。",
+      "correct_answer": "ひなつは、ひなつがツイキャスで試しに配信をしてみたと思っている。",
+      "wrong_answer": "ひなつは、ひなつがツイキャスで試しに配信をしてみたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きよひとは、ニコニコ動画でコメントが流れる感じが独特でいいと、ひなつが感じていると思っているか。",
+      "correct_answer": "きよひとは、ニコニコ動画でコメントが流れる感じが独特でいいと、ひなつが感じていることを知らない。",
+      "wrong_answer": "ひなつは、ニコニコ動画でコメントが流れる感じが、独特でいいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひなつは、ニコニコ動画でコメントが流れる感じが独特でいいと、ひなつが感じていると思っているか。",
+      "correct_answer": "ひなつは、ニコニコ動画でコメントが流れる感じが独特でいいと、ひなつが感じていると思っている。",
+      "wrong_answer": "ひなつは、ニコニコ動画でコメントが流れる感じが独特でいいと、ひなつが感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きよひとは、まんぞうが友達と同じニコニコ動画の動画を見ながら盛り上がっていたと思っているか。",
+      "correct_answer": "きよひとは、まんぞうが友達と同じニコニコ動画の動画を見ながら盛り上がっていたことを知らない。",
+      "wrong_answer": "まんぞうは、友達と同じニコニコ動画の動画を見ながら盛り上がっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひなつは、まんぞうが友達と同じニコニコ動画の動画を見ながら盛り上がっていたと思っているか。",
+      "correct_answer": "ひなつは、まんぞうが友達と同じニコニコ動画の動画を見ながら盛り上がっていたと思っている。",
+      "wrong_answer": "ひなつは、まんぞうが友達と同じニコニコ動画の動画を見ながら盛り上がっていたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まんぞうは、どの動画サイトを見ていると1時間ほど経っているか。",
+        "answer": "まんぞうは、YouTubeを見ていると1時間ほど経っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まんぞうは、YouTubeで見た動画で少し何が変わったか。",
+        "answer": "まんぞうは、YouTubeで見た動画で少し考え方が変わった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひなつはツイキャスで試しに何をしてみたか。",
+        "answer": "ひなつはツイキャスで試しに配信をしてみた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよひと",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひなつは、ニコニコ動画でコメントがどうする感じが、独特でいいと感じているか。",
+        "answer": "ひなつは、ニコニコ動画でコメントが流れる感じが、独特でいいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まんぞうは、誰と同じニコニコ動画の動画を見ながら盛り上がっていたか。",
+        "answer": "まんぞうは、友達と同じニコニコ動画の動画を見ながら盛り上がっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まんぞうは、どの動画サイトを見ていると1時間ほど経っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まんぞうは、YouTubeで見た動画で少し何が変わったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひなつはツイキャスで試しに何をしてみたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよひと",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひなつは、ニコニコ動画でコメントがどうする感じが、独特でいいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まんぞうは、誰と同じニコニコ動画の動画を見ながら盛り上がっていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "ひなつ",
+        "ひろえ",
+        "まんぞう"
+      ]
+    }
+  ]
+}

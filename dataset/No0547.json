@@ -1,0 +1,669 @@
+{
+  "id": 547,
+  "pattern": "2->3->2->4",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ななお（女性）",
+    "さつき（女性）",
+    "きみえ（女性）",
+    "やすひこ（男性）",
+    "たけろう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きみえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみえ",
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たけろう"
+        ]
+      },
+      "members": [
+        "きみえ",
+        "ななお"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "さつき",
+          "やすひこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみえ",
+        "さつき",
+        "ななお",
+        "やすひこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たけろう（男性）",
+      "text": "ところで、ななおはブラウザって何を使ってるの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ななお（女性）",
+      "text": "私はSafariしか使っていないと思うよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たけろう（男性）",
+      "text": "じゃあ、iPhoneを使っているんだね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ななお（女性）",
+      "text": "iPhoneと、MacBook Airも使っているよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たけろう（男性）",
+      "text": "そうなんだ。Appleが好きなの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ななお（女性）",
+      "text": "好きっていうわけじゃないんだけど、Apple製品って便利なんだよね。iPhoneとMacを使っていたら画像も自動的にiCloudで同期できるし、Safariだって履歴が自動的に同期されるよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たけろう（男性）",
+      "text": "でも、それならChromeだってスマホとパソコンで同期されるよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ななお（女性）",
+      "text": "それはそうだけど、やっぱりSafariのほうが使いやすいんだよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たけろう（男性）",
+      "text": "具体的にどんなところが使いやすいの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ななお（女性）",
+      "text": "具体的にどこ、って言われるとうまく言えないけれど。そうだなあ、広告ブロック機能が標準搭載されているところが一番気に入っているかな。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たけろう（男性）",
+      "text": "でも、広告ブロック機能はBraveにもあるし、Chromeの拡張機能でもいいと思うよ。そうだ、Safariって拡張機能が少ないんじゃないの？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ななお（女性）",
+      "text": "確かに拡張機能は少ないかもしれないけれど、Safariはデフォルトの状態で使いやすいから別に拡張機能は必要ないよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たけろう（男性）",
+      "text": "うーん、デフォルトのままでも使いやすいっていうのは、確かにApple製品の特徴かもしれないね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きみえ（女性）",
+      "text": "2人とも、今日は何を話しているの？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ななお（女性）",
+      "text": "あっ、きみえ。今日はたけろうとブラウザの話をしているんだよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きみえ（女性）",
+      "text": "ブラウザって、ネットにつなぐやつだよね。Internet Explorerのこと？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たけろう（男性）",
+      "text": "そうだけど、Internet Explorerはもう使われていないんじゃないかな。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きみえ（女性）",
+      "text": "えー、私は今でも家のパソコンでInternet Explorerを使っているけれど。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たけろう（男性）",
+      "text": "えっ、もうサポート終了してるし使わないほうがいいよ。どうしていまだにInternet Explorerなの？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きみえ（女性）",
+      "text": "だって、PaSoRiで楽天Edyを読み取る機能に対応しているのがInternet Explorerだけだから。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ななお（女性）",
+      "text": "でも、楽天EdyってInternet Explorer対応もう終了してるんじゃないの？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たけろう（男性）",
+      "text": "そうだよ、多分きみえはEdgeのことをInternet Explorerだと思い込んでいるんじゃないかな。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "きみえ（女性）",
+      "text": "そんなことないよ、絶対にInternet Explorerだと思う。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たけろう（男性）",
+      "text": "サポート終了してるし、Edgeになってると思うけどな。僕も、2022年にサポート終了するまではInternet Explorerをメインのブラウザにしていたけどね。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ななお（女性）",
+      "text": "Chromeじゃなかったんだ。それはどうして？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たけろう（男性）",
+      "text": "きみえが言ったように、PaSoRiを使えるブラウザがInternet Explorerだけだったし、中学生の頃からWindows 98で使っていたから愛着があったんだよ。この話だけで1時間話せそうだけど、急用を思い出したから僕はもう行くね。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きみえ（女性）",
+      "text": "急にどうしたの、たけろう。ああ、行っちゃった。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ななお（女性）",
+      "text": "それで、きみえは本当に今でもInternet Explorerだけ使っているの？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きみえ（女性）",
+      "text": "そうだよ。スマホだと違うものだったと思うけれど。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ななお（女性）",
+      "text": "ちょっとスマホ見せてくれる？ああ、きみえはSHARPのスマホを使っているんだね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きみえ（女性）",
+      "text": "うん、店員さんがおすすめしてくれたんだよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ななお（女性）",
+      "text": "やっぱりブラウザはGoogle Chromeだね。Chromeは使いやすいの？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きみえ（女性）",
+      "text": "うーん、最初から入ってたやつだから、使いやすいかどうかは全然意識してないかな。本当はInternet Explorerを使いたいんだけど、入れられないんだって。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ななお（女性）",
+      "text": "でも、Internet Explorerを使っているってことはパソコンはWindowsだよね？ならばパソコンのブラウザもChromeにしたほうが便利だと思うけれど。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きみえ（女性）",
+      "text": "そうなの？ななおはChromeのどんなところが便利だと思う？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ななお（女性）",
+      "text": "私はChromeは使わないからよくわからないけれど、いろいろな拡張機能を追加できるし、履歴もパソコンとスマホで共有できるらしいよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみえ（女性）",
+      "text": "難しくてよくわからないから、私は今のままでいいかな。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ななお（女性）",
+      "text": "でも、さっきたけろうが言っていたようにInternet Explorerはサポート終了しているから、ChromeかEdgeに変えたほうがいいよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみえ（女性）",
+      "text": "そこまで言うなら、今度夫に相談してブラウザをChromeに変えてもらうね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さつき（女性）",
+      "text": "2人とも、遅くなってごめんね。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "やすひこ（男性）",
+      "text": "あれ、たけろうはまだ来ていないの？",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きみえ（女性）",
+      "text": "たけろうは急用ができたって言って先に帰っちゃったよ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ななお（女性）",
+      "text": "今日はブラウザの話をしているんだけど、さつきとやすひこはどう？",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さつき（女性）",
+      "text": "私はブラウザにこだわりがないから、パソコンではEdge、iPhoneではSafariを使っているよ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やすひこ（男性）",
+      "text": "僕は用途によって4種類のブラウザを使い分けているんだ。メインはFirefoxだよ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ななお（女性）",
+      "text": "そんなに使ったら履歴やCookieがバラバラになって不便じゃないの？",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすひこ（男性）",
+      "text": "いや、元々履歴を残したくない時に使うのがBraveで、新機能を試す時に使うのがVivaldi、仕事用とポイントサイト用がChromeで、完全なプライベート用がFirefoxなんだよ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ななお（女性）",
+      "text": "FirefoxはChromeと何が違うの？",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "やすひこ（男性）",
+      "text": "カスタマイズ性が高くて、色やレイアウトを変えられるんだ。そこが一番気に入っているところだけど、拡張機能がChromeとは違うところも使う理由だね。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さつき（女性）",
+      "text": "私は拡張機能っていうものがよくわからないし、Edgeのままでいいかな。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ななお（女性）",
+      "text": "私も、ブラウザではカスタマイズ性よりもデフォルト状態での安全性を最重視するかな。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "きみえ（女性）",
+      "text": "なんだか難しい話だね。疲れてきたし、そろそろ帰ろうか。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ななお（女性）",
+      "text": "そうだね、暗くなってきたし帰ろう。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "やすひこ（男性）",
+      "text": "来たばかりなのに残念だな、次はもっと時間をかけて話そうよ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "さつき（女性）",
+      "text": "うん、みんなバイバイ。",
+      "subtopic": "Firefox",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さつきは、ななおがiPhoneとMacBook Airを使っていると思っているか。",
+      "correct_answer": "さつきは、ななおがiPhoneとMacBook Airを使っていることを知らない。",
+      "wrong_answer": "ななおは、iPhoneとMacBook Airを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たけろうは、ななおがiPhoneとMacBook Airを使っていると思っているか。",
+      "correct_answer": "たけろうは、ななおがiPhoneとMacBook Airを使っていると思っている。",
+      "wrong_answer": "たけろうは、ななおがiPhoneとMacBook Airを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さつきは、たけろうが、サポート終了するまでInternet Explorerをメインのブラウザにしていたと思っているか。",
+      "correct_answer": "さつきは、たけろうが、サポート終了するまでInternet Explorerをメインのブラウザにしていたことを知らない。",
+      "wrong_answer": "たけろうは、サポート終了するまでInternet Explorerをメインのブラウザにしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たけろうは、たけろうが、サポート終了するまでInternet Explorerをメインのブラウザにしていたと思っているか。",
+      "correct_answer": "たけろうは、たけろうが、サポート終了するまでInternet Explorerをメインのブラウザにしていたと思っている。",
+      "wrong_answer": "たけろうは、たけろうが、サポート終了するまでInternet Explorerをメインのブラウザにしていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さつきは、きみえが夫に相談して、ブラウザをChromeに変えてもらおうと考えていると思っているか。",
+      "correct_answer": "さつきは、きみえが夫に相談して、ブラウザをChromeに変えてもらおうと考えていることを知らない。",
+      "wrong_answer": "きみえは夫に相談して、ブラウザをChromeに変えてもらおうと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たけろうは、きみえが夫に相談して、ブラウザをChromeに変えてもらおうと考えていると思っているか。",
+      "correct_answer": "たけろうは、きみえが夫に相談して、ブラウザをChromeに変えてもらおうと考えていることを知らない。",
+      "wrong_answer": "たけろうは、きみえが夫に相談して、ブラウザをChromeに変えてもらおうと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たけろうは、さつきがパソコンではEdge、iPhoneではSafariを使っていると思っているか。",
+      "correct_answer": "たけろうは、さつきがパソコンではEdge、iPhoneではSafariを使っていることを知らない。",
+      "wrong_answer": "さつきはパソコンではEdge、iPhoneではSafariを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ななおは、さつきがパソコンではEdge、iPhoneではSafariを使っていると思っているか。",
+      "correct_answer": "ななおは、さつきがパソコンではEdge、iPhoneではSafariを使っていると思っている。",
+      "wrong_answer": "ななおは、さつきがパソコンではEdge、iPhoneではSafariを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たけろうは、やすひこが用途に応じて4種類のブラウザを使い分けていると思っているか。",
+      "correct_answer": "たけろうは、やすひこが用途に応じて4種類のブラウザを使い分けていることを知らない。",
+      "wrong_answer": "やすひこは用途に応じて、4種類のブラウザを使い分けている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さつきは、やすひこが用途に応じて4種類のブラウザを使い分けていると思っているか。",
+      "correct_answer": "さつきは、やすひこが用途に応じて4種類のブラウザを使い分けていると思っている。",
+      "wrong_answer": "さつきは、やすひこが用途に応じて4種類のブラウザを使い分けていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ななおは、何とMacBook Airを使っているか。",
+        "answer": "ななおは、iPhoneとMacBook Airを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たけろうは、サポート終了するまで何をメインのブラウザにしていたか。",
+        "answer": "たけろうは、サポート終了するまでInternet Explorerをメインのブラウザにしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "きみえは誰に相談して、ブラウザをChromeに変えてもらおうと考えているか。",
+        "answer": "きみえは夫に相談して、ブラウザをChromeに変えてもらおうと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さつきはパソコンではEdge、iPhoneでは何のブラウザを使っているか。",
+        "answer": "さつきはパソコンではEdge、iPhoneではSafariを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "さつき",
+        "ななお",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "やすひこは用途に応じて、何種類のブラウザを使い分けているか。",
+        "answer": "やすひこは用途に応じて、4種類のブラウザを使い分けている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "さつき",
+        "ななお",
+        "やすひこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ななおは、何とMacBook Airを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たけろうは、サポート終了するまで何をメインのブラウザにしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "たけろう",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "きみえは誰に相談して、ブラウザをChromeに変えてもらおうと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "ななお"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さつきはパソコンではEdge、iPhoneでは何のブラウザを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "さつき",
+        "ななお",
+        "やすひこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "やすひこは用途に応じて、何種類のブラウザを使い分けているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみえ",
+        "さつき",
+        "ななお",
+        "やすひこ"
+      ]
+    }
+  ]
+}

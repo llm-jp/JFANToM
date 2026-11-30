@@ -1,0 +1,630 @@
+{
+  "id": 1704,
+  "pattern": "2->4->2->4",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "りょうご（男性）",
+    "けいこ（女性）",
+    "なみ（女性）",
+    "もとやす（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "なみ",
+        "もとやす"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けいこ",
+          "りょうご"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいこ",
+        "なみ",
+        "もとやす",
+        "りょうご"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいこ",
+          "もとやす"
+        ]
+      },
+      "members": [
+        "なみ",
+        "りょうご"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "けいこ",
+          "もとやす"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいこ",
+        "なみ",
+        "もとやす",
+        "りょうご"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なみ（女性）",
+      "text": "この前、実家の片付けで固定電話外したわ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "もとやす（男性）",
+      "text": "え、まだ置いてたの？珍しいな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なみ（女性）",
+      "text": "そうなの。昔は携帯なかったから、ドキドキして電話に出てたよね。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "もとやす（男性）",
+      "text": "あー、俺は親に取り次ぐのが嫌だったわ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なみ（女性）",
+      "text": "長電話して親に怒られたのも懐かしい。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "もとやす（男性）",
+      "text": "子機がなかったときは、部屋まで長いコードを伸ばしてたなあ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なみ（女性）",
+      "text": "子機で話してても、親に聞かれてそうで怖かったわ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "もとやす（男性）",
+      "text": "分かる、あれ普通に聞こえてたよな。。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なみ（女性）",
+      "text": "だけどさ、あの重い受話器の感触、結構好きだったかも。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "もとやす（男性）",
+      "text": "なんか温かみはあったよね。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りょうご（男性）",
+      "text": "久しぶり！",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいこ（女性）",
+      "text": "お待たせしてごめん。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なみ（女性）",
+      "text": "さっき電話の話しててさ、昔の機械って全然違うよね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "もとやす（男性）",
+      "text": "家で共有してたパソコンも凄かったよ。起動するまでコーヒー淹れる時間あったよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "りょうご（男性）",
+      "text": "分かる、フロッピーとか懐かしいな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "けいこ（女性）",
+      "text": "私は家族で交代制のルールがあったな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "もとやす（男性）",
+      "text": "あの頃のフリーズは絶望したよな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "りょうご（男性）",
+      "text": "そうそう、俺はよく家族に修理を頼まれてたよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けいこ（女性）",
+      "text": "固まって保存できてないとかね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なみ（女性）",
+      "text": "そういえばモニターも分厚かったよね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もとやす（男性）",
+      "text": "場所取るし熱も凄かった記憶がある。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りょうご（男性）",
+      "text": "それに比べたら、今のノートとか薄いよね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "けいこ（女性）",
+      "text": "あ、もとやす、時間大丈夫？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もとやす（男性）",
+      "text": "ちょっとけいこと出てくるわ。またあとで。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りょうご（男性）",
+      "text": "ああ、待ってるね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なみ（女性）",
+      "text": "二人がいない間に、ちょっとこのエクセルデータ見てくれる？",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りょうご（男性）",
+      "text": "どれ？あー、図形めちゃくちゃだな。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なみ（女性）",
+      "text": "そうなの！一行足すと全部ズレて泣きそう。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りょうご（男性）",
+      "text": "あるある。アンカーの設定が悪いのかも。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なみ（女性）",
+      "text": "設定とか無理！感覚で動かして失敗する。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りょうご（男性）",
+      "text": "俺が直してやるよ。保存形式も変えとく？",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なみ（女性）",
+      "text": "助かる！拡張子が違うと開けないよね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りょうご（男性）",
+      "text": "昔のバージョンで作ると互換性が怖いしな。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なみ（女性）",
+      "text": "そういえば昔、オフィスでイルカ出てこなかった？",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りょうご（男性）",
+      "text": "いたいた！親切心の押し売りですぐ消したけどね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "なみ（女性）",
+      "text": "事務作業って、細かい地雷が多くて大変。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りょうご（男性）",
+      "text": "でも関数使うと一気に楽だよ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "けいこ（女性）",
+      "text": "ただいま！早く戻れた。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "もとやす（男性）",
+      "text": "再合流！パソコン開いて仕事してたの？",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なみ（女性）",
+      "text": "ちょっとりょうごに見てもらってた。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りょうご（男性）",
+      "text": "Officeもだけど、昔ソフトのインストールって、時間かかったよね。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "けいこ（女性）",
+      "text": "そう！ディスクを何枚も入れ替えるやつ。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "もとやす（男性）",
+      "text": "最後の一枚でエラー出たりして、ほんと面倒だったわ。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なみ（女性）",
+      "text": "今はクラウドで勝手に同期されてるからラクよね。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りょうご（男性）",
+      "text": "でもアップデートでUIが激変するの勘弁だよな。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けいこ（女性）",
+      "text": "私も慣れた古いメニュー画面が好きだわ。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "もとやす（男性）",
+      "text": "俺は効率重視だからすぐ最新版に変えるぞ。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なみ（女性）",
+      "text": "結構考え方分かれるね。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けいこ（女性）",
+      "text": "今日は懐かしい話がいっぱい聞けておもしろかったわ。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もとやす（男性）",
+      "text": "こういう話いいな。またやろう。",
+      "subtopic": "ソフトウェア",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "けいこは、なみが実家を片付けて固定電話を外したと思っているか。",
+      "correct_answer": "けいこは、なみが実家を片付けて固定電話を外したことを知らない。",
+      "wrong_answer": "なみは実家を片付けて、固定電話を外した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なみは、なみが実家を片付けて固定電話を外したと思っているか。",
+      "correct_answer": "なみは、なみが実家を片付けて固定電話を外したと思っている。",
+      "wrong_answer": "なみは、なみが実家を片付けて固定電話を外したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "けいこは、もとやすが電話を親に取り次ぐのが嫌だったと思っているか。",
+      "correct_answer": "けいこは、もとやすが電話を親に取り次ぐのが嫌だったことを知らない。",
+      "wrong_answer": "もとやすは電話を親に取り次ぐのが嫌だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りょうごは、もとやすが電話を親に取り次ぐのが嫌だったと思っているか。",
+      "correct_answer": "りょうごは、もとやすが電話を親に取り次ぐのが嫌だったことを知らない。",
+      "wrong_answer": "りょうごは、もとやすが電話を親に取り次ぐのが嫌だったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "けいこは、りょうごがなみのエクセルデータで、図形が滅茶苦茶なのを見たと思っているか。",
+      "correct_answer": "けいこは、りょうごがなみのエクセルデータで、図形が滅茶苦茶なのを見たことを知らない。",
+      "wrong_answer": "りょうごはなみのエクセルデータで、図形が滅茶苦茶なのを見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もとやすは、りょうごがなみのエクセルデータで、図形が滅茶苦茶なのを見たと思っているか。",
+      "correct_answer": "もとやすは、りょうごがなみのエクセルデータで、図形が滅茶苦茶なのを見たことを知らない。",
+      "wrong_answer": "もとやすは、りょうごがなみのエクセルデータで、図形が滅茶苦茶なのを見たと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けいこは、りょうごがなみのエクセルデータを直したと思っているか。",
+      "correct_answer": "けいこは、りょうごがなみのエクセルデータを直したことを知らない。",
+      "wrong_answer": "りょうごはなみのエクセルデータを直した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もとやすは、りょうごがなみのエクセルデータを直したと思っているか。",
+      "correct_answer": "もとやすは、りょうごがなみのエクセルデータを直したことを知らない。",
+      "wrong_answer": "もとやすは、りょうごがなみのエクセルデータを直したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいこは、なみが昔オフィスソフトにイルカが出てきたことを思い出したと思っているか。",
+      "correct_answer": "けいこは、なみが昔オフィスソフトにイルカが出てきたことを思い出したことを知らない。",
+      "wrong_answer": "なみは昔オフィスソフトにイルカが出てきたことを思い出した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なみは、なみが昔オフィスソフトにイルカが出てきたことを思い出したと思っているか。",
+      "correct_answer": "なみは、なみが昔オフィスソフトにイルカが出てきたことを思い出したと思っている。",
+      "wrong_answer": "なみは、なみが昔オフィスソフトにイルカが出てきたことを思い出したことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なみは実家を片付けて、どの機器を外したか。",
+        "answer": "なみは実家を片付けて、固定電話を外した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "もとやす"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "もとやすは電話を誰に取り次ぐのが嫌だったか。",
+        "answer": "もとやすは電話を親に取り次ぐのが嫌だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "もとやす"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "りょうごはなみのエクセルデータで、何が滅茶苦茶なのを見たか。",
+        "answer": "りょうごはなみのエクセルデータで、図形が滅茶苦茶なのを見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りょうごは誰のエクセルデータを直したか。",
+        "answer": "りょうごはなみのエクセルデータを直した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "なみは昔オフィスソフトにどの動物が出てきたことを思い出したか。",
+        "answer": "なみは昔オフィスソフトにイルカが出てきたことを思い出した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なみは実家を片付けて、どの機器を外したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "もとやす"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "もとやすは電話を誰に取り次ぐのが嫌だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "もとやす"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "りょうごはなみのエクセルデータで、何が滅茶苦茶なのを見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りょうごは誰のエクセルデータを直したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "なみは昔オフィスソフトにどの動物が出てきたことを思い出したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみ",
+        "りょうご"
+      ]
+    }
+  ]
+}

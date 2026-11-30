@@ -1,0 +1,656 @@
+{
+  "id": 1190,
+  "pattern": "3->4->3->4",
+  "topic": "ペット",
+  "subtopics": [
+    "げっ歯類、ウサギ",
+    "アクアリウム",
+    "イヌ",
+    "ネコ",
+    "爬虫類、両生類",
+    "鳥類"
+  ],
+  "character_count": 5,
+  "characters": [
+    "こころ（女性）",
+    "えれな（女性）",
+    "あきほ（女性）",
+    "しおり（女性）",
+    "ただゆき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えれな",
+        "こころ",
+        "しおり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ただゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えれな",
+        "こころ",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "こころ"
+        ]
+      },
+      "members": [
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "あきほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきほ",
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えれな（女性）",
+      "text": "友達がネコ飼ったから見に行ったんだけど、すごくかわいかったよ。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "こころ（女性）",
+      "text": "ネコって見てるだけで癒されるよね。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しおり（女性）",
+      "text": "気ままな感じが、またいいんだよね。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "こころ（女性）",
+      "text": "ネコってあまり懐かないイメージあったけど、どうだった？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えれな（女性）",
+      "text": "最初は距離あったけど、慣れたらすごく甘えてきたよ。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しおり（女性）",
+      "text": "それはかわいいね。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "こころ（女性）",
+      "text": "飼うとしたらやっぱりネコがいいな～。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "えれな（女性）",
+      "text": "私も飼いたいって思ったんだけど、やっぱり動物って世話が大変だよね。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しおり（女性）",
+      "text": "そうだね。仕事で家を空ける時間が長いから心配だし。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "こころ（女性）",
+      "text": "うん。飼うのはやっぱり難しそうだから、猫カフェに癒やされに行こうかな。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しおり（女性）",
+      "text": "それがいいかも。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ただゆき（男性）",
+      "text": "おう、みんなここにいたんだ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しおり（女性）",
+      "text": "今ペットの話してたんだけど、ただゆきってペット飼ってる？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ただゆき（男性）",
+      "text": "俺は、イヌを飼ってるよ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "こころ（女性）",
+      "text": "イヌもいいよね。人懐っこいし。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えれな（女性）",
+      "text": "散歩とか一緒にできるのもいいよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ただゆき（男性）",
+      "text": "うん、毎日散歩してるよ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しおり（女性）",
+      "text": "大変じゃない？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ただゆき（男性）",
+      "text": "最初は大変だけど、慣れると楽しいよ。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "こころ（女性）",
+      "text": "どんな犬飼ってるの？",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ただゆき（男性）",
+      "text": "柴犬だよ。すごく元気。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "えれな（女性）",
+      "text": "柴犬かわいいよね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しおり（女性）",
+      "text": "忠実なイメージある。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ただゆき（男性）",
+      "text": "そうそう。ちゃんと待っててくれるし。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "えれな（女性）",
+      "text": "わ～、おりこうさんだね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "こころ（女性）",
+      "text": "ごめん、今日寄るところあるから先帰るね。",
+      "subtopic": "イヌ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えれな（女性）",
+      "text": "うん。またね。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しおり（女性）",
+      "text": "そういえば、最近アクアリウムに興味あるんだ。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ただゆき（男性）",
+      "text": "水槽で魚飼うやつ？",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しおり（女性）",
+      "text": "うん。見てるだけで癒されそうだなって思って。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えれな（女性）",
+      "text": "確かに。インテリアとしてもきれいだよね。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ただゆき（男性）",
+      "text": "でも手入れが大変そうじゃない？",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しおり（女性）",
+      "text": "そっかー。水の入れ替えとか必要だよね。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "えれな（女性）",
+      "text": "小さい水槽にすれば手入れも楽になるんじゃない？",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しおり（女性）",
+      "text": "そうだね。初心者向けのセットもあるらしいし、揃えてみようかな。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ただゆき（男性）",
+      "text": "魚は何にするの？",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しおり（女性）",
+      "text": "う～ん、何にしようかな？",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "えれな（女性）",
+      "text": "私、子どもの頃金魚飼ったことあるよ。お祭りで金魚すくいして。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しおり（女性）",
+      "text": "金魚いいかも。色んな種類いるから選ぶのも楽しそう。",
+      "subtopic": "アクアリウム",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あきほ（女性）",
+      "text": "あれ、みんなどんな話してるの？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えれな（女性）",
+      "text": "あのね、ペットの話。あきほは何か飼ってる？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あきほ（女性）",
+      "text": "私は鳥を飼ってる。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しおり（女性）",
+      "text": "え、本当？どんな鳥？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あきほ（女性）",
+      "text": "文鳥。すごく人懐っこいんだよ。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ただゆき（男性）",
+      "text": "へえ、そんなに懐くの？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきほ（女性）",
+      "text": "うん、手に乗ってくるよ。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えれな（女性）",
+      "text": "それはかわいいね。名前呼んだら来たりする？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あきほ（女性）",
+      "text": "うん、近くに寄ってくるよ。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しおり（女性）",
+      "text": "かわいい～。文鳥って喋るんだっけ？",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あきほ（女性）",
+      "text": "喋らないけど、鳴き声がかわいいよ。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ただゆき（男性）",
+      "text": "鳥のさえずりで朝目覚めたら気分いいだろうなあ。",
+      "subtopic": "鳥類",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "えれな（女性）",
+      "text": "鳥飼うのいいかもな～。ちょっと調べてみよう。",
+      "subtopic": "鳥類",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきほは、こころが猫カフェに癒されに行こうと考えたと思っているか。",
+      "correct_answer": "あきほは、こころが猫カフェに癒されに行こうと考えたことを知らない。",
+      "wrong_answer": "こころは猫カフェに癒されに行こうと考えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "えれなは、こころが猫カフェに癒されに行こうと考えたと思っているか。",
+      "correct_answer": "えれなは、こころが猫カフェに癒されに行こうと考えたと思っている。",
+      "wrong_answer": "えれなは、こころが猫カフェに癒されに行こうと考えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきほは、ただゆきが毎日犬の散歩をしていると思っているか。",
+      "correct_answer": "あきほは、ただゆきが毎日犬の散歩をしていることを知らない。",
+      "wrong_answer": "ただゆきは、毎日犬の散歩をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えれなは、ただゆきが毎日犬の散歩をしていると思っているか。",
+      "correct_answer": "えれなは、ただゆきが毎日犬の散歩をしていると思っている。",
+      "wrong_answer": "えれなは、ただゆきが毎日犬の散歩をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "こころは、しおりが最近アクアリウムに興味があると思っているか。",
+      "correct_answer": "こころは、しおりが最近アクアリウムに興味があることを知らない。",
+      "wrong_answer": "しおりは最近、アクアリウムに興味がある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "えれなは、しおりが最近アクアリウムに興味があると思っているか。",
+      "correct_answer": "えれなは、しおりが最近アクアリウムに興味があると思っている。",
+      "wrong_answer": "えれなは、しおりが最近アクアリウムに興味があることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "こころは、えれなが子どもの頃に金魚を飼ったことあると思っているか。",
+      "correct_answer": "こころは、えれなが子どもの頃に金魚を飼ったことあることを知らない。",
+      "wrong_answer": "えれなは子どもの頃、金魚を飼ったことある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しおりは、えれなが子どもの頃に金魚を飼ったことあると思っているか。",
+      "correct_answer": "しおりは、えれなが子どもの頃に金魚を飼ったことあると思っている。",
+      "wrong_answer": "しおりは、えれなが子どもの頃に金魚を飼ったことあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "こころは、あきほが文鳥を飼っていると思っているか。",
+      "correct_answer": "こころは、あきほが文鳥を飼っていることを知らない。",
+      "wrong_answer": "あきほは文鳥を飼っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきほは、あきほが文鳥を飼っていると思っているか。",
+      "correct_answer": "あきほは、あきほが文鳥を飼っていると思っている。",
+      "wrong_answer": "あきほは、あきほが文鳥を飼っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "こころはどこに癒されに行こうと考えたか。",
+        "answer": "こころは猫カフェに癒されに行こうと考えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "こころ",
+        "しおり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ただゆきは、毎日犬の何をしているか。",
+        "answer": "ただゆきは、毎日犬の散歩をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "こころ",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しおりは最近、何に興味があるか。",
+        "answer": "しおりは最近、アクアリウムに興味がある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "えれなは子どもの頃、何を飼ったことあるか。",
+        "answer": "えれなは子どもの頃、金魚を飼ったことある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あきほはどの鳥を飼っているか。",
+        "answer": "あきほは文鳥を飼っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "こころはどこに癒されに行こうと考えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "こころ",
+        "しおり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ただゆきは、毎日犬の何をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "こころ",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しおりは最近、何に興味があるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "えれなは子どもの頃、何を飼ったことあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あきほはどの鳥を飼っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "えれな",
+        "しおり",
+        "ただゆき"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "id": 272,
+  "pattern": "2->3->2->3",
+  "topic": "株と経済",
+  "subtopics": [
+    "外国為替、FX",
+    "株式",
+    "経済、景気",
+    "資産運用、投資信託、NISA"
+  ],
+  "character_count": 4,
+  "characters": [
+    "えつこ（女性）",
+    "やまと（男性）",
+    "みお（女性）",
+    "みき（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えつこ",
+        "みお"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えつこ",
+        "みお",
+        "みき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "みお"
+        ]
+      },
+      "members": [
+        "えつこ",
+        "みき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "やまと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えつこ",
+        "みき",
+        "やまと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えつこ（女性）",
+      "text": "ねぇみお、Fxって知ってる？",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みお（女性）",
+      "text": "うん、聞いたことはあるわよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えつこ（女性）",
+      "text": "利益がドーンと出るとか聞いてやってみたくなってさ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "みお（女性）",
+      "text": "それって、外国為替関係だよね？",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えつこ（女性）",
+      "text": "そうよ、為替レートの利ざやを稼ぐものなの。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "みお（女性）",
+      "text": "簡単に言うけど、為替レートがどうなると儲かる訳？",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えつこ（女性）",
+      "text": "買った金額よりレートが上がった時に売ればいいのよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "みお（女性）",
+      "text": "それはそうだろうけど、そもそもどこで買うの？",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えつこ（女性）",
+      "text": "FXを扱ってる会社で口座を開いてから売り買いするのよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "みお（女性）",
+      "text": "外国為替ってさ、いろんな要因でどーんと下がることもあるんじゃないの？",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えつこ（女性）",
+      "text": "そうなのよねー、やっぱりもう少し調べてからにするわ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みお（女性）",
+      "text": "その方が良いと思うよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みき（女性）",
+      "text": "2人が話してるの見えたから来ちゃった。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えつこ（女性）",
+      "text": "みきってさぁ、株式を買うって言ってなかったっけ？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "みき（女性）",
+      "text": "うん買ったわよ。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みお（女性）",
+      "text": "株主になった訳ね。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "えつこ（女性）",
+      "text": "いくらくらい注ぎこんだの？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "みき（女性）",
+      "text": "素人だからさ、最初は50万くらいにしたの。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "みお（女性）",
+      "text": "もしかしてデイトレはじめたとか。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えつこ（女性）",
+      "text": "自分で売り買いしてるの？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みき（女性）",
+      "text": "色々なアドバイスをくれる人がいてさ、デイトレはやってないんだ。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みお（女性）",
+      "text": "じゃ買ってそのままなの？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みき（女性）",
+      "text": "タイミング良く安いときに買えたから、じっと上がるのを待つことにしたのよ。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "みお（女性）",
+      "text": "へぇーそれも楽しそう。あっこんな時間だ行かないと、また話を聞かせてねー。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "えつこ（女性）",
+      "text": "じゃあねーみお。私もみきの株式の話興味あるわー。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みき（女性）",
+      "text": "えつこも、お金を回すことに興味ありそうね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えつこ（女性）",
+      "text": "そうなのよ、今の景気がどうなっていくか分からないから不安もあるの。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "みき（女性）",
+      "text": "経済の専門家でさえ、この先のことは不透明なんて言ってる時代だしね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えつこ（女性）",
+      "text": "ほらっ、グローバル化の時代だから、日本だけの景気じゃ語れないもの。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "みき（女性）",
+      "text": "知らないうちに何のかんのと物価も上がってるし。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えつこ（女性）",
+      "text": "言えてる。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "みき（女性）",
+      "text": "自分の身は自分で守らないといけないよね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えつこ（女性）",
+      "text": "みきもそう思うでしょ？そのためにお金を回して利益を稼いでおきたいのよ。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "みき（女性）",
+      "text": "日本の経済が破綻することは無いだろうけど、それでも財産があった方が安心。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えつこ（女性）",
+      "text": "私も同じ意見。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みき（女性）",
+      "text": "時々は情報交換しようね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やまと（男性）",
+      "text": "おー久しぶり！",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 38,
+      "speaker": "えつこ（女性）",
+      "text": "今日、やまとに会えるなんて良いタイミングだわ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みき（女性）",
+      "text": "やまとは資産運用の達人だもんねー。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "やまと（男性）",
+      "text": "2人してそんな話をしてたのかい？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えつこ（女性）",
+      "text": "そうよー、資産を増やすことは大事なことよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みき（女性）",
+      "text": "是非、やまとの資産運用術を教えてー。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やまと（男性）",
+      "text": "俺はさ、短期と長期で分けてて、長期ものは投資信託やってるんだ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "えつこ（女性）",
+      "text": "長期ってどれくらい長いの？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やまと（男性）",
+      "text": "そうだな、20年先を考えて預けているよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みき（女性）",
+      "text": "その間中預けっぱなしってこと？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えつこ（女性）",
+      "text": "20年は長いよね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "やまと（男性）",
+      "text": "だけどさ、定期預金よりも利率がいいし、そういうのがあれば定年後も安心だろ？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みき（女性）",
+      "text": "どーんと一度に預けてるってことなの？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "やまと（男性）",
+      "text": "毎月積み立てるのさ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みき（女性）",
+      "text": "じゃぁ、私でもできるかも。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "えつこ（女性）",
+      "text": "もう少し詳しく、やり方を説明して欲しいわ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "やまとは、えつこが利益がドーンと出ると聞いてFxをやってみたくなったと思っているか。",
+      "correct_answer": "やまとは、えつこが利益がドーンと出ると聞いてFxをやってみたくなったことを知らない。",
+      "wrong_answer": "えつこは利益がドーンと出ると聞いてFxをやってみたくなった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "みきは、えつこが利益がドーンと出ると聞いてFxをやってみたくなったと思っているか。",
+      "correct_answer": "みきは、えつこが利益がドーンと出ると聞いてFxをやってみたくなったことを知らない。",
+      "wrong_answer": "みきは、えつこが利益がドーンと出ると聞いてFxをやってみたくなったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "やまとは、みきが株式を最初に50万くらい買ったと思っているか。",
+      "correct_answer": "やまとは、みきが株式を最初に50万くらい買ったことを知らない。",
+      "wrong_answer": "みきは株式を最初に50万くらい買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えつこは、みきが株式を最初に50万くらい買ったと思っているか。",
+      "correct_answer": "えつこは、みきが株式を最初に50万くらい買ったと思っている。",
+      "wrong_answer": "えつこは、みきが株式を最初に50万くらい買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "みおは、えつこが日本の経済が破綻することは無いだろうと考えていると思っているか。",
+      "correct_answer": "みおは、えつこが日本の経済が破綻することは無いだろうと考えていることを知らない。",
+      "wrong_answer": "えつこは日本の経済が破綻することは無いだろうと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "みきは、えつこが日本の経済が破綻することは無いだろうと考えていると思っているか。",
+      "correct_answer": "みきは、えつこが日本の経済が破綻することは無いだろうと考えていると思っている。",
+      "wrong_answer": "みきは、えつこが日本の経済が破綻することは無いだろうと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "みおは、やまとが資産運用として、長期のものは投資信託をやっていると思っているか。",
+      "correct_answer": "みおは、やまとが資産運用として、長期のものは投資信託をやっていることを知らない。",
+      "wrong_answer": "やまとは資産運用として、長期のものは投資信託をやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "やまとは、やまとが資産運用として、長期のものは投資信託をやっていると思っているか。",
+      "correct_answer": "やまとは、やまとが資産運用として、長期のものは投資信託をやっていると思っている。",
+      "wrong_answer": "やまとは、やまとが資産運用として、長期のものは投資信託をやっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "みおは、やまとが投資信託で20年先を考えて預けていると思っているか。",
+      "correct_answer": "みおは、やまとが投資信託で20年先を考えて預けていることを知らない。",
+      "wrong_answer": "やまとは投資信託で20年先を考えて預けている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "やまとは、やまとが投資信託で20年先を考えて預けていると思っているか。",
+      "correct_answer": "やまとは、やまとが投資信託で20年先を考えて預けていると思っている。",
+      "wrong_answer": "やまとは、やまとが投資信託で20年先を考えて預けていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えつこは利益がドーンと出ると聞いて何をやってみたくなったか。",
+        "answer": "えつこは利益がドーンと出ると聞いてFxをやってみたくなった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みお"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "みきは株式を最初にいくらくらい買ったか。",
+        "answer": "みきは株式を最初に50万くらい買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みお",
+        "みき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "えつこは日本の何が破綻することは無いだろうと考えているか。",
+        "answer": "えつこは日本の経済が破綻することは無いだろうと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "やまとは資産運用として、長期のものは何をやっているか。",
+        "answer": "やまとは資産運用として、長期のものは投資信託をやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "やまとは投資信託で何年先を考えて預けているか。",
+        "answer": "やまとは投資信託で20年先を考えて預けている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき",
+        "やまと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えつこは利益がドーンと出ると聞いて何をやってみたくなったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みお"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "みきは株式を最初にいくらくらい買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みお",
+        "みき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "えつこは日本の何が破綻することは無いだろうと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "やまとは資産運用として、長期のものは何をやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "やまとは投資信託で何年先を考えて預けているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "みき",
+        "やまと"
+      ]
+    }
+  ]
+}

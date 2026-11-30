@@ -1,0 +1,691 @@
+{
+  "id": 1083,
+  "pattern": "2->3->5->3",
+  "topic": "ペット",
+  "subtopics": [
+    "げっ歯類、ウサギ",
+    "アクアリウム",
+    "イヌ",
+    "ネコ",
+    "爬虫類、両生類",
+    "鳥類"
+  ],
+  "character_count": 5,
+  "characters": [
+    "やまと（男性）",
+    "ひびき（女性）",
+    "たつじ（男性）",
+    "なお（女性）",
+    "すみえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たつじ",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たつじ",
+        "なお",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "すみえ",
+          "やまと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "すみえ",
+        "たつじ",
+        "なお",
+        "ひびき",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "たつじ",
+          "なお"
+        ]
+      },
+      "members": [
+        "すみえ",
+        "ひびき",
+        "やまと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひびき（女性）",
+      "text": "先週、たつじの家行ったとき水槽あったよね。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たつじ（男性）",
+      "text": "ああ、あれ最近置いたんだ。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひびき（女性）",
+      "text": "魚飼い始めたの？",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たつじ（男性）",
+      "text": "うん、ネオンテトラ入れてる。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひびき（女性）",
+      "text": "青く光る小さい魚だよね。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たつじ（男性）",
+      "text": "そうだよ。群れで泳ぐのがきれいでさ。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひびき（女性）",
+      "text": "何匹くらいいるの？",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たつじ（男性）",
+      "text": "アクアリウムにハマって、気づいたら10匹まで増えてた。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひびき（女性）",
+      "text": "そんなにいるんだ。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たつじ（男性）",
+      "text": "小さいから水槽でも意外と大丈夫で。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひびき（女性）",
+      "text": "水草も入ってたよね。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たつじ（男性）",
+      "text": "うん、隠れる場所あった方がいいみたい。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひびき（女性）",
+      "text": "見てると落ち着きそうだね。",
+      "subtopic": "アクアリウム",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なお（女性）",
+      "text": "お待たせ。何の話？",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひびき（女性）",
+      "text": "魚の話してたの。なおはなんか飼ってる？",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なお（女性）",
+      "text": "うん、去年、うちで猫飼い始めたんだ。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たつじ（男性）",
+      "text": "そうなんだ。名前なんていうの？",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "なお（女性）",
+      "text": "モカっていう。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たつじ（男性）",
+      "text": "かわいい名前。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なお（女性）",
+      "text": "まだ子猫でさ、よく走り回ってる。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひびき（女性）",
+      "text": "今何歳くらい？",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なお（女性）",
+      "text": "1歳になったばかり。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひびき（女性）",
+      "text": "そのくらいの猫って元気だよね。うちも実家の猫飼ってるんだけど、それくらいの時めっちゃ元気だった。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なお（女性）",
+      "text": "うん、夜になると急にダッシュする。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たつじ（男性）",
+      "text": "高いとこ登ったりする？",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なお（女性）",
+      "text": "うん。この間、棚の上に登って降りられなくなってた。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひびき（女性）",
+      "text": "登るのは得意だけど、降りるの苦手な猫いるよね。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なお（女性）",
+      "text": "うちの子が多分そうだね。見てると面白いよ。",
+      "subtopic": "ネコ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "やまと（男性）",
+      "text": "お疲れさま。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "すみえ（女性）",
+      "text": "やまとと今ペットショップ寄ってきたんだけどさ、めっちゃ可愛くて。最近、犬飼おうかちょっと考えてるんだ。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たつじ（男性）",
+      "text": "いいね。気になってる犬種ある？",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "すみえ（女性）",
+      "text": "トイプードルかわいいなって思ってて。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やまと（男性）",
+      "text": "うちはコーギー飼ってるよ。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひびき（女性）",
+      "text": "いいな。うちマンションでペット禁止なんだよね。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "なお（女性）",
+      "text": "やっぱり散歩は毎日？",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やまと（男性）",
+      "text": "うん、朝と夕方行ってる。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "すみえ（女性）",
+      "text": "やっぱりそれくらい必要なんだ。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たつじ（男性）",
+      "text": "そんだけ散歩してたら家ではおとなしい？",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "やまと（男性）",
+      "text": "そんなことないよ。ボールが大好きで、投げるとずっと追いかけてる。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なお（女性）",
+      "text": "楽しそうだね。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "すみえ（女性）",
+      "text": "話聞いてるともっと飼いたくなってきた！",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たつじ（男性）",
+      "text": "あ、なおに相談あるんだった。今大丈夫？",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "なお（女性）",
+      "text": "大丈夫だよ。じゃあ、あっち行って話そうか。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たつじ（男性）",
+      "text": "うん。ごめん、ちょっと抜けるね。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "すみえ（女性）",
+      "text": "いってらっしゃい。",
+      "subtopic": "イヌ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "やまと（男性）",
+      "text": "さっきペットショップ寄ったとき、ウサギも見かけたんだ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひびき（女性）",
+      "text": "どんなやつ？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "やまと（男性）",
+      "text": "確か、ミニうさぎって書いてあったよ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "すみえ（女性）",
+      "text": "ウサギって飼ったことある？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "やまと（男性）",
+      "text": "小学生の頃飼ってたな。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひびき（女性）",
+      "text": "名前は？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "やまと（男性）",
+      "text": "もこもこしてるからモコって呼んでた。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "すみえ（女性）",
+      "text": "かわいい名前。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ひびき（女性）",
+      "text": "私はハムスターなら中学生の時飼ってたよ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "やまと（男性）",
+      "text": "どんなやつ？",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ひびき（女性）",
+      "text": "ジャンガリアン。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "やまと（男性）",
+      "text": "いいな、俺もハムスター飼おうか悩んでるんだ。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "すみえ（女性）",
+      "text": "小動物って見てると癒やされるよね。",
+      "subtopic": "げっ歯類、ウサギ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "やまとは、たつじの家の水槽にネオンテトラが入っていると思っているか。",
+      "correct_answer": "やまとは、たつじの家の水槽にネオンテトラが入っていることを知らない。",
+      "wrong_answer": "たつじの家の水槽には、ネオンテトラが入っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なおは、たつじの家の水槽にネオンテトラが入っていると思っているか。",
+      "correct_answer": "なおは、たつじの家の水槽にネオンテトラが入っていることを知らない。",
+      "wrong_answer": "なおは、たつじの家の水槽にネオンテトラが入っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "やまとは、たつじがネオンテトラを10匹飼っていると思っているか。",
+      "correct_answer": "やまとは、たつじがネオンテトラを10匹飼っていることを知らない。",
+      "wrong_answer": "たつじは、ネオンテトラを10匹飼っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なおは、たつじがネオンテトラを10匹飼っていると思っているか。",
+      "correct_answer": "なおは、たつじがネオンテトラを10匹飼っていることを知らない。",
+      "wrong_answer": "なおは、たつじがネオンテトラを10匹飼っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "やまとは、なおが飼っている猫の名前がモカだと思っているか。",
+      "correct_answer": "やまとは、なおが飼っている猫の名前がモカだということを知らない。",
+      "wrong_answer": "なおが飼っている猫の名前は、モカだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "すみえは、なおが飼っている猫の名前がモカだと思っているか。",
+      "correct_answer": "すみえは、なおが飼っている猫の名前がモカだということを知らない。",
+      "wrong_answer": "すみえは、なおが飼っている猫の名前がモカだというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たつじは、やまとが小学生の頃にウサギを飼っていたと思っているか。",
+      "correct_answer": "たつじは、やまとが小学生の頃にウサギを飼っていたことを知らない。",
+      "wrong_answer": "やまとは、小学生の頃にウサギを飼っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "なおは、やまとが小学生の頃にウサギを飼っていたと思っているか。",
+      "correct_answer": "なおは、やまとが小学生の頃にウサギを飼っていたことを知らない。",
+      "wrong_answer": "なおは、やまとが小学生の頃にウサギを飼っていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たつじは、ひびきが中学生の時に飼っていたハムスターがジャンガリアンだと思っているか。",
+      "correct_answer": "たつじは、ひびきが中学生の時に飼っていたハムスターがジャンガリアンだということを知らない。",
+      "wrong_answer": "ひびきが中学生の時に飼っていたハムスターは、ジャンガリアンだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なおは、ひびきが中学生の時に飼っていたハムスターがジャンガリアンだと思っているか。",
+      "correct_answer": "なおは、ひびきが中学生の時に飼っていたハムスターがジャンガリアンだということを知らない。",
+      "wrong_answer": "なおは、ひびきが中学生の時に飼っていたハムスターがジャンガリアンだというと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "たつじの家の水槽に入っている魚の種類は何か。",
+        "answer": "たつじの家の水槽には、ネオンテトラが入っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たつじは、ネオンテトラを何匹飼っているか。",
+        "answer": "たつじは、ネオンテトラを10匹飼っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なおが飼っている猫の名前は、何か。",
+        "answer": "なおが飼っている猫の名前は、モカだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "なお",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "やまとは、小学生の頃に何の動物を飼っていたか。",
+        "answer": "やまとは、小学生の頃にウサギを飼っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すみえ",
+        "ひびき",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひびきが中学生の時に飼っていたハムスターの種類は何か。",
+        "answer": "ひびきが中学生の時に飼っていたハムスターは、ジャンガリアンだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すみえ",
+        "ひびき",
+        "やまと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "たつじの家の水槽に入っている魚の種類は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たつじは、ネオンテトラを何匹飼っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なおが飼っている猫の名前は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつじ",
+        "なお",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "やまとは、小学生の頃に何の動物を飼っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すみえ",
+        "ひびき",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひびきが中学生の時に飼っていたハムスターの種類は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すみえ",
+        "ひびき",
+        "やまと"
+      ]
+    }
+  ]
+}

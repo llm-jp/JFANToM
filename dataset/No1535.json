@@ -1,0 +1,643 @@
+{
+  "id": 1535,
+  "pattern": "2->4->3->2",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "もとかず（男性）",
+    "せいじ（男性）",
+    "けんと（男性）",
+    "まどか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けんと",
+          "せいじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けんと",
+        "せいじ",
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "もとかず"
+        ]
+      },
+      "members": [
+        "けんと",
+        "せいじ",
+        "まどか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "けんと"
+        ]
+      },
+      "members": [
+        "せいじ",
+        "まどか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "もとかず（男性）",
+      "text": "Facebookの使い勝手ってどう？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まどか（女性）",
+      "text": "私は離れてる複数の友人に同時に近況を知らせることができて便利だと思うよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もとかず（男性）",
+      "text": "僕はプライバシー保護と個人情報流出の危険性もあるし、どうかなって使うのをためらってるところ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まどか（女性）",
+      "text": "実は知らない人の友達申請を承認したら、ロマンス詐欺みたいなDMが来たことがあるの。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "もとかず（男性）",
+      "text": "DMで変な写真送ってきたりする人がいそうでちょっと怖いんだ。でも詐欺のDMも怖いね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まどか（女性）",
+      "text": "詐欺の友達申請は決まってアメリカの外科医で投稿写真が真っ白い家と高級車とお花。ステレオタイプだわ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "もとかず（男性）",
+      "text": "そういうDMとか申請はなるべく無視するようにしないとね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まどか（女性）",
+      "text": "あと、あまり顔出しはしないようにしてる。自宅を特定できるような写真も投稿しないし。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "もとかず（男性）",
+      "text": "そうだよね。他には何を気をつけたらいいかな？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まどか（女性）",
+      "text": "休暇の写真の投稿は帰宅してからにしてるよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "もとかず（男性）",
+      "text": "留守ってバレて空き巣被害に遭うリスクがあるよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まどか（女性）",
+      "text": "うん、女性や子供が一人でお留守番って投稿したら、性犯罪や連れ去り、待ち伏せなんかのリスクもあるから。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "もとかず（男性）",
+      "text": "でもリール動画とか面白そうだし、セキュリティに気をつけながら使ってみようかな！",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "けんと（男性）",
+      "text": "元気だった？ふたりとも。何の話してたの？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "せいじ（男性）",
+      "text": "何だか、深刻そうに話してたけど。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もとかず（男性）",
+      "text": "Facebookの話だよ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "せいじ（男性）",
+      "text": "僕はXの方をメインに使ってるよ。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まどか（女性）",
+      "text": "昔のTwitterでしょ？インストールしてるけどあんまりツイートしてない。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けんと（男性）",
+      "text": "今はツイートじゃなくてポストなんだって。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まどか（女性）",
+      "text": "そうなんだ！Xはモバイルネットワークが繋がらない時に大規模な通信障害じゃないか確かめるのに使ってる。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もとかず（男性）",
+      "text": "みんな速いよね。同じ状況の人がたくさんリポストしてたりする。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まどか（女性）",
+      "text": "結局、Xの最大の特徴って何なんだろ？",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "せいじ（男性）",
+      "text": "お互い承認も要らないから勝手にフォローして、一言だけでも気軽に、つぶやいたりできるところかな。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けんと（男性）",
+      "text": "友達とか恋人とかの前提なしに知らない人にお腹すいた～とか言えるのがイマドキだよね。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "せいじ（男性）",
+      "text": "５ちゃんねるに似てるね。匿名で自由に議論するのが面白いのかも。ネットスラングが多いのも似てる。",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もとかず（男性）",
+      "text": "無責任な誹謗中傷とかも多くなりそうで怖いな。あ、僕、約束あるから行くね！",
+      "subtopic": "Twitter",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けんと（男性）",
+      "text": "うん、また、連絡するよ！",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まどか（女性）",
+      "text": "私はInstagramもインストールしてるけど、せいじは？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "せいじ（男性）",
+      "text": "画像や動画のビジュアルが最高だから、僕はビジネスに使ってる。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "けんと（男性）",
+      "text": "確かに！リールにフォローしてないアカウントのすごく魅力的な映像がたくさん出てくるね。AIのおかげ？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まどか（女性）",
+      "text": "拡散力が高いっていうことはフォロワーも増えて、ビジネスには最適だと思う。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "せいじ（男性）",
+      "text": "あと、投稿から商品を購入できる機能も使ってるよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けんと（男性）",
+      "text": "まさに、クリエーター向けのSNSだよね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "せいじ（男性）",
+      "text": "そう、2026年からAI Restyleで編集スキルがなくてもAIが投稿を自分が望む雰囲気に変換してくれるようになったよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "けんと（男性）",
+      "text": "リール内に自動翻訳とか吹替機能があるから、海外のポストでも理解できるのは嬉しいね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まどか（女性）",
+      "text": "まあ、ちょっと、翻訳はぎこちないけど、だいたいの意味が瞬時にわかるのは本当に便利だと思う。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "せいじ（男性）",
+      "text": "ノイズ除去、タイムライン作業、キーフレームアニメーションなんかが強化されたし。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まどか（女性）",
+      "text": "詐欺アカウントの自動削除やなりすまし広告検知のAI機能が強化されたのが一番嬉しい。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けんと（男性）",
+      "text": "母体がMeta社になってパワーアップしたね。Llamaに日本の組織が日本語を追加学習させてるし。そうだ、そろそろ僕行かなきゃ！またね！",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まどか（女性）",
+      "text": "気をつけて！また連絡してね。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "せいじ（男性）",
+      "text": "まどかはLINE使ってる？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まどか（女性）",
+      "text": "使ってるよ。みんな入れてるから、入れざるを得ないし。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "せいじ（男性）",
+      "text": "日本の普及率8割だね。僕も使ってるけど本当に安全なのか少し不安なんだ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まどか（女性）",
+      "text": "メッセージはLINEのサーバー経由だけど暗号の鍵はユーザー端末のみにあるから内容は見れないらしいよ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "せいじ（男性）",
+      "text": "それもあるけど不正アクセスされないか心配なんだよね。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まどか（女性）",
+      "text": "そのリスクはパスワード管理と設定で切り抜けるしかないよね。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "せいじ（男性）",
+      "text": "まあ、漏洩しても大したことないことしかしゃべらなきゃいいと思う。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まどか（女性）",
+      "text": "私はキャリアがLINEMOでLINE使用時データ通信量が無料だから使うしかない。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "せいじ（男性）",
+      "text": "ビジネス向けのLINE WORKSならカレンダー機能やアンケート機能がついてて機密情報の共有もできそう。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まどか（女性）",
+      "text": "高そうよね？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "せいじ（男性）",
+      "text": "無料もあるよ。30ユーザー、5GBまでかな。スタンダード540円から音声とビデオ通話、画面共有200人までだって。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まどか（女性）",
+      "text": "そうなんだ、無料でもけっこう使えるのは知らなかったな。",
+      "subtopic": "LINE",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "せいじは、もとかずがプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっていると思っているか。",
+      "correct_answer": "せいじは、もとかずがプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっていることを知らない。",
+      "wrong_answer": "もとかずはプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "もとかずは、もとかずがプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっていると思っているか。",
+      "correct_answer": "もとかずは、もとかずがプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっていると思っている。",
+      "wrong_answer": "もとかずは、もとかずがプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "せいじは、まどかが自宅を特定できるような写真をFacebookに投稿しないようにしていると思っているか。",
+      "correct_answer": "せいじは、まどかが自宅を特定できるような写真をFacebookに投稿しないようにしていることを知らない。",
+      "wrong_answer": "まどかは自宅を特定できるような写真をFacebookに投稿しないようにしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "もとかずは、まどかが自宅を特定できるような写真をFacebookに投稿しないようにしていると思っているか。",
+      "correct_answer": "もとかずは、まどかが自宅を特定できるような写真をFacebookに投稿しないようにしていると思っている。",
+      "wrong_answer": "もとかずは、まどかが自宅を特定できるような写真をFacebookに投稿しないようにしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "もとかずは、せいじがInstagramをビジネス活用していると思っているか。",
+      "correct_answer": "もとかずは、せいじがInstagramをビジネス活用していることを知らない。",
+      "wrong_answer": "せいじはInstagramをビジネス活用している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "せいじは、せいじがInstagramをビジネス活用していると思っているか。",
+      "correct_answer": "せいじは、せいじがInstagramをビジネス活用していると思っている。",
+      "wrong_answer": "せいじは、せいじがInstagramをビジネス活用していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けんとは、せいじがLINEアカウントへの不正アクセスを心配していると思っているか。",
+      "correct_answer": "けんとは、せいじがLINEアカウントへの不正アクセスを心配していることを知らない。",
+      "wrong_answer": "せいじはLINEアカウントへの不正アクセスを心配している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "せいじは、せいじがLINEアカウントへの不正アクセスを心配していると思っているか。",
+      "correct_answer": "せいじは、せいじがLINEアカウントへの不正アクセスを心配していると思っている。",
+      "wrong_answer": "せいじは、せいじがLINEアカウントへの不正アクセスを心配していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けんとは、まどかの携帯キャリアがLINEMOであると思っているか。",
+      "correct_answer": "けんとは、まどかの携帯キャリアがLINEMOであることを知らない。",
+      "wrong_answer": "まどかの携帯キャリアはLINEMOである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "もとかずは、まどかの携帯キャリアがLINEMOであると思っているか。",
+      "correct_answer": "もとかずは、まどかの携帯キャリアがLINEMOであることを知らない。",
+      "wrong_answer": "もとかずは、まどかの携帯キャリアがLINEMOであると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "もとかずはプライバシー保護と個人情報流出の危険性を懸念し、何の利用をためらっているか。",
+        "answer": "もとかずはプライバシー保護と個人情報流出の危険性を懸念し、Facebookの利用をためらっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まどかは自宅を特定できるような写真をどこに投稿しないようにしているか。",
+        "answer": "まどかは自宅を特定できるような写真をFacebookに投稿しないようにしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "せいじはInstagramをどのように活用しているか。",
+        "answer": "せいじはInstagramをビジネス活用している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんと",
+        "せいじ",
+        "まどか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "せいじは何への不正アクセスを心配しているか。",
+        "answer": "せいじはLINEアカウントへの不正アクセスを心配している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいじ",
+        "まどか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まどかの携帯キャリアは何か。",
+        "answer": "まどかの携帯キャリアはLINEMOである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいじ",
+        "まどか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "もとかずはプライバシー保護と個人情報流出の危険性を懸念し、何の利用をためらっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まどかは自宅を特定できるような写真をどこに投稿しないようにしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まどか",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "せいじはInstagramをどのように活用しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けんと",
+        "せいじ",
+        "まどか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "せいじは何への不正アクセスを心配しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいじ",
+        "まどか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まどかの携帯キャリアは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいじ",
+        "まどか"
+      ]
+    }
+  ]
+}

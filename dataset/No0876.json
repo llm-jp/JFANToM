@@ -1,0 +1,657 @@
+{
+  "id": 876,
+  "pattern": "3->4->5->4",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ひろのぶ（男性）",
+    "くにお（男性）",
+    "けいし（男性）",
+    "やまと（男性）",
+    "きょうこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きょうこ",
+        "くにお",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けいし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きょうこ",
+        "くにお",
+        "けいし",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひろのぶ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きょうこ",
+        "くにお",
+        "けいし",
+        "ひろのぶ",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "きょうこ"
+        ]
+      },
+      "members": [
+        "くにお",
+        "けいし",
+        "ひろのぶ",
+        "やまと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "やまと（男性）",
+      "text": "なぁ、Facebookやってる？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きょうこ（女性）",
+      "text": "ううん、インスタはやってるけど、Facebookはやってない。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "くにお（男性）",
+      "text": "俺、アカウントはある。インスタとも連携してた。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "やまと（男性）",
+      "text": "俺も、昔作ったアカウントあるけど、全然使ってないんだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きょうこ（女性）",
+      "text": "なんか、前は企業の情報とかコミュニティはFacebookって感じだったよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "くにお（男性）",
+      "text": "でも今は、インスタが多いもんな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "やまと（男性）",
+      "text": "なんかほっとくとアカウント乗っ取りとか心配じゃね？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "くにお（男性）",
+      "text": "それな！でも有名人じゃないし、大丈夫じゃないかな？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けいし（男性）",
+      "text": "3人で何の悪だくみ？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 10,
+      "speaker": "やまと（男性）",
+      "text": "何で悪だくみなんだよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 11,
+      "speaker": "くにお（男性）",
+      "text": "人聞きの悪い事言うなよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいし（男性）",
+      "text": "いや、なんか乗っ取りとか言ってたから。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きょうこ（女性）",
+      "text": "アカウント乗っ取られるかもって話。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "けいし（男性）",
+      "text": "あぁ、SNSの話か。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "きょうこ（女性）",
+      "text": "うん、私インスタでも怪しいやつからフォローされた事あるよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やまと（男性）",
+      "text": "えっ、何々？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きょうこ（女性）",
+      "text": "ほら、株で有名な人いるじゃん。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "くにお（男性）",
+      "text": "桐谷さん？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きょうこ（女性）",
+      "text": "そうそう、その人と同じ名前の人から急にフォローきて、びっくりしてさ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "けいし（男性）",
+      "text": "それ、絶対詐欺じゃん！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "きょうこ（女性）",
+      "text": "うん、絶対本人じゃないと思ったからブロックした。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "やまと（男性）",
+      "text": "話題になってたもんな。お金預けて返ってこないって。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "くにお（男性）",
+      "text": "こえ～、身近な話って思ってなかった。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "やまと（男性）",
+      "text": "俺たちじゃ、投資する金ねえしな。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きょうこ（女性）",
+      "text": "うん、興味も無いし。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "やまと（男性）",
+      "text": "でも、FacebookでもInstagramでも気を付けないとってことか。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けいし（男性）",
+      "text": "それ言うなら、LINEでもだろ？なんかよくニュースでLINEのやり取り画像出てくるし。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "くにお（男性）",
+      "text": "確かに。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひろのぶ（男性）",
+      "text": "揃ってんな。遊び行くの？",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "やまと（男性）",
+      "text": "いや、ただだべってただけ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひろのぶ（男性）",
+      "text": "俺さ、まだ用事あるから、どっか行くならLINEしてよ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "けいし（男性）",
+      "text": "そうそう、このメンバーでLINEグループ作ろうと思ってたんだ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "くにお（男性）",
+      "text": "いいね。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろのぶ（男性）",
+      "text": "俺、みんな誘うわ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きょうこ（女性）",
+      "text": "頼んだ。私、カラオケ行きたい！よろしく！",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やまと（男性）",
+      "text": "おう！って、希望だけ言って、忙しいやつだな。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くにお（男性）",
+      "text": "カラオケかぁ。昨日も行ったんだよな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひろのぶ（男性）",
+      "text": "あぁ、Twitterの鍵アカでなんか愚痴ってたな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "やまと（男性）",
+      "text": "そうそう、あれ誰といったの？",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにお（男性）",
+      "text": "彼女の弟とそのツレ。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいし（男性）",
+      "text": "うわっ、絶対お財布役じゃん！",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くにお（男性）",
+      "text": "それな。でも可愛いんだよな弟。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひろのぶ（男性）",
+      "text": "将来、義理の弟になるかもしれないしな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "やまと（男性）",
+      "text": "お前の鍵アカ、彼女さんフォローしてないの？",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "くにお（男性）",
+      "text": "うん、バレたらやばいかも。Twitterやめろって言われる。絶対。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けいし（男性）",
+      "text": "結婚まで考えてるんだったら、あんま秘密作んない方がいいんじゃね？",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やまと（男性）",
+      "text": "そうか？結婚前くらい、Twitterで愚痴るの許して欲しいけどな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けいし（男性）",
+      "text": "俺、いらん事つぶやいて炎上とか怖いから、人のつぶやき覗くだけ。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろのぶ（男性）",
+      "text": "分かる！大喜利みたいで面白いの多いしな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "やまと（男性）",
+      "text": "まっ、平和に節度を保って使うのが一番だよな。",
+      "subtopic": "Twitter",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "くにお（男性）",
+      "text": "俺もそうするよ。",
+      "subtopic": "Twitter",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひろのぶは、くにおがFacebookアカウントをインスタと連携していたと思っているか。",
+      "correct_answer": "ひろのぶは、くにおがFacebookアカウントをインスタと連携していたことを知らない。",
+      "wrong_answer": "くにおは、Facebookアカウントをインスタと連携していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "やまとは、くにおがFacebookアカウントをインスタと連携していたと思っているか。",
+      "correct_answer": "やまとは、くにおがFacebookアカウントをインスタと連携していたと思っている。",
+      "wrong_answer": "やまとは、くにおがFacebookアカウントをインスタと連携していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひろのぶは、やまとがFacebookアカウントを放って置くとアカウント乗っ取りが心配だと思っているか。",
+      "correct_answer": "ひろのぶは、やまとがFacebookアカウントを放って置くとアカウント乗っ取りが心配なことを知らない。",
+      "wrong_answer": "やまとは、Facebookアカウントを放って置くとアカウント乗っ取りが心配だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "やまとは、やまとがFacebookアカウントを放って置くとアカウント乗っ取りが心配だと思っているか。",
+      "correct_answer": "やまとは、やまとがFacebookアカウントを放って置くとアカウント乗っ取りが心配なと思っている。",
+      "wrong_answer": "やまとは、やまとがFacebookアカウントを放って置くとアカウント乗っ取りが心配なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きょうこは、くにおがTwitterの鍵アカが彼女にバレたらTwitterやめろと言われると考えていると思っているか。",
+      "correct_answer": "きょうこは、くにおがTwitterの鍵アカが彼女にバレたらTwitterやめろと言われると思っていることを知らない。",
+      "wrong_answer": "くにおは、Twitterの鍵アカが彼女にバレたらTwitterやめろと言われると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "やまとは、くにおがTwitterの鍵アカが彼女にバレたらTwitterやめろと言われると考えていると思っているか。",
+      "correct_answer": "やまとは、くにおがTwitterの鍵アカが彼女にバレたらTwitterやめろと言われると思っていると思っている。",
+      "wrong_answer": "やまとは、くにおがTwitterの鍵アカが彼女にバレたらTwitterやめろと言われると思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きょうこは、けいしがTwitterでいらん事をつぶやいて炎上するのが怖いと思っているか。",
+      "correct_answer": "きょうこは、けいしがTwitterでいらん事をつぶやいて炎上するのが怖いことを知らない。",
+      "wrong_answer": "けいしは、Twitterでいらん事をつぶやいて炎上するのが怖い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひろのぶは、けいしがTwitterでいらん事をつぶやいて炎上するのが怖いと思っているか。",
+      "correct_answer": "ひろのぶは、けいしがTwitterでいらん事をつぶやいて炎上するのが怖いと思っている。",
+      "wrong_answer": "ひろのぶは、けいしがTwitterでいらん事をつぶやいて炎上するのが怖いことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きょうこは、くにおが昨日、彼女の弟とそのツレと一緒にカラオケに行ったと思っているか。",
+      "correct_answer": "きょうこは、くにおが昨日、彼女の弟とそのツレと一緒にカラオケに行ったことを知らない。",
+      "wrong_answer": "くにおは、昨日、彼女の弟とそのツレと一緒にカラオケに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "けいしは、くにおが昨日、彼女の弟とそのツレと一緒にカラオケに行ったと思っているか。",
+      "correct_answer": "けいしは、くにおが昨日、彼女の弟とそのツレと一緒にカラオケに行ったと思っている。",
+      "wrong_answer": "けいしは、くにおが昨日、彼女の弟とそのツレと一緒にカラオケに行ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "くにおは、Facebookアカウントを何と連携していたか。",
+        "answer": "くにおは、Facebookアカウントをインスタと連携していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やまとは、Facebookアカウントを放って置くと何が心配か。",
+        "answer": "やまとは、Facebookアカウントを放って置くとアカウント乗っ取りが心配だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くにおは、Twitterの鍵アカが彼女にバレたら何と言われると思っているか。",
+        "answer": "くにおは、Twitterの鍵アカが彼女にバレたらTwitterやめろと言われると思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "けいしは、Twitterで何をつぶやいて炎上するのが怖いのか。",
+        "answer": "けいしは、Twitterでいらん事をつぶやいて炎上するのが怖い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "くにおは、昨日、誰の弟とそのツレと一緒にカラオケに行ったか。",
+        "answer": "くにおは、昨日、彼女の弟とそのツレと一緒にカラオケに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "くにおは、Facebookアカウントを何と連携していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やまとは、Facebookアカウントを放って置くと何が心配か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうこ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くにおは、Twitterの鍵アカが彼女にバレたら何と言われると思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "けいしは、Twitterで何をつぶやいて炎上するのが怖いのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "くにおは、昨日、誰の弟とそのツレと一緒にカラオケに行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひろのぶ",
+        "けいし",
+        "やまと",
+        "くにお"
+      ]
+    }
+  ]
+}

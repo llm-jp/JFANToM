@@ -1,0 +1,619 @@
+{
+  "id": 1339,
+  "pattern": "3->2",
+  "topic": "ゲーム",
+  "subtopics": [
+    "Wii",
+    "WiiU",
+    "Xbox",
+    "ゲームセンター",
+    "テレビゲーム全般",
+    "トレーディングカード",
+    "ドラゴンクエスト",
+    "ニンテンドー3DS",
+    "ニンテンドーDS",
+    "バトルスピリッツ",
+    "ファイナルファンタジー",
+    "プレイステーション3",
+    "プレイステーション4",
+    "プレイステーションVita",
+    "プレイステーション・ポータブル",
+    "ポケットモンスター",
+    "モンスターハンター",
+    "リズム、音楽ゲーム",
+    "ヴァンガード",
+    "将棋、囲碁",
+    "携帯型ゲーム全般",
+    "遊戯王",
+    "麻雀"
+  ],
+  "character_count": 3,
+  "characters": [
+    "おとは（女性）",
+    "りゅうと（男性）",
+    "ゆうご（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "おとは",
+        "ゆうご",
+        "りゅうと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ゆうご"
+        ]
+      },
+      "members": [
+        "おとは",
+        "りゅうと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ゆうご（男性）",
+      "text": "小さい頃って、どんなゲームで遊んでた？",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "おとは（女性）",
+      "text": "私はドラクエよくやってたよ。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "りゅうと（男性）",
+      "text": "ドラクエいいよね。どのシリーズ？",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "おとは（女性）",
+      "text": "ドラクエ8かな、一番やったのは。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ゆうご（男性）",
+      "text": "8って人気あるよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "おとは（女性）",
+      "text": "あるある、ストーリーも面白かったし。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "りゅうと（男性）",
+      "text": "どのゲーム機でやってた？",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "おとは（女性）",
+      "text": "プレステ2だったと思う。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ゆうご（男性）",
+      "text": "けっこう長く遊べたよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りゅうと（男性）",
+      "text": "そうそう、レベル上げしてると時間があっという間だった。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "おとは（女性）",
+      "text": "わかる。RPGってついつい長くやっちゃうよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りゅうと（男性）",
+      "text": "ボス戦とか大変じゃなかった？",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "おとは（女性）",
+      "text": "大変だった。でも、それがめちゃくちゃ楽しかった。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ゆうご（男性）",
+      "text": "ドラクエって音楽もいいよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "りゅうと（男性）",
+      "text": "いいよねー、フィールドの曲とか今でも覚えてる。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ゆうご（男性）",
+      "text": "友達とかもドラクエ好きな人結構いた？",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "おとは（女性）",
+      "text": "周りでもやってる人多かったよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "りゅうと（男性）",
+      "text": "学校でゲームの話してたの思い出すね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "おとは（女性）",
+      "text": "休み時間に、攻略の話とかしてたよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ゆうご（男性）",
+      "text": "どのキャラを使うとかね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りゅうと（男性）",
+      "text": "あとどこでレベル上げするかとかね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ゆうご（男性）",
+      "text": "そういう情報交換してたね、懐かしいー。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "おとは（女性）",
+      "text": "懐かしいねー。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ゆうご（男性）",
+      "text": "また久しぶりにやりたくなってきた。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "おとは（女性）",
+      "text": "今でもドラクエの新作出ると、ちょっと気になったりしてるのよね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆうご（男性）",
+      "text": "あ、俺バイトあるからそろそろ行くね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "おとは（女性）",
+      "text": "うん、また今度ね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りゅうと（男性）",
+      "text": "バイト頑張ってね。",
+      "subtopic": "ドラゴンクエスト",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "おとは（女性）",
+      "text": "ゲームの話って、つきないよねー。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りゅうと（男性）",
+      "text": "そうだねー。ちなみに一時期すっごく流行ってた、Wiiはやったことある？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "おとは（女性）",
+      "text": "あるよ。友達の家でよく遊んでた。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りゅうと（男性）",
+      "text": "Wiiスポーツとか？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "おとは（女性）",
+      "text": "そうそう、ボウリングとかテニスとかね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りゅうと（男性）",
+      "text": "体動かすから普通のゲームと違う感じでまた楽しいよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "おとは（女性）",
+      "text": "そうそう、みんなでやるとすっごく盛り上がるんだよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りゅうと（男性）",
+      "text": "順番にやったり。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "おとは（女性）",
+      "text": "スコア競ったりするの、めちゃくちゃ楽しかった。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りゅうと（男性）",
+      "text": "ボウリングは結構うまくできたほう？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "おとは（女性）",
+      "text": "最初は全然ダメだったねー、タイミングがつかめなくて。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りゅうと（男性）",
+      "text": "慣れるとストライクも出せるようになるよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "おとは（女性）",
+      "text": "そうなの、それが嬉しくて何回もやった。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りゅうと（男性）",
+      "text": "腕振りすぎて疲れたりしなかった？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "おとは（女性）",
+      "text": "したした。意外と運動になる。終わった後は筋肉痛。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りゅうと（男性）",
+      "text": "家族で遊ぶ人も多かったよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "おとは（女性）",
+      "text": "友達の家でもやったし、家族とも遊んだことあるよ。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "りゅうと（男性）",
+      "text": "楽しいよね、なかなか家族でできるゲームってなくない？",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "おとは（女性）",
+      "text": "Wiiってそういう遊び方できるのがいいよね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りゅうと（男性）",
+      "text": "普通のコントローラーと違うし。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "おとは（女性）",
+      "text": "久しぶりにやったら、今でも楽しめそうね。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りゅうと（男性）",
+      "text": "今やっても、めちゃくちゃ盛り上がれそう。",
+      "subtopic": "Wii",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "おとは（女性）",
+      "text": "今度みんなで集まったら、Wiiやりたいね。",
+      "subtopic": "Wii",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ゆうごは、おとはがWiiを家族や友達とよく遊んでいたと思っているか。",
+      "correct_answer": "ゆうごは、おとはがWiiを家族や友達とよく遊んでいたことを知らない。",
+      "wrong_answer": "おとはは、Wiiを家族や友達とよく遊んでいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "おとはは、おとはがWiiを家族や友達とよく遊んでいたと思っているか。",
+      "correct_answer": "おとはは、おとはがWiiを家族や友達とよく遊んでいたと思っている。",
+      "wrong_answer": "おとはは、おとはがWiiを家族や友達とよく遊んでいたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ゆうごは、りゅうとがWiiスポーツは体を動かすから楽しいと感じていると思っているか。",
+      "correct_answer": "ゆうごは、りゅうとがWiiスポーツは体を動かすから楽しいと感じていることを知らない。",
+      "wrong_answer": "りゅうとは、Wiiスポーツは体を動かすから楽しいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りゅうとは、りゅうとがWiiスポーツは体を動かすから楽しいと感じていると思っているか。",
+      "correct_answer": "りゅうとは、りゅうとがWiiスポーツは体を動かすから楽しいと感じていると思っている。",
+      "wrong_answer": "りゅうとは、りゅうとがWiiスポーツは体を動かすから楽しいと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ゆうごは、おとはがWiiスポーツでスコアを競ったりするのがとても楽しかったと思っているか。",
+      "correct_answer": "ゆうごは、おとはがWiiスポーツでスコアを競ったりするのがとても楽しかったことを知らない。",
+      "wrong_answer": "おとはは、Wiiスポーツでスコアを競ったりするのがとても楽しかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "おとはは、おとはがWiiスポーツでスコアを競ったりするのがとても楽しかったと思っているか。",
+      "correct_answer": "おとはは、おとはがWiiスポーツでスコアを競ったりするのがとても楽しかったと思っている。",
+      "wrong_answer": "おとはは、おとはがWiiスポーツでスコアを競ったりするのがとても楽しかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ゆうごは、おとはがWiiスポーツを終えた後、筋肉痛になったと思っているか。",
+      "correct_answer": "ゆうごは、おとはがWiiスポーツを終えた後、筋肉痛になったことを知らない。",
+      "wrong_answer": "おとはは、Wiiスポーツを終えた後、筋肉痛になった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "おとはは、おとはがWiiスポーツを終えた後、筋肉痛になったと思っているか。",
+      "correct_answer": "おとはは、おとはがWiiスポーツを終えた後、筋肉痛になったと思っている。",
+      "wrong_answer": "おとはは、おとはがWiiスポーツを終えた後、筋肉痛になったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ゆうごは、りゅうとがなかなか家族でできるゲームはないと感じていると思っているか。",
+      "correct_answer": "ゆうごは、りゅうとがなかなか家族でできるゲームはないと感じていることを知らない。",
+      "wrong_answer": "りゅうとは、なかなか家族でできるゲームはないと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "おとはは、りゅうとがなかなか家族でできるゲームはないと感じていると思っているか。",
+      "correct_answer": "おとはは、りゅうとがなかなか家族でできるゲームはないと感じていると思っている。",
+      "wrong_answer": "おとはは、りゅうとがなかなか家族でできるゲームはないと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "おとはは、何を家族や友達とよく遊んでいたか。",
+        "answer": "おとはは、Wiiを家族や友達とよく遊んでいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りゅうとは、何は体を動かすから楽しいと感じているか。",
+        "answer": "りゅうとは、Wiiスポーツは体を動かすから楽しいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "おとはは、Wiiスポーツで何を競ったりするのがとても楽しかったか。",
+        "answer": "おとはは、Wiiスポーツでスコアを競ったりするのがとても楽しかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "おとはは、Wiiスポーツを終えた後、何になったか。",
+        "answer": "おとはは、Wiiスポーツを終えた後、筋肉痛になった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りゅうとは、なかなか家族でできる何はないと感じているか。",
+        "answer": "りゅうとは、なかなか家族でできるゲームはないと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "おとはは、何を家族や友達とよく遊んでいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りゅうとは、何は体を動かすから楽しいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "おとはは、Wiiスポーツで何を競ったりするのがとても楽しかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "おとはは、Wiiスポーツを終えた後、何になったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りゅうとは、なかなか家族でできる何はないと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おとは",
+        "りゅうと"
+      ]
+    }
+  ]
+}

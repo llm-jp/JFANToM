@@ -1,0 +1,595 @@
+{
+  "id": 1586,
+  "pattern": "2->4",
+  "topic": "地域、旅行、お出かけ",
+  "subtopics": [
+    "交通、地図",
+    "国内",
+    "海外"
+  ],
+  "character_count": 4,
+  "characters": [
+    "もりたか（男性）",
+    "るい（女性）",
+    "よりまさ（男性）",
+    "えつこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "えつこ",
+          "もりたか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えつこ",
+        "もりたか",
+        "よりまさ",
+        "るい"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "るい（女性）",
+      "text": "雨、ちょっと弱くなってきたね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よりまさ（男性）",
+      "text": "本当だ。さっきよりは、マシになった気がする。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "るい（女性）",
+      "text": "3年前に旅行に行ったんだけどさ、その時も全日程雨だったんだよね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よりまさ（男性）",
+      "text": "るいって、もしかして雨女？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "るい（女性）",
+      "text": "それ、一緒に行った友達にも言われたよー。でも、雨の中でも旅行は十分楽しめたんだよ？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よりまさ（男性）",
+      "text": "へー、どこに行ったの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "るい（女性）",
+      "text": "石川県。まだ震災が起こる前のね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よりまさ（男性）",
+      "text": "そうだったんだ。僕はまだ、石川県って行ったことないな。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "るい（女性）",
+      "text": "良い所だったよ。また行きたいって思ってる。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よりまさ（男性）",
+      "text": "へー。それで、どこを観光したの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "るい（女性）",
+      "text": "まず目当てだったのが、金沢21世紀美術館。私、芸大卒業してるし、あそこは絶対行きたかったんだよね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よりまさ（男性）",
+      "text": "芸大卒業してたんだ？知らなかったな。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "るい（女性）",
+      "text": "美術館自体は屋内だから、雨は心配ないし、有名なプールの展示は雨が降ることでもっときれいだったよ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よりまさ（男性）",
+      "text": "プールの展示、テレビで観たことある！あそこかぁ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "るい（女性）",
+      "text": "あとは兼六園。雨に濡れる植物が叙情的で、心が落ち着く空間だった。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よりまさ（男性）",
+      "text": "へー。僕、盆栽が趣味だから、そこは是非行ってみたいな。雨の兼六園、きれいなんだろうなぁ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "るい（女性）",
+      "text": "あとは、石川県ふれあい昆虫館！ここ、面白かった。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よりまさ（男性）",
+      "text": "昆虫？るいって昆虫好きなの？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "るい（女性）",
+      "text": "うん。結構好きだよ。特に蝶が好きなんだけど、そこにはいっぱいいたの。確か1000匹くらい。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よりまさ（男性）",
+      "text": "1000匹！？僕、昆虫苦手だから、駄目かも。失神しそう。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "るい（女性）",
+      "text": "えー、残念。面白い空間だったのに。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よりまさ（男性）",
+      "text": "僕、昆虫は駄目だけど、恐竜は好きだから、北陸だったら石川県じゃなくて福井県かな。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "るい（女性）",
+      "text": "そういえば、福井駅の駅前って、恐竜のオブジェがあるんだよね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よりまさ（男性）",
+      "text": "そうそう！あのオブジェは屋外だから、雨に濡れた感じもかっこいいと思うんだよね。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "るい（女性）",
+      "text": "確かに！それはそれでリアルかも！？",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よりまさ（男性）",
+      "text": "福井県立恐竜博物館もあるし、いつか絶対行こうと思ってるんだ。",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "るい（女性）",
+      "text": "良いねぇ。恐竜好きにはたまらないね！",
+      "subtopic": "国内",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "もりたか（男性）",
+      "text": "お疲れー！さっきはすごい雨だったな。おかげで靴濡れたわ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えつこ（女性）",
+      "text": "お疲れ様。私もー。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "るい（女性）",
+      "text": "2人ともお疲れ様。雨の中、大変だったね。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "よりまさ（男性）",
+      "text": "タオルいる？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "もりたか（男性）",
+      "text": "いるいる。ありがとう。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えつこ（女性）",
+      "text": "雨だと、今日はどこにも行けないねぇ。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よりまさ（男性）",
+      "text": "うち集合にしないで、カラオケ屋集合とかにしちゃえば良かったかもね。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "るい（女性）",
+      "text": "本当だね。でもそれならさ、みんなで旅行の計画立てるっていうのはどう？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "えつこ（女性）",
+      "text": "あ、それ良いかも！前々から、みんなで行こうって言ってたもんね。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "るい（女性）",
+      "text": "日程は後回しにして、とりあえず、行ってみたい所とかある？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "もりたか（男性）",
+      "text": "それだったら、俺はスペインだな。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "よりまさ（男性）",
+      "text": "いきなり海外？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "もりたか（男性）",
+      "text": "世界遺産のサグラダ・ファミリア見てみたいじゃん。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "るい（女性）",
+      "text": "パエリアとか、魚介料理も美味しそうだしね。他にはー？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "よりまさ（男性）",
+      "text": "僕は世界遺産繋がりで言うなら、クロアチア共和国かな。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えつこ（女性）",
+      "text": "クロアチア共和国の世界遺産って何だっけ？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よりまさ（男性）",
+      "text": "ドゥブロヴニク旧市街。ほら、アドリア海の真珠って聞いたことない？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "えつこ（女性）",
+      "text": "ああ！紅の豚の所だ！",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "るい（女性）",
+      "text": "あー、あそこかぁ。そこも行ってみたいねぇ。えつこは？",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えつこ（女性）",
+      "text": "私はタイだなー。エスニック料理好きだから。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "るい（女性）",
+      "text": "わかるー。私も、食べに行きたい。あと、インドに行って、本場のカレーも食べてみたい。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "もりたか（男性）",
+      "text": "なんか、お腹空いてきたな。",
+      "subtopic": "海外",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "るい（女性）",
+      "text": "本当だねー。何か宅配頼んで、食べながら相談しよっか！",
+      "subtopic": "海外",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "もりたかは、るいが、3年前、石川県に旅行に行ったと思っているか。",
+      "correct_answer": "もりたかは、るいが、3年前、石川県に旅行に行ったことを知らない。",
+      "wrong_answer": "るいは、3年前、石川県に旅行に行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "えつこは、るいが、3年前、石川県に旅行に行ったと思っているか。",
+      "correct_answer": "えつこは、るいが、3年前、石川県に旅行に行ったことを知らない。",
+      "wrong_answer": "えつこは、るいが、3年前、石川県に旅行に行ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "もりたかは、るいが、芸大を卒業していると思っているか。",
+      "correct_answer": "もりたかは、るいが、芸大を卒業していることを知らない。",
+      "wrong_answer": "るいは、芸大を卒業している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えつこは、るいが、芸大を卒業していると思っているか。",
+      "correct_answer": "えつこは、るいが、芸大を卒業していることを知らない。",
+      "wrong_answer": "えつこは、るいが、芸大を卒業していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "もりたかは、よりまさの趣味が盆栽であると思っているか。",
+      "correct_answer": "もりたかは、よりまさの趣味が盆栽であることを知らない。",
+      "wrong_answer": "よりまさの趣味は盆栽である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よりまさは、よりまさの趣味が盆栽であると思っているか。",
+      "correct_answer": "よりまさは、よりまさの趣味が盆栽であると思っている。",
+      "wrong_answer": "よりまさは、よりまさの趣味が盆栽であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "もりたかは、るいが、昆虫の中で特に蝶が好きであると思っているか。",
+      "correct_answer": "もりたかは、るいが、昆虫の中で特に蝶が好きであることを知らない。",
+      "wrong_answer": "るいは、昆虫の中で特に蝶が好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "えつこは、るいが、昆虫の中で特に蝶が好きであると思っているか。",
+      "correct_answer": "えつこは、るいが、昆虫の中で特に蝶が好きであることを知らない。",
+      "wrong_answer": "えつこは、るいが、昆虫の中で特に蝶が好きであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "もりたかは、よりまさが、恐竜は好きなので、福井県に行ってみたいと考えていると思っているか。",
+      "correct_answer": "もりたかは、よりまさが、恐竜は好きなので、福井県に行ってみたいと思っていることを知らない。",
+      "wrong_answer": "よりまさは、恐竜は好きなので、福井県に行ってみたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えつこは、よりまさが、恐竜は好きなので、福井県に行ってみたいと考えていると思っているか。",
+      "correct_answer": "えつこは、よりまさが、恐竜は好きなので、福井県に行ってみたいと思っていることを知らない。",
+      "wrong_answer": "えつこは、よりまさが、恐竜は好きなので、福井県に行ってみたいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "るいは、3年前、何県に旅行に行ったか。",
+        "answer": "るいは、3年前、石川県に旅行に行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "るいは、何大を卒業しているか。",
+        "answer": "るいは、芸大を卒業している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "よりまさの趣味は何か。",
+        "answer": "よりまさの趣味は盆栽である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "るいは、昆虫の中で特に何が好きか。",
+        "answer": "るいは、昆虫の中で特に蝶が好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よりまさが福井県に行ってみたいと思っているのは、何が好きだからか。",
+        "answer": "よりまさは、恐竜は好きなので、福井県に行ってみたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "るいは、3年前、何県に旅行に行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "るいは、何大を卒業しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "よりまさの趣味は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "るいは、昆虫の中で特に何が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よりまさが福井県に行ってみたいと思っているのは、何が好きだからか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よりまさ",
+        "るい"
+      ]
+    }
+  ]
+}

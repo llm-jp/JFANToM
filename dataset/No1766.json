@@ -1,0 +1,623 @@
+{
+  "id": 1766,
+  "pattern": "2->3",
+  "topic": "ビジネス、経済とお金",
+  "subtopics": [
+    "企業と経営",
+    "保険",
+    "家計、貯金",
+    "株と経済",
+    "決済、ポイントサービス",
+    "税金、年金"
+  ],
+  "character_count": 3,
+  "characters": [
+    "れんじ（男性）",
+    "てるよし（男性）",
+    "みなみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みなみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "てるよし",
+        "みなみ",
+        "れんじ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てるよし（男性）",
+      "text": "貯金ってしてる？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "れんじ（男性）",
+      "text": "なんだよ急に。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "てるよし（男性）",
+      "text": "いやさ、老後に2000万円必要って聞いたら不安になっちゃってさ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れんじ（男性）",
+      "text": "まあ、たしかに考えないといけないよな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "てるよし（男性）",
+      "text": "だろ？で、どうなんだよ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れんじ（男性）",
+      "text": "うーん、会社の財形貯蓄くらいかな？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てるよし（男性）",
+      "text": "財形貯蓄って給料から天引きされるやつ？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "れんじ（男性）",
+      "text": "そう。入社した時に設定させられてさ。解約するのも面倒だから、そのままになってる。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "てるよし（男性）",
+      "text": "なんだよ、ちゃんとやってるじゃん。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れんじ（男性）",
+      "text": "てるよしはどうなんだよ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "てるよし（男性）",
+      "text": "うーん、500円玉貯金くらいかな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れんじ（男性）",
+      "text": "あれ、意外と貯まるよな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "てるよし（男性）",
+      "text": "あと、最近家計簿つけ始めたわ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "れんじ（男性）",
+      "text": "え、家計簿？あの？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "てるよし（男性）",
+      "text": "そう、あの家計簿。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れんじ（男性）",
+      "text": "めんどくないの？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "てるよし（男性）",
+      "text": "スマホのアプリだから、意外と手間がかかんないのよ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "れんじ（男性）",
+      "text": "へー、てるよしが家計簿とはびっくりだな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "てるよし（男性）",
+      "text": "見える化っていうの？自分のお金の使い方がわかるから結構いいよ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れんじ（男性）",
+      "text": "たしかに、お金って気が付くとなくなってることあるからな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "てるよし（男性）",
+      "text": "れんじもやってみたら？レシートの写真撮るだけでいいアプリとかもあるよ。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "れんじ（男性）",
+      "text": "え、それいいじゃん。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "てるよし（男性）",
+      "text": "面倒くさがりのれんじにもぴったりだろ？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "れんじ（男性）",
+      "text": "よくわかってんじゃん。で、家計簿つけ始めてからどうなの？お金貯まった？",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "てるよし（男性）",
+      "text": "まだ始めたばっかりだから、貯金はこれからだな。",
+      "subtopic": "家計、貯金",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みなみ（女性）",
+      "text": "おーい、2人でなに話してるの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "てるよし（男性）",
+      "text": "お、みなみじゃん。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "れんじ（男性）",
+      "text": "金が貯まらなくて、将来が不安だって話してたんだよ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みなみ（女性）",
+      "text": "なにそれ？2人ともお金ないの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "てるよし（男性）",
+      "text": "ないから不安なんだろ。そういうみなみはどうなんだよ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "みなみ（女性）",
+      "text": "私は将来を考えてちゃんと投資してるし。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "れんじ（男性）",
+      "text": "投資？みなみ、投資してるの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みなみ（女性）",
+      "text": "そうだよ。2人はやってないの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "てるよし（男性）",
+      "text": "投資なんて危ないだろ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "れんじ（男性）",
+      "text": "だよな、絶対損するイメージ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みなみ（女性）",
+      "text": "まあ、たしかにそういうイメージもあるよね。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "てるよし（男性）",
+      "text": "最近は違うの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "みなみ（女性）",
+      "text": "絶対損しないってわけじゃないけど、リスクが低いものもたくさんあるよ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "れんじ（男性）",
+      "text": "へー、そうなんだ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "てるよし（男性）",
+      "text": "で、みなみは何に投資してるの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みなみ（女性）",
+      "text": "投資信託と株かな。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れんじ（男性）",
+      "text": "なんか本格的じゃん。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "てるよし（男性）",
+      "text": "株って、めっちゃお金必要なんじゃないの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みなみ（女性）",
+      "text": "最近は、1株から買えるから、数百円から始められるよ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "れんじ（男性）",
+      "text": "え、そうなの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みなみ（女性）",
+      "text": "そうだよ！だから私も気になる株を少しずつ買ってる。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "てるよし（男性）",
+      "text": "へー、イメージ変わったわ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "れんじ（男性）",
+      "text": "みなみはどんな会社の株買ってるの？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みなみ（女性）",
+      "text": "私は高配当株が好きだから、そういうところばっかり買ってるよ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "てるよし（男性）",
+      "text": "高配当株？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みなみ（女性）",
+      "text": "配当金がたくさん出るってこと。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "れんじ（男性）",
+      "text": "配当金ってお小遣いみたいな感じ？",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "みなみ（女性）",
+      "text": "まあ、平たく言えばそんな感じ。",
+      "subtopic": "株と経済",
+      "scene": 2
+    },
+    {
+      "utt_id": 54,
+      "speaker": "てるよし（男性）",
+      "text": "いいなー。俺も高配当株買いたい！",
+      "subtopic": "株と経済",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みなみは、てるよしが家計簿アプリでお金の使い方を見える化していると思っているか。",
+      "correct_answer": "みなみは、てるよしが家計簿アプリでお金の使い方を見える化していることを知らない。",
+      "wrong_answer": "てるよしは家計簿アプリでお金の使い方を見える化している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れんじは、てるよしが家計簿アプリでお金の使い方を見える化していると思っているか。",
+      "correct_answer": "れんじは、てるよしが家計簿アプリでお金の使い方を見える化していると思っている。",
+      "wrong_answer": "れんじは、てるよしが家計簿アプリでお金の使い方を見える化していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みなみは、れんじが財形貯蓄をしていると思っているか。",
+      "correct_answer": "みなみは、れんじが財形貯蓄をしていることを知らない。",
+      "wrong_answer": "れんじは財形貯蓄をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "てるよしは、れんじが財形貯蓄をしていると思っているか。",
+      "correct_answer": "てるよしは、れんじが財形貯蓄をしていると思っている。",
+      "wrong_answer": "てるよしは、れんじが財形貯蓄をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "みなみは、れんじが財形貯蓄の解約が面倒だと考えていると思っているか。",
+      "correct_answer": "みなみは、れんじが財形貯蓄の解約が面倒だと思っていることを知らない。",
+      "wrong_answer": "れんじは財形貯蓄の解約が面倒だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "てるよしは、れんじが財形貯蓄の解約が面倒だと考えていると思っているか。",
+      "correct_answer": "てるよしは、れんじが財形貯蓄の解約が面倒だと思っていると思っている。",
+      "wrong_answer": "てるよしは、れんじが財形貯蓄の解約が面倒だと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "みなみは、てるよしが500円玉貯金をしていると思っているか。",
+      "correct_answer": "みなみは、てるよしが500円玉貯金をしていることを知らない。",
+      "wrong_answer": "てるよしは500円玉貯金をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "てるよしは、てるよしが500円玉貯金をしていると思っているか。",
+      "correct_answer": "てるよしは、てるよしが500円玉貯金をしていると思っている。",
+      "wrong_answer": "てるよしは、てるよしが500円玉貯金をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "みなみは、てるよしが家計簿をつけていると思っているか。",
+      "correct_answer": "みなみは、てるよしが家計簿をつけていることを知らない。",
+      "wrong_answer": "てるよしは家計簿をつけている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れんじは、てるよしが家計簿をつけていると思っているか。",
+      "correct_answer": "れんじは、てるよしが家計簿をつけていると思っている。",
+      "wrong_answer": "れんじは、てるよしが家計簿をつけていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "てるよしが見える化しているのは何か。",
+        "answer": "てるよしは家計簿アプリでお金の使い方を見える化している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "れんじがしている貯蓄は何か。",
+        "answer": "れんじは財形貯蓄をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れんじが面倒だと思っているのは何か。",
+        "answer": "れんじは財形貯蓄の解約が面倒だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "てるよしがしているの貯金方法は何か。",
+        "answer": "てるよしは500円玉貯金をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "てるよしがつけているのは何か。",
+        "answer": "てるよしは家計簿をつけている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "てるよしが見える化しているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "れんじがしている貯蓄は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れんじが面倒だと思っているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "てるよしがしているの貯金方法は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "てるよしがつけているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるよし",
+        "れんじ"
+      ]
+    }
+  ]
+}

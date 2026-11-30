@@ -1,0 +1,631 @@
+{
+  "id": 954,
+  "pattern": "2->3->5",
+  "topic": "スポーツ、アウトドア、車",
+  "subtopics": [
+    "アウトドア",
+    "スポーツ",
+    "バイク",
+    "自動車",
+    "自転車、サイクリング"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかね（女性）",
+    "つぐみ（女性）",
+    "ひびき（女性）",
+    "ひろみち（男性）",
+    "あきな（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひろみち"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきな",
+        "ひびき",
+        "ひろみち"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たかね",
+          "つぐみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきな",
+        "たかね",
+        "つぐみ",
+        "ひびき",
+        "ひろみち"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきな（女性）",
+      "text": "ひびき、助けて。私、足が笑ってる。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひびき（女性）",
+      "text": "くくくっ、生まれたての子鹿か！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきな（女性）",
+      "text": "笑いごとじゃないんだって。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひびき（女性）",
+      "text": "どしたの？それ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あきな（女性）",
+      "text": "一昨日、夫と山登りした。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひびき（女性）",
+      "text": "えー、すごい。どこの山？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきな（女性）",
+      "text": "あごめん、そんなすごいとこじゃない。近所の名もなき山だから。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひびき（女性）",
+      "text": "名もなきって。名前くらいついてるでしょ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あきな（女性）",
+      "text": "ついてると思うけど知らない山。しかも途中まで車で行った。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひびき（女性）",
+      "text": "あー、なんとなく分かってきた。登山っていうよりトレッキングみたいな？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきな（女性）",
+      "text": "あーそう！そんな感じ。でも、私の足はこのとおり。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひびき（女性）",
+      "text": "普段の運動不足が祟ったね。どのくらい歩いたの？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきな（女性）",
+      "text": "3時間くらいかな。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひびき（女性）",
+      "text": "結構歩いたじゃん。山頂まで行った？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あきな（女性）",
+      "text": "行ったけど、最後がすごかった。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひびき（女性）",
+      "text": "景色が？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あきな（女性）",
+      "text": "それもあるけど、最後が岩を登るのよ。チェーン使って。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひびき（女性）",
+      "text": "急に本格的だね。それってガチな人が登るとこ？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきな（女性）",
+      "text": "ううん。小学生ぐらいの子連れの人もいたし。頂上でコーヒー沸かして飲んでる人もいたんだよ！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろみち（男性）",
+      "text": "あれ？まだ休憩中なの？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あきな（女性）",
+      "text": "うん。あと10分くらいあるよ。ね？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひびき（女性）",
+      "text": "うん。ひろみちは今から？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひろみち（男性）",
+      "text": "そう。ちょうどサークルの友達からLINE来たとこだったからラッキー。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひびき（女性）",
+      "text": "ひろみちってサークル入ってたんだ？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろみち（男性）",
+      "text": "うん。社会人サークルだから、あんま頻繁じゃないけど。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あきな（女性）",
+      "text": "バスケとかサッカーとか？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひろみち（男性）",
+      "text": "いや、ちょいマニアックなやつ。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひびき（女性）",
+      "text": "なんだろ？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひろみち（男性）",
+      "text": "剣道だよ。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひびき（女性）",
+      "text": "おー。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきな（女性）",
+      "text": "おー。予想の斜め上行った。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろみち（男性）",
+      "text": "ほら、そういう反応だから言いたくなかったんだよー。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひびき（女性）",
+      "text": "違うよ、すごいなって思ってたの。経験者ってこと？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろみち（男性）",
+      "text": "うん。高校で体育は剣道を選択してたから。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あきな（女性）",
+      "text": "選択制だったんだね。あとは何が？",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろみち（男性）",
+      "text": "柔道もあった。ただそっちは生活指導の先生だったから怖くて。でも結果的には、こっちで良かったかな。向いてたっぽい。",
+      "subtopic": "スポーツ",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかね（女性）",
+      "text": "お疲れさまー。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "つぐみ（女性）",
+      "text": "あー、眠いのに仕事って憂鬱ー。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひびき（女性）",
+      "text": "二人ともまだ今からでしょ？なんか疲れてるの？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "たかね（女性）",
+      "text": "私は全然だけど、つぐみがお疲れみたいよ？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "つぐみ（女性）",
+      "text": "昨日、長距離運転したからさあ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あきな（女性）",
+      "text": "そうなの？どっか行ってた？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "つぐみ（女性）",
+      "text": "うん、息子の遠征に付き添ってた。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あきな（女性）",
+      "text": "息子さんってなんかやってるの？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "つぐみ（女性）",
+      "text": "水泳やってるんだよね。大会とかなんやかんやで月3回くらい遠出してる。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひろみち（男性）",
+      "text": "すごいな。俺、最後に泳いだのって高校の授業くらいだ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひびき（女性）",
+      "text": "私も。でも付き添いは親も大変だよね。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "つぐみ（女性）",
+      "text": "だねー。昨日は高速使っても2時間かかるとこだったし。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかね（女性）",
+      "text": "そりゃ大変だ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "つぐみ（女性）",
+      "text": "ね。途中サービスエリアでコーヒー買って、かろうじて目を開いてられた感じ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひびき（女性）",
+      "text": "運転はもともと苦じゃないほうだっけ？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "つぐみ（女性）",
+      "text": "昔はね。ドライブも好きだったけど。子ども乗せてるときは神経使うからさ。",
+      "subtopic": "自動車",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかねは、あきなが近所の山に夫と登ったと思っているか。",
+      "correct_answer": "たかねは、あきなが近所の山に夫と登ったことを知らない。",
+      "wrong_answer": "あきなは近所の山に、夫と登った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろみちは、あきなが近所の山に夫と登ったと思っているか。",
+      "correct_answer": "ひろみちは、あきなが近所の山に夫と登ったことを知らない。",
+      "wrong_answer": "ひろみちは、あきなが近所の山に夫と登ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかねは、あきなが山の頂上まで3時間くらい歩いたと思っているか。",
+      "correct_answer": "たかねは、あきなが山の頂上まで3時間くらい歩いたことを知らない。",
+      "wrong_answer": "あきなは山の頂上まで、3時間くらい歩いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "つぐみは、あきなが山の頂上まで3時間くらい歩いたと思っているか。",
+      "correct_answer": "つぐみは、あきなが山の頂上まで3時間くらい歩いたことを知らない。",
+      "wrong_answer": "つぐみは、あきなが山の頂上まで3時間くらい歩いたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかねは、あきなが登山の最後、チェーンを使って岩を登ったと思っているか。",
+      "correct_answer": "たかねは、あきなが登山の最後、チェーンを使って岩を登ったことを知らない。",
+      "wrong_answer": "あきなは登山の最後、チェーンを使って岩を登った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひびきは、あきなが登山の最後、チェーンを使って岩を登ったと思っているか。",
+      "correct_answer": "ひびきは、あきなが登山の最後、チェーンを使って岩を登ったと思っている。",
+      "wrong_answer": "ひびきは、あきなが登山の最後、チェーンを使って岩を登ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかねは、ひろみちが剣道の社会人サークルに入っていると思っているか。",
+      "correct_answer": "たかねは、ひろみちが剣道の社会人サークルに入っていることを知らない。",
+      "wrong_answer": "ひろみちは、剣道の社会人サークルに入っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "つぐみは、ひろみちが剣道の社会人サークルに入っていると思っているか。",
+      "correct_answer": "つぐみは、ひろみちが剣道の社会人サークルに入っていることを知らない。",
+      "wrong_answer": "つぐみは、ひろみちが剣道の社会人サークルに入っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかねは、ひろみちの高校の体育が、剣道と柔道の選択制だったと思っているか。",
+      "correct_answer": "たかねは、ひろみちの高校の体育が、剣道と柔道の選択制だったことを知らない。",
+      "wrong_answer": "ひろみちの高校の体育は、剣道と柔道の選択制だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "つぐみは、ひろみちの高校の体育が、剣道と柔道の選択制だったと思っているか。",
+      "correct_answer": "つぐみは、ひろみちの高校の体育が、剣道と柔道の選択制だったことを知らない。",
+      "wrong_answer": "つぐみは、ひろみちの高校の体育が、剣道と柔道の選択制だったと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきなは近所の山に、誰と登ったか。",
+        "answer": "あきなは近所の山に、夫と登った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきなは山の頂上まで、何時間くらい歩いたか。",
+        "answer": "あきなは山の頂上まで、3時間くらい歩いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきなは登山の最後、何を使って岩を登ったか。",
+        "answer": "あきなは登山の最後、チェーンを使って岩を登った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひろみちは、どの社会人サークルに入っているか。",
+        "answer": "ひろみちは、剣道の社会人サークルに入っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひろみちの高校の体育は、剣道と何の選択制だったか。",
+        "answer": "ひろみちの高校の体育は、剣道と柔道の選択制だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき",
+        "ひろみち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきなは近所の山に、誰と登ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきなは山の頂上まで、何時間くらい歩いたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきなは登山の最後、何を使って岩を登ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひろみちは、どの社会人サークルに入っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき",
+        "ひろみち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひろみちの高校の体育は、剣道と何の選択制だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひびき",
+        "ひろみち"
+      ]
+    }
+  ]
+}

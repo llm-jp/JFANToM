@@ -1,0 +1,697 @@
+{
+  "id": 668,
+  "pattern": "3->2->3->5",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "そうや（男性）",
+    "まいこ（女性）",
+    "たつや（男性）",
+    "みう（女性）",
+    "みか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たつや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "たつや"
+        ]
+      },
+      "members": [
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "そうや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "そうや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "たつや",
+          "まいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "そうや",
+        "たつや",
+        "まいこ",
+        "みう",
+        "みか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たつや（男性）",
+      "text": "2人はどの会社の携帯電話を使っているの？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みう（女性）",
+      "text": "私はずっとドコモを使っているよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "みか（女性）",
+      "text": "私もみうと同じで、ずっとドコモだね。昔から家族が使っているから。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たつや（男性）",
+      "text": "昔からっていうのは、自動車電話からっていうこと？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "みか（女性）",
+      "text": "そうそう、私が生まれる前の1980年くらいから、祖父が車で自動車電話を使うようになったんだよね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "みう（女性）",
+      "text": "1980年っていうと、ドコモじゃなくてNTTだよね。いや、NTTでもなくて電電公社か。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たつや（男性）",
+      "text": "電電公社、昔親が良く言っていたよね。なんのことだろうって思ったら、今のNTTだった。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "みか（女性）",
+      "text": "うん。それで、ショルダーホンとか、ポケットベルとか、PHSもあったよね。ドコモの主要サービスは一通り使っていると思うよ、うちの家族。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "みう（女性）",
+      "text": "ポケベルって一時期流行してすぐ廃れたよね。近所の高校生のお姉さんたちが使ってた記憶があるよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たつや（男性）",
+      "text": "そのあとiモードができて、FOMAが始まって、FOMAは今年3月末で終わったのか。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "みか（女性）",
+      "text": "えーと、古いガラケーのことだよね。私の祖母もそれを使っていたから、ドコモからスマホに変えてくださいっていう手紙が来てたよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みう（女性）",
+      "text": "おばあさん、スマホにしたの？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みか（女性）",
+      "text": "うん、スマホにしないと使えないっていうから。なかなか覚えられなくて困ってるんだけどね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たつや（男性）",
+      "text": "ごめん、本当に話が面白くなってきたのに残念だけど、僕はちょっと席を外すよ。あとで戻ってくるからね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "みう（女性）",
+      "text": "うん、いってらっしゃい。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みか（女性）",
+      "text": "それで、みうもずっとドコモを使っているんだよね？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "みう（女性）",
+      "text": "そうだよ。あっ、今思い出したけどauも使っていたかな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "みか（女性）",
+      "text": "そうなんだ。ドコモとauって何が違うの？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "みう（女性）",
+      "text": "通信方式とかいろいろ違うけど、私はそういう理由じゃなくて、昔はauのほうが安かったから使っていたんだよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "みか（女性）",
+      "text": "確かに、ドコモって他社よりも高そうなイメージがあるよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みう（女性）",
+      "text": "今はイメージだけだと思うけどね。私が高校生の頃は、プリケーロングって言って、一年3000円で使えるサービスがあったんだよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みか（女性）",
+      "text": "すごいね、3000円で一年使えちゃうんだ。でも、あった、っていう言い方をするっていうことはもう終わったんだよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みう（女性）",
+      "text": "うん、正確にはauじゃなくてツーカーホン関西っていう会社がやっていたサービスなんだけど、その後でツーカーがauに吸収されたからその流れでauを使っていたんだ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "みか（女性）",
+      "text": "あれ、みうって関西の人だったんだ？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "みう（女性）",
+      "text": "言ってなかったかな、京都出身だよ。それで、ツーカーからauへの乗り換えキャンペーンで安く使えていたんだけど、それも終わったからドコモにMNPしたの。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みか（女性）",
+      "text": "みうって、携帯電話に詳しいよね。私だったら複雑すぎて、そんなに何度も乗り換えるなんてできないな。だからドコモしか使ったことないんだけど。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みう（女性）",
+      "text": "さすがに最近は乗り換えるのも面倒になったし、お得なキャンペーンが少なくなったから、私もドコモのままだけどね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "そうや（男性）",
+      "text": "遅くなってごめん。あれ、2人しかいないの？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みか（女性）",
+      "text": "うん、たつやは後で戻ってくるよ。まいこはまだ来てないけど。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "そうや（男性）",
+      "text": "ふーん。それで、いまは何について話しているのかな？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "みう（女性）",
+      "text": "携帯電話会社の話をしているよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "そうや（男性）",
+      "text": "携帯電話会社か、僕はソフトバンクを使っているよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みか（女性）",
+      "text": "ソフトバンクって電波が悪そうなイメージがあるけれど、大丈夫なの？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "そうや（男性）",
+      "text": "今は大丈夫だよ。確かに、昔はちょっと悪かった気もするけれど。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "みう（女性）",
+      "text": "昔ってことは、Jフォンやボーダフォンの頃から使っていたの？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "そうや（男性）",
+      "text": "いや、ソフトバンクになってから、auから乗り換えたんだよ。タダともっていうキャンペーンがあったでしょ。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "みう（女性）",
+      "text": "あったね、タダとも。ホワイトプランとかね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "そうや（男性）",
+      "text": "そうそう。その頃は電波が悪くてちょっと不満もあったんだけど、安いからいいかって思っていたんだ。そうこうしていたらソフトバンクからiPhoneが出たからiPhoneに変えて、そのまま契約し続けているよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みか（女性）",
+      "text": "ああ、iPhoneって最初はソフトバンクだけだったよね。どうしてドコモからは出ないんだろって思ってたもん。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "みう（女性）",
+      "text": "確かに、ソフトバンクだけずるいっていう声はあったよね。私はスマホはずっとGalaxyを使っているからあまり不満なかったけれど。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まいこ（女性）",
+      "text": "みんなごめんね、まだ時間残ってる？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たつや（男性）",
+      "text": "僕も戻ってきたよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "みか（女性）",
+      "text": "2人とも、待ってたよ。いま携帯電話の話をしているんだ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たつや（男性）",
+      "text": "僕はさっきもいたからわかってるよ。まだドコモの話してるの？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みう（女性）",
+      "text": "いや、auとソフトバンクの話もしたけど。ところでY!mobile使ったことある人いる？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まいこ（女性）",
+      "text": "Y!mobileなら、私使っているよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "そうや（男性）",
+      "text": "Y!mobileって、どんな特徴があるの？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まいこ（女性）",
+      "text": "私もよくわからないんだけど、他社より安くギガを使えてお得らしいよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たつや（男性）",
+      "text": "それならMVNOのほうがもっと安いと思うけれど。いや、Y!mobileもMVNOだったかな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みう（女性）",
+      "text": "Y!mobileはMVNOじゃなくて今はソフトバンクの一部門だよ。ソフトバンクに吸収される前は、ウィルコムとイーモバイルが合併した会社だったかな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たつや（男性）",
+      "text": "ああ、ウィルコムとイーモバイルもあったよね。今はみんなソフトバンクになっちゃったのか。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "そうや（男性）",
+      "text": "専門的なことはわからないけれど、それで、Y!mobileにはどんな特徴があるの？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たつや（男性）",
+      "text": "さっきまいこが言ったよう、大手キャリアより安い月額料金で多くのデータ通信量を使えるっていうことがあるよね。あとはPayPayとの連携でお得に使えるっていうことが大きいかな。これはソフトバンク本体にも当てはまるけれど。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まいこ（女性）",
+      "text": "私はそこまで考えていないけれど、Y!mobileはお得だと思うし、特に不満もないから使っているよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "たつや（男性）",
+      "text": "まあ、不満がなければ変えないほうがいいかもね。ごめん、戻ってきたばかりだけど今度こそ帰るよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "まいこ（女性）",
+      "text": "あっ、私も来たばかりだけどもう帰らなくちゃ。ごめんね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "そうや（男性）",
+      "text": "謝ることないよ。それじゃあ、僕たちも帰ろうか？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "みか（女性）",
+      "text": "そうだね、今日は昔の話もできて楽しかったよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "みう（女性）",
+      "text": "私も携帯電話の話をできて楽しかった。また、みんなで話そうね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まいこは、みかの祖父が1980年くらいから自動車電話を使っていたと思っているか。",
+      "correct_answer": "まいこは、みかの祖父が1980年くらいから自動車電話を使っていたことを知らない。",
+      "wrong_answer": "みかの祖父は、1980年くらいから自動車電話を使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "そうやは、みかの祖父が1980年くらいから自動車電話を使っていたと思っているか。",
+      "correct_answer": "そうやは、みかの祖父が1980年くらいから自動車電話を使っていたことを知らない。",
+      "wrong_answer": "そうやは、みかの祖父が1980年くらいから自動車電話を使っていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まいこは、みかの祖母がFOMAからスマホに変えたと思っているか。",
+      "correct_answer": "まいこは、みかの祖母がFOMAからスマホに変えたことを知らない。",
+      "wrong_answer": "みかの祖母は、FOMAからスマホに変えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "そうやは、みかの祖母がFOMAからスマホに変えたと思っているか。",
+      "correct_answer": "そうやは、みかの祖母がFOMAからスマホに変えたことを知らない。",
+      "wrong_answer": "そうやは、みかの祖母がFOMAからスマホに変えたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まいこは、みうがドコモにMNPする前にはauを使っていたと思っているか。",
+      "correct_answer": "まいこは、みうがドコモにMNPする前にはauを使っていたことを知らない。",
+      "wrong_answer": "みうは、ドコモにMNPする前にはauを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たつやは、みうがドコモにMNPする前にはauを使っていたと思っているか。",
+      "correct_answer": "たつやは、みうがドコモにMNPする前にはauを使っていたことを知らない。",
+      "wrong_answer": "たつやは、みうがドコモにMNPする前にはauを使っていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まいこは、そうやがauからソフトバンクに乗り換えたと思っているか。",
+      "correct_answer": "まいこは、そうやがauからソフトバンクに乗り換えたことを知らない。",
+      "wrong_answer": "そうやは、auからソフトバンクに乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みうは、そうやがauからソフトバンクに乗り換えたと思っているか。",
+      "correct_answer": "みうは、そうやがauからソフトバンクに乗り換えたと思っている。",
+      "wrong_answer": "みうは、そうやがauからソフトバンクに乗り換えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まいこは、みうがGalaxyを使っていると思っているか。",
+      "correct_answer": "まいこは、みうがGalaxyを使っていることを知らない。",
+      "wrong_answer": "みうは、Galaxyを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "そうやは、みうがGalaxyを使っていると思っているか。",
+      "correct_answer": "そうやは、みうがGalaxyを使っていると思っている。",
+      "wrong_answer": "そうやは、みうがGalaxyを使っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "みかの祖父は、いつくらいから自動車電話を使っていたか。",
+        "answer": "みかの祖父は、1980年くらいから自動車電話を使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "FOMAからスマホに変えたのは、誰か。",
+        "answer": "みかの祖母は、FOMAからスマホに変えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みうは、ドコモにMNPする前にはどこの携帯電話会社を使っていたか。",
+        "answer": "みうは、ドコモにMNPする前にはauを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "そうやは、どの携帯電話会社からソフトバンクに乗り換えたのか。",
+        "answer": "そうやは、auからソフトバンクに乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みうが使っているスマホは、何か。",
+        "answer": "みうは、Galaxyを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "みう",
+        "みか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "みかの祖父は、いつくらいから自動車電話を使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "FOMAからスマホに変えたのは、誰か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みうは、ドコモにMNPする前にはどこの携帯電話会社を使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "そうやは、どの携帯電話会社からソフトバンクに乗り換えたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "みう",
+        "みか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みうが使っているスマホは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうや",
+        "みう",
+        "みか"
+      ]
+    }
+  ]
+}

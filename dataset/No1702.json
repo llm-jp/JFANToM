@@ -1,0 +1,664 @@
+{
+  "id": 1702,
+  "pattern": "2->4",
+  "topic": "デジタルカメラ",
+  "subtopics": [
+    "コンパクトデジタルカメラ",
+    "デジタル一眼レフ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "あきこ（女性）",
+    "まあさ（女性）",
+    "よりまさ（男性）",
+    "のぶあき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まあさ",
+          "よりまさ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきこ",
+        "のぶあき",
+        "まあさ",
+        "よりまさ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "のぶあき（男性）",
+      "text": "最近、休みの日に散歩するのが好きでさ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あきこ（女性）",
+      "text": "いいじゃん、健康にも良さそう",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "のぶあき（男性）",
+      "text": "散歩中に写真撮りたいんだよね",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきこ（女性）",
+      "text": "私のおすすめはコンデジだなぁ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "のぶあき（男性）",
+      "text": "コンデジってまだ人気あるの？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あきこ（女性）",
+      "text": "あるある、気軽に使えるからね",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "のぶあき（男性）",
+      "text": "スマホとそんなに違うもの？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あきこ（女性）",
+      "text": "ズームがかなり違うよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のぶあき（男性）",
+      "text": "遠くのもの撮るときってやっぱり必要？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきこ（女性）",
+      "text": "例えば建物の上の看板とか、スマホだと難しいけどコンデジなら撮れる",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "のぶあき（男性）",
+      "text": "それ面白そうだな",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あきこ（女性）",
+      "text": "あとバッテリーが長いのもいいよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "のぶあき（男性）",
+      "text": "俺のスマホ、写真撮るとすぐバッテリー減るんだよね",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あきこ（女性）",
+      "text": "カメラ専用だから結構長く使える",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶあき（男性）",
+      "text": "旅行とかでも安心そうだね",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あきこ（女性）",
+      "text": "あと最近のはタッチパネルで操作できたりする",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "のぶあき（男性）",
+      "text": "スマホみたいに操作できるってこと？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきこ（女性）",
+      "text": "そうそう、初心者でもわかりやすい",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のぶあき（男性）",
+      "text": "それなら安心だな",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あきこ（女性）",
+      "text": "それと顔を自動で認識してピント合わせてくれる機能もあるよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のぶあき（男性）",
+      "text": "え、そんな機能あるの？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あきこ（女性）",
+      "text": "人物撮るときは結構便利なんだよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "のぶあき（男性）",
+      "text": "友達と出かけたときとか良さそう",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきこ（女性）",
+      "text": "あと連写もできるよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のぶあき（男性）",
+      "text": "連写って何？",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あきこ（女性）",
+      "text": "動いてるものを連続で撮れる機能。私はペットの写真撮るときに使うよ。",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "のぶあき（男性）",
+      "text": "へー。スポーツとか撮るときにもよさそうだね。",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきこ（女性）",
+      "text": "そうそう、タイミング逃しにくいよ",
+      "subtopic": "コンパクトデジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よりまさ（男性）",
+      "text": "お、ここ空いてる？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あきこ（女性）",
+      "text": "あ、どうぞどうぞ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まあさ（女性）",
+      "text": "席探してたんだよね",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぶあき（男性）",
+      "text": "全然大丈夫ですよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まあさ（女性）",
+      "text": "何の話してたの？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あきこ（女性）",
+      "text": "カメラの話してました",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よりまさ（男性）",
+      "text": "カメラ？いいね",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のぶあき（男性）",
+      "text": "先輩たちって普段どんなカメラ使ってるんですか？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よりまさ（男性）",
+      "text": "俺は一眼レフだよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まあさ（女性）",
+      "text": "私も一眼だね",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あきこ（女性）",
+      "text": "やっぱり画質いいですか？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よりまさ（男性）",
+      "text": "かなり違うよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "のぶあき（男性）",
+      "text": "どんなところが違うんですか？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まあさ（女性）",
+      "text": "写真の細かい部分まできれいに写るのよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あきこ（女性）",
+      "text": "なるほど",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よりまさ（男性）",
+      "text": "あとレンズを変えると撮れる写真も変わるんだ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶあき（男性）",
+      "text": "例えば？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よりまさ（男性）",
+      "text": "遠くの鳥を撮る望遠レンズとか",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぶあき（男性）",
+      "text": "そんなのもあるんですね",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よりまさ（男性）",
+      "text": "逆に広い風景を撮る広角レンズもある",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あきこ（女性）",
+      "text": "楽しそう！",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "よりまさ（男性）",
+      "text": "それと背景をぼかす写真が撮りやすい",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "あきこ（女性）",
+      "text": "あー、プロっぽい写真ですね",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まあさ（女性）",
+      "text": "そうそう、人物写真に向いてる",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "あきこ（女性）",
+      "text": "一眼レフって操作難しそうですけど",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まあさ（女性）",
+      "text": "最初はオートでも撮れるよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 55,
+      "speaker": "あきこ（女性）",
+      "text": "それなら初心者でも大丈夫そう",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 56,
+      "speaker": "よりまさ（男性）",
+      "text": "慣れたら自分で設定変えるともっと面白いよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 57,
+      "speaker": "のぶあき（男性）",
+      "text": "いつか挑戦してみたいな",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 58,
+      "speaker": "まあさ（女性）",
+      "text": "興味あるなら今度撮影会来れば？",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 59,
+      "speaker": "あきこ（女性）",
+      "text": "え、それ行ってみたいです",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    },
+    {
+      "utt_id": 60,
+      "speaker": "まあさ（女性）",
+      "text": "カメラ触らせてあげるよ",
+      "subtopic": "デジタル一眼レフ",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まあさは、のぶあきが、休みの日に散歩をするのが好きだと思っているか。",
+      "correct_answer": "まあさは、のぶあきが、休みの日に散歩をするのが好きだことを知らない。",
+      "wrong_answer": "のぶあきは、休みの日に散歩をするのが好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "のぶあきは、のぶあきが、休みの日に散歩をするのが好きだと思っているか。",
+      "correct_answer": "のぶあきは、のぶあきが、休みの日に散歩をするのが好きだと思っている。",
+      "wrong_answer": "のぶあきは、のぶあきが、休みの日に散歩をするのが好きだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まあさは、のぶあきが、散歩中に写真を撮りたいと考えていると思っているか。",
+      "correct_answer": "まあさは、のぶあきが、散歩中に写真を撮りたいと思っていることを知らない。",
+      "wrong_answer": "のぶあきは、散歩中に写真を撮りたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よりまさは、のぶあきが、散歩中に写真を撮りたいと考えていると思っているか。",
+      "correct_answer": "よりまさは、のぶあきが、散歩中に写真を撮りたいと思っていることを知らない。",
+      "wrong_answer": "よりまさは、のぶあきが、散歩中に写真を撮りたいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まあさは、あきこが、のぶあきにコンデジをおすすめしたと思っているか。",
+      "correct_answer": "まあさは、あきこが、のぶあきにコンデジをおすすめしたことを知らない。",
+      "wrong_answer": "あきこは、のぶあきにコンデジをおすすめした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よりまさは、あきこが、のぶあきにコンデジをおすすめしたと思っているか。",
+      "correct_answer": "よりまさは、あきこが、のぶあきにコンデジをおすすめしたことを知らない。",
+      "wrong_answer": "よりまさは、あきこが、のぶあきにコンデジをおすすめしたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まあさは、のぶあきのスマホが写真を撮るとすぐにバッテリーが減ると思っているか。",
+      "correct_answer": "まあさは、のぶあきのスマホが写真を撮るとすぐにバッテリーが減ることを知らない。",
+      "wrong_answer": "のぶあきのスマホは写真を撮るとすぐにバッテリーが減る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よりまさは、のぶあきのスマホが写真を撮るとすぐにバッテリーが減ると思っているか。",
+      "correct_answer": "よりまさは、のぶあきのスマホが写真を撮るとすぐにバッテリーが減ることを知らない。",
+      "wrong_answer": "よりまさは、のぶあきのスマホが写真を撮るとすぐにバッテリーが減ると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まあさは、あきこが、ペットを撮るときに連写機能を使うと思っているか。",
+      "correct_answer": "まあさは、あきこが、ペットを撮るときに連写機能を使うことを知らない。",
+      "wrong_answer": "あきこは、ペットを撮るときに連写機能を使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のぶあきは、あきこが、ペットを撮るときに連写機能を使うと思っているか。",
+      "correct_answer": "のぶあきは、あきこが、ペットを撮るときに連写機能を使うと思っている。",
+      "wrong_answer": "のぶあきは、あきこが、ペットを撮るときに連写機能を使うことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶあきは、休みの日に何をするのが好きか。",
+        "answer": "のぶあきは、休みの日に散歩をするのが好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "のぶあきは、散歩中に何をしたいか。",
+        "answer": "のぶあきは、散歩中に写真を撮りたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきこは、のぶあきに何をおすすめしたか。",
+        "answer": "あきこは、のぶあきにコンデジをおすすめした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぶあきのスマホは何をするとすぐにバッテリーが減るか。",
+        "answer": "のぶあきのスマホは写真を撮るとすぐにバッテリーが減る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あきこは、何を撮るときに連写機能を使うか。",
+        "answer": "あきこは、ペットを撮るときに連写機能を使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶあきは、休みの日に何をするのが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "のぶあきは、散歩中に何をしたいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきこは、のぶあきに何をおすすめしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぶあきのスマホは何をするとすぐにバッテリーが減るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あきこは、何を撮るときに連写機能を使うか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきこ",
+        "のぶあき"
+      ]
+    }
+  ]
+}

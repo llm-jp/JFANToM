@@ -1,0 +1,659 @@
+{
+  "id": 1771,
+  "pattern": "3->5->3->4",
+  "topic": "コンピュータテクノロジー",
+  "subtopics": [
+    "OS",
+    "アプリ開発",
+    "セキュリティ",
+    "データベース",
+    "ネットワーク技術",
+    "プログラミング"
+  ],
+  "character_count": 5,
+  "characters": [
+    "よしなり（男性）",
+    "まんぞう（男性）",
+    "よしかつ（男性）",
+    "ゆうま（男性）",
+    "れんじ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ゆうま",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まんぞう",
+          "よしかつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ゆうま",
+          "れんじ"
+        ]
+      },
+      "members": [
+        "まんぞう",
+        "よしかつ",
+        "よしなり"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ゆうま"
+        ],
+        "exit": []
+      },
+      "members": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ゆうま（男性）",
+      "text": "みんなOS何使ってる？俺はwindows。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしなり（男性）",
+      "text": "俺はmac。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "れんじ（男性）",
+      "text": "俺はlinux。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆうま（男性）",
+      "text": "れんじはエンジニアでも目指してるの？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "れんじ（男性）",
+      "text": "目指してるけどlinux使ってるのはパソコンが古いからだよ。linuxは軽いんだ。もうすぐパソコン買い換えるから、そしたらwindowsにするわ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしなり（男性）",
+      "text": "linuxは仮想OSとして使う感じ？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "れんじ（男性）",
+      "text": "最終的にはそうするけど最初はwslでいいかな。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆうま（男性）",
+      "text": "そうだね。俺もそうしてる。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "よしなり（男性）",
+      "text": "macもiPhoneやiPadとの連携神なんだけどな。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れんじ（男性）",
+      "text": "Windowsの拡張性の高さは捨てられないよ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "よしなり（男性）",
+      "text": "mac勧めると大体そういわれちゃうよ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆうま（男性）",
+      "text": "macは2台目ならいいって感じだな。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "れんじ（男性）",
+      "text": "俺も。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まんぞう（男性）",
+      "text": "おはよう。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "よしかつ（男性）",
+      "text": "おはよう。この前のアプリ開発の話考えてくれた？",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れんじ（男性）",
+      "text": "まだ迷ってるんだよね。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "よしなり（男性）",
+      "text": "俺も。難しそうだしな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まんぞう（男性）",
+      "text": "別に今高度なスキルを持ってなくてもいいよ。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしかつ（男性）",
+      "text": "そうそう。簡単な健康管理アプリだしな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れんじ（男性）",
+      "text": "俺今期沢山単位取らなきゃいけないからあんまり時間さけないんだよな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしなり（男性）",
+      "text": "自分の卒業研究もやらなきゃいけないしな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まんぞう（男性）",
+      "text": "まあそうだよな。忙しいよな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆうま（男性）",
+      "text": "俺はやるよ。最近バイト辞めたし余裕あるんだ。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まんぞう（男性）",
+      "text": "ゆうまありがとう。助かるよ。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしかつ（男性）",
+      "text": "俺も歓迎するよ。早速次集まる日程を決めよう。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆうま（男性）",
+      "text": "夕方以降ならいつでも。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしかつ（男性）",
+      "text": "なら次の土曜日で。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ゆうま（男性）",
+      "text": "了解。俺この後用事あるから帰るわ。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "れんじ（男性）",
+      "text": "俺もバイトだし帰るわ。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしなり（男性）",
+      "text": "またな。",
+      "subtopic": "アプリ開発",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "よしなり（男性）",
+      "text": "健康アプリを開発したら。アプリストアでリリースするんでしょ？セキュリティ対策とかってどうするの？",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "まんぞう（男性）",
+      "text": "企業用のセキュリティソフトとvpnを導入する予定だよ",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしかつ（男性）",
+      "text": "顧客の個人情報を扱うことになるから結構しっかりやらなきゃいけないんだけどね。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしなり（男性）",
+      "text": "漏洩したら大変だもんね。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしかつ（男性）",
+      "text": "そうなんだよ。やっぱりセキュリティ専門の人材が必要だな。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まんぞう（男性）",
+      "text": "誰かctfの大会とかで活躍してるような人いたらいいんだけどな。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしなり（男性）",
+      "text": "ゆうまがctf参加してたらしいよ。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしかつ（男性）",
+      "text": "マジか。今すぐ呼び戻して話が聞きたい。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まんぞう（男性）",
+      "text": "いや用事あるって言ってたから無理でしょ。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしなり（男性）",
+      "text": "次合うまでにアプリ開発におけるセキュリティについて調べておけば十分だよ。",
+      "subtopic": "セキュリティ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ゆうま（男性）",
+      "text": "用事なしになって暇だから戻ってきたわ。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "よしかつ（男性）",
+      "text": "お、ちょうどいいところに。アプリ開発のセキュリティってどうすればいい？",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆうま（男性）",
+      "text": "セキュリティに関しては俺に一任してくれていい。それより二人はアプリ本体のプログラミングは出来るの？",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしかつ（男性）",
+      "text": "問題ない。俺もまんぞうもAtCoderで青色コーダーだ。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしなり（男性）",
+      "text": "青色コーダーって相当上級じゃない？すごいね。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしかつ（男性）",
+      "text": "まあね。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ゆうま（男性）",
+      "text": "AtCoderみたいな競技プログラミングとアプリ開発ってちょっと違うんじゃない？大丈夫？",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まんぞう（男性）",
+      "text": "俺もよしかつもゲームアプリ作ったことあるし、C++だけじゃなくてPythonもかける。大丈夫だ。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ゆうま（男性）",
+      "text": "それは頼もしいね。これからよろしく。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まんぞう（男性）",
+      "text": "よろしく。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしかつ（男性）",
+      "text": "やるぞ！",
+      "subtopic": "プログラミング",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしなり（男性）",
+      "text": "俺も参加しようかな...。",
+      "subtopic": "プログラミング",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まんぞうは、よしなりがmacを使っていると思っているか。",
+      "correct_answer": "まんぞうは、よしなりがmacを使っていることを知らない。",
+      "wrong_answer": "よしなりはmacを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしなりは、よしなりがmacを使っていると思っているか。",
+      "correct_answer": "よしなりは、よしなりがmacを使っていると思っている。",
+      "wrong_answer": "よしなりは、よしなりがmacを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まんぞうは、れんじがエンジニアを目指していると思っているか。",
+      "correct_answer": "まんぞうは、れんじがエンジニアを目指していることを知らない。",
+      "wrong_answer": "れんじはエンジニアを目指している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よしかつは、れんじがエンジニアを目指していると思っているか。",
+      "correct_answer": "よしかつは、れんじがエンジニアを目指していることを知らない。",
+      "wrong_answer": "よしかつは、れんじがエンジニアを目指していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "れんじは、まんぞうがセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定であると思っているか。",
+      "correct_answer": "れんじは、まんぞうがセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定であることを知らない。",
+      "wrong_answer": "まんぞうはセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしかつは、まんぞうがセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定であると思っているか。",
+      "correct_answer": "よしかつは、まんぞうがセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定であると思っている。",
+      "wrong_answer": "よしかつは、まんぞうがセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "れんじは、よしかつがAtCoderで青色コーダーであると思っているか。",
+      "correct_answer": "れんじは、よしかつがAtCoderで青色コーダーであることを知らない。",
+      "wrong_answer": "よしかつはAtCoderで青色コーダーである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしなりは、よしかつがAtCoderで青色コーダーであると思っているか。",
+      "correct_answer": "よしなりは、よしかつがAtCoderで青色コーダーであると思っている。",
+      "wrong_answer": "よしなりは、よしかつがAtCoderで青色コーダーであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "れんじは、よしかつがゲームアプリを作ったことがあると思っているか。",
+      "correct_answer": "れんじは、よしかつがゲームアプリを作ったことがあることを知らない。",
+      "wrong_answer": "よしかつはゲームアプリを作ったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まんぞうは、よしかつがゲームアプリを作ったことがあると思っているか。",
+      "correct_answer": "まんぞうは、よしかつがゲームアプリを作ったことがあると思っている。",
+      "wrong_answer": "まんぞうは、よしかつがゲームアプリを作ったことがあることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしなりは何のOSを使っているか。",
+        "answer": "よしなりはmacを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ゆうま",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "れんじは何の職業を目指しているか。",
+        "answer": "れんじはエンジニアを目指している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ゆうま",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まんぞうはセキュリティ対策として企業用のセキュリティソフトと何を導入する予定か。",
+        "answer": "まんぞうはセキュリティ対策として企業用のセキュリティソフトとvpnを導入する予定である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "よしかつ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "よしかつはAtCoderで何色コーダーか。",
+        "answer": "よしかつはAtCoderで青色コーダーである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしかつは何のアプリを作ったことがあるか。",
+        "answer": "よしかつはゲームアプリを作ったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしなりは何のOSを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ゆうま",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "れんじは何の職業を目指しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ゆうま",
+        "よしなり",
+        "れんじ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まんぞうはセキュリティ対策として企業用のセキュリティソフトと何を導入する予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "よしかつ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "よしかつはAtCoderで何色コーダーか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしかつは何のアプリを作ったことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まんぞう",
+        "ゆうま",
+        "よしかつ",
+        "よしなり"
+      ]
+    }
+  ]
+}

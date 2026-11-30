@@ -1,0 +1,707 @@
+{
+  "id": 97,
+  "pattern": "3->4->2->3",
+  "topic": "資格、習い事",
+  "subtopics": [
+    "専門学校、職業訓練",
+    "簿記",
+    "習い事",
+    "資格"
+  ],
+  "character_count": 4,
+  "characters": [
+    "えいこ（女性）",
+    "わかば（女性）",
+    "ちえこ（女性）",
+    "かおるこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かおるこ",
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "えいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいこ",
+        "かおるこ",
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "えいこ",
+          "かおるこ"
+        ]
+      },
+      "members": [
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "えいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいこ",
+        "ちえこ",
+        "わかば"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "わかば（女性）",
+      "text": "ねえ、ちえこはもうどのゼミにするか決めた？",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちえこ（女性）",
+      "text": "うん、簿記にしようと思ってる。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "わかば（女性）",
+      "text": "簿記のゼミなんてあったっけ？",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ちえこ（女性）",
+      "text": "あるよー。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かおるこ（女性）",
+      "text": "簿記って学部違くなかったっけ？",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ちえこ（女性）",
+      "text": "法学部だけど、簿記とか会計学もあるんだよ。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かおるこ（女性）",
+      "text": "そうなんだ！",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ちえこ（女性）",
+      "text": "税理士目指してる人結構多いからね。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "わかば（女性）",
+      "text": "じゃ、ちえこも？",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ちえこ（女性）",
+      "text": "実はそうなんだ。父親が税理士で、実家が税理士事務所だからね。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かおるこ（女性）",
+      "text": "かっこいい。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ちえこ（女性）",
+      "text": "照れるー。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "わかば（女性）",
+      "text": "じゃさ、もう今から税理士試験を目指す感じ？",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ちえこ（女性）",
+      "text": "うん、来年は1科目だけ受けるつもり。",
+      "subtopic": "簿記",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えいこ（女性）",
+      "text": "あれー？3人とも2限は？さっきチャイムなったけど。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "わかば（女性）",
+      "text": "私、休講。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ちえこ（女性）",
+      "text": "私はもともと入れてなーい。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かおるこ（女性）",
+      "text": "わたしは今日3限からだから。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "えいこ（女性）",
+      "text": "そかそか。で何の話してたの？",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "わかば（女性）",
+      "text": "将来何になりたいかって！",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "えいこ（女性）",
+      "text": "おー、青春してる。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かおるこ（女性）",
+      "text": "わたしはまだ自分探し中よ。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わかば（女性）",
+      "text": "私はとりあえず何か資格取りたいな。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちえこ（女性）",
+      "text": "たとえば？",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "わかば（女性）",
+      "text": "カラーコーディネーターとか？",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちえこ（女性）",
+      "text": "それ私も興味ある！",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かおるこ（女性）",
+      "text": "わたしは学生のうちに宅建はとっときたいと思ってる。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "えいこ（女性）",
+      "text": "私もだ、それ。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "わかば（女性）",
+      "text": "宅建ってたくさん法律とか覚えなきゃなイメージ。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ちえこ（女性）",
+      "text": "だねー。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えいこ（女性）",
+      "text": "いまからその専門学校のパンフもらいに行こうと思ってたんだけど、かおるこ一緒来る？",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かおるこ（女性）",
+      "text": "うん、行く行く。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えいこ（女性）",
+      "text": "じゃちょっと行ってくるね。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちえこ（女性）",
+      "text": "はーい。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かおるこ（女性）",
+      "text": "いってきまーす。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "わかば（女性）",
+      "text": "なんかみんなの話聞いてたら、焦ってきちゃった。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ちえこ（女性）",
+      "text": "カラーコーディネーターは？",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "わかば（女性）",
+      "text": "実は大学1年のとき通信教育申し込んだんだけど、挫折した。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちえこ（女性）",
+      "text": "自分一人で勉強するって限界あるもんね。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "わかば（女性）",
+      "text": "そう！その点、ピアノは先生が家に来てくれるから続いてるよ。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちえこ（女性）",
+      "text": "すごいじゃん！",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "わかば（女性）",
+      "text": "もっと褒めてー！実は小学1年のときから習ってるんだ。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちえこ（女性）",
+      "text": "ほんとすごいよ。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "わかば（女性）",
+      "text": "ちえこは子供の頃、何か習い事やってた？",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ちえこ（女性）",
+      "text": "私？小学校の頃はそろばん教室行ってたなー。2年間だけだけど。",
+      "subtopic": "習い事",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "えいこ（女性）",
+      "text": "ただいまー。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "わかば（女性）",
+      "text": "あ帰ってきた。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ちえこ（女性）",
+      "text": "どうだった？パンフもらえた？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "えいこ（女性）",
+      "text": "うん、とりあえずこの近くの専門学校、3つハシゴしてきた。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちえこ（女性）",
+      "text": "3つもあったっけ？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "えいこ（女性）",
+      "text": "あるよ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "わかば（女性）",
+      "text": "どことどこ？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "えいこ（女性）",
+      "text": "TACと大原、あとLEC。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ちえこ（女性）",
+      "text": "私TAC通ってる。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "わかば（女性）",
+      "text": "知らなかった！",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "えいこ（女性）",
+      "text": "TAC、どう？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ちえこ（女性）",
+      "text": "ごめん、宅建の授業は受けてないからよくわからない。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "わかば（女性）",
+      "text": "でもさ、えいこ、大学と専門学校とでダブルスクールするの？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "えいこ（女性）",
+      "text": "そのつもり。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "ちえこ（女性）",
+      "text": "私のサークルの先輩もしてたよ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "わかば（女性）",
+      "text": "みんなすごいなー。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "えいこは、ちえこは簿記のゼミにしようと考えていると思っているか。",
+      "correct_answer": "えいこは、ちえこは簿記のゼミにしようと考えていることを知らない。",
+      "wrong_answer": "ちえこは簿記のゼミにしようと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かおるこは、ちえこは簿記のゼミにしようと考えていると思っているか。",
+      "correct_answer": "かおるこは、ちえこは簿記のゼミにしようと考えていると思っている。",
+      "wrong_answer": "かおるこは、ちえこは簿記のゼミにしようと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "えいこは、ちえこは税理士を目指していると思っているか。",
+      "correct_answer": "えいこは、ちえこは税理士を目指していることを知らない。",
+      "wrong_answer": "ちえこは税理士を目指している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちえこは、ちえこは税理士を目指していると思っているか。",
+      "correct_answer": "ちえこは、ちえこは税理士を目指していると思っている。",
+      "wrong_answer": "ちえこは、ちえこは税理士を目指していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "えいこは、わかばが大学1年のときにカラーコーディネーターの通信教育を申し込んだと思っているか。",
+      "correct_answer": "えいこは、わかばが大学1年のときにカラーコーディネーターの通信教育を申し込んなことを知らない。",
+      "wrong_answer": "わかばは大学1年のときにカラーコーディネーターの通信教育を申し込んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かおるこは、わかばが大学1年のときにカラーコーディネーターの通信教育を申し込んだと思っているか。",
+      "correct_answer": "かおるこは、わかばが大学1年のときにカラーコーディネーターの通信教育を申し込んなことを知らない。",
+      "wrong_answer": "かおるこは、わかばが大学1年のときにカラーコーディネーターの通信教育を申し込んなと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "えいこは、わかばが小学1年のときからピアノを習っていると思っているか。",
+      "correct_answer": "えいこは、わかばが小学1年のときからピアノを習っていることを知らない。",
+      "wrong_answer": "わかばは小学1年のときからピアノを習っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かおるこは、わかばが小学1年のときからピアノを習っていると思っているか。",
+      "correct_answer": "かおるこは、わかばが小学1年のときからピアノを習っていることを知らない。",
+      "wrong_answer": "かおるこは、わかばが小学1年のときからピアノを習っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かおるこは、えいこが大学と専門学校でダブルスクールをするつもりであると思っているか。",
+      "correct_answer": "かおるこは、えいこが大学と専門学校でダブルスクールをするつもりであることを知らない。",
+      "wrong_answer": "えいこは大学と専門学校でダブルスクールをするつもりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えいこは、えいこが大学と専門学校でダブルスクールをするつもりであると思っているか。",
+      "correct_answer": "えいこは、えいこが大学と専門学校でダブルスクールをするつもりであると思っている。",
+      "wrong_answer": "えいこは、えいこが大学と専門学校でダブルスクールをするつもりであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちえこは何のゼミにしようと考えているか。",
+        "answer": "ちえこは簿記のゼミにしようと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "かおるこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ちえこは何の職業を目指しているか。",
+        "answer": "ちえこは税理士を目指している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "かおるこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "わかばは大学1年のときに何の通信教育を申し込んか。",
+        "answer": "わかばは大学1年のときにカラーコーディネーターの通信教育を申し込んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "わかばはいつからピアノを習っているか。",
+        "answer": "わかばは小学1年のときからピアノを習っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "えいこは大学とどこでダブルスクールをするつもりか。",
+        "answer": "えいこは大学と専門学校でダブルスクールをするつもりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "えいこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちえこは何のゼミにしようと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "かおるこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ちえこは何の職業を目指しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "かおるこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "わかばは大学1年のときに何の通信教育を申し込んか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "わかばはいつからピアノを習っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "えいこは大学とどこでダブルスクールをするつもりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "わかば",
+        "えいこ"
+      ]
+    }
+  ]
+}

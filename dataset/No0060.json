@@ -1,0 +1,621 @@
+{
+  "id": 60,
+  "pattern": "2->3->2",
+  "topic": "生物、動物、植物",
+  "subtopics": [
+    "ヒト",
+    "動物",
+    "昆虫",
+    "植物",
+    "水の生物"
+  ],
+  "character_count": 3,
+  "characters": [
+    "かな（女性）",
+    "ゆうぞう（男性）",
+    "いさお（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "いさお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いさお",
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ゆうぞう"
+        ]
+      },
+      "members": [
+        "いさお",
+        "かな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かな（女性）",
+      "text": "私ね、最近子犬を飼い始めたんだ～。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆうぞう（男性）",
+      "text": "いいね！犬種は何？",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かな（女性）",
+      "text": "柴犬だよ。ずっと前から、飼いたいなって思ってたんだ。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆうぞう（男性）",
+      "text": "柴犬、かわいいだろうな。僕は犬を飼ったことがないからうらやましいよ。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かな（女性）",
+      "text": "ゆうぞう、飼ったことないんだね。一度飼ってみなよ、とってもかわいくて癒されるから。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ゆうぞう（男性）",
+      "text": "そうだろうね。でも、うちはアパートでペット禁止なんだよな。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かな（女性）",
+      "text": "そっか、それだとペットを飼いたくても、飼えないね。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆうぞう（男性）",
+      "text": "そうなんだ。でも、実家には猫が３匹もいて、にぎやかだよ。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かな（女性）",
+      "text": "猫もかわいいよね！どの種類の猫？",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ゆうぞう（男性）",
+      "text": "拾ってきた雑種の猫なんだ。それが子供を産んでね、増えては子猫を他人にあげてを繰り返してるみたい。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かな（女性）",
+      "text": "なるほどね。猫って赤ちゃんたくさん産むから、どんどん増えちゃうっていうよね。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆうぞう（男性）",
+      "text": "ね！でも、子猫は本当にかわいくて、手放したくなくなるみたいだよ。ところで、柴犬はなんていう名前にしたの？",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かな（女性）",
+      "text": "犬の名前はね、コタローにしたよ。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ゆうぞう（男性）",
+      "text": "コタロー、かわいいね。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かな（女性）",
+      "text": "うん。特に理由はないんだけど、ふと思い浮かんだんだ。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ゆうぞう（男性）",
+      "text": "僕もいつか、一軒家に住んだら犬を飼ってみたいな～。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かな（女性）",
+      "text": "その頃は私も飼い主ベテランになってるだろうから、何かあったら相談してね。",
+      "subtopic": "動物",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "いさお（男性）",
+      "text": "おふたりさん、元気にしてる？",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ゆうぞう（男性）",
+      "text": "あ、いさお！僕は元気にしているよ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かな（女性）",
+      "text": "私も元気よ。ねえいさお、何かペットって飼ってる？",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "いさお（男性）",
+      "text": "僕は、大きな水槽に金魚を飼っているよ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かな（女性）",
+      "text": "そうなんだね。金魚って、お祭りのイメージ！",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆうぞう（男性）",
+      "text": "だよね～。僕もお祭りでよく金魚を取ったなぁ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "いさお（男性）",
+      "text": "まさにその通り！最初は、お祭りで子どもが金魚を取ったことがきっかけだね。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆうぞう（男性）",
+      "text": "やっぱりそうなんだ！金魚って大きくなるの？",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "いさお（男性）",
+      "text": "うん。数年しっかりお世話してるんだけど、最初より大きくなったよ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かな（女性）",
+      "text": "そうなんだ～。大きくなった金魚、見てみたいなぁ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "いさお（男性）",
+      "text": "いいよ。今度ふたりともうちに来てみる？",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ゆうぞう（男性）",
+      "text": "行きたい、行きたい。どんな金魚なのか興味がある！",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かな（女性）",
+      "text": "私もその金魚、見てみたいな。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "いさお（男性）",
+      "text": "ＯＫ！またみんなで予定を組もうか。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ゆうぞう（男性）",
+      "text": "そうだね。僕は昔、金魚をうまく育てられなかったから、尊敬するよ。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かな（女性）",
+      "text": "私も金魚は育てられないと思って、金魚すくいもしたことなかったな。",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆうぞう（男性）",
+      "text": "あ、そろそろ次の予定があるから、ふたりともまたね！",
+      "subtopic": "水の生物",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "いさお（男性）",
+      "text": "バイバーイ、また連絡するよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かな（女性）",
+      "text": "ゆうぞう、またね～。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "いさお（男性）",
+      "text": "ペットといえばさ、昔、チョウチョを育てたことない？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かな（女性）",
+      "text": "チョウチョ？私は育てたことないなぁ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "いさお（男性）",
+      "text": "そうなんだね。僕は、芋虫からアゲハ蝶を育てたことあるよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かな（女性）",
+      "text": "え～すごいね！きれいなアゲハ蝶が育ったの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "いさお（男性）",
+      "text": "うん、芋虫からサナギになって、羽化したときは感動的だったなぁ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かな（女性）",
+      "text": "確かに、その行程を目の当たりにしたら、かなりの感動だろうね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "いさお（男性）",
+      "text": "そうなんだよ。だから今度は、子どもと一緒に育ててみようと思ってる。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かな（女性）",
+      "text": "それいいね！きっとお子さんも喜ぶだろうね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "いさお（男性）",
+      "text": "うんうん、夏休みの自由研究にしてもいいかなって思ってるよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かな（女性）",
+      "text": "そうだね。虫といえばさ、私は兄と一緒にカブトムシを探したことあるよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "いさお（男性）",
+      "text": "定番だよね～。結局、カブトムシは見つかったの？",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かな（女性）",
+      "text": "うん。両親がカブトムシがいる森に連れて行ってくれたから、３匹捕まえられたよ！",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "いさお（男性）",
+      "text": "それはよかったね。実際にカブトムシが捕まえられると、本当に嬉しいよね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かな（女性）",
+      "text": "本当にそうだよね。当時は、兄と一緒に森を駆け回っていたのが、いい思い出だよ。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "いさお（男性）",
+      "text": "そうだね。大人になると、中々できない経験だよね。",
+      "subtopic": "昆虫",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "かな（女性）",
+      "text": "ね！私も子供がいつか生まれたら、一緒にカブトムシ探そうかな。",
+      "subtopic": "昆虫",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "いさおは、かなが最近、柴犬を飼い始めたと思っているか。",
+      "correct_answer": "いさおは、かなが最近、柴犬を飼い始めたことを知らない。",
+      "wrong_answer": "かなは最近、柴犬を飼い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かなは、かなが最近、柴犬を飼い始めたと思っているか。",
+      "correct_answer": "かなは、かなが最近、柴犬を飼い始めたと思っている。",
+      "wrong_answer": "かなは、かなが最近、柴犬を飼い始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "いさおは、ゆうぞうが犬を飼ったことがないと思っているか。",
+      "correct_answer": "いさおは、ゆうぞうが犬を飼ったことがないことを知らない。",
+      "wrong_answer": "ゆうぞうは犬を飼ったことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かなは、ゆうぞうが犬を飼ったことがないと思っているか。",
+      "correct_answer": "かなは、ゆうぞうが犬を飼ったことがないと思っている。",
+      "wrong_answer": "かなは、ゆうぞうが犬を飼ったことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "いさおは、ゆうぞうの実家には、猫が３匹いると思っているか。",
+      "correct_answer": "いさおは、ゆうぞうの実家には、猫が３匹いることを知らない。",
+      "wrong_answer": "ゆうぞうの実家には、猫が３匹いる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ゆうぞうは、ゆうぞうの実家には、猫が３匹いると思っているか。",
+      "correct_answer": "ゆうぞうは、ゆうぞうの実家には、猫が３匹いると思っている。",
+      "wrong_answer": "ゆうぞうは、ゆうぞうの実家には、猫が３匹いることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "いさおは、かなが飼っている柴犬の名前がコタローであると思っているか。",
+      "correct_answer": "いさおは、かなの柴犬の名前がコタローであることを知らない。",
+      "wrong_answer": "かなが飼っている柴犬の名前はコタローである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かなは、かなが飼っている柴犬の名前がコタローであると思っているか。",
+      "correct_answer": "かなは、かなの柴犬の名前がコタローであると思っている。",
+      "wrong_answer": "かなは、かなの柴犬の名前がコタローであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "いさおは、ゆうぞうが一軒家に住んだら犬を飼ってみたいと考えていると思っているか。",
+      "correct_answer": "いさおは、ゆうぞうが一軒家に住んだら犬を飼ってみたいと考えていることを知らない。",
+      "wrong_answer": "ゆうぞうは一軒家に住んだら犬を飼ってみたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かなは、ゆうぞうが一軒家に住んだら犬を飼ってみたいと考えていると思っているか。",
+      "correct_answer": "かなは、ゆうぞうが一軒家に住んだら犬を飼ってみたいと考えていると思っている。",
+      "wrong_answer": "かなは、ゆうぞうが一軒家に住んだら犬を飼ってみたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かなは最近、何の犬種を飼い始めたか。",
+        "answer": "かなは最近、柴犬を飼い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ゆうぞうは何の動物を飼ったことがないか。",
+        "answer": "ゆうぞうは犬を飼ったことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ゆうぞうの実家には、猫が何匹いるか。",
+        "answer": "ゆうぞうの実家には、猫が３匹いる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かなが飼っている柴犬の名前は何か。",
+        "answer": "かなが飼っている柴犬の名前はコタローである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ゆうぞうはどんな家に住んだら犬を飼ってみたいと考えているか。",
+        "answer": "ゆうぞうは一軒家に住んだら犬を飼ってみたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かなは最近、何の犬種を飼い始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ゆうぞうは何の動物を飼ったことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ゆうぞうの実家には、猫が何匹いるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かなが飼っている柴犬の名前は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ゆうぞうはどんな家に住んだら犬を飼ってみたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "ゆうぞう"
+      ]
+    }
+  ]
+}

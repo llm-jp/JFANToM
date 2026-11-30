@@ -1,0 +1,634 @@
+{
+  "id": 976,
+  "pattern": "3->5->4",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 5,
+  "characters": [
+    "さいこ（女性）",
+    "さつき（女性）",
+    "かつひさ（男性）",
+    "てるよし（男性）",
+    "さちよ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かつひさ",
+        "さちよ",
+        "てるよし"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さいこ",
+          "さつき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かつひさ",
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かつひさ"
+        ]
+      },
+      "members": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かつひさ（男性）",
+      "text": "最近さ、家建てたんだよ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さちよ（女性）",
+      "text": "え、すごい！おめでとう！",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かつひさ（男性）",
+      "text": "ありがとう！ただ、今1個悩んでてさ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てるよし（男性）",
+      "text": "なになに？",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かつひさ（男性）",
+      "text": "固定電話引くべきか迷ってて。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "さちよ（女性）",
+      "text": "あー、わかる。迷うよね。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てるよし（男性）",
+      "text": "これまでは引いてなかったの？",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かつひさ（男性）",
+      "text": "うん。ずっとスマホだけ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "てるよし（男性）",
+      "text": "まあ、正直なくても困らないよね。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さちよ（女性）",
+      "text": "そうなんだよね。営業電話増えるって聞くし。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かつひさ（男性）",
+      "text": "それはデメリットだよね。でも子どもできたら必要になるかも？とも思ってて。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "てるよし（男性）",
+      "text": "たしかに。書類とか書くとき、固定電話の番号あった方がちゃんとしてる感は出るかも。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さちよ（女性）",
+      "text": "うーん、でも今って共働きも多いから、結局連絡くるのはスマホになりそう。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かつひさ（男性）",
+      "text": "そっか。家にいないことも多いもんな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さちよ（女性）",
+      "text": "最近は連絡網みたいなのもないって聞くし、引かなくても大きな問題はなさそう。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かつひさ（男性）",
+      "text": "なるほど。ちょっと様子見してみようかな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さいこ（女性）",
+      "text": "みんなお待たせー！",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さつき（女性）",
+      "text": "さいこに付き合ってたら遅くなっちゃった。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さちよ（女性）",
+      "text": "2人でどこか行ってたの？",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さいこ（女性）",
+      "text": "デジカメ買おうかと思って、家電量販店見に行ってたの。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かつひさ（男性）",
+      "text": "デジカメか。最近全然使ってないな。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "てるよし（男性）",
+      "text": "スマホで十分なとこあるもんね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さつき（女性）",
+      "text": "昔はさ、旅行のとき必ずデジカメ持っていったよね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さちよ（女性）",
+      "text": "わかるわかる。今はスマホ一台で済むから、楽になったなって感じ。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "てるよし（男性）",
+      "text": "さいこはなんでデジカメ買おうかなって思ったの？",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さいこ（女性）",
+      "text": "今度、子どもの初めての運動会があってさ。せっかくなら綺麗に写真撮りたいじゃない？",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かつひさ（男性）",
+      "text": "あー、なるほどね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "てるよし（男性）",
+      "text": "たしかに画質とかズームはデジカメのが強そう。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さちよ（女性）",
+      "text": "いいカメラは見つかったの？",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さいこ（女性）",
+      "text": "それがさ、見たら余計悩んじゃって。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さつき（女性）",
+      "text": "機能も値段も幅広くて、あれはたしかに迷うよ。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さいこ（女性）",
+      "text": "予算と必要な機能、もう少し絞り込んでみようと思う！",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かつひさ（男性）",
+      "text": "運動会までにぴったりのカメラが見つかるといいね。じゃあ、俺、そろそろ行くわ。またね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "さいこ（女性）",
+      "text": "うん。ありがとう！",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "さつき（女性）",
+      "text": "ねえさ、みんなはパソコンって何使ってる？",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さちよ（女性）",
+      "text": "私はずっとMacのパソコン使ってるよ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "さいこ（女性）",
+      "text": "私も！",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "てるよし（男性）",
+      "text": "俺はWindowsのパソコン使ってるけど、この中だと少数派なんだな。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さつき（女性）",
+      "text": "私さ、最近Macが壊れて、Windowsのパソコンに変えたんだよね。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さちよ（女性）",
+      "text": "それ結構珍しくない？使い勝手はどう？",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さつき（女性）",
+      "text": "いやー、めっちゃ戸惑ってるよ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "てるよし（男性）",
+      "text": "え、なんで？",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さつき（女性）",
+      "text": "キーの配置が違いすぎて！",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さいこ（女性）",
+      "text": "わかるわかる。ショートカットも違うよね。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さちよ（女性）",
+      "text": "押し間違えて地味にイライラするやつ！",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "てるよし（男性）",
+      "text": "へーそういうものなのか。てか、そもそもなんで変えたの？",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さつき（女性）",
+      "text": "使いたいソフトがWindowsにしか対応してなくてさ。仕方なく。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さいこ（女性）",
+      "text": "あー、あるあるだね。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "てるよし（男性）",
+      "text": "なるほどね。まあ、使ってればそのうち嫌でも慣れるよ。",
+      "subtopic": "パソコン",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さつき（女性）",
+      "text": "うん。早く慣れたい！",
+      "subtopic": "パソコン",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さいこは、かつひさが家に固定電話を設置するか迷っていると思っているか。",
+      "correct_answer": "さいこは、かつひさが家に固定電話を設置するか迷っていることを知らない。",
+      "wrong_answer": "かつひさは、家に固定電話を設置するか迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さつきは、かつひさが家に固定電話を設置するか迷っていると思っているか。",
+      "correct_answer": "さつきは、かつひさが家に固定電話を設置するか迷っていることを知らない。",
+      "wrong_answer": "さつきは、かつひさが家に固定電話を設置するか迷っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さいこは、てるよしが固定電話は正直なくても困らないと考えていると思っているか。",
+      "correct_answer": "さいこは、てるよしが固定電話は正直なくても困らないと考えていることを知らない。",
+      "wrong_answer": "てるよしは、固定電話は正直なくても困らないと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かつひさは、てるよしが固定電話は正直なくても困らないと考えていると思っているか。",
+      "correct_answer": "かつひさは、てるよしが固定電話は正直なくても困らないと考えていると思っている。",
+      "wrong_answer": "かつひさは、てるよしが固定電話は正直なくても困らないと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かつひさは、さつきが最近Windowsのパソコンに変えたと思っているか。",
+      "correct_answer": "かつひさは、さつきが最近Windowsのパソコンに変えたことを知らない。",
+      "wrong_answer": "さつきは最近、Windowsのパソコンに変えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さつきは、さつきが最近Windowsのパソコンに変えたと思っているか。",
+      "correct_answer": "さつきは、さつきが最近Windowsのパソコンに変えたと思っている。",
+      "wrong_answer": "さつきは、さつきが最近Windowsのパソコンに変えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かつひさは、さつきがWindowsパソコンのキーの配置がMacと違うことに戸惑っていると思っているか。",
+      "correct_answer": "かつひさは、さつきがWindowsパソコンのキーの配置がMacと違うことに戸惑っているのを知らない。",
+      "wrong_answer": "さつきは、Windowsパソコンのキーの配置がMacと違うことに戸惑っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "さいこは、さつきがWindowsパソコンのキーの配置がMacと違うことに戸惑っていると思っているか。",
+      "correct_answer": "さいこは、さつきがWindowsパソコンのキーの配置がMacと違うことに戸惑っていると思っている。",
+      "wrong_answer": "さいこは、さつきがWindowsパソコンのキーの配置がMacと違うことに戸惑っているのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かつひさは、さつきが使いたいソフトがWindowsにしか対応していないと思っているか。",
+      "correct_answer": "かつひさは、さつきが使いたいソフトがWindowsにしか対応していないことを知らない。",
+      "wrong_answer": "さつきが使いたいソフトは、Windowsにしか対応していない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さちよは、さつきが使いたいソフトがWindowsにしか対応していないと思っているか。",
+      "correct_answer": "さちよは、さつきが使いたいソフトがWindowsにしか対応していないと思っている。",
+      "wrong_answer": "さちよは、さつきが使いたいソフトがWindowsにしか対応していないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かつひさが家に設置するか迷っているのは、何か。",
+        "answer": "かつひさは、家に固定電話を設置するか迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつひさ",
+        "さちよ",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "てるよしが正直なくても困らないと考えている家電は、何か。",
+        "answer": "てるよしは、固定電話は正直なくても困らないと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつひさ",
+        "さちよ",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さつきは最近、どのOSのパソコンに変えたか。",
+        "answer": "さつきは最近、Windowsのパソコンに変えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さつきは、Windowsパソコンの何の配置がMacと違うことに戸惑っているか。",
+        "answer": "さつきは、Windowsパソコンのキーの配置がMacと違うことに戸惑っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さつきが使いたいソフトは、どのOSにしか対応していないのか。",
+        "answer": "さつきが使いたいソフトは、Windowsにしか対応していない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かつひさが家に設置するか迷っているのは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつひさ",
+        "さちよ",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "てるよしが正直なくても困らないと考えている家電は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつひさ",
+        "さちよ",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さつきは最近、どのOSのパソコンに変えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さつきは、Windowsパソコンの何の配置がMacと違うことに戸惑っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さつきが使いたいソフトは、どのOSにしか対応していないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さいこ",
+        "さちよ",
+        "さつき",
+        "てるよし"
+      ]
+    }
+  ]
+}

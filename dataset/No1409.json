@@ -1,0 +1,673 @@
+{
+  "id": 1409,
+  "pattern": "2->4->2->3",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "やすよし（男性）",
+    "しゅうた（男性）",
+    "りょう（男性）",
+    "かずあき（男性）",
+    "やすゆき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しゅうた",
+          "やすゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しゅうた",
+        "やすゆき",
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "やすゆき",
+          "やすよし"
+        ]
+      },
+      "members": [
+        "しゅうた",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かずあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずあき",
+        "しゅうた",
+        "りょう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "やすよし（男性）",
+      "text": "最近Firefox使い始めたんだけど。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りょう（男性）",
+      "text": "えっ今さらFirefoxなの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "やすよし（男性）",
+      "text": "拡張機能が思ったより充実してたんだよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りょう（男性）",
+      "text": "どんなやつ使ってる？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "やすよし（男性）",
+      "text": "広告ブロックとパスワード管理が気に入ってる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りょう（男性）",
+      "text": "パスワード管理か、俺はずっとChrome任せだな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "やすよし（男性）",
+      "text": "Chromeって同期は便利だけど重くない？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りょう（男性）",
+      "text": "まあ確かにタブ増えると重くなるよな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "やすよし（男性）",
+      "text": "Firefoxの方がメモリ少ない気がして。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りょう（男性）",
+      "text": "それは感じる人多いらしいね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "やすよし（男性）",
+      "text": "デザインも慣れたらけっこう好きになった。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りょう（男性）",
+      "text": "俺も一回ちゃんと試してみようかな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "やすよし（男性）",
+      "text": "使い始めると意外とハマるよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しゅうた（男性）",
+      "text": "よ、何の話してた？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "やすよし（男性）",
+      "text": "ブラウザの話だよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やすゆき（男性）",
+      "text": "俺もちょうどChrome重くて困ってたとこ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りょう（男性）",
+      "text": "タブ何個くらい開いてるの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "やすゆき（男性）",
+      "text": "常時30は超えてると思う。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しゅうた（男性）",
+      "text": "それは重くなるわ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "やすよし（男性）",
+      "text": "Chromeってプロフィール分けると少し楽になるって聞いた。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りょう（男性）",
+      "text": "仕事とプライベート分けてる人多いよな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しゅうた（男性）",
+      "text": "俺それやってから管理しやすくなった。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "やすゆき（男性）",
+      "text": "へー、やってみようかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "やすよし（男性）",
+      "text": "拡張機能も分けられるから便利だよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りょう（男性）",
+      "text": "Chromeの拡張ってほんと種類多いよな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しゅうた（男性）",
+      "text": "多すぎて逆に選べないときある。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "やすゆき（男性）",
+      "text": "それわかる、入れすぎて余計重くなったことある。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "やすよし（男性）",
+      "text": "あ、時間やば！ごめん俺行くわ、またな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "やすゆき（男性）",
+      "text": "俺も一緒に出る。またな！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しゅうた（男性）",
+      "text": "おう、またな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りょう（男性）",
+      "text": "そういえばIE完全になくなったの実感ある？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しゅうた（男性）",
+      "text": "あー会社のシステムがIEじゃないと動かなかったやつ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りょう（男性）",
+      "text": "あったあった、あれ地味につらかった。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しゅうた（男性）",
+      "text": "IEモードで騙し騙し使ってたよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りょう（男性）",
+      "text": "EdgeのIEモード、なんか切ない感じがした。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "しゅうた（男性）",
+      "text": "わかる、末期感あったよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りょう（男性）",
+      "text": "学校の授業でIE使わされたの思い出す。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しゅうた（男性）",
+      "text": "俺も最初のブラウザIEだったわ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りょう（男性）",
+      "text": "あの砂時計のカーソルよく見てたな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しゅうた（男性）",
+      "text": "読み込み遅すぎて他のことしてたよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りょう（男性）",
+      "text": "でも当時はあれが普通だったんだよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しゅうた（男性）",
+      "text": "今思うとよく我慢してたと思う。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りょう（男性）",
+      "text": "時代を作ったブラウザではあるよな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずあき（男性）",
+      "text": "よ、何話してた？",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りょう（男性）",
+      "text": "おー、かずあき久しぶり！ブラウザの話してる。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しゅうた（男性）",
+      "text": "かずあき、Safariとか使う？",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずあき（男性）",
+      "text": "iPhone使ってるから自然とSafariになってるな。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りょう（男性）",
+      "text": "俺もそれで気づいたらメインになってた。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しゅうた（男性）",
+      "text": "Macも持ってたら連携が便利すぎるんだよな。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずあき（男性）",
+      "text": "タブがiPhoneとMacで同期されるの地味にすごい。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りょう（男性）",
+      "text": "あれ最初見たとき感動したわ。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "しゅうた（男性）",
+      "text": "でもSafariって拡張少ないのが不満。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "かずあき（男性）",
+      "text": "確かにそこは物足りないよな。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "りょう（男性）",
+      "text": "バッテリー持ちはSafariが一番いいと思う。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しゅうた（男性）",
+      "text": "それは体感でわかるレベルで違う。",
+      "subtopic": "Safari",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "かずあき（男性）",
+      "text": "結局どれも一長一短だよな。",
+      "subtopic": "Safari",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずあきは、やすよしが最近Firefoxを使い始めたと思っているか。",
+      "correct_answer": "かずあきは、やすよしが最近Firefoxを使い始めたことを知らない。",
+      "wrong_answer": "やすよしは最近、Firefoxを使い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "やすゆきは、やすよしが最近Firefoxを使い始めたと思っているか。",
+      "correct_answer": "やすゆきは、やすよしが最近Firefoxを使い始めたことを知らない。",
+      "wrong_answer": "やすゆきは、やすよしが最近Firefoxを使い始めたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かずあきは、やすゆきのChromeのタブが常時３０以上開いていると思っているか。",
+      "correct_answer": "かずあきは、やすゆきのChromeのタブが常時３０以上開いていることを知らない。",
+      "wrong_answer": "やすゆきのChromeのタブは、常時３０以上開いている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "やすゆきは、やすゆきのChromeのタブが常時３０以上開いていると思っているか。",
+      "correct_answer": "やすゆきは、やすゆきのChromeのタブが常時３０以上開いていると思っている。",
+      "wrong_answer": "やすゆきは、やすゆきのChromeのタブが常時３０以上開いていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "やすゆきは、しゅうたの会社のシステムが、Internet Explorerだけでしか動かなかったと思っているか。",
+      "correct_answer": "やすゆきは、しゅうたの会社のシステムが、Internet Explorerだけでしか動かなかったことを知らない。",
+      "wrong_answer": "しゅうたの会社のシステムは、Internet Explorerだけでしか動かなかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずあきは、しゅうたの会社のシステムが、Internet Explorerだけでしか動かなかったと思っているか。",
+      "correct_answer": "かずあきは、しゅうたの会社のシステムが、Internet Explorerだけでしか動かなかったことを知らない。",
+      "wrong_answer": "かずあきは、しゅうたの会社のシステムが、Internet Explorerだけでしか動かなかったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "やすゆきは、りょうが学校の授業でInternet Explorerを使ったと思っているか。",
+      "correct_answer": "やすゆきは、りょうが学校の授業でInternet Explorerを使ったことを知らない。",
+      "wrong_answer": "りょうは学校の授業でInternet Explorerを使った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りょうは、りょうが学校の授業でInternet Explorerを使ったと思っているか。",
+      "correct_answer": "りょうは、りょうが学校の授業でInternet Explorerを使ったと思っている。",
+      "wrong_answer": "りょうは、りょうが学校の授業でInternet Explorerを使ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "やすゆきは、SafariのタブがiPhoneとMacで同期されることを、かずあきがすごいと考えていると思っているか。",
+      "correct_answer": "やすゆきは、SafariのタブがiPhoneとMacで同期されることを、かずあきがすごいと思っていることを知らない。",
+      "wrong_answer": "かずあきはSafariのタブがiPhoneとMacで同期されることをすごいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しゅうたは、SafariのタブがiPhoneとMacで同期されることを、かずあきがすごいと考えていると思っているか。",
+      "correct_answer": "しゅうたは、SafariのタブがiPhoneとMacで同期されることを、かずあきがすごいと思っていると思っている。",
+      "wrong_answer": "しゅうたは、SafariのタブがiPhoneとMacで同期されることを、かずあきがすごいと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "やすよしは最近、どのブラウザを使い始めたか。",
+        "answer": "やすよしは最近、Firefoxを使い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やすゆきのChromeのタブは、常時いくつ以上開いているか。",
+        "answer": "やすゆきのChromeのタブは、常時３０以上開いている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "やすゆき",
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しゅうたの会社の何が、Internet Explorerだけでしか動かなかったか。",
+        "answer": "しゅうたの会社のシステムは、Internet Explorerだけでしか動かなかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りょうは学校の授業でどのブラウザを使ったか。",
+        "answer": "りょうは学校の授業でInternet Explorerを使った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずあきはSafariのタブがiPhoneと何で同期されることをすごいと思っているか。",
+        "answer": "かずあきはSafariのタブがiPhoneとMacで同期されることをすごいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "しゅうた",
+        "りょう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "やすよしは最近、どのブラウザを使い始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やすゆきのChromeのタブは、常時いくつ以上開いているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "やすゆき",
+        "やすよし",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しゅうたの会社の何が、Internet Explorerだけでしか動かなかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りょうは学校の授業でどのブラウザを使ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうた",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずあきはSafariのタブがiPhoneと何で同期されることをすごいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "しゅうた",
+        "りょう"
+      ]
+    }
+  ]
+}

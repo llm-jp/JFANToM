@@ -1,0 +1,620 @@
+{
+  "id": 572,
+  "pattern": "2->4->3",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たつのり（男性）",
+    "なつき（女性）",
+    "なおみ（女性）",
+    "よしはる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たつのり",
+        "よしはる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なおみ",
+          "なつき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たつのり",
+        "なおみ",
+        "なつき",
+        "よしはる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "よしはる"
+        ]
+      },
+      "members": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たつのり（男性）",
+      "text": "よしはるはさー、Skype使ってた世代？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしはる（男性）",
+      "text": "あー、学生時代に結構使ってたね。でもなんで？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たつのり（男性）",
+      "text": "いや昨日、古いパソコンのなか整理してたら、当時のアカウントが出てきてさ。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしはる（男性）",
+      "text": "いやー懐かしいなー。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たつのり（男性）",
+      "text": "よしはるは何関係で使ってた？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしはる（男性）",
+      "text": "深夜のだべり。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たつのり（男性）",
+      "text": "それな！俺も研究室のメンバーとダラダラ通話してたわ。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしはる（男性）",
+      "text": "当時はIP電話っていうの？が一般的じゃなかったから画期的だったよな。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たつのり（男性）",
+      "text": "そうそう。電話代が無料って意味わからんって思ってた。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしはる（男性）",
+      "text": "なー。そういえば国際通話の代わりにもなったよな。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たつのり（男性）",
+      "text": "えっ海外に知り合いいるの？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしはる（男性）",
+      "text": "いや、なんかオンラインでできるバイトの面接でアメリカにいる人と通話したの、今思い出した。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たつのり（男性）",
+      "text": "すげーな。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしはる（男性）",
+      "text": "いや、相手は現地にいる日本人よ？",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たつのり（男性）",
+      "text": "それにしてもすげー。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしはる（男性）",
+      "text": "最初使い方わかんなくて、スマホ耳に当てて話しちゃって向こうは画面真っ暗とかもあった！",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たつのり（男性）",
+      "text": "ウケる。俺の場合、人がビデオ通話してるとこ後ろから覗いてて、相手にバレたくらいかなー。",
+      "subtopic": "Skype",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "なおみ（女性）",
+      "text": "ちょっとー、LINEしたのになんで返事くれないのー？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なつき（女性）",
+      "text": "ひどいよねー。お陰で散々探しちゃったよ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしはる（男性）",
+      "text": "うわ、ごめん。全然気づいてなかった。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たつのり（男性）",
+      "text": "そういうときは電話しろよー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なつき（女性）",
+      "text": "んー、なんか私電話苦手。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "なおみ（女性）",
+      "text": "あ、わかる！ちょい緊張するよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なつき（女性）",
+      "text": "そう！LINEだとさ、文字打ち直したりできるじゃん？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "なおみ（女性）",
+      "text": "そうそう。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たつのり（男性）",
+      "text": "まあなー。あとスタンプ、楽。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしはる（男性）",
+      "text": "それ俺も思った。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たつのり（男性）",
+      "text": "やりとりの最後、どっちで終わるんだ？みたいなときは特に。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "なおみ（女性）",
+      "text": "でもスタンプ連打とかはマジ勘弁じゃない？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なつき（女性）",
+      "text": "そう？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "なおみ（女性）",
+      "text": "前に10連打してきた子がいて、ちょいビビったわ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たつのり（男性）",
+      "text": "ウケる！ちなみにどんなスタンプだったの？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "なおみ（女性）",
+      "text": "で？っていうジェスチャーしてる猫。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なつき（女性）",
+      "text": "意味不明すぎるー。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしはる（男性）",
+      "text": "あっ、後輩たちも駅に着いたみたい。俺ちょっと迎えに行ってくる。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たつのり（男性）",
+      "text": "おう、頼む！",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なつき（女性）",
+      "text": "ねね、なおみ、そこの壁、ちょっと雰囲気良くない？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たつのり（男性）",
+      "text": "壁？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "なおみ（女性）",
+      "text": "あーいいね。ちょっと写真撮る？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なつき（女性）",
+      "text": "ほんと？お願いしてもいい？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たつのり（男性）",
+      "text": "ちょい待ち、ちょい待ち。ツッコミどころが多いんだけど。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "なおみ（女性）",
+      "text": "あ、これね、インスタの写真。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たつのり（男性）",
+      "text": "それは分かった。で、壁ってどゆこと？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なおみ（女性）",
+      "text": "背景にするんだよ。ねー？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "なつき（女性）",
+      "text": "そう！なんかちょっと雑誌のモデルさんっぽい写真になる！",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たつのり（男性）",
+      "text": "そういうもの？で、なつきは何、インスタはどんな写真アップしてるの？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "なつき（女性）",
+      "text": "服とかコスメとかだねー。なおみはあれだよね？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なおみ（女性）",
+      "text": "うん、私は基本、飼ってる猫だけ。たつのりはやってないの？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たつのり（男性）",
+      "text": "俺インスタは見るだけ。おしゃれな人がやってるってイメージ？で俺には敷居が高く感じるんだよなー。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "なつき（女性）",
+      "text": "やだ、さりげなくハードル上げないでよ！",
+      "subtopic": "Instagram",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "なつきは、よしはるが、学生時代にSkypeを結構使っていた\nと思っているか。",
+      "correct_answer": "なつきは、よしはるが、学生時代にSkypeを結構使っていた\nことを知らない。",
+      "wrong_answer": "よしはるは、学生時代にSkypeを結構使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なおみは、よしはるが、学生時代にSkypeを結構使っていた\nと思っているか。",
+      "correct_answer": "なおみは、よしはるが、学生時代にSkypeを結構使っていた\nことを知らない。",
+      "wrong_answer": "なおみは、よしはるが、学生時代にSkypeを結構使っていた\nと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "なつきは、たつのりが、研究室のメンバーとダラダラ通話するためにSkypeを使っていたと思っているか。",
+      "correct_answer": "なつきは、たつのりが、研究室のメンバーとダラダラ通話するためにSkypeを使っていたことを知らない。",
+      "wrong_answer": "たつのりは、研究室のメンバーとダラダラ通話するためにSkypeを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よしはるは、たつのりが、研究室のメンバーとダラダラ通話するためにSkypeを使っていたと思っているか。",
+      "correct_answer": "よしはるは、たつのりが、研究室のメンバーとダラダラ通話するためにSkypeを使っていたと思っている。",
+      "wrong_answer": "よしはるは、たつのりが、研究室のメンバーとダラダラ通話するためにSkypeを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしはるは、なつきが、インスタに服やコスメの写真をアップしていると思っているか。",
+      "correct_answer": "よしはるは、なつきが、インスタに服やコスメの写真をアップしていることを知らない。",
+      "wrong_answer": "なつきは、インスタに服やコスメの写真をアップしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なつきは、なつきが、インスタに服やコスメの写真をアップしていると思っているか。",
+      "correct_answer": "なつきは、なつきが、インスタに服やコスメの写真をアップしていると思っている。",
+      "wrong_answer": "なつきは、なつきが、インスタに服やコスメの写真をアップしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしはるは、なおみがインスタにアップしているのが、基本、飼ってる猫の写真だけであると思っているか。",
+      "correct_answer": "よしはるは、なおみがインスタにアップしているのが、基本、飼ってる猫の写真だけであることを知らない。",
+      "wrong_answer": "なおみがインスタにアップしているのは、基本、飼ってる猫の写真だけである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たつのりは、なおみがインスタにアップしているのが、基本、飼ってる猫の写真だけであると思っているか。",
+      "correct_answer": "たつのりは、なおみがインスタにアップしているのが、基本、飼ってる猫の写真だけであると思っている。",
+      "wrong_answer": "たつのりは、なおみがインスタにアップしているのが、基本、飼ってる猫の写真だけであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしはるは、たつのりが、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じていると思っているか。",
+      "correct_answer": "よしはるは、たつのりが、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じていることを知らない。",
+      "wrong_answer": "たつのりは、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たつのりは、たつのりが、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じていると思っているか。",
+      "correct_answer": "たつのりは、たつのりが、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じていると思っている。",
+      "wrong_answer": "たつのりは、たつのりが、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしはるが学生時代に結構使っていたのは何か。",
+        "answer": "よしはるは、学生時代にSkypeを結構使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "よしはる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たつのりは、誰とダラダラ通話するためにSkypeを使っていたか。",
+        "answer": "たつのりは、研究室のメンバーとダラダラ通話するためにSkypeを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "よしはる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なつきがインスタにアップしているのは何の写真か。",
+        "answer": "なつきは、インスタに服やコスメの写真をアップしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "なおみがインスタにアップしているのは、基本、何の写真か。",
+        "answer": "なおみがインスタにアップしているのは、基本、飼ってる猫の写真だけである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たつのりが、おしゃれな人がやっているイメージで自分には敷居が高いと感じているのは何か。",
+        "answer": "たつのりは、インスタはおしゃれな人がやっているイメージで自分には敷居が高いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしはるが学生時代に結構使っていたのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "よしはる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たつのりは、誰とダラダラ通話するためにSkypeを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "よしはる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なつきがインスタにアップしているのは何の写真か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "なおみがインスタにアップしているのは、基本、何の写真か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たつのりが、おしゃれな人がやっているイメージで自分には敷居が高いと感じているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たつのり",
+        "なおみ",
+        "なつき"
+      ]
+    }
+  ]
+}

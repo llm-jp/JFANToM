@@ -1,0 +1,661 @@
+{
+  "id": 110,
+  "pattern": "3->2->4->3",
+  "topic": "マナー、冠婚葬祭",
+  "subtopics": [
+    "クリスマス",
+    "マナー",
+    "冠婚葬祭",
+    "宗教",
+    "年中行事",
+    "正月、年末年始"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ともみち（男性）",
+    "たくま（男性）",
+    "のりこ（女性）",
+    "ひかり（女性）",
+    "じろう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ともみち"
+        ]
+      },
+      "members": [
+        "たくま",
+        "ひかり"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "じろう",
+          "のりこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じろう",
+        "たくま",
+        "のりこ",
+        "ひかり"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひかり"
+        ]
+      },
+      "members": [
+        "じろう",
+        "たくま",
+        "のりこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たくま（男性）",
+      "text": "今年のクリスマスって、みんな何する予定？",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ともみち（男性）",
+      "text": "僕はバイトだよ。",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たくま（男性）",
+      "text": "何のバイト？",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ともみち（男性）",
+      "text": "ケーキの販売だよ。",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たくま（男性）",
+      "text": "大変そうだね！頑張って！ひかりは？",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひかり（女性）",
+      "text": "友達とクリスマスパーティーするよ！",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たくま（男性）",
+      "text": "いいな！どこでやるの？",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひかり（女性）",
+      "text": "友達の家だよ！",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ともみち（男性）",
+      "text": "楽しそうだね。",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひかり（女性）",
+      "text": "みんなでプレゼント用意して、プレゼント交換するんだ。",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみち（男性）",
+      "text": "羨ましい。たくまは？",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たくま（男性）",
+      "text": "僕は家族と過ごすよ。",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ともみち（男性）",
+      "text": "いいね！じゃあ、今日もバイトだから行ってくるわ。バイバイ！",
+      "subtopic": "クリスマス",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たくま（男性）",
+      "text": "じゃあ、年末年始は何して過ごす？",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひかり（女性）",
+      "text": "年末は、友達と年越しパーティーする予定だよ。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たくま（男性）",
+      "text": "いいね、それも友達の家で？",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひかり（女性）",
+      "text": "ううん、ホテルを予約してるんだ。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たくま（男性）",
+      "text": "すごいね、楽しそう。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひかり（女性）",
+      "text": "年末まで結構ずっと友達と遊んでるから、正月は実家に帰省するつもりなんだ。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たくま（男性）",
+      "text": "どれくらい？",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひかり（女性）",
+      "text": "1週間くらいかな。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たくま（男性）",
+      "text": "いいね。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひかり（女性）",
+      "text": "親戚ともちつき大会するんだ。私も参加するよ。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たくま（男性）",
+      "text": "楽しそう。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひかり（女性）",
+      "text": "たくまは？",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たくま（男性）",
+      "text": "年末は毎年実家の大掃除があって、大変だよ。元日は家族と初詣に行くよ。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひかり（女性）",
+      "text": "初詣か。なるほどね。",
+      "subtopic": "正月、年末年始",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のりこ（女性）",
+      "text": "じろう連れてきたよ！",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じろう（男性）",
+      "text": "なになに？何の話してた？",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひかり（女性）",
+      "text": "クリスマスとか年末年始に何する？って話。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たくま（男性）",
+      "text": "みんなは、家族の恒例行事ってある？",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "じろう（男性）",
+      "text": "恒例行事か。僕ん家は七夕に、毎年流しそうめんするかな。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひかり（女性）",
+      "text": "流しそうめん？",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "じろう（男性）",
+      "text": "そう、実家で竹切ってきて、流しそうめんするんだよ。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひかり（女性）",
+      "text": "いいな！面白そう！",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のりこ（女性）",
+      "text": "恒例行事ってほどでもないけど、私の家は毎年ひなまつりが近くなると雛壇を出すかな。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たくま（男性）",
+      "text": "へえ、どんなやつ？",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "のりこ（女性）",
+      "text": "七段のやつだよ。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たくま（男性）",
+      "text": "すご！本格的だね。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のりこ（女性）",
+      "text": "うん。祖父母の代からあるらしい。",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひかり（女性）",
+      "text": "すごいね！あー、今日別の予定あるんだった！楽しかったよ！またね！",
+      "subtopic": "年中行事",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のりこ（女性）",
+      "text": "そういえば、今年結婚するんだ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じろう（男性）",
+      "text": "え、まじか！おめでとう！",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たくま（男性）",
+      "text": "おめでとう！",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のりこ（女性）",
+      "text": "また招待状送るね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "じろう（男性）",
+      "text": "楽しみにしてるよ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たくま（男性）",
+      "text": "あー、ごめん。めっちゃ行きたいんだけど、僕、喪中だから辞めとくわ。忌中は明けてるんだけどね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のりこ（女性）",
+      "text": "あ...そっか。ごめん...。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たくま（男性）",
+      "text": "ううん！全然！ほんとにお祝いはしたいし、また別の機会にお祝いさせてよ！結婚式の話もまた聞かせて！",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のりこ（女性）",
+      "text": "うん、ありがとう。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じろう（男性）",
+      "text": "俺、今年は甥っ子の七五三もあるんだよな。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のりこ（女性）",
+      "text": "そうなんだ！何歳？",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "じろう（男性）",
+      "text": "五歳。これがまた可愛いんだよ。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "のりこ（女性）",
+      "text": "へえ。いいね。",
+      "subtopic": "冠婚葬祭",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のりこは、ともみちがクリスマスにバイトでケーキを販売すると思っているか。",
+      "correct_answer": "のりこは、ともみちがクリスマスにバイトでケーキを販売することを知らない。",
+      "wrong_answer": "ともみちは、クリスマスにバイトでケーキを販売する。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "じろうは、ともみちがクリスマスにバイトでケーキを販売すると思っているか。",
+      "correct_answer": "じろうは、ともみちがクリスマスにバイトでケーキを販売することを知らない。",
+      "wrong_answer": "じろうは、ともみちがクリスマスにバイトでケーキを販売すると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のりこは、ひかりがクリスマスパーティーを友達の家ですると思っているか。",
+      "correct_answer": "のりこは、ひかりがクリスマスパーティーを友達の家ですることを知らない。",
+      "wrong_answer": "ひかりは、クリスマスパーティーを友達の家でする。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じろうは、ひかりがクリスマスパーティーを友達の家ですると思っているか。",
+      "correct_answer": "じろうは、ひかりがクリスマスパーティーを友達の家ですることを知らない。",
+      "wrong_answer": "じろうは、ひかりがクリスマスパーティーを友達の家ですると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のりこは、たくまがクリスマスを家族と過ごすと思っているか。",
+      "correct_answer": "のりこは、たくまがクリスマスを家族と過ごすことを知らない。",
+      "wrong_answer": "たくまはクリスマスを家族と過ごす。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ともみちは、たくまがクリスマスを家族と過ごすと思っているか。",
+      "correct_answer": "ともみちは、たくまがクリスマスを家族と過ごすと思っている。",
+      "wrong_answer": "ともみちは、たくまがクリスマスを家族と過ごすことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のりこは、ひかりが友達と年越しパーティーをホテルでする予定だと思っているか。",
+      "correct_answer": "のりこは、ひかりが友達と年越しパーティーをホテルでする予定であることを知らない。",
+      "wrong_answer": "ひかりは、友達と年越しパーティーをホテルでする予定だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともみちは、ひかりが友達と年越しパーティーをホテルでする予定だと思っているか。",
+      "correct_answer": "ともみちは、ひかりが友達と年越しパーティーをホテルでする予定であることを知らない。",
+      "wrong_answer": "ともみちは、ひかりが友達と年越しパーティーをホテルでする予定であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のりこは、ひかりが、親戚とのもちつき大会に参加すると思っているか。",
+      "correct_answer": "のりこは、ひかりが親戚とのもちつき大会に参加することを知らない。",
+      "wrong_answer": "ひかりは、親戚とのもちつき大会に参加する。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じろうは、ひかりが、親戚とのもちつき大会に参加すると思っているか。",
+      "correct_answer": "じろうは、ひかりが親戚とのもちつき大会に参加することを知らない。",
+      "wrong_answer": "じろうは、ひかりが親戚とのもちつき大会に参加すると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ともみちは、クリスマスにバイトで何を販売するか。",
+        "answer": "ともみちは、クリスマスにバイトでケーキを販売する。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひかりは、クリスマスパーティーを誰の家でするか。",
+        "answer": "ひかりは、クリスマスパーティーを友達の家でする。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たくまはクリスマスを誰と過ごすか。",
+        "answer": "たくまはクリスマスを家族と過ごす。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひかりは友達との年越しパーティーをどこでする予定か。",
+        "answer": "ひかりは、友達と年越しパーティーをホテルでする予定だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひかりは、親戚との何大会に参加するか。",
+        "answer": "ひかりは、親戚とのもちつき大会に参加する。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ひかり"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ともみちは、クリスマスにバイトで何を販売するか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひかりは、クリスマスパーティーを誰の家でするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たくまはクリスマスを誰と過ごすか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ともみち",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひかりは友達との年越しパーティーをどこでする予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひかりは、親戚との何大会に参加するか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "ひかり"
+      ]
+    }
+  ]
+}

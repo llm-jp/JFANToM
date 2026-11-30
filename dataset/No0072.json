@@ -1,0 +1,655 @@
+{
+  "id": 72,
+  "pattern": "3->4->5->4",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たもつ（男性）",
+    "はるあき（男性）",
+    "さだつぐ（男性）",
+    "そうま（男性）",
+    "もとかず（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "そうま",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たもつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "さだつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだつぐ",
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "さだつぐ"
+        ]
+      },
+      "members": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "はるあき（男性）",
+      "text": "ねぇ二人とも、ちゃんとLINEグループのメッセージチェックしてる？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "そうま（男性）",
+      "text": "ああ、ちゃんと見てるよ。俺はしっかり返信してるよね？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もとかず（男性）",
+      "text": "俺も一応、メッセージ読んでるよ～。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "はるあき（男性）",
+      "text": "もとかず、本当に読んでるの？いつもリアクションないよね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "もとかず（男性）",
+      "text": "読んでる、読んでる。確か、いいね！とかしてるはずだよ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はるあき（男性）",
+      "text": "でもさ、返信がほしい内容のメッセージもあるんだからちゃんと返信してよね！",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "そうま（男性）",
+      "text": "確かにはるあきは、読んでるかどうかわからない感じだよね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "もとかず（男性）",
+      "text": "わかった、わかった。今度からちゃんと返信するから許して！",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はるあき（男性）",
+      "text": "よろしくね！ところで、そうまのスタンプいいよね！",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "そうま（男性）",
+      "text": "俺が使ってる、名前入りのスタンプね。あれ、LINEポイントが貯まっていたから交換したんだ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はるあき（男性）",
+      "text": "ポイントで交換できるんだ～。今度俺も買ってみようかな。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "そうま（男性）",
+      "text": "たくさんスタンプあるから、きっと好みのが見つかると思うよ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たもつ（男性）",
+      "text": "おーい、みんな俺のインスタチェックした？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はるあき（男性）",
+      "text": "あ～たもつ、さっき投稿にいいねしといたよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たもつ（男性）",
+      "text": "ありがとう。さすが、はるあきはちゃんとチェックしてくれるね！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もとかず（男性）",
+      "text": "俺はまだ見てないけど、何の投稿したの？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たもつ（男性）",
+      "text": "実は新車を買ったから、その車の写真を投稿したんだ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "そうま（男性）",
+      "text": "また新車買ったの？今度はどんな車？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たもつ（男性）",
+      "text": "今回は、スポーツカーを買ったよ。インスタ映えするし、いいよ！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はるあき（男性）",
+      "text": "たもつは、インスタ映え好きだよね～。俺は、インスタあまり使わないな。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "そうま（男性）",
+      "text": "俺も最近インスタ使ってないな。最近の子は、インスタで友達とやり取りするって聞いたけど。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "もとかず（男性）",
+      "text": "そうだね。俺の中３の娘も、友達とインスタでやり取りしているよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "そうま（男性）",
+      "text": "お～、やっぱりそうなんだ！居場所までシェアするって本当？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "もとかず（男性）",
+      "text": "ああ、相手は絞ってるみたいだけど、居場所もお互いわかるらしいよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たもつ（男性）",
+      "text": "そうなんだ。時代はどんどん進化しているね～。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さだつぐ（男性）",
+      "text": "みなさん、何の話をしているのかな？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "そうま（男性）",
+      "text": "おう、さだつぐ！今、SNSの話題で盛り上がってたんだ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さだつぐ（男性）",
+      "text": "へー。SNSといえば、Facebookってみんなまだ使ってる？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もとかず（男性）",
+      "text": "俺は、一度も使ったことないかも。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "そうま（男性）",
+      "text": "Facebookか、昔は一番使ってるSNSだったんだけどな～。今は全然開いてないや。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さだつぐ（男性）",
+      "text": "そっか。俺の周りでも、使っている人あまりいないみたい。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たもつ（男性）",
+      "text": "俺はね、まだFacebook使ってるよ～。海外の友達とはさ、どうしてもFacebookになっちゃうんだよね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "もとかず（男性）",
+      "text": "なるほど！確かに、海外では他のSNSを使っていなかったりするもんね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たもつ（男性）",
+      "text": "そうそう。だから、Facebookがなくなったら、またメールとか手紙のやりとりに戻っちゃうかもだよ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "はるあき（男性）",
+      "text": "それは困るよね。俺はFacebookのアカウントをゲームと連携しているから、それで使ってるくらいかな。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "そうま（男性）",
+      "text": "へー、ゲームと連携させたりもできるんだね！",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "はるあき（男性）",
+      "text": "そうそう。ログインするときにそのアカウントを使ってログインするんだ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さだつぐ（男性）",
+      "text": "それは便利だね！じゃあ、俺はこれで失礼するよ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "そうま（男性）",
+      "text": "さだつぐ、忙しいんだね。またね～。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "たもつ（男性）",
+      "text": "そういえば、Skypeって仕事でまだ使ってる？",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "はるあき（男性）",
+      "text": "Skype！懐かしいなぁ。リモート会議といえば、Skypeだったな。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "もとかず（男性）",
+      "text": "そうだね。でも最近、うちの会社ではSkype使ってないかも。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たもつ（男性）",
+      "text": "だよね。うちの会社でも、他のツールを使っているよ。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "そうま（男性）",
+      "text": "Skypeって電話もできたし、当時画期的だったよね！",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はるあき（男性）",
+      "text": "そうそう。機能がとても充実していて、最初驚いたなぁ。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "もとかず（男性）",
+      "text": "俺さ、大学生の時に遠距離恋愛だったんだけど、Skypeでビデオ通話してたよ。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たもつ（男性）",
+      "text": "おー、青春だね！やっぱり顔を見て話せるとちがうよね。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "もとかず（男性）",
+      "text": "そうそう。手紙とかもいいけど、やっぱり直に会っているのに近い感じで、おかげであまり遠距離っていう気がしなかったよ。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "そうま（男性）",
+      "text": "すごいじゃない！それで彼女とはどうなったの？",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もとかず（男性）",
+      "text": "結局別れちゃったけど、３年くらい交際は続いたよ。",
+      "subtopic": "Skype",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はるあき（男性）",
+      "text": "それはまさに、Skype効果だろうね！",
+      "subtopic": "Skype",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さだつぐは、もとかずがLINEグループのメッセージを一応読んでいると思っているか。",
+      "correct_answer": "さだつぐは、もとかずがLINEグループのメッセージを一応読んでいることを知らない。",
+      "wrong_answer": "もとかずはLINEグループのメッセージを一応読んでいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たもつは、もとかずがLINEグループのメッセージを一応読んでいると思っているか。",
+      "correct_answer": "たもつは、もとかずがLINEグループのメッセージを一応読んでいることを知らない。",
+      "wrong_answer": "たもつは、もとかずがLINEグループのメッセージを一応読んでいると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さだつぐは、はるあきがそうまの名前入りのスタンプがいいと感じていると思っているか。",
+      "correct_answer": "さだつぐは、はるあきがそうまの名前入りのスタンプがいいと感じていることを知らない。",
+      "wrong_answer": "はるあきはそうまの名前入りのスタンプがいいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "そうまは、はるあきがそうまの名前入りのスタンプがいいと感じていると思っているか。",
+      "correct_answer": "そうまは、はるあきがそうまの名前入りのスタンプがいいと感じていると思っている。",
+      "wrong_answer": "そうまは、はるあきがそうまの名前入りのスタンプがいいと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さだつぐは、たもつがインスタにスポーツカーの写真を投稿したと思っているか。",
+      "correct_answer": "さだつぐは、たもつがインスタにスポーツカーの写真を投稿したことを知らない。",
+      "wrong_answer": "たもつはインスタにスポーツカーの写真を投稿した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もとかずは、たもつがインスタにスポーツカーの写真を投稿したと思っているか。",
+      "correct_answer": "もとかずは、たもつがインスタにスポーツカーの写真を投稿したと思っている。",
+      "wrong_answer": "もとかずは、たもつがインスタにスポーツカーの写真を投稿したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さだつぐは、もとかずが大学生の時にSkypeでビデオ通話をしていたと思っているか。",
+      "correct_answer": "さだつぐは、もとかずが大学生の時にSkypeでビデオ通話をしていたことを知らない。",
+      "wrong_answer": "もとかずは大学生の時にSkypeでビデオ通話をしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "そうまは、もとかずが大学生の時にSkypeでビデオ通話をしていたと思っているか。",
+      "correct_answer": "そうまは、もとかずが大学生の時にSkypeでビデオ通話をしていたと思っている。",
+      "wrong_answer": "そうまは、もとかずが大学生の時にSkypeでビデオ通話をしていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さだつぐは、もとかずが彼女と３年くらい交際が続いたと思っているか。",
+      "correct_answer": "さだつぐは、もとかずが彼女と３年くらい交際が続いたことを知らない。",
+      "wrong_answer": "もとかずは彼女と３年くらい交際が続いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "そうまは、もとかずが彼女と３年くらい交際が続いたと思っているか。",
+      "correct_answer": "そうまは、もとかずが彼女と３年くらい交際が続いたと思っている。",
+      "wrong_answer": "そうまは、もとかずが彼女と３年くらい交際が続いたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "もとかずは何のグループのメッセージを一応読んでいるか。",
+        "answer": "もとかずはLINEグループのメッセージを一応読んでいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はるあきはそうまのどんなスタンプがいいと感じているか。",
+        "answer": "はるあきはそうまの名前入りのスタンプがいいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たもつはどこにスポーツカーの写真を投稿したか。",
+        "answer": "たもつはインスタにスポーツカーの写真を投稿した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "もとかずは大学生の時に何のツールでビデオ通話をしていたか。",
+        "answer": "もとかずは大学生の時にSkypeでビデオ通話をしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もとかずは彼女と何年くらい交際が続いたか。",
+        "answer": "もとかずは彼女と３年くらい交際が続いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "もとかずは何のグループのメッセージを一応読んでいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はるあきはそうまのどんなスタンプがいいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たもつはどこにスポーツカーの写真を投稿したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "もとかずは大学生の時に何のツールでビデオ通話をしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もとかずは彼女と何年くらい交際が続いたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "たもつ",
+        "はるあき",
+        "もとかず"
+      ]
+    }
+  ]
+}

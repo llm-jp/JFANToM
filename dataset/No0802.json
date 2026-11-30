@@ -1,0 +1,675 @@
+{
+  "id": 802,
+  "pattern": "2->3->4",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "しほ（女性）",
+    "よしひろ（男性）",
+    "よしとも（男性）",
+    "さだよし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだよし",
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "しほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだよし",
+        "しほ",
+        "よしとも",
+        "よしひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "よしとも（男性）",
+      "text": "最近さ、通学にSuica使うようにしたんだ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしひろ（男性）",
+      "text": "便利だよね、改札スムーズだし",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "よしとも（男性）",
+      "text": "でも残高切れとか心配にならない？",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしひろ（男性）",
+      "text": "オートチャージにすればいいじゃん、そしたら残高不足になることないよ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "よしとも（男性）",
+      "text": "オートチャージってそんなに便利なの？",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしひろ（男性）",
+      "text": "うん、残高が少なくなったら自動でチャージされる",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "よしとも（男性）",
+      "text": "いちいち券売機で現金チャージしなくてもいいんだね",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしひろ（男性）",
+      "text": "あとアプリで残高確認できるし、履歴も見れるよ？",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "よしとも（男性）",
+      "text": "アプリは使ってないなぁ、便利そうだから入れとくか！",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしひろ（男性）",
+      "text": "海外でもプリペイドカードみたいに使える場合あるらしいよ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "よしとも（男性）",
+      "text": "え、Suicaって海外で使えるの？",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしひろ（男性）",
+      "text": "そうらしいよ、対応してる場所もあるみたい",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "よしとも（男性）",
+      "text": "じゃあ海外旅行でも使えるね！",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしひろ（男性）",
+      "text": "割り勘とかもアプリ連携でできるよ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "よしとも（男性）",
+      "text": "へー、友達と出かける時に便利そう",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしひろ（男性）",
+      "text": "駅ビルとかで買い物するとSuicaポイントがつくから、最近は洋服もそこで買ってる",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "よしとも（男性）",
+      "text": "洋服ならポイントがバンバン溜まりそうだね！",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしひろ（男性）",
+      "text": "ポイントの残高が増えると得した気分で嬉しくなるよ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしとも（男性）",
+      "text": "この前駅ナカのカフェで使ったら少し還元されてラッキーだった",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしひろ（男性）",
+      "text": "俺はバスの定期もSuicaに登録してるから、バスも電車もスマホでタッチするだけだよ",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしとも（男性）",
+      "text": "カードタイプだけど、タッチだけで乗り降りできるから助かるよね",
+      "subtopic": "Suica",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さだよし（男性）",
+      "text": "あ、ごめん、遅れちゃった",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "よしひろ（男性）",
+      "text": "授業、長かったね！",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしとも（男性）",
+      "text": "お疲れ様！",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さだよし（男性）",
+      "text": "ちょっと聞きたいんだけど、Edyって普段使ってる？",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしとも（男性）",
+      "text": "俺はコンビニとかでよく使うかな",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしひろ（男性）",
+      "text": "少額の買い物でも現金出すより早いよね",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしとも（男性）",
+      "text": "そうそう、財布を出さなくていいのが楽だよね",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さだよし（男性）",
+      "text": "それは便利だね",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしとも（男性）",
+      "text": "ポイントも貯まるよ、キャンペーンの時は特にお得",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "よしひろ（男性）",
+      "text": "ネットでも使えるんだよね、これが意外と便利",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さだよし（男性）",
+      "text": "へえ、ネットでも使えるのはいいね！",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしひろ（男性）",
+      "text": "チャージ方法もコンビニやATMで簡単だし",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしとも（男性）",
+      "text": "学生向け特典とかあるらしいよ",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "さだよし（男性）",
+      "text": "知らなかった、勉強になるな",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "よしとも（男性）",
+      "text": "支払いがスマートだと時間も節約できるね",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "さだよし（男性）",
+      "text": "ちょっと使ってみようかな",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしひろ（男性）",
+      "text": "毎回キャンペーン情報確認するとお得だよ",
+      "subtopic": "Edy",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しほ（女性）",
+      "text": "あ、この席空いてる？",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さだよし（男性）",
+      "text": "どうぞどうぞ",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しほ（女性）",
+      "text": "Tカードって使ったことある？作ろうか迷ってて",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "よしひろ（男性）",
+      "text": "俺はポイント貯めるのによく使う",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしとも（男性）",
+      "text": "俺は映画やカフェで連携してる",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さだよし（男性）",
+      "text": "電子マネー機能もあるんだよね",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しほ（女性）",
+      "text": "知らなかった、ポイントだけかと思ってた",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さだよし（男性）",
+      "text": "提携店だと還元率が高くなることもあるよ",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしひろ（男性）",
+      "text": "アプリでポイント確認できるのも便利だよね",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さだよし（男性）",
+      "text": "買い物履歴も見れるの助かる",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしとも（男性）",
+      "text": "友達と割り勘する時も連携アプリで簡単だし",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しほ（女性）",
+      "text": "えー、そんなこともできるんだ！",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さだよし（男性）",
+      "text": "オンラインでもポイント使えるところ増えてるよ",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしひろ（男性）",
+      "text": "旅行でもTカード提携店でポイント貯められるからいいよね",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "よしとも（男性）",
+      "text": "ポイントキャンペーンも結構頻繁にあるし",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "しほ（女性）",
+      "text": "上手く使えばランチ代も節約できるかな",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "よしとも（男性）",
+      "text": "初めて使うなら、対応してるお店を把握するのは大事かも",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "よしひろ（男性）",
+      "text": "アプリで検索できるから簡単だよ",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "しほ（女性）",
+      "text": "結構知らない機能があって面白い",
+      "subtopic": "Tカード",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "さだよし（男性）",
+      "text": "お得だから作ってみてもいいと思うよ",
+      "subtopic": "Tカード",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しほは、よしともが最近通学にSuicaを使うようにしたと思っているか。",
+      "correct_answer": "しほは、よしともが最近通学にSuicaを使うようにしたことを知らない。",
+      "wrong_answer": "よしともは最近通学にSuicaを使うようにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしひろは、よしともが最近通学にSuicaを使うようにしたと思っているか。",
+      "correct_answer": "よしひろは、よしともが最近通学にSuicaを使うようにしたと思っている。",
+      "wrong_answer": "よしひろは、よしともが最近通学にSuicaを使うようにしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しほは、よしひろがSuicaポイントがつくから、洋服を駅ビルとかで買っていると思っているか。",
+      "correct_answer": "しほは、よしひろがSuicaポイントがつくから、洋服を駅ビルとかで買っていることを知らない。",
+      "wrong_answer": "よしひろはSuicaポイントがつくから、洋服を駅ビルとかで買っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "よしひろは、よしひろがSuicaポイントがつくから、洋服を駅ビルとかで買っていると思っているか。",
+      "correct_answer": "よしひろは、よしひろがSuicaポイントがつくから、洋服を駅ビルとかで買っていると思っている。",
+      "wrong_answer": "よしひろは、よしひろがSuicaポイントがつくから、洋服を駅ビルとかで買っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しほは、よしともがこの前駅ナカのカフェに行ったと思っているか。",
+      "correct_answer": "しほは、よしともがこの前駅ナカのカフェに行ったことを知らない。",
+      "wrong_answer": "よしともはこの前駅ナカのカフェに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしともは、よしともがこの前駅ナカのカフェに行ったと思っているか。",
+      "correct_answer": "よしともは、よしともがこの前駅ナカのカフェに行ったと思っている。",
+      "wrong_answer": "よしともは、よしともがこの前駅ナカのカフェに行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しほは、よしともがコンビニでEdyをよく使っていると思っているか。",
+      "correct_answer": "しほは、よしともがコンビニでEdyをよく使っていることを知らない。",
+      "wrong_answer": "よしともはコンビニでEdyをよく使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしひろは、よしともがコンビニでEdyをよく使っていると思っているか。",
+      "correct_answer": "よしひろは、よしともがコンビニでEdyをよく使っていると思っている。",
+      "wrong_answer": "よしひろは、よしともがコンビニでEdyをよく使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しほは、よしひろが少額の買い物でも現金を出すよりEdyが早いと考えていると思っているか。",
+      "correct_answer": "しほは、よしひろが少額の買い物でも現金を出すよりEdyが早いと考えていることを知らない。",
+      "wrong_answer": "よしひろは少額の買い物でも現金を出すよりEdyが早いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "よしともは、よしひろが少額の買い物でも現金を出すよりEdyが早いと考えていると思っているか。",
+      "correct_answer": "よしともは、よしひろが少額の買い物でも現金を出すよりEdyが早いと考えていると思っている。",
+      "wrong_answer": "よしともは、よしひろが少額の買い物でも現金を出すよりEdyが早いと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしともは最近通学に何のカードを使うようにしたか。",
+        "answer": "よしともは最近通学にSuicaを使うようにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "よしひろは何のポイントがつくから、洋服を駅ビルとかで買っているか。",
+        "answer": "よしひろはSuicaポイントがつくから、洋服を駅ビルとかで買っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "よしともはこの前どこのカフェに行ったか。",
+        "answer": "よしともはこの前駅ナカのカフェに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "よしともはどこでEdyをよく使っているか。",
+        "answer": "よしともはコンビニでEdyをよく使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしひろは少額の買い物でも現金を出すよりどんな支払いが早いと考えているか。",
+        "answer": "よしひろは少額の買い物でも現金を出すよりEdyが早いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "よしとも",
+        "よしひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしともは最近通学に何のカードを使うようにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "よしひろは何のポイントがつくから、洋服を駅ビルとかで買っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "よしともはこの前どこのカフェに行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "よしともはどこでEdyをよく使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "よしとも",
+        "よしひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしひろは少額の買い物でも現金を出すよりどんな支払いが早いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "よしとも",
+        "よしひろ"
+      ]
+    }
+  ]
+}

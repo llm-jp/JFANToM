@@ -1,0 +1,641 @@
+{
+  "id": 897,
+  "pattern": "3->2->3->5",
+  "topic": "インターネットサービス",
+  "subtopics": [
+    "ウイルス対策、セキュリティ対策",
+    "サービス、探しています",
+    "ホームページ作成",
+    "メール"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ごうき（男性）",
+    "たかね（女性）",
+    "かつまさ（男性）",
+    "ゆうへい（男性）",
+    "えみり（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かつまさ",
+        "ごうき",
+        "たかね"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ごうき"
+        ]
+      },
+      "members": [
+        "かつまさ",
+        "たかね"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ゆうへい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かつまさ",
+        "たかね",
+        "ゆうへい"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "えみり",
+          "ごうき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えみり",
+        "かつまさ",
+        "ごうき",
+        "たかね",
+        "ゆうへい"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かつまさ（男性）",
+      "text": "最近いいクラウドサービス探してるんだけど、なかなか見つからなくて。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ごうき（男性）",
+      "text": "どんなサービスが欲しいんだ？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かつまさ（男性）",
+      "text": "写真とか動画を大容量で保存できるやつかな。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかね（女性）",
+      "text": "私はDropboxを使ってるわよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ごうき（男性）",
+      "text": "俺はGoogleドライブ派だな。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かつまさ（男性）",
+      "text": "どっちが使いやすい？",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかね（女性）",
+      "text": "Dropboxは同期が早いのが気に入ってるの。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ごうき（男性）",
+      "text": "Googleドライブは無料容量が多いぞ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かつまさ（男性）",
+      "text": "なるほどね、それぞれ特徴があるんだ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかね（女性）",
+      "text": "料金も比較してみるといいわよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ごうき（男性）",
+      "text": "俺は月額課金が嫌で無料版ばっかり使ってる。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かつまさ（男性）",
+      "text": "ありがとう、比較してみるよ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ごうき（男性）",
+      "text": "俺、ちょっと席外すわ。",
+      "subtopic": "サービス、探しています",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかね（女性）",
+      "text": "了解。いってらっしゃい！",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かつまさ（男性）",
+      "text": "俺、そう言えば、メールでも困ってるんだよね。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかね（女性）",
+      "text": "どんなこと？",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かつまさ（男性）",
+      "text": "会社のメールが家のパソコンで受信できなくて。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかね（女性）",
+      "text": "それはIMAPとPOPの設定の問題かもね。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かつまさ（男性）",
+      "text": "よくわからないんだよな、そのあたりが。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかね（女性）",
+      "text": "私も最初、苦手だなあって思ってたけど、案外簡単だったよ。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かつまさ（男性）",
+      "text": "どうやって解決したの？",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかね（女性）",
+      "text": "ネットで設定方法を調べながらやったの。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かつまさ（男性）",
+      "text": "それで、出来たんだ。たかね、やるなあ。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかね（女性）",
+      "text": "でも会社のシステム担当に聞くのが一番確実よ。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かつまさ（男性）",
+      "text": "そうだね、プロに任せるのが安心だな。",
+      "subtopic": "メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆうへい（男性）",
+      "text": "お疲れ！ごめん、寝坊した。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たかね（女性）",
+      "text": "そうなんだ、お疲れさま。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ゆうへい（男性）",
+      "text": "昨日パソコンがウイルスに感染してさ、朝方までかかってウイルス除去してたんだ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かつまさ（男性）",
+      "text": "それは大変だったね。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆうへい（男性）",
+      "text": "変な広告がたくさん出てきて焦ったよ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかね（女性）",
+      "text": "どうやって対処したの？",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ゆうへい（男性）",
+      "text": "ウイルス対策ソフトでスキャンしたんだ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かつまさ（男性）",
+      "text": "そんなに時間かかるもんなの？",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆうへい（男性）",
+      "text": "夜中だったし、フルスキャンしたら結構時間かかった。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たかね（女性）",
+      "text": "それは大変だね。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かつまさ（男性）",
+      "text": "定期的なスキャンが大事だよ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ゆうへい（男性）",
+      "text": "そうだね、身に染みたわ。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかね（女性）",
+      "text": "私も気をつけようっと。",
+      "subtopic": "ウイルス対策、セキュリティ対策",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ごうき（男性）",
+      "text": "ただいま、用事終わったわ。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "えみり（女性）",
+      "text": "遅れてごめん。かつまさ、久しぶりだね。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かつまさ（男性）",
+      "text": "久しぶり。最近どうしてた？",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "えみり（女性）",
+      "text": "私ね、ホームページを作ろうと思ってるの。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆうへい（男性）",
+      "text": "どんな内容にするんだ？",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "えみり（女性）",
+      "text": "介護の情報を書きたいんだ。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかね（女性）",
+      "text": "そうなんだ。高齢化社会だから需要がありそうだね。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ごうき（男性）",
+      "text": "作るのって難しそうだな。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えみり（女性）",
+      "text": "私も初心者だから簡単なツールを探してるの。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かつまさ（男性）",
+      "text": "WordPressとかどうかな。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ゆうへい（男性）",
+      "text": "実は俺も最近WordPress使い始めたんだよね。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "えみり（女性）",
+      "text": "へーそうなの。私も使ってみるわ。わからないときは聞いてもいい？",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ゆうへい（男性）",
+      "text": "うん、いいよ。俺もまだ初心者だけど、情報交換しながらやっていこう。",
+      "subtopic": "ホームページ作成",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "えみりは、ごうきがGoogleドライブを使っていると思っているか。",
+      "correct_answer": "えみりは、ごうきがGoogleドライブを使っていることを知らない。",
+      "wrong_answer": "ごうきはGoogleドライブを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかねは、ごうきがGoogleドライブを使っていると思っているか。",
+      "correct_answer": "たかねは、ごうきがGoogleドライブを使っていると思っている。",
+      "wrong_answer": "たかねは、ごうきがGoogleドライブを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "えみりは、たかねがDropboxの同期が早いところが気に入っていると思っているか。",
+      "correct_answer": "えみりは、たかねがDropboxの同期が早いところが気に入っていることを知らない。",
+      "wrong_answer": "たかねはDropboxの同期が早いところが気に入っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かつまさは、たかねがDropboxの同期が早いところが気に入っていると思っているか。",
+      "correct_answer": "かつまさは、たかねがDropboxの同期が早いところが気に入っていると思っている。",
+      "wrong_answer": "かつまさは、たかねがDropboxの同期が早いところが気に入っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "えみりは、かつまさが会社のメールが家のパソコンで受信できなくて困っていると思っているか。",
+      "correct_answer": "えみりは、かつまさが会社のメールが家のパソコンで受信できなくて困っていることを知らない。",
+      "wrong_answer": "かつまさは会社のメールが家のパソコンで受信できなくて困っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ごうきは、かつまさが会社のメールが家のパソコンで受信できなくて困っていると思っているか。",
+      "correct_answer": "ごうきは、かつまさが会社のメールが家のパソコンで受信できなくて困っていることを知らない。",
+      "wrong_answer": "ごうきは、かつまさが会社のメールが家のパソコンで受信できなくて困っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "えみりは、ゆうへいが朝方までかかってウイルスを除去していたと思っているか。",
+      "correct_answer": "えみりは、ゆうへいが朝方までかかってウイルスを除去していたことを知らない。",
+      "wrong_answer": "ゆうへいは朝方までかかってウイルスを除去していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ゆうへいは、ゆうへいが朝方までかかってウイルスを除去していたと思っているか。",
+      "correct_answer": "ゆうへいは、ゆうへいが朝方までかかってウイルスを除去していたと思っている。",
+      "wrong_answer": "ゆうへいは、ゆうへいが朝方までかかってウイルスを除去していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "えみりは、ゆうへいが変な広告がたくさん出てきて焦ったと思っているか。",
+      "correct_answer": "えみりは、ゆうへいが変な広告がたくさん出てきて焦ったことを知らない。",
+      "wrong_answer": "ゆうへいは変な広告がたくさん出てきて焦った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆうへいは、ゆうへいが変な広告がたくさん出てきて焦ったと思っているか。",
+      "correct_answer": "ゆうへいは、ゆうへいが変な広告がたくさん出てきて焦ったと思っている。",
+      "wrong_answer": "ゆうへいは、ゆうへいが変な広告がたくさん出てきて焦ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ごうきは何のクラウドサービスを使っているか。",
+        "answer": "ごうきはGoogleドライブを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "ごうき",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかねはDropboxの何が早いところが気に入っているか。",
+        "answer": "たかねはDropboxの同期が早いところが気に入っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "ごうき",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かつまさは会社のメールがどこのパソコンで受信できなくて困っているか。",
+        "answer": "かつまさは会社のメールが家のパソコンで受信できなくて困っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ゆうへいは朝方までかかって何を除去していたか。",
+        "answer": "ゆうへいは朝方までかかってウイルスを除去していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね",
+        "ゆうへい"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ゆうへいはどんな広告がたくさん出てきて焦ったか。",
+        "answer": "ゆうへいは変な広告がたくさん出てきて焦った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね",
+        "ゆうへい"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ごうきは何のクラウドサービスを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "ごうき",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかねはDropboxの何が早いところが気に入っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "ごうき",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かつまさは会社のメールがどこのパソコンで受信できなくて困っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ゆうへいは朝方までかかって何を除去していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね",
+        "ゆうへい"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ゆうへいはどんな広告がたくさん出てきて焦ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かつまさ",
+        "たかね",
+        "ゆうへい"
+      ]
+    }
+  ]
+}

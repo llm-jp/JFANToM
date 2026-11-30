@@ -1,0 +1,636 @@
+{
+  "id": 906,
+  "pattern": "3->4->3->2",
+  "topic": "趣味",
+  "subtopics": [
+    "アマチュア無線",
+    "サバイバルゲーム",
+    "ダンス",
+    "バレエ",
+    "ミリタリー",
+    "工芸",
+    "手芸",
+    "絵画",
+    "鉄道ファン"
+  ],
+  "character_count": 4,
+  "characters": [
+    "れな（女性）",
+    "はつね（女性）",
+    "えれん（女性）",
+    "ななえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えれん",
+        "ななえ",
+        "れな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "はつね"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えれん",
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "えれん"
+        ]
+      },
+      "members": [
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ななえ"
+        ]
+      },
+      "members": [
+        "はつね",
+        "れな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えれん（女性）",
+      "text": "最近、手芸がきてたじゃん？だから私も始めてみたんだよね。",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ななえ（女性）",
+      "text": "おっ！何はじめたん？カギ編み？棒編み？",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えれん（女性）",
+      "text": "うーうん、パンチニードル！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れな（女性）",
+      "text": "何それ？初耳！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えれん（女性）",
+      "text": "立体的な刺繍が作れるの！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れな（女性）",
+      "text": "めっちゃ面白いじゃん！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ななえ（女性）",
+      "text": "立体って結構難しそうだけど、初心者でもできるの？",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "えれん（女性）",
+      "text": "コツさえつかめば、そんなに難しくないかな。",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "れな（女性）",
+      "text": "へぇー楽しそう！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ななえ（女性）",
+      "text": "私、かぎ編みで挫折した人間なんだけど、私でもできるかな？",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えれん（女性）",
+      "text": "できると思うよ！私もかぎ編みで挫折したし！",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ななえ（女性）",
+      "text": "えー、待って！仲間すぎる！私もチャレンジしてみようかな。",
+      "subtopic": "手芸",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "はつね（女性）",
+      "text": "お疲れー！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えれん（女性）",
+      "text": "はつね、お疲れ様ー！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はつね（女性）",
+      "text": "いやー。さっき、バレエ観てきたんだよね。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ななえ（女性）",
+      "text": "はつね、バレエ観るのホント好きだよね。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "れな（女性）",
+      "text": "今日は何の演目見てきたの？",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はつね（女性）",
+      "text": "今日はね、アラジン！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "えれん（女性）",
+      "text": "えっ！バレエでアラジンとかあるんだ！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はつね（女性）",
+      "text": "あるよー！前は美女と野獣を観たんだよねー。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "れな（女性）",
+      "text": "バレエの演目って、もっとクラシックばっかりだと思ってた。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ななえ（女性）",
+      "text": "私も、私もー！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はつね（女性）",
+      "text": "案外、そうでもないんだよ。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "れな（女性）",
+      "text": "えー、それなら、私も見てみたい！今度連れてってくれない？",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はつね（女性）",
+      "text": "もちろんいいよ！",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "えれん（女性）",
+      "text": "私も混ぜてほしいー！おっと。ごめん。電話だ。ちょっとの間、席外すね。",
+      "subtopic": "バレエ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "れな（女性）",
+      "text": "はーい。いってらっしゃーい。",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ななえ（女性）",
+      "text": "私はね、最近ダンス始めたんだよね。",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はつね（女性）",
+      "text": "へぇ、何のダンス？",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ななえ（女性）",
+      "text": "社交ダンス。",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "れな（女性）",
+      "text": "え、珍しくない？",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ななえ（女性）",
+      "text": "でしょ？ネットフリックスのドラマに触発されたの。",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "はつね（女性）",
+      "text": "ラテン？それともスタンダード？",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ななえ（女性）",
+      "text": "お恥ずかしながらラテンなのー！",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "れな（女性）",
+      "text": "え、すごーい！ラテンって腰使いとかすっごい難しそう！",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ななえ（女性）",
+      "text": "めちゃめちゃ難しいよー！始めてから、めっちゃくびれができた！",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "はつね（女性）",
+      "text": "それは素晴らしすぎる！いつか競技とか出たら教えてよ！全力で応援に行くから！",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ななえ（女性）",
+      "text": "頑張るー！あ、時間だ。この後ダンスのレッスン行ってくるから、今日はここで失礼するね。",
+      "subtopic": "ダンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "れな（女性）",
+      "text": "またねー！みんな何かいい趣味持ってるね。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はつね（女性）",
+      "text": "そういうれなこそ、いい趣味あるじゃん。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "れな（女性）",
+      "text": "まあね。今週末も行ってくるんだ。サバゲー。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はつね（女性）",
+      "text": "れなの見た目からは想像できない趣味すぎるわぁー。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "れな（女性）",
+      "text": "日頃のストレスをぜーんぶ解消できるし、いい趣味だよぉー！",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "はつね（女性）",
+      "text": "サバゲーってさ、郊外じゃないとできないの？",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "れな（女性）",
+      "text": "そんなことないよ！都内とかだと、スタジオでできるよ。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はつね（女性）",
+      "text": "そうなんだ！てっきり田舎の方の山林とかでしてるのかと思ってた。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "れな（女性）",
+      "text": "まぁそういうイメージ強いよね。スタジオだとね、服も装備品も武器もぜーんぶレンタルできるから、初心者におすすめだよ。",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はつね（女性）",
+      "text": "え、意外と初心者にもやさしい仕様！",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "れな（女性）",
+      "text": "そうだよー。だから、はつねもどう？レッツサバゲー！",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "はつね（女性）",
+      "text": "うーん。れなの話聞いてるので、満足かなー！",
+      "subtopic": "サバイバルゲーム",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "はつねは、えれんが立体的な刺繍のパンチニードルを始めたと思っているか。",
+      "correct_answer": "はつねは、えれんが立体的な刺繍のパンチニードルを始めたことを知らない。",
+      "wrong_answer": "えれんは立体的な刺繍のパンチニードルを始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ななえは、えれんが立体的な刺繍のパンチニードルを始めたと思っているか。",
+      "correct_answer": "ななえは、えれんが立体的な刺繍のパンチニードルを始めたと思っている。",
+      "wrong_answer": "ななえは、えれんが立体的な刺繍のパンチニードルを始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "はつねは、ななえがかぎ編みで手芸を挫折したと思っているか。",
+      "correct_answer": "はつねは、ななえがかぎ編みで手芸を挫折したことを知らない。",
+      "wrong_answer": "ななえはかぎ編みで手芸を挫折した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えれんは、ななえがかぎ編みで手芸を挫折したと思っているか。",
+      "correct_answer": "えれんは、ななえがかぎ編みで手芸を挫折したと思っている。",
+      "wrong_answer": "えれんは、ななえがかぎ編みで手芸を挫折したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "えれんは、ななえがラテンの社交ダンスを始めたと思っているか。",
+      "correct_answer": "えれんは、ななえがラテンの社交ダンスを始めたことを知らない。",
+      "wrong_answer": "ななえはラテンの社交ダンスを始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はつねは、ななえがラテンの社交ダンスを始めたと思っているか。",
+      "correct_answer": "はつねは、ななえがラテンの社交ダンスを始めたと思っている。",
+      "wrong_answer": "はつねは、ななえがラテンの社交ダンスを始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "えれんは、はつねがいつかななえが競技に出る時応援に行きたいと思っているか。",
+      "correct_answer": "えれんは、はつねがいつかななえが競技に出る時応援に行きたいことを知らない。",
+      "wrong_answer": "はつねは、いつかななえが競技に出る時応援に行きたい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ななえは、はつねがいつかななえが競技に出る時応援に行きたいと思っているか。",
+      "correct_answer": "ななえは、はつねがいつかななえが競技に出る時応援に行きたいと思っている。",
+      "wrong_answer": "ななえは、はつねがいつかななえが競技に出る時応援に行きたいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "えれんは、れなが今週末にサバゲーに行くと思っているか。",
+      "correct_answer": "えれんは、れなが今週末にサバゲーに行くことを知らない。",
+      "wrong_answer": "れなは今週末にサバゲーに行く。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れなは、れなが今週末にサバゲーに行くと思っているか。",
+      "correct_answer": "れなは、れなが今週末にサバゲーに行くと思っている。",
+      "wrong_answer": "れなは、れなが今週末にサバゲーに行くことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えれんは立体的な刺繍の何を始めたか。",
+        "answer": "えれんは立体的な刺繍のパンチニードルを始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれん",
+        "ななえ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ななえは何で手芸を挫折したか。",
+        "answer": "ななえはかぎ編みで手芸を挫折した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれん",
+        "ななえ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ななえはどの社交ダンスを始めたか。",
+        "answer": "ななえはラテンの社交ダンスを始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "はつねは、いつか誰が競技に出る時応援に行きたいか。",
+        "answer": "はつねは、いつかななえが競技に出る時応援に行きたい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "れなはいつサバゲーに行くか。",
+        "answer": "れなは今週末にサバゲーに行く。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はつね",
+        "れな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えれんは立体的な刺繍の何を始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれん",
+        "ななえ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ななえは何で手芸を挫折したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えれん",
+        "ななえ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ななえはどの社交ダンスを始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "はつねは、いつか誰が競技に出る時応援に行きたいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ななえ",
+        "はつね",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "れなはいつサバゲーに行くか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はつね",
+        "れな"
+      ]
+    }
+  ]
+}

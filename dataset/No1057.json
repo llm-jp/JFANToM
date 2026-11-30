@@ -1,0 +1,713 @@
+{
+  "id": 1057,
+  "pattern": "2->4->3->2",
+  "topic": "インターネット、通信",
+  "subtopics": [
+    "インターネットサービス",
+    "インターネットショッピング",
+    "インターネット接続",
+    "オークション、フリマサービス",
+    "ガラケーサービス",
+    "クラウドサービス",
+    "コミュニケーションサービス",
+    "スマホアプリ",
+    "ブラウザ",
+    "ブログサービス",
+    "動画サービス",
+    "携帯電話キャリア",
+    "画像、写真共有"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たつじ（男性）",
+    "れいか（女性）",
+    "きよか（女性）",
+    "あきお（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきお",
+        "きよか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たつじ",
+          "れいか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきお",
+        "きよか",
+        "たつじ",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たつじ"
+        ]
+      },
+      "members": [
+        "あきお",
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきお"
+        ]
+      },
+      "members": [
+        "きよか",
+        "れいか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきお（男性）",
+      "text": "スマホアプリって何使ってる？",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きよか（女性）",
+      "text": "普通にインスタとかTikTokばっかり見てるかも。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきお（男性）",
+      "text": "分かる。俺も気づいたらずっと見てる。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きよか（女性）",
+      "text": "あとさ、最近ビーリアルちょっとハマってる。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あきお（男性）",
+      "text": "え、あれって通知きたらすぐ撮るやつだよね？",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "きよか（女性）",
+      "text": "そうそう、その瞬間の写真しか上げられないやつ。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきお（男性）",
+      "text": "俺の友達もやってるけど、通知来るたび焦るって言ってた。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "きよか（女性）",
+      "text": "えー、楽しいのに。ノーションで就活の予定まとめたりもしてるよ。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あきお（男性）",
+      "text": "ちゃんとしてるじゃん。どんな感じで使ってるの？",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "きよか（女性）",
+      "text": "企業ごとにページ作って、説明会の日とかメモしてる。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきお（男性）",
+      "text": "それ便利そうだな。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きよか（女性）",
+      "text": "あと自己分析も書いてるよ。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきお（男性）",
+      "text": "そこまでやってるのすごいな。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きよか（女性）",
+      "text": "でもまだ全然整理できてないけどね。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あきお（男性）",
+      "text": "俺も何か一つくらい使いこなしたいわ。",
+      "subtopic": "スマホアプリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れいか（女性）",
+      "text": "おはよう。みんな朝早いね！",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たつじ（男性）",
+      "text": "おはよう。何の話してるの？",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきお（男性）",
+      "text": "おはよう。スマホで何してるかって話。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "れいか（女性）",
+      "text": "あー、それなら俺はネットショッピングよくやってるよ。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きよか（女性）",
+      "text": "私もやってる！私ほぼアマゾンだわ。アマプラ会員だし。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たつじ（男性）",
+      "text": "俺は楽天市場派だな。ポイント貯まるし。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あきお（男性）",
+      "text": "分かる。あれ気づいたら結構貯まるよな。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "れいか（女性）",
+      "text": "私、この前ゾゾタウンで服まとめ買いしたよ。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "きよか（女性）",
+      "text": "サイズとか大丈夫なの？",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "れいか（女性）",
+      "text": "レビューめっちゃ見て、サイズ確認したら大丈夫だよ。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たつじ（男性）",
+      "text": "レビューは重要だよな。素材感とか。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あきお（男性）",
+      "text": "そうそう、俺、前に失敗したな。色の感じが全然違った。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きよか（女性）",
+      "text": "返品できるからまだいいよね。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "れいか（女性）",
+      "text": "確かに、それあるから気軽に買っちゃう。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たつじ（男性）",
+      "text": "でも買いすぎ注意だな。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきお（男性）",
+      "text": "それはほんとそう。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たつじ（男性）",
+      "text": "あ、俺次授業あるから行くわ。",
+      "subtopic": "インターネットショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "れいか（女性）",
+      "text": "いってらっしゃい。そういえばさ、データってどこに保存してる？",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きよか（女性）",
+      "text": "私Google Drive使ってる。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あきお（男性）",
+      "text": "俺もそれ。スマホとPCで共有できるの便利。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "れいか（女性）",
+      "text": "私は、iCloud使ってるよ。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あきお（男性）",
+      "text": "写真とか自動で保存されるやつだよね。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "きよか（女性）",
+      "text": "容量足りなくならない？",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "れいか（女性）",
+      "text": "有料プラン入ってる。月150円で50GBなんだけどさ。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きよか（女性）",
+      "text": "え、そこまでしてるんだ。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あきお（男性）",
+      "text": "就活のESとかも全部クラウドに入れてる？",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れいか（女性）",
+      "text": "そうそう、卒論の下書きとかもね。いつでも見れるから便利だよ。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あきお（男性）",
+      "text": "俺もそれやろうかな。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きよか（女性）",
+      "text": "データ飛んだら終わるもんね。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "れいか（女性）",
+      "text": "バックアップは大事だよ。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきお（男性）",
+      "text": "あ、俺バイトあるから先帰るね。",
+      "subtopic": "クラウドサービス",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きよか（女性）",
+      "text": "はーい。ねぇねぇ、動画サービスって何使ってる？",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "れいか（女性）",
+      "text": "ネトフリとYouTubeかな。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きよか（女性）",
+      "text": "分かる。私もそれ。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "れいか（女性）",
+      "text": "この前、ネトフリで韓国ドラマ一気見しちゃった。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きよか（女性）",
+      "text": "何見たの？どういう系？",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "れいか（女性）",
+      "text": "いつかの君にっていうタイムスリップ系の恋愛ドラマ。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "きよか（女性）",
+      "text": "私はYouTubeで就活系の動画よく見てる。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "れいか（女性）",
+      "text": "何ていうチャンネル？",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "きよか（女性）",
+      "text": "しゅんダイアリー。内定者インタビューとかあるよ。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "れいか（女性）",
+      "text": "意識高いな。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "きよか（女性）",
+      "text": "でも見てるだけで満足しがち。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "れいか（女性）",
+      "text": "分かる、それある。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "きよか（女性）",
+      "text": "あとさ、サブスク増えすぎてちょっと整理しようか迷ってる。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "れいか（女性）",
+      "text": "私も。結局全部は見ないんだよね。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "きよか（女性）",
+      "text": "必要なやつだけ残すのがいいよね。",
+      "subtopic": "動画サービス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "れいかは、きよかが、ノーションで就活の予定をまとめたりしていると思っているか。",
+      "correct_answer": "れいかは、きよかが、ノーションで就活の予定をまとめたりしていることを知らない。",
+      "wrong_answer": "きよかは、ノーションで就活の予定をまとめたりしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きよかは、きよかが、ノーションで就活の予定をまとめたりしていると思っているか。",
+      "correct_answer": "きよかは、きよかが、ノーションで就活の予定をまとめたりしていると思っている。",
+      "wrong_answer": "きよかは、きよかが、ノーションで就活の予定をまとめたりしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たつじは、きよかが、データの保存にGoogle Driveを使っていると思っているか。",
+      "correct_answer": "たつじは、きよかが、データの保存にGoogle Driveを使っていることを知らない。",
+      "wrong_answer": "きよかは、データの保存にGoogle Driveを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきおは、きよかが、データの保存にGoogle Driveを使っていると思っているか。",
+      "correct_answer": "あきおは、きよかが、データの保存にGoogle Driveを使っていると思っている。",
+      "wrong_answer": "あきおは、きよかが、データの保存にGoogle Driveを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たつじは、れいかが、iCloudの月150円の有料プラン入ってると思っているか。",
+      "correct_answer": "たつじは、れいかが、iCloudの月150円の有料プラン入ってることを知らない。",
+      "wrong_answer": "れいかは、iCloudの月150円の有料プラン入ってる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きよかは、れいかが、iCloudの月150円の有料プラン入ってると思っているか。",
+      "correct_answer": "きよかは、れいかが、iCloudの月150円の有料プラン入ってると思っている。",
+      "wrong_answer": "きよかは、れいかが、iCloudの月150円の有料プラン入ってることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たつじは、れいかが、ネトフリでいつかの君にというタイムスリップ系恋愛ドラマを一気見したと思っているか。",
+      "correct_answer": "たつじは、れいかが、ネトフリでいつかの君にというタイムスリップ系恋愛ドラマを一気見したことを知らない。",
+      "wrong_answer": "れいかは、ネトフリでいつかの君にというタイムスリップ系の恋愛ドラマを一気見した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "れいかは、れいかが、ネトフリでいつかの君にというタイムスリップ系恋愛ドラマを一気見したと思っているか。",
+      "correct_answer": "れいかは、れいかが、ネトフリでいつかの君にというタイムスリップ系恋愛ドラマを一気見したと思っている。",
+      "wrong_answer": "れいかは、れいかが、ネトフリでいつかの君にというタイムスリップ系恋愛ドラマを一気見したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たつじ（男性）は、きよかがYouTubeで就活系の動画よく見てると思っているか。",
+      "correct_answer": "たつじは、きよかがYouTubeで就活系の動画よく見てることを知らない。",
+      "wrong_answer": "きよかは、YouTubeで就活系の動画よく見てる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきお（男性）は、きよかがYouTubeで就活系の動画よく見てると思っているか。",
+      "correct_answer": "あきおは、きよかがYouTubeで就活系の動画よく見てることを知らない。",
+      "wrong_answer": "あきおは、きよかがYouTubeで就活系の動画よく見てると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きよかは、ノーションで何の予定をまとめたりしているのか。",
+        "answer": "きよかは、ノーションで就活の予定をまとめたりしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "きよかは、データの保存に何のサービスを使っているか。",
+        "answer": "きよかは、データの保存にGoogle Driveを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れいかは、iCloudの月いくらの有料プラン入ってるか。",
+        "answer": "れいかは、iCloudの月150円の有料プラン入ってる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "れいかは、ネトフリで何というタイトルのタイムスリップ系恋愛ドラマを一気見したか。",
+        "answer": "れいかは、ネトフリでいつかの君にというタイムスリップ系の恋愛ドラマを一気見した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きよかがYouTubeでよく見ているのは何系の動画か。",
+        "answer": "きよかは、YouTubeで就活系の動画よく見てる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよか",
+        "れいか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きよかは、ノーションで何の予定をまとめたりしているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "きよかは、データの保存に何のサービスを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れいかは、iCloudの月いくらの有料プラン入ってるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "れいかは、ネトフリで何というタイトルのタイムスリップ系恋愛ドラマを一気見したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよか",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きよかがYouTubeでよく見ているのは何系の動画か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよか",
+        "れいか"
+      ]
+    }
+  ]
+}

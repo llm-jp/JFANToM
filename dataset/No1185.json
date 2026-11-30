@@ -1,0 +1,641 @@
+{
+  "id": 1185,
+  "pattern": "3->5->4->3",
+  "topic": "交通、地図",
+  "subtopics": [
+    "バス、タクシー",
+    "フェリー、港",
+    "車、高速道路",
+    "鉄道、列車、駅",
+    "飛行機、空港"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきとも（男性）",
+    "ひろふみ（男性）",
+    "たかなり（男性）",
+    "すずね（女性）",
+    "ふみか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきとも",
+        "すずね",
+        "ひろふみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たかなり",
+          "ふみか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきとも",
+        "すずね",
+        "たかなり",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかなり"
+        ]
+      },
+      "members": [
+        "あきとも",
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきとも"
+        ]
+      },
+      "members": [
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきとも（男性）",
+      "text": "最近旅行が趣味で、フェリーで四国に行ったんだ。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "すずね（女性）",
+      "text": "いいね！私も旅行好き。何したの？",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきとも（男性）",
+      "text": "うどんを食べにいったよ！美味しかった。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろふみ（男性）",
+      "text": "いいな。僕も今一番行きたいところは四国かも。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "すずね（女性）",
+      "text": "何が一番したいの？",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろふみ（男性）",
+      "text": "僕もうどんを食べたい。グルメが趣味でさ。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "すずね（女性）",
+      "text": "いいね。フェリーの移動って大変だった？",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あきとも（男性）",
+      "text": "快適だったよ。着くの早かったし。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうなんだ、フェリー乗ってみたいな。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきとも（男性）",
+      "text": "結構便利だったよ！",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "すずね（女性）",
+      "text": "私、船酔いしやすいから心配だな。",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろふみ（男性）",
+      "text": "なる人は大変だね！",
+      "subtopic": "フェリー、港",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかなり（男性）",
+      "text": "ごめん、ご飯食べてた。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ふみか（女性）",
+      "text": "私も！遅くなっちゃった。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろふみ（男性）",
+      "text": "やっほ！今旅行の話してたよ。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかなり（男性）",
+      "text": "そうなんだ。旅行なら最近車で金沢に行ったよ。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ふみか（女性）",
+      "text": "私も一緒に行ったんだ。楽しかったよ。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "すずね（女性）",
+      "text": "へえ。車で何時間くらいかかった？",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかなり（男性）",
+      "text": "高速で2時間くらいかな？",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ふみか（女性）",
+      "text": "車の運転好きだから楽しかったよ！",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あきとも（男性）",
+      "text": "いいなー。僕も運転好きだから行きたいな。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひろふみ（男性）",
+      "text": "運転、疲れなかった？",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかなり（男性）",
+      "text": "全然好きだから大丈夫だったよ！",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ふみか（女性）",
+      "text": "交代してたし楽だったよ！",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうなんだ。僕も車でどっか行きたいな。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかなり（男性）",
+      "text": "いいね。ちょっと電話してくるね。",
+      "subtopic": "車、高速道路",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あきとも（男性）",
+      "text": "いってらっしゃい！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ふみか（女性）",
+      "text": "誰か他の所に旅行行ったりしてないの？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "すずね（女性）",
+      "text": "私、電車で福岡まで行ったよ！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ふみか（女性）",
+      "text": "そうなんだ！何が目的だったの？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "すずね（女性）",
+      "text": "水炊き好きだから、本場の食べたかったんだよね。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろふみ（男性）",
+      "text": "水炊き美味しいよね！僕一番好きかも。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あきとも（男性）",
+      "text": "いいな。福岡ご飯美味しいから大好き。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "すずね（女性）",
+      "text": "ほんとに美味しかったよ！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ふみか（女性）",
+      "text": "私も電車でどっか行きたいな。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろふみ（男性）",
+      "text": "電車だと遠くに行けるからいいよね。電車旅大好き。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あきとも（男性）",
+      "text": "みんなで旅行したくなってくるね！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "すずね（女性）",
+      "text": "機会あったら行きたいね！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あきとも（男性）",
+      "text": "ちょっと調べなきゃいけないことあるから行ってくるね！",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろふみ（男性）",
+      "text": "いってらっしゃい！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "すずね（女性）",
+      "text": "みんなは飛行機で旅したりしないの？",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ふみか（女性）",
+      "text": "私、飛行機でよく海外行ったりするよ！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "すずね（女性）",
+      "text": "最近どこ行ったの？",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ふみか（女性）",
+      "text": "インドネシアに行ったよ！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひろふみ（男性）",
+      "text": "何が美味しかった？",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "すずね（女性）",
+      "text": "飛行機で食べたドリアン！臭いけど美味しかったよ。",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ふみか（女性）",
+      "text": "いいな。まだ食べたことないや。食べてみたい！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひろふみ（男性）",
+      "text": "僕も。美味しいんだ。どんな味？",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "すずね（女性）",
+      "text": "カスタードみたいな味だよ！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろふみ（男性）",
+      "text": "興味深いな。ドリアン人生で一回は食べてみたい！",
+      "subtopic": "飛行機、空港",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ふみかは、あきともが四国へうどんを食べに行ったと思っているか。",
+      "correct_answer": "ふみかは、あきともが四国へうどんを食べに行ったことを知らない。",
+      "wrong_answer": "あきともは四国へうどんを食べに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あきともは、あきともが四国へうどんを食べに行ったと思っているか。",
+      "correct_answer": "あきともは、あきともが四国へうどんを食べに行ったと思っている。",
+      "wrong_answer": "あきともは、あきともが四国へうどんを食べに行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ふみかは、ひろふみの趣味がグルメであると思っているか。",
+      "correct_answer": "ふみかは、ひろふみの趣味がグルメであることを知らない。",
+      "wrong_answer": "ひろふみの趣味はグルメである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひろふみは、ひろふみの趣味がグルメであると思っているか。",
+      "correct_answer": "ひろふみは、ひろふみの趣味がグルメであると思っている。",
+      "wrong_answer": "ひろふみは、ひろふみの趣味がグルメであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかなりは、すずねが電車で福岡まで行ったと思っているか。",
+      "correct_answer": "たかなりは、すずねが電車で福岡まで行ったことを知らない。",
+      "wrong_answer": "すずねは電車で福岡まで行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ふみかは、すずねが電車で福岡まで行ったと思っているか。",
+      "correct_answer": "ふみかは、すずねが電車で福岡まで行ったと思っている。",
+      "wrong_answer": "ふみかは、すずねが電車で福岡まで行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきともは、ふみかが最近インドネシアに行ったと思っているか。",
+      "correct_answer": "あきともは、ふみかが最近インドネシアに行ったことを知らない。",
+      "wrong_answer": "ふみかは最近インドネシアに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たかなりは、ふみかが最近インドネシアに行ったと思っているか。",
+      "correct_answer": "たかなりは、ふみかが最近インドネシアに行ったことを知らない。",
+      "wrong_answer": "たかなりは、ふみかが最近インドネシアに行ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきともは、すずねが飛行機でドリアンを食べたと思っているか。",
+      "correct_answer": "あきともは、すずねが飛行機でドリアンを食べたことを知らない。",
+      "wrong_answer": "すずねは飛行機でドリアンを食べた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ふみかは、すずねが飛行機でドリアンを食べたと思っているか。",
+      "correct_answer": "ふみかは、すずねが飛行機でドリアンを食べたと思っている。",
+      "wrong_answer": "ふみかは、すずねが飛行機でドリアンを食べたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきともはうどんを食べにどこへ行ったか。",
+        "answer": "あきともは四国へうどんを食べに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろふみの趣味は何か。",
+        "answer": "ひろふみの趣味はグルメである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "すずねは福岡まで何で行ったのか。",
+        "answer": "すずねは電車で福岡まで行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ふみかが最近行ったとこはどこか。",
+        "answer": "ふみかは最近インドネシアに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "すずねが飛行機で食べたものは何か。",
+        "answer": "すずねは飛行機でドリアンを食べた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきともはうどんを食べにどこへ行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろふみの趣味は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "すずねは福岡まで何で行ったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきとも",
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ふみかが最近行ったとこはどこか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "すずねが飛行機で食べたものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずね",
+        "ひろふみ",
+        "ふみか"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": 972,
+  "pattern": "2->4->3->2",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "まさこ（女性）",
+    "としろう（男性）",
+    "ゆうぞう（男性）",
+    "かずゆき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずゆき",
+          "としろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずゆき",
+        "としろう",
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まさこ"
+        ]
+      },
+      "members": [
+        "かずゆき",
+        "としろう",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ゆうぞう"
+        ]
+      },
+      "members": [
+        "かずゆき",
+        "としろう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ゆうぞう（男性）",
+      "text": "なあ、まさこって、クレジットカード何枚持ってる？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まさこ（女性）",
+      "text": "えっ、私は１枚だけだよ。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ゆうぞう（男性）",
+      "text": "１枚は少なくないか？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まさこ（女性）",
+      "text": "そんなことないよ。普通だよ。そう言うゆうぞうは何枚持っているの？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ゆうぞう（男性）",
+      "text": "俺は、５枚。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まさこ（女性）",
+      "text": "えっ、多くない！",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ゆうぞう（男性）",
+      "text": "色々とキャンペーンとかがある度にカード作ってたら増えちゃって。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まさこ（女性）",
+      "text": "５枚とも使っているの？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ゆうぞう（男性）",
+      "text": "メインで使っているのは２枚だな。店頭用とネットショッピング用。でも、特定のお店で使うとポイントが溜まるカードとかもあるから、そういった所ではそれ専用のカードを使う事にしている。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まさこ（女性）",
+      "text": "細かくカードを使い分けていると、なかなかポイント溜まらないんじゃない？",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ゆうぞう（男性）",
+      "text": "まあ、時間はかかるわな。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まさこ（女性）",
+      "text": "私はそれが嫌で、一枚のカードにして、ポイントが溜まりやすい様にしているんだ。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ゆうぞう（男性）",
+      "text": "そう言う考え方もあるか。",
+      "subtopic": "クレジットカード",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "としろう（男性）",
+      "text": "よう、何してるんだ？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずゆき（男性）",
+      "text": "二人ともおはよう。今日も良い天気だね。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "まさこ（女性）",
+      "text": "としろう、かずゆき、おはよう。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ゆうぞう（男性）",
+      "text": "なあ、二人はクレジットカードって何枚もってる？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "としろう（男性）",
+      "text": "なんだよ。藪から棒に。まあ良いけどさ。俺は、今は、VisaとMastercardの２枚だな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かずゆき（男性）",
+      "text": "俺はデビットカード１枚だけだよ。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさこ（女性）",
+      "text": "デビットカードって何だっけ？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずゆき（男性）",
+      "text": "クレジットカードと違って、使った際に直接、口座からお金が引き落とされるんだ。だから、口座にお金を入れておかなければ使い過ぎる事もないし、安心。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まさこ（女性）",
+      "text": "そうなんだ。安心できるなら、良いよね。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ゆうぞう（男性）",
+      "text": "でも、デビットカードだと、ETCカード作れないだろう。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずゆき（男性）",
+      "text": "俺、車持っていないから関係ないよ。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "としろう（男性）",
+      "text": "ただ、スキミングとかの不正使用のリスクは、クレジットカードでもデビットカードでも一緒だから、その点は気を付けないとな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まさこ（女性）",
+      "text": "あれ、何か呼ばれている見たいだから、ちょっと行ってくる。皆、またね。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ゆうぞう（男性）",
+      "text": "おう、またな！そう言えば、としろう、さっき、VisaとMastercardの２枚持ちって言っていたけど、それはどうして？今なら、VisaかMastercardのどちらか一種類しか使えない所なんて滅多にないと思うけど。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "としろう（男性）",
+      "text": "実際はVisaとMastercardと言うよりは、電子決済の方式で使い分けている感じだな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ゆうぞう（男性）",
+      "text": "どうゆうこと？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "としろう（男性）",
+      "text": "ほら、クレジットカードの電子決済ってさ、iDとQUICPayの２種類があるじゃんか。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ゆうぞう（男性）",
+      "text": "あるね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "としろう（男性）",
+      "text": "それで、１枚のクレジットカードだと、どちらか一方にしか、紐づかないだろ。でも、iDとQUICPayの片方しか使えない所もまだ結構あるから、どちらの方式でも決済出来るようにクレジットカードを２枚持ちにしているんだ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずゆき（男性）",
+      "text": "確かに、現金を持ち歩いていないと決済機能使えないと困るもんね。俺も、困らない様に色々な決済方式に対応できるようにしているよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆうぞう（男性）",
+      "text": "でも、かずゆきはデビットカード１枚だろ、iDとQUICPayのどちらか片方しか使えないんじゃないの？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずゆき（男性）",
+      "text": "そうだね。iDしか使えないよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "としろう（男性）",
+      "text": "それじゃ、困るだろう。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずゆき（男性）",
+      "text": "だから、代わりにSuicaやPayPayとカードを紐づけて、支払い方法の選択肢を広げているんだよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "としろう（男性）",
+      "text": "なるほど、それなら確かに支払い方式の選択肢を増やせるし、いちいちチャージする手間も省けるな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ゆうぞう（男性）",
+      "text": "あ、俺、今朝の点検担当だったから、そろそろ行くわ。また後でな。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "としろう（男性）",
+      "text": "またあとで。そういえば、かずゆき、WAONは使っているのか？",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずゆき（男性）",
+      "text": "勿論、使っているよ。イオンに行くことも多いからね。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "としろう（男性）",
+      "text": "でも、WAONは銀行口座と紐づけ出来ないから、面倒だろう。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずゆき（男性）",
+      "text": "そんなことないよ。紐づけられるよ。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "としろう（男性）",
+      "text": "って事は、イオン銀行を使っているのか？確かに、イオン銀行なら紐づけ出来るけど、俺、イオン銀行に口座を持っていないからな。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずゆき（男性）",
+      "text": "俺も、イオン銀行に口座を持っていないよ。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "としろう（男性）",
+      "text": "それじゃ、紐づけ出来ないだろう。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずゆき（男性）",
+      "text": "そんなことないよ。他行でもiAEONアプリに銀行口座を登録してAEON Pay残高へチャージして支払うようにすれば、実質的に他行からWAONへチャージした様に使えるんだよ。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "としろう（男性）",
+      "text": "そうなのか？それは、知らなかったな。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずゆき（男性）",
+      "text": "AEON PayとWAONが統合したのって、割と最近だからね。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "としろう（男性）",
+      "text": "俺、通常のWAONしか使った事が無かったから、いちいち現金でチャージするのが面倒で最近はWAONを使ってなかったんだよ。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずゆき（男性）",
+      "text": "AEON Payへの登録もそんなに面倒では無いし、お勧めだよ。",
+      "subtopic": "WAON",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "としろう（男性）",
+      "text": "それじゃ、俺も今度試してみようかな。",
+      "subtopic": "WAON",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "としろうは、ゆうぞうがクレジットカードを５枚持っていると思っているか。",
+      "correct_answer": "としろうは、ゆうぞうがクレジットカードを５枚持っていることを知らない。",
+      "wrong_answer": "ゆうぞうはクレジットカードを５枚持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "まさこは、ゆうぞうがクレジットカードを５枚持っていると思っているか。",
+      "correct_answer": "まさこは、ゆうぞうがクレジットカードを５枚持っていると思っている。",
+      "wrong_answer": "まさこは、ゆうぞうがクレジットカードを５枚持っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "としろうは、カードを使い分けているとポイントが中々溜まらないのではと、まさこが考えたと思っているか。",
+      "correct_answer": "としろうは、カードを使い分けているとポイントが中々溜まらないのではと、まさこが思ったことを知らない。",
+      "wrong_answer": "まさこは、カードを使い分けていると、ポイントが中々溜まらないのではと思った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まさこは、カードを使い分けているとポイントが中々溜まらないのではと、まさこが考えたと思っているか。",
+      "correct_answer": "まさこは、カードを使い分けているとポイントが中々溜まらないのではと、まさこが思ったと思っている。",
+      "wrong_answer": "まさこは、カードを使い分けているとポイントが中々溜まらないのではと、まさこが思ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まさこは、かずゆきがデビットカードでiDしか使えないと思っているか。",
+      "correct_answer": "まさこは、かずゆきがデビットカードでiDしか使えないことを知らない。",
+      "wrong_answer": "かずゆきはデビットカードでiDしか使えない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずゆきは、かずゆきがデビットカードでiDしか使えないと思っているか。",
+      "correct_answer": "かずゆきは、かずゆきがデビットカードでiDしか使えないと思っている。",
+      "wrong_answer": "かずゆきは、かずゆきがデビットカードでiDしか使えないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まさこは、かずゆきがイオンに行くことが多いからWAONを使っていると思っているか。",
+      "correct_answer": "まさこは、かずゆきがイオンに行くことが多いからWAONを使っていることを知らない。",
+      "wrong_answer": "かずゆきはイオンに行くことが多いので、WAONを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ゆうぞうは、かずゆきがイオンに行くことが多いからWAONを使っていると思っているか。",
+      "correct_answer": "ゆうぞうは、かずゆきがイオンに行くことが多いからWAONを使っていることを知らない。",
+      "wrong_answer": "ゆうぞうは、かずゆきがイオンに行くことが多いからWAONを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まさこは、かずゆきがAEON PayとWAONが統合したことを知っていると思っているか。",
+      "correct_answer": "まさこは、かずゆきがAEON PayとWAONが統合したことを知っていることを知らない。",
+      "wrong_answer": "かずゆきは、AEON PayとWAONが統合したことを知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆうぞうは、かずゆきがAEON PayとWAONが統合したことを知っていると思っているか。",
+      "correct_answer": "ゆうぞうは、かずゆきがAEON PayとWAONが統合したことを知っていることを知らない。",
+      "wrong_answer": "ゆうぞうは、かずゆきがAEON PayとWAONが統合したことを知っていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ゆうぞうはクレジットカードを何枚持っているか。",
+        "answer": "ゆうぞうはクレジットカードを５枚持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まさこは、何を使い分けていると、ポイントが中々溜まらないのではと思ったか。",
+        "answer": "まさこは、カードを使い分けていると、ポイントが中々溜まらないのではと思った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずゆきはデビットカードでどの電子マネーしか使えないか。",
+        "answer": "かずゆきはデビットカードでiDしか使えない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずゆきはどこに行くことが多いので、WAONを使っているか。",
+        "answer": "かずゆきはイオンに行くことが多いので、WAONを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずゆきは、何とWAONが統合したことを知っているか。",
+        "answer": "かずゆきは、AEON PayとWAONが統合したことを知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ゆうぞうはクレジットカードを何枚持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まさこは、何を使い分けていると、ポイントが中々溜まらないのではと思ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさこ",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずゆきはデビットカードでどの電子マネーしか使えないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずゆきはどこに行くことが多いので、WAONを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずゆきは、何とWAONが統合したことを知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずゆき",
+        "としろう"
+      ]
+    }
+  ]
+}

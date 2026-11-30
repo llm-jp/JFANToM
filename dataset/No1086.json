@@ -1,0 +1,633 @@
+{
+  "id": 1086,
+  "pattern": "2->3->4->3",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ますみ（女性）",
+    "ちかこ（女性）",
+    "かずよし（男性）",
+    "ちえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずよし",
+        "ますみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ちえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずよし",
+        "ちえ",
+        "ますみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ちかこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずよし",
+        "ちえ",
+        "ちかこ",
+        "ますみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずよし"
+        ]
+      },
+      "members": [
+        "ちえ",
+        "ちかこ",
+        "ますみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずよし（男性）",
+      "text": "最近パソコン買い替えようと思ってるんだけどさ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ますみ（女性）",
+      "text": "いいね。Windows？それともMac？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずよし（男性）",
+      "text": "それで迷ってるんだよね。今まではWindows使ってたんだけどさ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ますみ（女性）",
+      "text": "私Mac使ってるけど、最初は操作ちょっと戸惑ったかも。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かずよし（男性）",
+      "text": "やっぱそうなんだ。キーの位置とか違うもんな。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ますみ（女性）",
+      "text": "ショートカットも微妙に違うしね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずよし（男性）",
+      "text": "でも見た目とか動作はMacの方が良さそうなイメージあるんだよな。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ますみ（女性）",
+      "text": "わかる。Mac、かっこいいもんね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずよし（男性）",
+      "text": "でも、仕事で使うならWindowsの方が無難かなってのもあって。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ますみ（女性）",
+      "text": "Windowsしか対応してないソフトとかまだまだ多いもんね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずよし（男性）",
+      "text": "そうなんだよね。うーん、やっぱり迷うわ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ますみ（女性）",
+      "text": "安い買い物じゃないからね。納得いくまで悩んだ方がいいよ。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ちえ（女性）",
+      "text": "おつかれー。何の話してたー？",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずよし（男性）",
+      "text": "パソコンのOSどうするか問題について話してた。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ちえ（女性）",
+      "text": "買い替えの時、みんな一度は悩むやつね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ますみ（女性）",
+      "text": "パソコンと言えばさ、今ってOfficeもサブスクが主流になってるの、ちょっとびっくりした。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずよし（男性）",
+      "text": "Microsoft365ってやつだよね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ちえ（女性）",
+      "text": "昔は買い切りって選択肢しかなかったもんね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かずよし（男性）",
+      "text": "だよな。CDとかでインストールしてた記憶あるわ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ますみ（女性）",
+      "text": "プロダクトキー入力してさ。あれ、めんどくさかったよね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ちえ（女性）",
+      "text": "わかるわかる。サブスクは常に最新版使えるし、データをクラウド共有できるのも便利だよね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずよし（男性）",
+      "text": "たしかに。前はUSBに保存してってやってたもんね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ますみ（女性）",
+      "text": "保存したUSB家に忘れて、詰んだ！みたいなことあったな。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちえ（女性）",
+      "text": "それ私もやったことある。懐かしい！",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かずよし（男性）",
+      "text": "最近AIも搭載されたらしいし、どんどん便利になっていくね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちかこ（女性）",
+      "text": "お待たせ―！なになに何の話？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずよし（男性）",
+      "text": "便利な世の中になったなって話だよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちかこ（女性）",
+      "text": "たしかに！昔ってもっと不便なこと多かったもんね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ますみ（女性）",
+      "text": "ガラケーの時代とか思い出す。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ちえ（女性）",
+      "text": "文字打つのとかめっちゃ大変だったよね！",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ちかこ（女性）",
+      "text": "あのカチカチ入力、今もう無理かも。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずよし（男性）",
+      "text": "でもバッテリーはめっちゃ持ったよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ますみ（女性）",
+      "text": "それはたしかに。今は一日も持たないこともあるもんね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちかこ（女性）",
+      "text": "スマホは便利だけど、依存度も高くなったよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ちえ（女性）",
+      "text": "私、ないと生活できないレベル。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちかこ（女性）",
+      "text": "わかる。私、財布落とすより、スマホ落とす方が困るかも。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ますみ（女性）",
+      "text": "それね。今はなんでもスマホでできちゃうもんね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずよし（男性）",
+      "text": "ほんとだな。じゃあ、俺、そろそろ行くね！また明日～。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちえ（女性）",
+      "text": "かずよし、ばいばーい。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ちかこ（女性）",
+      "text": "そういえばさ、私、最近テレビ買い替えたの！",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ますみ（女性）",
+      "text": "お、いいね！どんなやつ？",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ちかこ（女性）",
+      "text": "ネット繋がるやつで、ネトフリとかアマプラとかそのまま見れる。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちえ（女性）",
+      "text": "最近そういうのが普通になってきたよね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ますみ（女性）",
+      "text": "リモコン一つで全部操作できるんだよね？便利そうでいいな。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ちかこ（女性）",
+      "text": "うん。前は別で機械つけてたからめっちゃ楽になったよ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ちえ（女性）",
+      "text": "音質とかも結構違う？",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ちかこ（女性）",
+      "text": "うん、スピーカーいいと全然違う。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ますみ（女性）",
+      "text": "いいね！映画とか見るの楽しそう。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちかこ（女性）",
+      "text": "なんか家での時間がちょっと充実した感じがする。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちえ（女性）",
+      "text": "わかる。家電で生活の質って結構変わるよね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ちかこは、かずよしが今まではWindowsのパソコンを使っていたと思っているか。",
+      "correct_answer": "ちかこは、かずよしが今まではWindowsのパソコンを使っていたことを知らない。",
+      "wrong_answer": "かずよしは、今まではWindowsのパソコンを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずよしは、かずよしが今まではWindowsのパソコンを使っていたと思っているか。",
+      "correct_answer": "かずよしは、かずよしが今まではWindowsのパソコンを使っていたと思っている。",
+      "wrong_answer": "かずよしは、かずよしが今まではWindowsのパソコンを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ちかこは、かずよしが見た目と動作はMacの方が良いと考えていると思っているか。",
+      "correct_answer": "ちかこは、かずよしが見た目と動作はMacの方が良いと考えていることを知らない。",
+      "wrong_answer": "かずよしは、見た目と動作はMacの方が良いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちえは、かずよしが見た目と動作はMacの方が良いと考えていると思っているか。",
+      "correct_answer": "ちえは、かずよしが見た目と動作はMacの方が良いと考えていることを知らない。",
+      "wrong_answer": "ちえは、かずよしが見た目と動作はMacの方が良いと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ちかこは、ますみがOfficeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じていると思っているか。",
+      "correct_answer": "ちかこは、ますみがOfficeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じていることを知らない。",
+      "wrong_answer": "ますみは、Officeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちえは、ますみがOfficeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じていると思っているか。",
+      "correct_answer": "ちえは、ますみがOfficeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じていると思っている。",
+      "wrong_answer": "ちえは、ますみがOfficeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ちかこは、ちえがデータを保存したUSBを家に忘れてしまったことがあると思っているか。",
+      "correct_answer": "ちかこは、ちえがデータを保存したUSBを家に忘れてしまったことがあることを知らない。",
+      "wrong_answer": "ちえは、データを保存したUSBを家に忘れてしまったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちえは、ちえがデータを保存したUSBを家に忘れてしまったことがあると思っているか。",
+      "correct_answer": "ちえは、ちえがデータを保存したUSBを家に忘れてしまったことがあると思っている。",
+      "wrong_answer": "ちえは、ちえがデータを保存したUSBを家に忘れてしまったことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずよしは、ちかこが最近買ったテレビがネトフリやアマプラをそのまま見ることができると思っているか。",
+      "correct_answer": "かずよしは、ちかこが最近買ったテレビがネトフリやアマプラをそのまま見ることができることを知らない。",
+      "wrong_answer": "ちかこが最近買ったテレビは、ネトフリやアマプラをそのまま見ることができる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ちかこは、ちかこが最近買ったテレビがネトフリやアマプラをそのまま見ることができると思っているか。",
+      "correct_answer": "ちかこは、ちかこが最近買ったテレビがネトフリやアマプラをそのまま見ることができると思っている。",
+      "wrong_answer": "ちかこは、ちかこが最近買ったテレビがネトフリやアマプラをそのまま見ることができることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずよしは、今まではどのOSのパソコンを使っていたか。",
+        "answer": "かずよしは、今まではWindowsのパソコンを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずよしは、見た目と何がMacの方が良いと考えているか。",
+        "answer": "かずよしは、見た目と動作はMacの方が良いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ますみは、Officeをインストールするときに何を入力するのが面倒くさかったと感じているか。",
+        "answer": "ますみは、Officeをインストールするときにプロダクトキーを入力するのが面倒くさかったと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ちえ",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ちえは、データを保存した何を家に忘れてしまったことがあるのか。",
+        "answer": "ちえは、データを保存したUSBを家に忘れてしまったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ちえ",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ちかこが最近買ったテレビは、ネトフリや何をそのまま見ることができるのか。",
+        "answer": "ちかこが最近買ったテレビは、ネトフリやアマプラをそのまま見ることができる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえ",
+        "ちかこ",
+        "ますみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずよしは、今まではどのOSのパソコンを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずよしは、見た目と何がMacの方が良いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ますみは、Officeをインストールするときに何を入力するのが面倒くさかったと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ちえ",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ちえは、データを保存した何を家に忘れてしまったことがあるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずよし",
+        "ちえ",
+        "ますみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ちかこが最近買ったテレビは、ネトフリや何をそのまま見ることができるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえ",
+        "ちかこ",
+        "ますみ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "id": 1156,
+  "pattern": "2->4->2->4",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "きえ（女性）",
+    "りか（女性）",
+    "たけとし（男性）",
+    "ななほ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きえ",
+        "りか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たけとし",
+          "ななほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きえ",
+        "たけとし",
+        "ななほ",
+        "りか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "きえ",
+          "ななほ"
+        ]
+      },
+      "members": [
+        "たけとし",
+        "りか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "きえ",
+          "ななほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きえ",
+        "たけとし",
+        "ななほ",
+        "りか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きえ（女性）",
+      "text": "りかが最初に使った、携帯のキャリアって何？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りか（女性）",
+      "text": "私は、ドコモかな。最初の10年くらい使ってたよ。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きえ（女性）",
+      "text": "へー、そうなんだ。私、ドコモは使ったことないけど、わりと最初にできたキャリアだよね？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りか（女性）",
+      "text": "そうそう。私、両親と一緒に当初その携帯持ったんだよねー。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きえ（女性）",
+      "text": "そっかー。私は最初、auだったんだ。でも今は、格安のUQモバイル。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りか（女性）",
+      "text": "ほんと？私も今は、UQモバイルだよー。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きえ（女性）",
+      "text": "一緒なんだね！ちなみに格安ありがたいけどさ、地下とかちょっとつながりにくいよね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りか（女性）",
+      "text": "だねー。電波はやっぱドコモやauのほうが、まだまだいいかもね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きえ（女性）",
+      "text": "そうだね。ドコモっていうとさ、ｄポイントが貯まりやすかったよね！",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りか（女性）",
+      "text": "うんうん。私、今もｄポイント貯めてるよー。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きえ（女性）",
+      "text": "へー、そうなんだ。私もう使ってないかな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りか（女性）",
+      "text": "そっか。私いつも駅前のドトールに行くから、ｄポイント使ってるんだよね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きえ（女性）",
+      "text": "なるほど。ドトール、美味しいもんね！",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たけとし（男性）",
+      "text": "おつかれー。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ななほ（女性）",
+      "text": "ふたり、仕事早く終わったんだね！",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きえ（女性）",
+      "text": "お疲れさま！ねぇ、ふたりって一番最初の携帯って、どのキャリアだった？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ななほ（女性）",
+      "text": "私ね、ソフトバンクだったよー。今もそう。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "りか（女性）",
+      "text": "ソフトバンクってさ、あのお父さん犬がいい味だしてるよね！",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たけとし（男性）",
+      "text": "俺もソフトバンクのCM好き！俺も当初、ソフトバンクだったんだけど、加入時にお父さん犬のトートもらった。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きえ（女性）",
+      "text": "いいなぁ。私もそれ欲しかったかも。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ななほ（女性）",
+      "text": "私はね、加入したときにお父さん犬ストラップもらったよー。ポイント貯めて、湯飲みも交換した。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りか（女性）",
+      "text": "そうなの？ソフトバンクのCMって、愛着わくものが多いよねー。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たけとし（男性）",
+      "text": "そうそう。ちなみにさ、あのお父さん犬の声って、北王子欣也だって知ってた？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "きえ（女性）",
+      "text": "そうなの？イメージ違うから、全然気づかなかったよ！",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ななほ（女性）",
+      "text": "だよねー。私知ってたけど気づきにくいよね。ごめん、ちょっとお手洗いに。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きえ（女性）",
+      "text": "私もななほと行ってくるー。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たけとし（男性）",
+      "text": "オッケー。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りか（女性）",
+      "text": "ちなみに今はどのキャリア使ってるの？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たけとし（男性）",
+      "text": "俺ね、auだよ。2年前に乗り換えた。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りか（女性）",
+      "text": "そうなんだねー。auもさ、CMおもしろいよね！",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たけとし（男性）",
+      "text": "三太郎だよな？俺、三太郎の中だと、浦島太郎がいいな。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りか（女性）",
+      "text": "私はね、桃太郎かなー。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たけとし（男性）",
+      "text": "かぐや姫と夫婦っていう設定も、おもしろいよな！",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りか（女性）",
+      "text": "ねー、役者さんたちもぴったりだし。私、そのCM動画ずっと見てたりするよー。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たけとし（男性）",
+      "text": "続けてみるとより面白そうだな！俺も見てみようかな。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りか（女性）",
+      "text": "ちなみにどうしてauに乗り換えたの？",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たけとし（男性）",
+      "text": "俺、結婚しただろ？だから、奥さんと同じauにすることにしたんだ。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りか（女性）",
+      "text": "へー、そうだったんだね。やっぱ家族で一緒がお得だしね！",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たけとし（男性）",
+      "text": "そうそう。それに乗り換えキャンペーンもあって、お得だったんだ。",
+      "subtopic": "au",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きえ（女性）",
+      "text": "ただいまー。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ななほ（女性）",
+      "text": "トイレ、思ったより空いてた。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りか（女性）",
+      "text": "よかったねー。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たけとし（男性）",
+      "text": "ちなみにさ、ワイモバイルって誰か使ったことある？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きえ（女性）",
+      "text": "私は、2年前くらいに検討はしたけど、使ってないなぁ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ななほ（女性）",
+      "text": "私の父が、ワイモバイル使ってるよ！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たけとし（男性）",
+      "text": "へー、そうなんだ。りかは？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りか（女性）",
+      "text": "私、今は違うんだけど、1年間くらいワイモバイル使ってたことある。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たけとし（男性）",
+      "text": "そっか。1年だけだったんだー。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りか（女性）",
+      "text": "そうね。私何度か乗り換えてるんだけど、格安ではワイモバイルが出始めだったからさ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たけとし（男性）",
+      "text": "そっか。で、使いやすかった？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りか（女性）",
+      "text": "うん。安かったし、つながりやすかったと思う。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "たけとし（男性）",
+      "text": "そうなんだなー。俺、いずれは格安スマホに切り替えたいから、今、いろいろ調べてんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ななほは、りかが最初に使った携帯のキャリアがドコモであると思っているか。",
+      "correct_answer": "ななほは、りかが最初に使った携帯のキャリアがドコモであることを知らない。",
+      "wrong_answer": "りかが最初に使った携帯のキャリアはドコモである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きえは、りかが最初に使った携帯のキャリアがドコモであると思っているか。",
+      "correct_answer": "きえは、りかが最初に使った携帯のキャリアがドコモであると思っている。",
+      "wrong_answer": "きえは、りかが最初に使った携帯のキャリアがドコモであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ななほは、りかがいつも駅前のドトールに行くと思っているか。",
+      "correct_answer": "ななほは、りかがいつも駅前のドトールに行くことを知らない。",
+      "wrong_answer": "りかはいつも駅前のドトールに行く。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たけとしは、りかがいつも駅前のドトールに行くと思っているか。",
+      "correct_answer": "たけとしは、りかがいつも駅前のドトールに行くことを知らない。",
+      "wrong_answer": "たけとしは、りかがいつも駅前のドトールに行くと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ななほは、たけとしがauに2年前に乗り換えたと思っているか。",
+      "correct_answer": "ななほは、たけとしがauに2年前に乗り換えたことを知らない。",
+      "wrong_answer": "たけとしはauに2年前に乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きえは、たけとしがauに2年前に乗り換えたと思っているか。",
+      "correct_answer": "きえは、たけとしがauに2年前に乗り換えたことを知らない。",
+      "wrong_answer": "きえは、たけとしがauに2年前に乗り換えたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ななほは、りかが三太郎の中だと、桃太郎がいいと考えていると思っているか。",
+      "correct_answer": "ななほは、りかが三太郎の中だと、桃太郎がいいと考えていることを知らない。",
+      "wrong_answer": "りかは三太郎の中だと、桃太郎がいいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たけとしは、りかが三太郎の中だと、桃太郎がいいと考えていると思っているか。",
+      "correct_answer": "たけとしは、りかが三太郎の中だと、桃太郎がいいと考えていると思っている。",
+      "wrong_answer": "たけとしは、りかが三太郎の中だと、桃太郎がいいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ななほは、たけとしが奥さんと同じauにすることにしたと思っているか。",
+      "correct_answer": "ななほは、たけとしが奥さんと同じauにすることにしたことを知らない。",
+      "wrong_answer": "たけとしは奥さんと同じauにすることにした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たけとしは、たけとしが奥さんと同じauにすることにしたと思っているか。",
+      "correct_answer": "たけとしは、たけとしが奥さんと同じauにすることにしたと思っている。",
+      "wrong_answer": "たけとしは、たけとしが奥さんと同じauにすることにしたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りかが最初に使った携帯のキャリアは何か。",
+        "answer": "りかが最初に使った携帯のキャリアはドコモである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りかはいつも駅前のどこに行くか。",
+        "answer": "りかはいつも駅前のドトールに行く。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たけとしはauに何年前に乗り換えたか。",
+        "answer": "たけとしはauに2年前に乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りかは三太郎の中だと、誰がいいと考えているか。",
+        "answer": "りかは三太郎の中だと、桃太郎がいいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たけとしは誰と同じauにすることにしたか。",
+        "answer": "たけとしは奥さんと同じauにすることにした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りかが最初に使った携帯のキャリアは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りかはいつも駅前のどこに行くか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たけとしはauに何年前に乗り換えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りかは三太郎の中だと、誰がいいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たけとしは誰と同じauにすることにしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "りか"
+      ]
+    }
+  ]
+}

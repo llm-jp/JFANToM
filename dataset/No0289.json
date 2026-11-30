@@ -1,0 +1,606 @@
+{
+  "id": 289,
+  "pattern": "3->4",
+  "topic": "株と経済",
+  "subtopics": [
+    "外国為替、FX",
+    "株式",
+    "経済、景気",
+    "資産運用、投資信託、NISA"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たかつぐ（男性）",
+    "えいじ（男性）",
+    "あやたか（男性）",
+    "けいいち（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たかつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あやたか",
+        "えいじ",
+        "けいいち",
+        "たかつぐ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あやたか（男性）",
+      "text": "NISA口座作ったんだけど、これ、何買うのが正解？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "えいじ（男性）",
+      "text": "つみたて投資枠なら、無難にオルカンがいいんじゃない？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あやたか（男性）",
+      "text": "オルカン？なにそれ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "えいじ（男性）",
+      "text": "オールカントリーの略称。投資信託の商品だね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "けいいち（男性）",
+      "text": "世界中の銘柄に一気に投資できるってやつだね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あやたか（男性）",
+      "text": "へー、そんなのがあるのか。けいいちのおすすめもそれ？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "けいいち（男性）",
+      "text": "俺は、オルカンよりS&P500の方が好きかな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あやたか（男性）",
+      "text": "それはなに？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けいいち（男性）",
+      "text": "簡単に言うとアメリカの株式指数に連動する投資信託ってこと。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あやたか（男性）",
+      "text": "なるほど、アメリカか。2人は毎月どのくらい買ってるの？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えいじ（男性）",
+      "text": "毎月10万かな。けいいちは？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいいち（男性）",
+      "text": "俺は年初に一括で投資して、あとは放置。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あやたか（男性）",
+      "text": "2人ともすごいな。俺は月3万くらいが限界かな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えいじ（男性）",
+      "text": "つみたて枠は長期保有が前提だから、無理のない金額でやるのがいいよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あやたか（男性）",
+      "text": "なるほど。参考になるよ。NISA以外にもなにか資産運用してる？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えいじ（男性）",
+      "text": "うーん、マンション経営かな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "けいいち（男性）",
+      "text": "え、そうなの？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えいじ（男性）",
+      "text": "親から相続してさ、これがいろいろ大変なのよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あやたか（男性）",
+      "text": "ちょっと想像つかないわ。けいいちはどうなの？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "けいいち（男性）",
+      "text": "暗号資産とかかな。実は結構昔から持ってるんだよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "えいじ（男性）",
+      "text": "へー、じゃあ、今利益すごいんじゃない？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けいいち（男性）",
+      "text": "利益はめっちゃ出てるんだけど、その分税金がえぐいから、売却できずにいるよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あやたか（男性）",
+      "text": "ちょっとスケールが違いすぎて、全然参考にならないわ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "えいじ（男性）",
+      "text": "あはは。でもこういう話ってする機会ないから、なかなか新鮮だわ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "けいいち（男性）",
+      "text": "たしかに。お金の話はタブーって雰囲気、まだあるよな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかつぐ（男性）",
+      "text": "おーい、みんなでなんの話してるの？",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あやたか（男性）",
+      "text": "あ、たかつぐ！みんなでお金の話してたんだよ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかつぐ（男性）",
+      "text": "お金の話か。最近、景気いいもんな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えいじ（男性）",
+      "text": "首相が変わってから、日経平均の上がり方とかすごいよな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "けいいち（男性）",
+      "text": "金とかプラチナとかの価格もすごいよね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あやたか（男性）",
+      "text": "でもさ、景気の良さって俺は全然実感ないんだけど。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかつぐ（男性）",
+      "text": "たしかにな。給料は少し上がったけど、物価も上がりすぎって感じ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けいいち（男性）",
+      "text": "実質賃金マイナスってよくニュースでもやってるよね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "えいじ（男性）",
+      "text": "スーパーとかコンビニ行くと実感するよな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あやたか（男性）",
+      "text": "わかる！ちょっとしか買ってないのに、こんな値段する？ってなるときある！",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかつぐ（男性）",
+      "text": "コンビニがまたおにぎり値上げするってのもみたな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "けいいち（男性）",
+      "text": "まじか。いくらになるの？",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかつぐ（男性）",
+      "text": "230円とか。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えいじ（男性）",
+      "text": "え、高っ！高級おにぎりじゃん。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あやたか（男性）",
+      "text": "食品の消費税0％が議論されてるみたいだけど、実現するのかな？",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいいち（男性）",
+      "text": "うーん、どうだろうな。財源の問題があるから簡単じゃなさそう。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかつぐ（男性）",
+      "text": "消費税って国の大きな収入源って聞くもんね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あやたか（男性）",
+      "text": "でも食品だけでも下げたら、かなり楽になる気がするな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "えいじ（男性）",
+      "text": "たださ、税率下げても企業が値段下げるかは別問題じゃない？",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "けいいち（男性）",
+      "text": "たしかに。原材料費も物流費も高いままだろうしね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たかつぐ（男性）",
+      "text": "結局さ、数字上の景気と体感は違うってことだな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あやたか（男性）",
+      "text": "本当だね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "えいじ（男性）",
+      "text": "でもさ、前の首相の時より、雰囲気は明るい気がするな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けいいち（男性）",
+      "text": "あー、わかる。なにかやってくれそうな感じがあるよね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかつぐ（男性）",
+      "text": "庶民にもわかるような形で景気回復お願いします！って感じだな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかつぐは、あやたかがNISA口座を作ったと思っているか。",
+      "correct_answer": "たかつぐは、あやたかがNISA口座を作ったことを知らない。",
+      "wrong_answer": "あやたかは、NISA口座を作った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいいちは、あやたかがNISA口座を作ったと思っているか。",
+      "correct_answer": "けいいちは、あやたかがNISA口座を作ったと思っている。",
+      "wrong_answer": "けいいちは、あやたかがNISA口座を作ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかつぐは、けいいちがNISA口座で買う商品はオルカンよりS&P500の方が好きだと思っているか。",
+      "correct_answer": "たかつぐは、けいいちがNISA口座で買う商品はオルカンよりS&P500の方が好きなことを知らない。",
+      "wrong_answer": "けいいちは、NISA口座で買う商品はオルカンよりS&P500の方が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えいじは、けいいちがNISA口座で買う商品はオルカンよりS&P500の方が好きだと思っているか。",
+      "correct_answer": "えいじは、けいいちがNISA口座で買う商品はオルカンよりS&P500の方が好きなと思っている。",
+      "wrong_answer": "えいじは、けいいちがNISA口座で買う商品はオルカンよりS&P500の方が好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかつぐは、えいじがNISA口座で毎月10万円分の商品を買っていると思っているか。",
+      "correct_answer": "たかつぐは、えいじがNISA口座で毎月10万円分の商品を買っていることを知らない。",
+      "wrong_answer": "えいじは、NISA口座で毎月10万円分の商品を買っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "けいいちは、えいじがNISA口座で毎月10万円分の商品を買っていると思っているか。",
+      "correct_answer": "けいいちは、えいじがNISA口座で毎月10万円分の商品を買っていると思っている。",
+      "wrong_answer": "けいいちは、えいじがNISA口座で毎月10万円分の商品を買っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかつぐは、あやたかがNISA口座で商品を買うなら月3万円くらいが限界と考えていると思っているか。",
+      "correct_answer": "たかつぐは、あやたかがNISA口座で商品を買うなら月3万円くらいが限界と考えていることを知らない。",
+      "wrong_answer": "あやたかは、NISA口座で商品を買うなら月3万円くらいが限界と考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいいちは、あやたかがNISA口座で商品を買うなら月3万円くらいが限界と考えていると思っているか。",
+      "correct_answer": "けいいちは、あやたかがNISA口座で商品を買うなら月3万円くらいが限界と考えていると思っている。",
+      "wrong_answer": "けいいちは、あやたかがNISA口座で商品を買うなら月3万円くらいが限界と考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかつぐは、けいいちがNISA以外の資産運用として暗号資産を持っていると思っているか。",
+      "correct_answer": "たかつぐは、けいいちがNISA以外の資産運用として暗号資産を持っていることを知らない。",
+      "wrong_answer": "けいいちは、NISA以外の資産運用として暗号資産を持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えいじは、けいいちがNISA以外の資産運用として暗号資産を持っていると思っているか。",
+      "correct_answer": "えいじは、けいいちがNISA以外の資産運用として暗号資産を持っていると思っている。",
+      "wrong_answer": "えいじは、けいいちがNISA以外の資産運用として暗号資産を持っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あやたかは、何の口座を作ったか。",
+        "answer": "あやたかは、NISA口座を作った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "けいいちは、NISA口座で買う商品はオルカンより何の方が好きか。",
+        "answer": "けいいちは、NISA口座で買う商品はオルカンよりS&P500の方が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "えいじは、NISA口座で毎月何円分の商品を買っているか。",
+        "answer": "えいじは、NISA口座で毎月10万円分の商品を買っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あやたかは、NISA口座で商品を買うなら月何万円くらいが限界と考えているか。",
+        "answer": "あやたかは、NISA口座で商品を買うなら月3万円くらいが限界と考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "けいいちは、NISA以外の資産運用として何を持っているか。",
+        "answer": "けいいちは、NISA以外の資産運用として暗号資産を持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あやたかは、何の口座を作ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "けいいちは、NISA口座で買う商品はオルカンより何の方が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "えいじは、NISA口座で毎月何円分の商品を買っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あやたかは、NISA口座で商品を買うなら月何万円くらいが限界と考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "けいいちは、NISA以外の資産運用として何を持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あやたか",
+        "えいじ",
+        "けいいち"
+      ]
+    }
+  ]
+}

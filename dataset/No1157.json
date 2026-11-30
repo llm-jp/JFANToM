@@ -1,0 +1,631 @@
+{
+  "id": 1157,
+  "pattern": "2->3->4->2",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "みさき（女性）",
+    "ゆか（女性）",
+    "かおるこ（女性）",
+    "たかまさ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たかまさ",
+        "ゆか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みさき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たかまさ",
+        "みさき",
+        "ゆか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "かおるこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かおるこ",
+        "たかまさ",
+        "みさき",
+        "ゆか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかまさ",
+          "ゆか"
+        ]
+      },
+      "members": [
+        "かおるこ",
+        "みさき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかまさ（男性）",
+      "text": "交通系IC使ってる？",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆか（女性）",
+      "text": "使ってるよ！最近ICOCA使い始めたんだ。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかまさ（男性）",
+      "text": "便利だよね。定期にも出来るし。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆか（女性）",
+      "text": "うん、ICOCA大好き！使いやすい。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかまさ（男性）",
+      "text": "ゆかは定期でも使ってる？",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ゆか（女性）",
+      "text": "使ってないな。出来るの知らなかった。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかまさ（男性）",
+      "text": "そうなんだ！おすすめだよ。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆか（女性）",
+      "text": "コンビニとかでも決済できるしいいよね。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかまさ（男性）",
+      "text": "うん、僕もICOCAコンビニでよく使ってるよ。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ゆか（女性）",
+      "text": "お店の中で一番コンビニをよく使うから、嬉しい。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかまさ（男性）",
+      "text": "便利だもんね、とても。",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆか（女性）",
+      "text": "24時間空いてるし！",
+      "subtopic": "ICOCA",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みさき（女性）",
+      "text": "なんの話してたの。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかまさ（男性）",
+      "text": "交通系ICの話してたよ！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "みさき（女性）",
+      "text": "そうなの！私Suica大好き。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ゆか（女性）",
+      "text": "あれも使いやすいらしいね！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "みさき（女性）",
+      "text": "携帯からチャージできるんだよ！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ゆか（女性）",
+      "text": "そうなんだ！まだしたことないや！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかまさ（男性）",
+      "text": "僕もSuica大好きだな。両方使ってる。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ゆか（女性）",
+      "text": "両方使っていいことあるの？",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たかまさ（男性）",
+      "text": "それぞれメリットあるからね！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ゆか（女性）",
+      "text": "そうなんだ！",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みさき（女性）",
+      "text": "今は複数持ってる人も多いよね。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかまさ（男性）",
+      "text": "色々出てきてるしね。",
+      "subtopic": "Suica",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かおるこ（女性）",
+      "text": "ごめん電車遅れちゃった。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかまさ（男性）",
+      "text": "お疲れさまー。今ね、交通系ICの話してたんだよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かおるこ（女性）",
+      "text": "そうなんだ！私交通系IC使ってないや。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "みさき（女性）",
+      "text": "他に使ってるのないの？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かおるこ（女性）",
+      "text": "ペイペイとかの電子決済は使ってるよ！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆか（女性）",
+      "text": "私ペイペイ大好き！使いやすいよね！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かおるこ（女性）",
+      "text": "色んなお店で使えるしいいよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかまさ（男性）",
+      "text": "使ってる人増えてきてるらしいね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かおるこ（女性）",
+      "text": "みんなは使ってないの？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆか（女性）",
+      "text": "私いっぱい使ってるよ！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "みさき（女性）",
+      "text": "私も！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかまさ（男性）",
+      "text": "僕もたまに使うよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かおるこ（女性）",
+      "text": "そうなんだ。送金もできるし便利だよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ゆか（女性）",
+      "text": "私たちそろそろ行くね！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかまさ（男性）",
+      "text": "それじゃまたね！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "みさき（女性）",
+      "text": "またね！",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かおるこ（女性）",
+      "text": "他にクレジットもよく使わない？",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みさき（女性）",
+      "text": "たしかに。私クレジットカード一番よく支払いで使うよ。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かおるこ（女性）",
+      "text": "後払いって便利だよね。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みさき（女性）",
+      "text": "可愛いデザインも多いし！",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かおるこ（女性）",
+      "text": "私サンリオ好きなんだけど、カードそのデザインなんだよね。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みさき（女性）",
+      "text": "え！嬉しい。私も漫画好きで、そのデザインにしてる。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かおるこ（女性）",
+      "text": "見る度に嬉しくなるよね。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "みさき（女性）",
+      "text": "わかる！デザイン大事だよね。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かおるこ（女性）",
+      "text": "好きなデザイン選べてよかった。",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みさき（女性）",
+      "text": "ほんとにね！",
+      "subtopic": "クレジットカード",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かおるこは、ゆかが最近ICOCAを使い始めたと思っているか。",
+      "correct_answer": "かおるこは、ゆかが最近ICOCAを使い始めたことを知らない。",
+      "wrong_answer": "ゆかは最近、ICOCAを使い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかまさは、ゆかが最近ICOCAを使い始めたと思っているか。",
+      "correct_answer": "たかまさは、ゆかが最近ICOCAを使い始めたと思っている。",
+      "wrong_answer": "たかまさは、ゆかが最近ICOCAを使い始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かおるこは、たかまさがICOCAをコンビニでよく使っていると思っているか。",
+      "correct_answer": "かおるこは、たかまさがICOCAをコンビニでよく使っていることを知らない。",
+      "wrong_answer": "たかまさはICOCAをコンビニでよく使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ゆかは、たかまさがICOCAをコンビニでよく使っていると思っているか。",
+      "correct_answer": "ゆかは、たかまさがICOCAをコンビニでよく使っていると思っている。",
+      "wrong_answer": "ゆかは、たかまさがICOCAをコンビニでよく使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かおるこは、みさきが交通系ICカードだとSuicaが大好きであると思っているか。",
+      "correct_answer": "かおるこは、みさきが交通系ICカードだとSuicaが大好きなことを知らない。",
+      "wrong_answer": "みさきは交通系ICカードだとSuicaが大好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ゆかは、みさきが交通系ICカードだとSuicaが大好きであると思っているか。",
+      "correct_answer": "ゆかは、みさきが交通系ICカードだとSuicaが大好きなと思っている。",
+      "wrong_answer": "ゆかは、みさきが交通系ICカードだとSuicaが大好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ゆかは、みさきが支払いでクレジットカードを一番よく使うと思っているか。",
+      "correct_answer": "ゆかは、みさきが支払いでクレジットカードを一番よく使うことを知らない。",
+      "wrong_answer": "みさきは、支払いでクレジットカードを一番よく使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かおるこは、みさきが支払いでクレジットカードを一番よく使うと思っているか。",
+      "correct_answer": "かおるこは、みさきが支払いでクレジットカードを一番よく使うと思っている。",
+      "wrong_answer": "かおるこは、みさきが支払いでクレジットカードを一番よく使うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ゆかは、かおるこが持っているクレジットカードが、サンリオのデザインだと思っているか。",
+      "correct_answer": "ゆかは、かおるこが持っているクレジットカードが、サンリオのデザインであることを知らない。",
+      "wrong_answer": "かおるこが持っているクレジットカードは、サンリオのデザインだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みさきは、かおるこが持っているクレジットカードが、サンリオのデザインだと思っているか。",
+      "correct_answer": "みさきは、かおるこが持っているクレジットカードが、サンリオのデザインであると思っている。",
+      "wrong_answer": "みさきは、かおるこが持っているクレジットカードが、サンリオのデザインであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ゆかは最近、どの交通系ICカードを使い始めたか。",
+        "answer": "ゆかは最近、ICOCAを使い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかまさはICOCAをどこでよく使っているか。",
+        "answer": "たかまさはICOCAをコンビニでよく使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みさきは交通系ICカードだと何が大好きか。",
+        "answer": "みさきは交通系ICカードだとSuicaが大好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "みさき",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みさきは、支払いで何を一番よく使うか。",
+        "answer": "みさきは、支払いでクレジットカードを一番よく使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおるこ",
+        "みさき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かおるこが持っているクレジットカードは、何のデザインか。",
+        "answer": "かおるこが持っているクレジットカードは、サンリオのデザインだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおるこ",
+        "みさき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ゆかは最近、どの交通系ICカードを使い始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかまさはICOCAをどこでよく使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みさきは交通系ICカードだと何が大好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかまさ",
+        "みさき",
+        "ゆか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みさきは、支払いで何を一番よく使うか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおるこ",
+        "みさき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かおるこが持っているクレジットカードは、何のデザインか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かおるこ",
+        "みさき"
+      ]
+    }
+  ]
+}

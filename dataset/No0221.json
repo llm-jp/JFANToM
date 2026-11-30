@@ -1,0 +1,640 @@
+{
+  "id": 221,
+  "pattern": "2->3->4->3",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 4,
+  "characters": [
+    "のぶき（男性）",
+    "ひなつ（女性）",
+    "しゅんや（男性）",
+    "しげただ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しげただ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しげただ",
+        "しゅんや",
+        "のぶき",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひなつ"
+        ]
+      },
+      "members": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しゅんや（男性）",
+      "text": "のぶき、仕事でCAD、使ってる？",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶき（男性）",
+      "text": "使ってるよ。機械系だから王道のAutoCADだよ。精密な設計はやっぱりAutoCADだね。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しゅんや（男性）",
+      "text": "確かにね。学生時代、少しかじったけどAutoCADはすごいと思う。それを使いこなしているのぶきもすごいよ。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶき（男性）",
+      "text": "慣れだと思うけどね。しゅんやはどうよ。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しゅんや（男性）",
+      "text": "僕は土木系だからね。座標が命。地球は丸いからね。土木専用CADは補正まできちんとしてくれるんだよ。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶき（男性）",
+      "text": "それは助かるね。でも土木はせいぜい最初単位はミリでしょ？",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しゅんや（男性）",
+      "text": "そうだね。のぶきは機械系だからもしかしてコンマ数ミリの世界？",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶき（男性）",
+      "text": "そうだよ～。だからAutoCADが一番使いやすいかな。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しゅんや（男性）",
+      "text": "土木系のCADもかなり進化してきたけどそこまでではないかな。あとさっきCADが補正してくれるって言ったけど、最終の補正はやっぱり人力よ。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶき（男性）",
+      "text": "それはこっちも同じだね。いくらAIが進んでも最終的にはエンジニアの出番ってとこだよね。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しゅんや（男性）",
+      "text": "そうだよ。",
+      "subtopic": "CAD",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶき（男性）",
+      "text": "おっ、しげただ、久しぶり。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげただ（男性）",
+      "text": "お～、二人そろって何の話？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しゅんや（男性）",
+      "text": "仕事で使っているCADの話をしてた。これだけAIが進んでも人の手での補正が大切だよねって。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しげただ（男性）",
+      "text": "そうだよね。俺は最近副業を考えてて、PhotoShopを手探りで使い始めたんだけど、上達するにはやっぱり学校とかいかないとだめかな？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のぶき（男性）",
+      "text": "フォトショか～。デザイン系はセンスも大事だけど、やっぱり真似するところから始めるのが上達の鍵じゃないかな？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しゅんや（男性）",
+      "text": "確かにね。僕はフォトショは正直あんあり分からないけど、CADだって最初は模写から始めたよ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しげただ（男性）",
+      "text": "そうなんだね。勉強になるわ～。模写ってことはフォトショで作られたものを忠実に再現するってことになるのかな？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のぶき（男性）",
+      "text": "そうそう。どうしてこの位置にこの色で…とか考えながら模写するといいと思うよ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しゅんや（男性）",
+      "text": "どのソフトウェアでも同じことだろうけどね。フォトショはレイヤーの使い方が鍵じゃないの？",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しげただ（男性）",
+      "text": "そうなんだよ。レイヤーを上手に使えるかが技術力の差になると思う。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "のぶき（男性）",
+      "text": "レイヤーを理解するのがCADでも一番時間がかかったよ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しげただ（男性）",
+      "text": "それは分かるわ～。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しゅんや（男性）",
+      "text": "フォトショもそうだと思うけど、レイヤーを適当なデフォルトのレイヤー1とか2とかにすると後で分けわからなくなるからきちんとした名前に最初からしておいた方がいいと思うよ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しげただ（男性）",
+      "text": "ありがとう。勉強になったわ。",
+      "subtopic": "Photoshop",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "のぶき（男性）",
+      "text": "あれ、ひなつじゃん。奇遇だね。4人も揃うなんて。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しゅんや（男性）",
+      "text": "3人で仕事で使っているソフトの話をしてたんだ。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひなつ（女性）",
+      "text": "そうなんだ～。私は今、動画編集にはまってるわ。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しげただ（男性）",
+      "text": "ひなつらしいね。学生時代もショートムービーみたいなの作ってたもんね。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひなつ（女性）",
+      "text": "懐かしい～。でも今はあの時と全然レベル違うよ。動画編集アプリ自体がすごく進歩しているからね。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しゅんや（男性）",
+      "text": "確かに最近の動画はすごいよね。少し勉強しただけでプロ並みな感じの映像が作れるよね。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひなつ（女性）",
+      "text": "まあそうだけど。すごい奥が深くてきりがない世界だよ。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しげただ（男性）",
+      "text": "ひなつは動画ソフト、何を使ってるの？",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひなつ（女性）",
+      "text": "PremiereProだよ。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しげただ（男性）",
+      "text": "まじ、本格的じゃん。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のぶき（男性）",
+      "text": "逆にPremiereProくらい使えないと動画編集は本業も副業もできない感じなのかね？",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひなつ（女性）",
+      "text": "そうでもないと思うよ。学生時代に作ったショートムービーとは違うけど、TickTockもYoutubeショートも数秒ですべてが決まる世界だしね。動画の幅が広がった感じじゃないかな。ごめん、仕事の電話がかかってきた。じゃあまたね。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しゅんや（男性）",
+      "text": "おっ、了解。またね～。",
+      "subtopic": "動画、映像",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しげただ（男性）",
+      "text": "ひなつ、嵐のように去っていったね。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶき（男性）",
+      "text": "ひなつらしいね。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しゅんや（男性）",
+      "text": "動画編集の話がでてたけど、動画ってやっぱりBGMがかなり重要じゃない？",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しげただ（男性）",
+      "text": "かなりっていうか、音楽で決まるって感じもする。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "のぶき（男性）",
+      "text": "音楽、全くしたことないんだよな～。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しゅんや（男性）",
+      "text": "でも楽器できなくても曲が作れるソフトもたくさんあるでしょ。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶき（男性）",
+      "text": "そんなのあるんだ～。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しげただ（男性）",
+      "text": "たくさんあるよ。CubaseとかLogicとか聞いたことない？",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぶき（男性）",
+      "text": "いや～、全然。まじで音楽とは無縁な生活しているから。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しゅんや（男性）",
+      "text": "ネットでフリー素材の音楽を探してくるのもいいけど、自分で作れたら最高だよね。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しげただ（男性）",
+      "text": "そうだね。音楽アプリも覚えたいなあ。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶき（男性）",
+      "text": "しげただ、すごいな。画像も音楽も、そして動画もできたら、この時代、鬼に金棒じゃん。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しゅんや（男性）",
+      "text": "確かにね。最後は結局オリジナルで作れるっていうことが一番の強みになるよね。",
+      "subtopic": "音声、音楽",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひなつは、のぶきが機械系だから、王道のAutoCADを使っていると思っているか。",
+      "correct_answer": "ひなつは、のぶきが機械系だから、王道のAutoCADを使っていることを知らない。",
+      "wrong_answer": "のぶきは機械系だから、王道のAutoCADを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しげただは、のぶきが機械系だから、王道のAutoCADを使っていると思っているか。",
+      "correct_answer": "しげただは、のぶきが機械系だから、王道のAutoCADを使っていることを知らない。",
+      "wrong_answer": "しげただは、のぶきが機械系だから、王道のAutoCADを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひなつは、しゅんやが補正まできちんとしてくれる、土木専用CADを使っていると思っているか。",
+      "correct_answer": "ひなつは、しゅんやが補正まできちんとしてくれる、土木専用CADを使っていることを知らない。",
+      "wrong_answer": "しゅんやは、補正まできちんとしてくれる、土木専用CADを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぶきは、しゅんやが補正まできちんとしてくれる、土木専用CADを使っていると思っているか。",
+      "correct_answer": "のぶきは、しゅんやが補正まできちんとしてくれる、土木専用CADを使っていると思っている。",
+      "wrong_answer": "のぶきは、しゅんやが補正まできちんとしてくれる、土木専用CADを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひなつは、しげただが最近副業を考えていて、PhotoShopを使い始めたと思っているか。",
+      "correct_answer": "ひなつは、しげただが最近副業を考えていて、PhotoShopを使い始めたことを知らない。",
+      "wrong_answer": "しげただは、最近副業を考えていて、PhotoShopを使い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しゅんやは、しげただが最近副業を考えていて、PhotoShopを使い始めたと思っているか。",
+      "correct_answer": "しゅんやは、しげただが最近副業を考えていて、PhotoShopを使い始めたと思っている。",
+      "wrong_answer": "しゅんやは、しげただが最近副業を考えていて、PhotoShopを使い始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひなつは、のぶきがデザイン系は真似するところから始めるのが上達の鍵だと考えていると思っているか。",
+      "correct_answer": "ひなつは、のぶきがデザイン系は真似するところから始めるのが上達の鍵だと考えていることを知らない。",
+      "wrong_answer": "のぶきは、デザイン系は真似するところから始めるのが上達の鍵だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しゅんやは、のぶきがデザイン系は真似するところから始めるのが上達の鍵だと考えていると思っているか。",
+      "correct_answer": "しゅんやは、のぶきがデザイン系は真似するところから始めるのが上達の鍵だと考えていると思っている。",
+      "wrong_answer": "しゅんやは、のぶきがデザイン系は真似するところから始めるのが上達の鍵だと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひなつは、しゅんやが動画はBGMがかなり重要だと考えていると思っているか。",
+      "correct_answer": "ひなつは、しゅんやが動画はBGMがかなり重要だと思っていることを知らない。",
+      "wrong_answer": "しゅんやは、動画はBGMがかなり重要だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "しげただは、しゅんやが動画はBGMがかなり重要だと考えていると思っているか。",
+      "correct_answer": "しげただは、しゅんやが動画はBGMがかなり重要だと思っていると思っている。",
+      "wrong_answer": "しげただは、しゅんやが動画はBGMがかなり重要だと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶきは何系だから、王道のAutoCADを使っているのか。",
+        "answer": "のぶきは機械系だから、王道のAutoCADを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しゅんやは、補正まできちんとしてくれる、何専用CADを使っているか。",
+        "answer": "しゅんやは、補正まできちんとしてくれる、土木専用CADを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しげただは、最近副業を考えていて、何を使い始めたのか。",
+        "answer": "しげただは、最近副業を考えていて、PhotoShopを使い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぶきは、デザイン系はどうするところから始めるのが上達の鍵だと考えているか。",
+        "answer": "のぶきは、デザイン系は真似するところから始めるのが上達の鍵だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "しゅんやは、動画は何がかなり重要だと思っているか。",
+        "answer": "しゅんやは、動画はBGMがかなり重要だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶきは何系だから、王道のAutoCADを使っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しゅんやは、補正まできちんとしてくれる、何専用CADを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しげただは、最近副業を考えていて、何を使い始めたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぶきは、デザイン系はどうするところから始めるのが上達の鍵だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "しゅんやは、動画は何がかなり重要だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "しゅんや",
+        "のぶき"
+      ]
+    }
+  ]
+}

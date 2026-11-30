@@ -1,0 +1,616 @@
+{
+  "id": 1375,
+  "pattern": "2->4",
+  "topic": "Office系ソフトウェア",
+  "subtopics": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+  ],
+  "character_count": 4,
+  "characters": [
+    "のぶはる（男性）",
+    "はやた（男性）",
+    "よしみち（男性）",
+    "やすえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "のぶはる",
+          "やすえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "のぶはる",
+        "はやた",
+        "やすえ",
+        "よしみち"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "はやた（男性）",
+      "text": "来月のゼミのグループ発表で使うスライド、なんと俺がPowerPointでつくることになっちゃって",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしみち（男性）",
+      "text": "えー？今まで使ったことあったっけ？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "はやた（男性）",
+      "text": "全くないから、どうやったらいいかよくわからないんだ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしみち（男性）",
+      "text": "Wordと基本は一緒だよ？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "はやた（男性）",
+      "text": "そう？それなら安心なんだけど",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしみち（男性）",
+      "text": "スライドのレイアウトとかも簡単に変えられるよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "はやた（男性）",
+      "text": "Wordみたいに文字の色とかフォントも変えられる？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしみち（男性）",
+      "text": "もちろん、あと、背景のデザインも簡単に変更できるよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はやた（男性）",
+      "text": "よかった、俺でもちゃんと作れそう。",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしみち（男性）",
+      "text": "あと、画像とか図形も簡単に入れられるよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はやた（男性）",
+      "text": "それは発表に役立ちそうだね",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしみち（男性）",
+      "text": "アニメーションも付けられるんだ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "はやた（男性）",
+      "text": "動かすやつ？やりすぎると逆に見づらくない？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしみち（男性）",
+      "text": "うん、だからスライドの切り替えのときとかにだけ使うと効果的だよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はやた（男性）",
+      "text": "場面が変わるときに使えばいいんだね",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしみち（男性）",
+      "text": "データを入れるだけで自動でグラフにしてくれる機能もあるよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "はやた（男性）",
+      "text": "すごい、それならグラフ作るのも楽だね",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしみち（男性）",
+      "text": "あと、プレゼン用にスライドショーで確認できる",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "はやた（男性）",
+      "text": "練習するときに役立つね！",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしみち（男性）",
+      "text": "SmartArtっていう、図形で情報を整理できるやつもある",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "はやた（男性）",
+      "text": "それって例えばどういうの？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よしみち（男性）",
+      "text": "組織図とかフロー図とか、簡単にキレイに作れるんだ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はやた（男性）",
+      "text": "うわー、見た目がすっきりして便利そう",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしみち（男性）",
+      "text": "あと、リンクも入れられるよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はやた（男性）",
+      "text": "スライド内からウェブとか他のスライドに飛べるの？",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしみち（男性）",
+      "text": "そうそう、必要な情報に直接アクセスできるんだ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はやた（男性）",
+      "text": "それなら調べ物も楽だね、まだ全然使いこなせる気がしないけど、少しずつ覚えていくよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしみち（男性）",
+      "text": "うん、まず基本操作から慣れるのが大事だよ",
+      "subtopic": "PowerPoint",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぶはる（男性）",
+      "text": "お疲れー、電車遅れてちょっと遅くなっちゃった",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしみち（男性）",
+      "text": "大丈夫、今ちょうど話してたところだよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "やすえ（女性）",
+      "text": "ねぇ、ちょっと教えてほしいことがあるんだけど",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はやた（男性）",
+      "text": "どんなこと？",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やすえ（女性）",
+      "text": "Excel使うときに便利なのってなんかあるかなって思って",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶはる（男性）",
+      "text": "それなら、関数かな。計算がすごく簡単になるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "はやた（男性）",
+      "text": "計算を自動でしてくれるってこと？",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のぶはる（男性）",
+      "text": "そうそう、例えば足し算を毎回やらなくても自動で計算してくれる",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やすえ（女性）",
+      "text": "それは助かる！毎回同じ計算をするの面倒だから",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしみち（男性）",
+      "text": "SUMっていうの使うと選んだ数字を全部足してくれるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "はやた（男性）",
+      "text": "へぇ、それは楽だね",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶはる（男性）",
+      "text": "AVERAGEは、選んだ数字の平均を出してくれるんだ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "はやた（男性）",
+      "text": "平均も出せるのか、便利すぎる",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぶはる（男性）",
+      "text": "グラフも簡単に作れるよ、棒グラフとか円グラフとか",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすえ（女性）",
+      "text": "あー、それなら一目でわかりやすくなりそう",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしみち（男性）",
+      "text": "あと、並べ替えとかフィルターを使うと、必要なデータだけ簡単に見られるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はやた（男性）",
+      "text": "点数順に並べたり、特定の名前だけ表示したりできるってこと？",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶはる（男性）",
+      "text": "そうそう、手作業で探すよりずっと速いよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすえ（女性）",
+      "text": "うわー、Excelって知らなかった便利なこといっぱいあるんだね",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はやた（男性）",
+      "text": "文系でもこれなら使えそうだね",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしみち（男性）",
+      "text": "うん、慣れれば毎日の作業かなり楽になるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶはる（男性）",
+      "text": "関数とかコピー覚えると、表作るのめっちゃ楽になるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はやた（男性）",
+      "text": "なるほど、やっぱりExcelは使いこなせるとすごく効率いいんだね",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしみち（男性）",
+      "text": "そうそう、少しずつ覚えていくといいよ",
+      "subtopic": "Excel",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "やすえ（女性）",
+      "text": "ありがとう、今日教えてもらったこと早速使ってみるよ",
+      "subtopic": "Excel",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のぶはるは、はやたが来月のゼミのグループ発表で使うスライドをつくると思っているか。",
+      "correct_answer": "のぶはるは、はやたが来月のゼミのグループ発表で使うスライドをつくることを知らない。",
+      "wrong_answer": "はやたは来月のゼミのグループ発表で使うスライドをつくる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "はやたは、はやたが来月のゼミのグループ発表で使うスライドをつくると思っているか。",
+      "correct_answer": "はやたは、はやたが来月のゼミのグループ発表で使うスライドをつくると思っている。",
+      "wrong_answer": "はやたは、はやたが来月のゼミのグループ発表で使うスライドをつくることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のぶはるは、はやたがPowerPointを今まで使ったことがないと思っているか。",
+      "correct_answer": "のぶはるは、はやたがPowerPointを今まで使ったことがないことを知らない。",
+      "wrong_answer": "はやたはPowerPointを今まで使ったことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "はやたは、はやたがPowerPointを今まで使ったことがないと思っているか。",
+      "correct_answer": "はやたは、はやたがPowerPointを今まで使ったことがないと思っている。",
+      "wrong_answer": "はやたは、はやたがPowerPointを今まで使ったことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のぶはるは、はやたが画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えていると思っているか。",
+      "correct_answer": "のぶはるは、はやたが画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えていることを知らない。",
+      "wrong_answer": "はやたは画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はやたは、はやたが画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えていると思っているか。",
+      "correct_answer": "はやたは、はやたが画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えていると思っている。",
+      "wrong_answer": "はやたは、はやたが画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のぶはるは、よしみちがアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えていると思っているか。",
+      "correct_answer": "のぶはるは、よしみちがアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えていることを知らない。",
+      "wrong_answer": "よしみちはアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "やすえは、よしみちがアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えていると思っているか。",
+      "correct_answer": "やすえは、よしみちがアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えていることを知らない。",
+      "wrong_answer": "やすえは、よしみちがアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のぶはるは、よしみちがまず基本操作から慣れることが大事だと考えていると思っているか。",
+      "correct_answer": "のぶはるは、よしみちがまず基本操作から慣れることが大事だと考えていることを知らない。",
+      "wrong_answer": "よしみちはまず基本操作から慣れることが大事だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやたは、よしみちがまず基本操作から慣れることが大事だと考えていると思っているか。",
+      "correct_answer": "はやたは、よしみちがまず基本操作から慣れることが大事だと考えていると思っている。",
+      "wrong_answer": "はやたは、よしみちがまず基本操作から慣れることが大事だと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "はやたはいつのゼミのグループ発表で使うスライドをつくるか。",
+        "answer": "はやたは来月のゼミのグループ発表で使うスライドをつくる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はやたは何というソフトを今まで使ったことがないか。",
+        "answer": "はやたはPowerPointを今まで使ったことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はやたは画像とか何が簡単に入れられるのは発表に役立ちそうだと考えているか。",
+        "answer": "はやたは画像とか図形が簡単に入れられるのは発表に役立ちそうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "よしみちはアニメーションを何の切り替えのときとかにだけ使うと効果的だと考えているか。",
+        "answer": "よしみちはアニメーションをスライドの切り替えのときとかにだけ使うと効果的だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしみちはまずどんな操作から慣れることが大事だと考えているか。",
+        "answer": "よしみちはまず基本操作から慣れることが大事だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "はやたはいつのゼミのグループ発表で使うスライドをつくるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はやたは何というソフトを今まで使ったことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はやたは画像とか何が簡単に入れられるのは発表に役立ちそうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "よしみちはアニメーションを何の切り替えのときとかにだけ使うと効果的だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしみちはまずどんな操作から慣れることが大事だと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はやた",
+        "よしみち"
+      ]
+    }
+  ]
+}

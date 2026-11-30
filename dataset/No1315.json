@@ -1,0 +1,607 @@
+{
+  "id": 1315,
+  "pattern": "3->4",
+  "topic": "スポーツ、アウトドア、車",
+  "subtopics": [
+    "アウトドア",
+    "スポーツ",
+    "バイク",
+    "自動車",
+    "自転車、サイクリング"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ひでたか（男性）",
+    "はるひで（男性）",
+    "たけとし（男性）",
+    "ともみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "はるひで"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たけとし",
+        "ともみ",
+        "はるひで",
+        "ひでたか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ともみ（女性）",
+      "text": "いま週間天気予報見てたんだけど、明後日からの連休、晴れ続きらしいよ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たけとし（男性）",
+      "text": "おー、そりゃいいな。なんか予定ある？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ともみ（女性）",
+      "text": "私はまだ。ふたりは？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たけとし（男性）",
+      "text": "俺もない。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひでたか（男性）",
+      "text": "俺もだよ。3人でなんかする？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たけとし（男性）",
+      "text": "いいねいいね。ともみは？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ともみ（女性）",
+      "text": "賛成！なにする？せっかく天気いいし、外でなんかしたいよね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たけとし（男性）",
+      "text": "アウトドアの定番といえば、バーベキュー？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ともみ（女性）",
+      "text": "うーん。私、虫苦手だからちょっと。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たけとし（男性）",
+      "text": "え、じゃあ何ある？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみ（女性）",
+      "text": "ひでたか、ヘルプ！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひでたか（男性）",
+      "text": "んーそうだなー。あ、さるくってどう？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たけとし（男性）",
+      "text": "なにそれ？どっかの方言？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひでたか（男性）",
+      "text": "長崎さるくって知らない？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たけとし（男性）",
+      "text": "初めて聞いた。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ともみ（女性）",
+      "text": "私も。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひでたか（男性）",
+      "text": "ウォーキングと散歩の中間みたいな感じ？いや、詳しく説明できんけど。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ともみ（女性）",
+      "text": "面白そう。ブラタモリ的な感じ？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひでたか（男性）",
+      "text": "あーあーあー。それだわ、ほんと。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たけとし（男性）",
+      "text": "いいじゃん。俺、長崎あんま分かんないけど。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひでたか（男性）",
+      "text": "それが良いんだよ。ぶらぶらしながら、気になったお店入ったりとか。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ともみ（女性）",
+      "text": "私、長崎は中華街行ったことあるから、それ以外がいいな。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひでたか（男性）",
+      "text": "んじゃ、出島の辺りにしよっか。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ともみ（女性）",
+      "text": "何があるとこ？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひでたか（男性）",
+      "text": "公園とか美術館とかかな。コース詳しく調べてみるね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たけとし（男性）",
+      "text": "任せた！頼りになるぜ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はるひで（男性）",
+      "text": "おっすー。なんかいつもこの3人、一緒な気がするけど。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ともみ（女性）",
+      "text": "はるひでも、その一人じゃん。4人チームでしょ、私たち。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はるひで（男性）",
+      "text": "勝手にチーム組むなって。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひでたか（男性）",
+      "text": "いまさ、連休の予定立ててたんだけど、はるひで、予定入ってる？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "はるひで（男性）",
+      "text": "すまん、もう決めてる。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ともみ（女性）",
+      "text": "彼女とデート？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "はるひで（男性）",
+      "text": "デートっていうかツーリング。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たけとし（男性）",
+      "text": "え、彼女もバイク乗りなの？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "はるひで（男性）",
+      "text": "そそ。仲間つながりで知り合ってさ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ともみ（女性）",
+      "text": "いいなー。青春してる！",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひでたか（男性）",
+      "text": "どこ行くか決まってる？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "はるひで（男性）",
+      "text": "あんまり細かいことは調べてないんだけど、目的地だけ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ともみ（女性）",
+      "text": "どこどこ？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はるひで（男性）",
+      "text": "日田。味噌が美味しい老舗があるらしくて。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ともみ（女性）",
+      "text": "いいなー。ツーリングだと途中の道の駅とかも楽しそう。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はるひで（男性）",
+      "text": "それ、彼女も言ってた。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ともみ（女性）",
+      "text": "いつもデートはツーリングって感じ？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "はるひで（男性）",
+      "text": "結構そうだね。先週は糸島に行ったし。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たけとし（男性）",
+      "text": "あちこち行ってんだな。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はるひで（男性）",
+      "text": "一番遠かったのは阿蘇。すんげー疲れたけど、すんげー楽しかった。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たけとし（男性）",
+      "text": "途中、山道ない？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はるひで（男性）",
+      "text": "あるある。それが気持ちいいんだよ。街なかよりも俺、山の中を走るの好き。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひでたか（男性）",
+      "text": "海沿いも気持ちよさそうだけど。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "はるひで（男性）",
+      "text": "それもいいんだけど、そっちは帰ったあとのメンテがちょい大変なんだよね。潮風にあたると速攻でさびるから。",
+      "subtopic": "バイク",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "はるひでは、ともみが明後日からの連休が晴れ続きだと知っていると思っているか。",
+      "correct_answer": "はるひでは、ともみが明後日からの連休が晴れ続きだと知っていることを知らない。",
+      "wrong_answer": "ともみは、明後日からの連休が晴れ続きだと知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たけとしは、ともみが明後日からの連休が晴れ続きだと知っていると思っているか。",
+      "correct_answer": "たけとしは、ともみが明後日からの連休が晴れ続きだと知っていると思っている。",
+      "wrong_answer": "たけとしは、ともみが明後日からの連休が晴れ続きだと知っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "はるひでは、たけとしがアウトドアの定番として、バーベキューを提案したと思っているか。",
+      "correct_answer": "はるひでは、たけとしがアウトドアの定番として、バーベキューを提案したことを知らない。",
+      "wrong_answer": "たけとしは、アウトドアの定番として、バーベキューを提案した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ともみは、たけとしがアウトドアの定番として、バーベキューを提案したと思っているか。",
+      "correct_answer": "ともみは、たけとしがアウトドアの定番として、バーベキューを提案したと思っている。",
+      "wrong_answer": "ともみは、たけとしがアウトドアの定番として、バーベキューを提案したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "はるひでは、ともみが虫が苦手だと思っているか。",
+      "correct_answer": "はるひでは、ともみが虫が苦手なことを知らない。",
+      "wrong_answer": "ともみは虫が苦手だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たけとしは、ともみが虫が苦手だと思っているか。",
+      "correct_answer": "たけとしは、ともみが虫が苦手なと思っている。",
+      "wrong_answer": "たけとしは、ともみが虫が苦手なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "はるひでは、ひでたかがたけとしとともみに長崎さるくを提案したと思っているか。",
+      "correct_answer": "はるひでは、ひでたかがたけとしとともみに長崎さるくを提案したことを知らない。",
+      "wrong_answer": "ひでたかは、たけとしとともみに長崎さるくを提案した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たけとしは、ひでたかがたけとしとともみに長崎さるくを提案したと思っているか。",
+      "correct_answer": "たけとしは、ひでたかがたけとしとともみに長崎さるくを提案したと思っている。",
+      "wrong_answer": "たけとしは、ひでたかがたけとしとともみに長崎さるくを提案したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "はるひでは、ともみが長崎だと中華街に行ったことがあると思っているか。",
+      "correct_answer": "はるひでは、ともみが長崎だと中華街に行ったことがあることを知らない。",
+      "wrong_answer": "ともみは長崎だと中華街に行ったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひでたかは、ともみが長崎だと中華街に行ったことがあると思っているか。",
+      "correct_answer": "ひでたかは、ともみが長崎だと中華街に行ったことがあると思っている。",
+      "wrong_answer": "ひでたかは、ともみが長崎だと中華街に行ったことがあることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ともみは、いつからの連休が晴れ続きだと知っているか。",
+        "answer": "ともみは、明後日からの連休が晴れ続きだと知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たけとしは、アウトドアの定番として、何を提案したか。",
+        "answer": "たけとしは、アウトドアの定番として、バーベキューを提案した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともみは何が苦手か。",
+        "answer": "ともみは虫が苦手だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひでたかは、たけとしとともみに何を提案したか。",
+        "answer": "ひでたかは、たけとしとともみに長崎さるくを提案した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ともみは長崎だとどこに行ったことがあるか。",
+        "answer": "ともみは長崎だと中華街に行ったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ともみは、いつからの連休が晴れ続きだと知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たけとしは、アウトドアの定番として、何を提案したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともみは何が苦手か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひでたかは、たけとしとともみに何を提案したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ともみは長崎だとどこに行ったことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たけとし",
+        "ともみ",
+        "ひでたか"
+      ]
+    }
+  ]
+}

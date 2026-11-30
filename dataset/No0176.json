@@ -1,0 +1,647 @@
+{
+  "id": 176,
+  "pattern": "3->4->5->3",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "てっぺい（男性）",
+    "のぶえ（女性）",
+    "まさし（男性）",
+    "ひさえ（女性）",
+    "りょう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ",
+        "まさし"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "りょう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ",
+        "まさし",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "まさし",
+          "りょう"
+        ]
+      },
+      "members": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てっぺい（男性）",
+      "text": "みんなさ携帯のキャリアって何使ってる？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶえ（女性）",
+      "text": "私はずっとau使ってるよ。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひさえ（女性）",
+      "text": "私も！どうして？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てっぺい（男性）",
+      "text": "来月頃に変えようと思っててさ。auの何がいいの？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "のぶえ（女性）",
+      "text": "私はずっと使ってるからでそこまで考えたことないなあ。ひさえは？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひさえ（女性）",
+      "text": "私も家族割があったり家族が使ってるってだけかな。てっぺいはどうして変えようとしてるの？",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てっぺい（男性）",
+      "text": "なんかもっと安くならないかなと思ってさ。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶえ（女性）",
+      "text": "家族がau使ってたら人数によって安くなったりするけどね。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "てっぺい（男性）",
+      "text": "そしたら家族に一緒に変えられないか聞いているわ！",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひさえ（女性）",
+      "text": "うん！それがいいと思う。",
+      "subtopic": "au",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まさし（男性）",
+      "text": "みんなお疲れ！なんの話してるの？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶえ（女性）",
+      "text": "携帯のキャリアの話してた。まさしは何使ってる？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まさし（男性）",
+      "text": "俺はソフトバンクだよ。最初にiphone取り扱ってたからね。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひさえ（女性）",
+      "text": "そういえばそうだね。変えようと思ったことないの？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まさし（男性）",
+      "text": "特に不満もないし別にいいかなあ。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "てっぺい（男性）",
+      "text": "もし今より安くなったりしてもかえることはない？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まさし（男性）",
+      "text": "今と全く同じ状況で半分くらいの値段になるって言われたら変えるかなあ。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "のぶえ（女性）",
+      "text": "確かに変えるのも面倒だしすごい魅力がない限りはそうなるよね。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "てっぺい（男性）",
+      "text": "ソフトバンクで良かったと思うことある？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさし（男性）",
+      "text": "yahooとかpaypayのサービスでメリットがあることかな。特にpaypayとかはよく使うじゃん？",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひさえ（女性）",
+      "text": "知らなかった！ちょっと気になるから調べてみようかな。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "のぶえ（女性）",
+      "text": "意外と私たち何のサービスがついてるとか知らないよね。見直すいい機会かも。",
+      "subtopic": "ソフトバンク",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りょう（男性）",
+      "text": "遅くなってごめん。電車遅延しててさ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まさし（男性）",
+      "text": "りょう元気？ところで携帯はどの会社？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りょう（男性）",
+      "text": "ドコモだよ。どうしたの？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "てっぺい（男性）",
+      "text": "ちょうど携帯のキャリアどこがいいかの話しててさ。ずっとドコモ？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひさえ（女性）",
+      "text": "私も昔ドコモだったけど変えちゃった。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りょう（男性）",
+      "text": "ずっとドコモだよ。親がドコモだったからその影響でさ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぶえ（女性）",
+      "text": "やっぱり家族割とかの影響もあって家庭によるよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りょう（男性）",
+      "text": "そうだね、あとは家の回線も一緒に契約してるのもあってそうなってるかな。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさし（男性）",
+      "text": "そっか。インターネット回線も関係してくるよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "てっぺい（男性）",
+      "text": "確かに、全部変えなきゃいけないって思ったら別に変えなくていいかなって思うかも。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひさえ（女性）",
+      "text": "私は実家出るタイミングで変えたんだけど、タイミングが合わないとなかなか変えられないよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶえ（女性）",
+      "text": "りょうは変えようと思ったことないの？値段が高いとかなかなか繋がらないとか。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りょう（男性）",
+      "text": "ないねえ、今まで一回も何か問題が起こったことないし。そこまで高くもなくて不自由してないから当分変えることはないかなあ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まさし（男性）",
+      "text": "それならよかった。俺もドコモどんな感じか見てみようかな。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぶえ（女性）",
+      "text": "私もドコモ光ずっと気になってたからインターネット回線込みでいくらか見てみる！",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まさし（男性）",
+      "text": "やばい！ゼミの時間に遅れちゃう！りょう、もう行こうぜ！",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "てっぺい（男性）",
+      "text": "ふたりともまたねー。じゃ、ほかにさ、携帯キャリアで安いとこないかな？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶえ（女性）",
+      "text": "Y!mobileが安いって聞いたことあるよ！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひさえ（女性）",
+      "text": "それ友達が使ってる！めっちゃ安いらしいよ！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "てっぺい（男性）",
+      "text": "でも安くて全然繋がらないとかあったら意味ないよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひさえ（女性）",
+      "text": "ソフトバンク直営のキャリアだから品質については問題なさそうだよ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "のぶえ（女性）",
+      "text": "大手の会社のサブブランドならある程度は安心だね。何か便利じゃない点とかあるのかな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひさえ（女性）",
+      "text": "データの無制限のプランがないから、たくさんデータを使うってなったら選ばない方がいいかも。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "てっぺい（男性）",
+      "text": "俺、通話より、ゲームたくさんするからデータ使うんだよね。だから安くならないかもな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぶえ（女性）",
+      "text": "やっぱり安いには安いなりの理由があるんだね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "てっぺい（男性）",
+      "text": "俺はデータ無制限がいいからその中で一番安いのを探すわ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひさえ（女性）",
+      "text": "うん！それでいいと思う！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶえ（女性）",
+      "text": "あとは他の大手のサブブランドを比較してみるのもいいかもね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "てっぺい（男性）",
+      "text": "Povoだっけ？そうだね、他のと比較して見てみるわ！ありがとう！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "りょうは、のぶえが携帯キャリアはずっとauを使っていると思っているか。",
+      "correct_answer": "りょうは、のぶえが携帯キャリアはずっとauを使っていることを知らない。",
+      "wrong_answer": "のぶえは、携帯キャリアはずっとauを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "てっぺいは、のぶえが携帯キャリアはずっとauを使っていると思っているか。",
+      "correct_answer": "てっぺいは、のぶえが携帯キャリアはずっとauを使っていると思っている。",
+      "wrong_answer": "てっぺいは、のぶえが携帯キャリアはずっとauを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "りょうは、てっぺいが携帯キャリアを来月頃に変えようと考えていると思っているか。",
+      "correct_answer": "りょうは、てっぺいが携帯キャリアを来月頃に変えようと思っていることを知らない。",
+      "wrong_answer": "てっぺいは、携帯キャリアを来月頃に変えようと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぶえは、てっぺいが携帯キャリアを来月頃に変えようと考えていると思っているか。",
+      "correct_answer": "のぶえは、てっぺいが携帯キャリアを来月頃に変えようと思っていると思っている。",
+      "wrong_answer": "のぶえは、てっぺいが携帯キャリアを来月頃に変えようと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "りょう（男性）は、まさしが、最初にiphoneを取り扱った、ソフトバンクを使っていると思っているか。",
+      "correct_answer": "りょう（男性）は、まさしが、最初にiphoneを取り扱った、ソフトバンクを使っていることを知らない。",
+      "wrong_answer": "まさしは、最初にiphoneを取り扱った、ソフトバンクを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "てっぺい（男性）は、まさしが、最初にiphoneを取り扱った、ソフトバンクを使っていると思っているか。",
+      "correct_answer": "てっぺい（男性）は、まさしが、最初にiphoneを取り扱った、ソフトバンクを使っていると思っている。",
+      "wrong_answer": "てっぺい（男性）は、まさしが、最初にiphoneを取り扱った、ソフトバンクを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "りょうは、ひさえの友達が携帯キャリアのY!mobileを使っていると思っているか。",
+      "correct_answer": "りょうは、ひさえの友達が携帯キャリアのY!mobileを使っていることを知らない。",
+      "wrong_answer": "ひさえの友達は、携帯キャリアのY!mobileを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "のぶえは、ひさえの友達が携帯キャリアのY!mobileを使っていると思っているか。",
+      "correct_answer": "のぶえは、ひさえの友達が携帯キャリアのY!mobileを使っていると思っている。",
+      "wrong_answer": "のぶえは、ひさえの友達が携帯キャリアのY!mobileを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "りょうは、てっぺいが通話よりもゲームをたくさんするからデータを使うと思っているか。",
+      "correct_answer": "りょうは、てっぺいが通話よりもゲームをたくさんするからデータを使うことを知らない。",
+      "wrong_answer": "てっぺいは、通話よりもゲームをたくさんするからデータを使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まさしは、てっぺいが通話よりもゲームをたくさんするからデータを使うと思っているか。",
+      "correct_answer": "まさしは、てっぺいが通話よりもゲームをたくさんするからデータを使うことを知らない。",
+      "wrong_answer": "まさしは、てっぺいが通話よりもゲームをたくさんするからデータを使うと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶえは、携帯キャリアはずっと何を使っているか。",
+        "answer": "のぶえは、携帯キャリアはずっとauを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "てっぺいは、携帯キャリアをいつ頃に変えようと思っているか。",
+        "answer": "てっぺいは、携帯キャリアを来月頃に変えようと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まさしは、最初に何を取り扱った、ソフトバンクを使っているか。",
+        "answer": "まさしは、最初にiphoneを取り扱った、ソフトバンクを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひさえの友達は、携帯キャリアの何を使っているか。",
+        "answer": "ひさえの友達は、携帯キャリアのY!mobileを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "てっぺいは、通話よりも何をたくさんするからデータを使うのか。",
+        "answer": "てっぺいは、通話よりもゲームをたくさんするからデータを使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶえは、携帯キャリアはずっと何を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "てっぺいは、携帯キャリアをいつ頃に変えようと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まさしは、最初に何を取り扱った、ソフトバンクを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひさえの友達は、携帯キャリアの何を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "てっぺいは、通話よりも何をたくさんするからデータを使うのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てっぺい",
+        "のぶえ",
+        "ひさえ"
+      ]
+    }
+  ]
+}

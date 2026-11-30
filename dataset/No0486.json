@@ -1,0 +1,712 @@
+{
+  "id": 486,
+  "pattern": "3->4->3->2",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "りかこ（女性）",
+    "きりこ（女性）",
+    "よしろう（男性）",
+    "もりたか（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "よしろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きりこ",
+        "もりたか",
+        "よしろう",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "よしろう"
+        ]
+      },
+      "members": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "もりたか"
+        ]
+      },
+      "members": [
+        "きりこ",
+        "りかこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きりこ（女性）",
+      "text": "今デジカメ買おうか迷ってるんだ。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "もりたか（男性）",
+      "text": "写真趣味なの？",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きりこ（女性）",
+      "text": "そういう訳じゃないけど、最近子猫をお迎えしたら、可愛すぎて映像で残したくて。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りかこ（女性）",
+      "text": "え、いいなー猫ちゃん。どんな子？",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きりこ（女性）",
+      "text": "保護猫でキジトラなんだけど、甘えたで、もう旦那もメロメロ。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "もりたか（男性）",
+      "text": "可愛いだろうな。ちっちゃい時期は一瞬だから、いくらでも撮りたくなるな。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きりこ（女性）",
+      "text": "そう。画質もいいので残したくて。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りかこ（女性）",
+      "text": "やっぱりスマホよりデジカメ？",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "もりたか（男性）",
+      "text": "今iPhoneでも相当綺麗に撮れるだろ？",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "きりこ（女性）",
+      "text": "そうだよね、でもやっぱり撮ることに特化したカメラは違うって旦那も言うんだよね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りかこ（女性）",
+      "text": "でもいいカメラって相当高いでしょ？",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "もりたか（男性）",
+      "text": "そこにレンズとか言い出したらキリないよな。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きりこ（女性）",
+      "text": "そこが悩みなんだよね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りかこ（女性）",
+      "text": "でも友達も子供が生まれたらデジカメ欲しくなったって言ってたな。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "もりたか（男性）",
+      "text": "それはよく聞くね。",
+      "subtopic": "デジタルカメラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もりたか（男性）",
+      "text": "あれ、よしろう？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りかこ（女性）",
+      "text": "ほんとだ。よしろう、こっちで一緒にコーヒーどう？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしろう（男性）",
+      "text": "おー、ありがとう。みんなで何の話してたの？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きりこ（女性）",
+      "text": "子猫を飼うようになって、デジカメ欲しくなったって話。デジカメ詳しい？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしろう（男性）",
+      "text": "いや、今いち。パソコンのことなら多少は役に立てるけど。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りかこ（女性）",
+      "text": "え、パソコンのこと聞きたい。いいかな？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "もりたか（男性）",
+      "text": "買い替え？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りかこ（女性）",
+      "text": "親が買い替えたいらしいけど、何がちょうどいいか分からないんだよね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "きりこ（女性）",
+      "text": "仕事で使ってるとか？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りかこ（女性）",
+      "text": "全然。メール、ネットサーフィンぐらい。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしろう（男性）",
+      "text": "じゃあ中程度のスペックで大丈夫そうだな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りかこ（女性）",
+      "text": "そうだよね、でもどれくらいが中程度なのかな？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きりこ（女性）",
+      "text": "どこを見て判断するのか、私も教えてほしいな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もりたか（男性）",
+      "text": "予算との兼ね合いもあるしな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしろう（男性）",
+      "text": "そうだね、よければ予算教えてくれたら見繕うよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りかこ（女性）",
+      "text": "そうしてくれるとすごく助かる。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "よしろう（男性）",
+      "text": "頼まれごとしててもう行かないといけないから、また連絡する。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りかこ（女性）",
+      "text": "ありがとう、忙しいのにごめんね。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きりこ（女性）",
+      "text": "いってらっしゃい。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "もりたか（男性）",
+      "text": "りかこのご両親、パソコンじゃなくてiPadっていう選択肢はないの？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きりこ（女性）",
+      "text": "メールとネットサーフィンならiPadでも事足りそうだよね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りかこ（女性）",
+      "text": "iPadはもう持ってるよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "もりたか（男性）",
+      "text": "そうなんだ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りかこ（女性）",
+      "text": "でもたまに自治会とかでWord使うみたいで、やっぱりパソコンもいるなってなるらしいよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きりこ（女性）",
+      "text": "なるほどね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "もりたか（男性）",
+      "text": "持ち運びとか考えるとiPadってほんと便利だよな。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きりこ（女性）",
+      "text": "私もそれ思う。画面大きいから見やすいし。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りかこ（女性）",
+      "text": "家だとスマホよりiPadになるね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "もりたか（男性）",
+      "text": "iPhoneと同期できるしな。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りかこ（女性）",
+      "text": "電車の中でスマホのメモで下書きして、帰ってからiPadで清書とかできるの便利よね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きりこ（女性）",
+      "text": "私はスマホがアンドロイドだから、それができないの残念なんだよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "もりたか（男性）",
+      "text": "そうなのか。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きりこ（女性）",
+      "text": "みんなでエアドロで写真シェアしようってなったときも困る。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りかこ（女性）",
+      "text": "iPhone使ってる人多いもんね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もりたか（男性）",
+      "text": "ごめん、ちょっと腹の調子悪いからトイレ行くわ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きりこ（女性）",
+      "text": "大丈夫？気にせず行ってきてよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "りかこ（女性）",
+      "text": "しかしほんとに誰でもスマホの時代になったよね。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "きりこ（女性）",
+      "text": "低学年でも持ってる子はいるよね。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "りかこ（女性）",
+      "text": "逆に固定電話ってどれくらい残ってるんだろ。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "きりこ（女性）",
+      "text": "うちも置いてないよ。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "りかこ（女性）",
+      "text": "実家はまだ使ってるけどね。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "きりこ（女性）",
+      "text": "でも怪しい電話とか多くない？",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "りかこ（女性）",
+      "text": "それはあるね。でも田舎だから、自治会だの寄合だので家の電話にかけてくる人まだ多いんだって。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "きりこ（女性）",
+      "text": "携帯にかけないんだ。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "りかこ（女性）",
+      "text": "携帯教えるといつでもつかまっちゃうから嫌なんだってさ。",
+      "subtopic": "固定電話",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "きりこ（女性）",
+      "text": "なるほど、納得だわ。",
+      "subtopic": "固定電話",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしろうは、きりこが最近キジトラの保護猫をお迎えしたと思っているか。",
+      "correct_answer": "よしろうは、きりこが最近キジトラの保護猫をお迎えしたことを知らない。",
+      "wrong_answer": "きりこは最近キジトラの保護猫をお迎えした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "もりたかは、きりこが最近キジトラの保護猫をお迎えしたと思っているか。",
+      "correct_answer": "もりたかは、きりこが最近キジトラの保護猫をお迎えしたと思っている。",
+      "wrong_answer": "もりたかは、きりこが最近キジトラの保護猫をお迎えしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしろうは、りかこの友達が子供が生まれたらデジカメが欲しくなったと思っているか。",
+      "correct_answer": "よしろうは、りかこの友達が子供が生まれたらデジカメが欲しくなったことを知らない。",
+      "wrong_answer": "りかこの友達は子供が生まれたらデジカメが欲しくなった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りかこは、りかこの友達が子供が生まれたらデジカメが欲しくなったと思っているか。",
+      "correct_answer": "りかこは、りかこの友達が子供が生まれたらデジカメが欲しくなったと思っている。",
+      "wrong_answer": "りかこは、りかこの友達が子供が生まれたらデジカメが欲しくなったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしろうは、りかこが家だとスマホよりiPadを使うと思っているか。",
+      "correct_answer": "よしろうは、りかこが家だとスマホよりiPadを使うことを知らない。",
+      "wrong_answer": "りかこは家だとスマホよりiPadを使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "りかこは、りかこが家だとスマホよりiPadを使うと思っているか。",
+      "correct_answer": "りかこは、りかこが家だとスマホよりiPadを使うと思っている。",
+      "wrong_answer": "りかこは、りかこが家だとスマホよりiPadを使うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしろうは、きりこのスマホがアンドロイドであると思っているか。",
+      "correct_answer": "よしろうは、きりこのスマホがアンドロイドであることを知らない。",
+      "wrong_answer": "きりこのスマホはアンドロイドである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きりこは、きりこのスマホがアンドロイドであると思っているか。",
+      "correct_answer": "きりこは、きりこのスマホがアンドロイドであると思っている。",
+      "wrong_answer": "きりこは、きりこのスマホがアンドロイドであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしろうは、きりこのうちが固定電話を置いていないと思っているか。",
+      "correct_answer": "よしろうは、きりこのうちが固定電話を置いていないことを知らない。",
+      "wrong_answer": "きりこのうちは固定電話を置いていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "もりたかは、きりこのうちが固定電話を置いていないと思っているか。",
+      "correct_answer": "もりたかは、きりこのうちが固定電話を置いていないことを知らない。",
+      "wrong_answer": "もりたかは、きりこのうちが固定電話を置いていないと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きりこは最近どんな種類の保護猫をお迎えしたか。",
+        "answer": "きりこは最近キジトラの保護猫をお迎えした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りかこの友達は子供が生まれたら何が欲しくなったか。",
+        "answer": "りかこの友達は子供が生まれたらデジカメが欲しくなった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "りかこは家だとスマホより何を使うか。",
+        "answer": "りかこは家だとスマホよりiPadを使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きりこのスマホは何のOSか。",
+        "answer": "きりこのスマホはアンドロイドである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きりこのうちはどんな電話を置いていないか。",
+        "answer": "きりこのうちは固定電話を置いていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "りかこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きりこは最近どんな種類の保護猫をお迎えしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りかこの友達は子供が生まれたら何が欲しくなったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "りかこは家だとスマホより何を使うか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きりこのスマホは何のOSか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "もりたか",
+        "りかこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きりこのうちはどんな電話を置いていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "りかこ"
+      ]
+    }
+  ]
+}

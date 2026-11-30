@@ -1,0 +1,604 @@
+{
+  "id": 120,
+  "pattern": "3->4",
+  "topic": "税金、年金",
+  "subtopics": [
+    "年金",
+    "税金"
+  ],
+  "character_count": 4,
+  "characters": [
+    "じゅんや（男性）",
+    "ごうき（男性）",
+    "ちかこ（女性）",
+    "なおみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ちかこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ごうき",
+        "じゅんや",
+        "ちかこ",
+        "なおみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なおみ（女性）",
+      "text": "この前給与明細みたら、びっくりしちゃった。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅんや（男性）",
+      "text": "なににびっくりしたの？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ごうき（男性）",
+      "text": "給料めっちゃ増えてる！とか？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "なおみ（女性）",
+      "text": "そうだったらいいんだけどさ。税金引かれ過ぎー！って思っちゃって。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅんや（男性）",
+      "text": "あー、それは毎回思うわ。住民税も所得税も高すぎ！",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なおみ（女性）",
+      "text": "プラス社会保険料もでしょ？もういい加減にしてって感じだよね。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅんや（男性）",
+      "text": "わかるわー。2人はなにか節税してる？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ごうき（男性）",
+      "text": "俺はふるさと納税やってるよ。節税っていうか返礼品目的だけど。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なおみ（女性）",
+      "text": "ふるさと納税楽しいよね。もはや通販感覚。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "じゅんや（男性）",
+      "text": "2人ともふるさと納税やってるんだ。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ごうき（男性）",
+      "text": "じゅんやはやってないの？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "じゅんや（男性）",
+      "text": "なんか仕組みがよくわかんなくて。限度額計算とか言われてもわからないし。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なおみ（女性）",
+      "text": "えー、もったいない。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ごうき（男性）",
+      "text": "たしかにな。今度やり方教えるよ。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じゅんや（男性）",
+      "text": "助かるわ。あ、でも確定申告の医療費控除はやってるよ。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なおみ（女性）",
+      "text": "ふるさと納税よりはるかに難しそうじゃん！",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ごうき（男性）",
+      "text": "年間10万以上だっけ？じゅんやってそんなに医療費払ってるの？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅんや（男性）",
+      "text": "12才の子どもが歯科矯正しててさ、その費用が結構かかるんだよね。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なおみ（女性）",
+      "text": "あ、なるほど。矯正って高いもんね。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ごうき（男性）",
+      "text": "そうだよな。あ、俺も一応確定申告は毎年してるよ。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なおみ（女性）",
+      "text": "あれ？でもごうきって会社員だよね？",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ごうき（男性）",
+      "text": "副業もしてるからさ。申告しなくちゃなんだよね。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんや（男性）",
+      "text": "確定申告が必要ってことは、副業でも結構稼いでるんだな。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ごうき（男性）",
+      "text": "最近順調なんだよね。",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "なおみ（女性）",
+      "text": "へー、ごうきやるじゃん！",
+      "subtopic": "税金",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちかこ（女性）",
+      "text": "みんな、お待たせー！",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "なおみ（女性）",
+      "text": "ちかこー！待ってたよー！",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちかこ（女性）",
+      "text": "ごめんね。ちょっと役所に行っててさ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じゅんや（男性）",
+      "text": "役所？珍しいね。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ちかこ（女性）",
+      "text": "会社辞めたからさ、もろもろ手続きがあって。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ごうき（男性）",
+      "text": "保険とか年金とか？",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちかこ（女性）",
+      "text": "そうそう！やること多くて頭パンクしそう。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ごうき（男性）",
+      "text": "役所で国民年金の保険料聞いた？結構びっくりしない？",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちかこ（女性）",
+      "text": "ね！役所の人に高いですねって思わず言っちゃったよ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "なおみ（女性）",
+      "text": "それ、なんか聞いたことある！",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんや（男性）",
+      "text": "でもさ、俺らが年とる頃ってちゃんと年金もらえるのかね。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ちかこ（女性）",
+      "text": "子どもも少なくなってきてるって言うしね。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "なおみ（女性）",
+      "text": "ニュースでもよく話題になるよね。不安だわー。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちかこ（女性）",
+      "text": "でも完全になくなりはしないってのも、よく言われてるよね。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ごうき（男性）",
+      "text": "まあ、いつなくなってもいいように備えておくことが大事ってことでしょ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なおみ（女性）",
+      "text": "備えるって何すればいいの？",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ごうき（男性）",
+      "text": "俺は、一応iDeCoで資産運用してる。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じゅんや（男性）",
+      "text": "あ、俺もiDeCoやってる！",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ちかこ（女性）",
+      "text": "ごうきもじゅんやもしっかりしてるね。私はNISAで手一杯。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ごうき（男性）",
+      "text": "NISAやってるだけでもすごいよ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "なおみ（女性）",
+      "text": "そうだよ！私なんて何もやってない！",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅんや（男性）",
+      "text": "なおみもはじめてみればいいじゃん。意外と簡単にできるよ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なおみ（女性）",
+      "text": "えー、じゃあ、将来に備えてデビューしちゃおうかな。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ごうき（男性）",
+      "text": "いいじゃん、わからないことがあったら相談のるよ。",
+      "subtopic": "年金",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "なおみ（女性）",
+      "text": "ありがとう。頼りにしてる！",
+      "subtopic": "年金",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ちかこは、ごうきがふるさと納税を節税ではなく、返礼品目的でやっていると思っているか。",
+      "correct_answer": "ちかこは、ごうきがふるさと納税を節税ではなく、返礼品目的でやっていることを知らない。",
+      "wrong_answer": "ごうきは、ふるさと納税を節税ではなく、返礼品目的でやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "じゅんやは、ごうきがふるさと納税を節税ではなく、返礼品目的でやっていると思っているか。",
+      "correct_answer": "じゅんやは、ごうきがふるさと納税を節税ではなく、返礼品目的でやっていると思っている。",
+      "wrong_answer": "じゅんやは、ごうきがふるさと納税を節税ではなく、返礼品目的でやっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ちかこは、なおみが、ふるさと納税は通販感覚で楽しいと考えていると思っているか。",
+      "correct_answer": "ちかこは、なおみがふるさと納税は通販感覚で楽しいと思っていることを知らない。",
+      "wrong_answer": "なおみは、ふるさと納税は通販感覚で楽しいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ごうきは、なおみが、ふるさと納税は通販感覚で楽しいと考えていると思っているか。",
+      "correct_answer": "ごうきは、なおみがふるさと納税は通販感覚で楽しいと思っていると思っている。",
+      "wrong_answer": "ごうきは、なおみがふるさと納税は通販感覚で楽しいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ちかこは、じゅんやが確定申告で医療費控除をしていると思っているか。",
+      "correct_answer": "ちかこは、じゅんやが確定申告で医療費控除をしていることを知らない。",
+      "wrong_answer": "じゅんやは、確定申告で医療費控除をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なおみは、じゅんやが確定申告で医療費控除をしていると思っているか。",
+      "correct_answer": "なおみは、じゅんやが確定申告で医療費控除をしていると思っている。",
+      "wrong_answer": "なおみは、じゅんやが確定申告で医療費控除をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ちかこは、じゅんやの12才の子どもが歯科矯正をしていると思っているか。",
+      "correct_answer": "ちかこは、じゅんやの12才の子どもが歯科矯正をしていることを知らない。",
+      "wrong_answer": "じゅんやの12才の子どもは歯科矯正をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ごうきは、じゅんやの12才の子どもが歯科矯正をしていると思っているか。",
+      "correct_answer": "ごうきは、じゅんやの12才の子どもが歯科矯正をしていると思っている。",
+      "wrong_answer": "ごうきは、じゅんやの12才の子どもが歯科矯正をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちかこは、ごうきが会社員だが副業もしていると思っているか。",
+      "correct_answer": "ちかこは、ごうきが会社員だが副業もしていることを知らない。",
+      "wrong_answer": "ごうきは会社員だが、副業もしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じゅんやは、ごうきが会社員だが副業もしていると思っているか。",
+      "correct_answer": "じゅんやは、ごうきが会社員だが副業もしていると思っている。",
+      "wrong_answer": "じゅんやは、ごうきが会社員だが副業もしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ごうきは、ふるさと納税を何ではなく、返礼品目的でやっているのか。",
+        "answer": "ごうきは、ふるさと納税を節税ではなく、返礼品目的でやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なおみは、ふるさと納税は何感覚で楽しいと思っているか。",
+        "answer": "なおみは、ふるさと納税は通販感覚で楽しいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "じゅんやは、確定申告でどの控除をしているか。",
+        "answer": "じゅんやは、確定申告で医療費控除をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅんやの何才の子どもは歯科矯正をしているか。",
+        "answer": "じゅんやの12才の子どもは歯科矯正をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ごうきは会社員だが、何もしているか。",
+        "answer": "ごうきは会社員だが、副業もしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ごうきは、ふるさと納税を何ではなく、返礼品目的でやっているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なおみは、ふるさと納税は何感覚で楽しいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "じゅんやは、確定申告でどの控除をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅんやの何才の子どもは歯科矯正をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ごうきは会社員だが、何もしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ごうき",
+        "じゅんや",
+        "なおみ"
+      ]
+    }
+  ]
+}

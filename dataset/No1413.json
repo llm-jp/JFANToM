@@ -1,0 +1,636 @@
+{
+  "id": 1413,
+  "pattern": "2->4->2->3",
+  "topic": "職業とキャリア",
+  "subtopics": [
+    "労働問題、働き方",
+    "就職、転職",
+    "派遣、アルバイト、パート",
+    "職業",
+    "資格、習い事"
+  ],
+  "character_count": 4,
+  "characters": [
+    "けいこ（女性）",
+    "くるみ（女性）",
+    "わかば（女性）",
+    "かずし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "くるみ",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずし",
+          "けいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "くるみ",
+        "けいこ",
+        "わかば"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいこ",
+          "わかば"
+        ]
+      },
+      "members": [
+        "かずし",
+        "くるみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "けいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "くるみ",
+        "けいこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "くるみ（女性）",
+      "text": "最近派遣の仕事始めたんだけどさ。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "わかば（女性）",
+      "text": "へー、どんな感じ？",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "くるみ（女性）",
+      "text": "思ったより責任重くて驚いてる。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "わかば（女性）",
+      "text": "たしかに、派遣って気楽なイメージあるなあ。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "くるみ（女性）",
+      "text": "私もそう思ってたよ。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "わかば（女性）",
+      "text": "実際はちがったの？",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "くるみ（女性）",
+      "text": "正社員と同じ仕事してるのにさ、給料安いんだよ。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わかば（女性）",
+      "text": "それは辛いね。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "くるみ（女性）",
+      "text": "でも残業少ないから、まあ時間は自由。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "わかば（女性）",
+      "text": "それはメリットかも。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "くるみ（女性）",
+      "text": "うん、習い事もできるしね。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "わかば（女性）",
+      "text": "何か習ってるの？",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "くるみ（女性）",
+      "text": "英会話を週二回やってる。",
+      "subtopic": "派遣、アルバイト、パート",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずし（男性）",
+      "text": "おつかれ！",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "けいこ（女性）",
+      "text": "お待たせ。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "くるみ（女性）",
+      "text": "二人ともおつかれさま。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずし（男性）",
+      "text": "俺、来月から転職するんだ。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "わかば（女性）",
+      "text": "えっ、そうなの？",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けいこ（女性）",
+      "text": "どこに転職するの？",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずし（男性）",
+      "text": "IT系の会社。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くるみ（女性）",
+      "text": "すごいじゃん！",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "わかば（女性）",
+      "text": "転職活動大変だった？",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずし（男性）",
+      "text": "うん、大変だったよ。面接で三回も落ちたしね。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けいこ（女性）",
+      "text": "私もサービス残業多すぎるから、転職考えてる。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "くるみ（女性）",
+      "text": "そうなんだ。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "わかば（女性）",
+      "text": "私、そろそろ帰るね。また今度！",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けいこ（女性）",
+      "text": "待って、私も途中まで送るよ。すぐ戻るね。",
+      "subtopic": "就職、転職",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かずし（男性）",
+      "text": "おう、了解。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "くるみ（女性）",
+      "text": "サービス残業とかって本当問題だよね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずし（男性）",
+      "text": "俺の会社も昔はひどかったよ。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "くるみ（女性）",
+      "text": "どのくらいひどかったの？",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずし（男性）",
+      "text": "毎日終電で土曜も出勤だよ。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "くるみ（女性）",
+      "text": "それは体壊すわ。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずし（男性）",
+      "text": "実際に体調崩して入院したしね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "くるみ（女性）",
+      "text": "大変だったのね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かずし（男性）",
+      "text": "今は働き方改革で少し良くなったよ。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くるみ（女性）",
+      "text": "それでも転職するんだね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずし（男性）",
+      "text": "やりたい仕事だったんだ。勉強もがんばったしね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "くるみ（女性）",
+      "text": "そうだったのね。",
+      "subtopic": "労働問題、働き方",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "けいこ（女性）",
+      "text": "ただいま。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずし（男性）",
+      "text": "けいこ、おかえり。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くるみ（女性）",
+      "text": "かずしは、何を勉強したの？",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずし（男性）",
+      "text": "俺はプログラミングの資格取ったんだ。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くるみ（女性）",
+      "text": "それで転職できたのね。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずし（男性）",
+      "text": "資格より実務経験が大事だけどね。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けいこ（女性）",
+      "text": "私も簿記の勉強してるよ。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "くるみ（女性）",
+      "text": "へー、難しい？",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けいこ（女性）",
+      "text": "数字苦手だから苦戦はしてる。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "くるみ（女性）",
+      "text": "みんながんばってるんだね。私も何か資格取ろうかな。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずし（男性）",
+      "text": "うん、目標があると勉強もがんばれるよ。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "くるみ（女性）",
+      "text": "今日はいい刺激になったよ。",
+      "subtopic": "資格、習い事",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "けいこは、くるみが派遣で、正社員と同じ仕事しているのに給料が安いと感じていると思っているか。",
+      "correct_answer": "けいこは、くるみが派遣で、正社員と同じ仕事しているのに給料が安いと感じていることを知らない。",
+      "wrong_answer": "くるみは派遣だが、正社員と同じ仕事しているのに給料が安いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "くるみは、くるみが派遣で、正社員と同じ仕事しているのに給料が安いと感じていると思っているか。",
+      "correct_answer": "くるみは、くるみが派遣で、正社員と同じ仕事しているのに給料が安いと感じていると思っている。",
+      "wrong_answer": "くるみは、くるみが派遣で、正社員と同じ仕事しているのに給料が安いと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "けいこは、くるみが英会話を週２回習っていると思っているか。",
+      "correct_answer": "けいこは、くるみが英会話を週２回習っていることを知らない。",
+      "wrong_answer": "くるみは英会話を週２回習っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "くるみは、くるみが英会話を週２回習っていると思っているか。",
+      "correct_answer": "くるみは、くるみが英会話を週２回習っていると思っている。",
+      "wrong_answer": "くるみは、くるみが英会話を週２回習っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "けいこは、かずしが昔、毎日終電で帰り土曜日も出勤していたと思っているか。",
+      "correct_answer": "けいこは、かずしが昔、毎日終電で帰り土曜日も出勤していたことを知らない。",
+      "wrong_answer": "かずしは昔、毎日終電で帰り土曜日も出勤していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "わかばは、かずしが昔、毎日終電で帰り土曜日も出勤していたと思っているか。",
+      "correct_answer": "わかばは、かずしが昔、毎日終電で帰り土曜日も出勤していたことを知らない。",
+      "wrong_answer": "わかばは、かずしが昔、毎日終電で帰り土曜日も出勤していたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "わかばは、かずしがプログラミングの資格を取ったと思っているか。",
+      "correct_answer": "わかばは、かずしがプログラミングの資格を取ったことを知らない。",
+      "wrong_answer": "かずしはプログラミングの資格を取った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいこは、かずしがプログラミングの資格を取ったと思っているか。",
+      "correct_answer": "けいこは、かずしがプログラミングの資格を取ったと思っている。",
+      "wrong_answer": "けいこは、かずしがプログラミングの資格を取ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "わかばは、けいこが数字が苦手なので、簿記の勉強に苦戦していると思っているか。",
+      "correct_answer": "わかばは、けいこが数字が苦手なので、簿記の勉強に苦戦していることを知らない。",
+      "wrong_answer": "けいこは数字が苦手なので、簿記の勉強に苦戦している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "けいこは、けいこが数字が苦手なので、簿記の勉強に苦戦していると思っているか。",
+      "correct_answer": "けいこは、けいこが数字が苦手なので、簿記の勉強に苦戦していると思っている。",
+      "wrong_answer": "けいこは、けいこが数字が苦手なので、簿記の勉強に苦戦していることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "くるみは派遣だが、誰と同じ仕事しているのに給料が安いと感じているか。",
+        "answer": "くるみは派遣だが、正社員と同じ仕事しているのに給料が安いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くるみ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くるみは英会話を週何回習っているか。",
+        "answer": "くるみは英会話を週２回習っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くるみ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずしは昔、毎日終電で帰り何曜日も出勤していたか。",
+        "answer": "かずしは昔、毎日終電で帰り土曜日も出勤していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずしは何の資格を取ったか。",
+        "answer": "かずしはプログラミングの資格を取った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ",
+        "けいこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "けいこは数字が苦手なので、何の勉強に苦戦しているか。",
+        "answer": "けいこは数字が苦手なので、簿記の勉強に苦戦している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ",
+        "けいこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "くるみは派遣だが、誰と同じ仕事しているのに給料が安いと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くるみ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くるみは英会話を週何回習っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くるみ",
+        "わかば"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずしは昔、毎日終電で帰り何曜日も出勤していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずしは何の資格を取ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ",
+        "けいこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "けいこは数字が苦手なので、何の勉強に苦戦しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "くるみ",
+        "けいこ"
+      ]
+    }
+  ]
+}

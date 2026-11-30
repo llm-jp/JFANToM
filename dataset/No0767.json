@@ -1,0 +1,617 @@
+{
+  "id": 767,
+  "pattern": "3->4->2",
+  "topic": "スポーツ、アウトドア、車",
+  "subtopics": [
+    "アウトドア",
+    "スポーツ",
+    "バイク",
+    "自動車",
+    "自転車、サイクリング"
+  ],
+  "character_count": 4,
+  "characters": [
+    "えつこ（女性）",
+    "りえ（女性）",
+    "あかり（女性）",
+    "れいこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あかり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あかり",
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あかり",
+          "れいこ"
+        ]
+      },
+      "members": [
+        "えつこ",
+        "りえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えつこ（女性）",
+      "text": "最近登山にハマってるんだ！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りえ（女性）",
+      "text": "そうなんだ、アウトドアだね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "れいこ（女性）",
+      "text": "私も最近BBQ趣味なんだよね！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "えつこ（女性）",
+      "text": "そうなんだ！いつからしてるの？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "れいこ（女性）",
+      "text": "半年前からよくしてるよ！えつこは？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "えつこ（女性）",
+      "text": "私は一年前くらいからかな。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "りえ（女性）",
+      "text": "いいな、私もそういう趣味欲しいな。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "えつこ（女性）",
+      "text": "何かアウトドアで興味あることないの？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "りえ（女性）",
+      "text": "釣りしたい！釣り一番興味あるかも。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "えつこ（女性）",
+      "text": "いいね！絶対楽しいじゃん。何釣りたい？",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りえ（女性）",
+      "text": "タコ釣ってみたいんだよね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えつこ（女性）",
+      "text": "そうなんだ！美味しそうだよね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "れいこ（女性）",
+      "text": "私タコの煮付け好きだから、釣ったら作ってよ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りえ（女性）",
+      "text": "いいよ！頑張ってみる！",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えつこ（女性）",
+      "text": "まずは釣り竿買わないとだね。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りえ（女性）",
+      "text": "今お金ないから、安いの買おうかなぁ。",
+      "subtopic": "アウトドア",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あかり（女性）",
+      "text": "お待たせ！仕事長引いちゃった。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えつこ（女性）",
+      "text": "あかりは今何かハマってることある？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あかり（女性）",
+      "text": "私はバイクにハマってるよ！最近買ったんだ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "りえ（女性）",
+      "text": "そうなんだ！どんなの乗ってるの？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あかり（女性）",
+      "text": "ニンジャっていうバイクに乗ってるよ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "れいこ（女性）",
+      "text": "へえ。結構大きい？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あかり（女性）",
+      "text": "中型だから、そこそこかな。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りえ（女性）",
+      "text": "すごいな、楽しそうだね。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あかり（女性）",
+      "text": "ツーリングとか結構行ったよ！",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "れいこ（女性）",
+      "text": "どういうとこ行くの？",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あかり（女性）",
+      "text": "温泉とか、美味しい物食べに行くよ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りえ（女性）",
+      "text": "いいなー！私も行きたい。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えつこ（女性）",
+      "text": "美味しい物食べるっていいね。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あかり（女性）",
+      "text": "すごい幸せになるよ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "れいこ（女性）",
+      "text": "お腹痛いからお手洗い行ってくるね。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あかり（女性）",
+      "text": "私も付き添うよ。",
+      "subtopic": "バイク",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えつこ（女性）",
+      "text": "大丈夫かな。気を付けてね。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りえ（女性）",
+      "text": "心配だね。そういえば、私自転車にハマってたんだ。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えつこ（女性）",
+      "text": "いいね！いつから？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りえ（女性）",
+      "text": "1ヶ月前くらいから！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "えつこ（女性）",
+      "text": "どんなの持ってるの？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りえ（女性）",
+      "text": "クロスバイクっていう自転車買ったよ！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えつこ（女性）",
+      "text": "へえ。どんな特徴があるの？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りえ（女性）",
+      "text": "小回りがきくんだよ。細道走るの好きだから、楽しい。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えつこ（女性）",
+      "text": "いいね。結構高かったんじゃないの？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りえ（女性）",
+      "text": "10万くらいかな。お母さんが買ってくれたんだ。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えつこ（女性）",
+      "text": "いいな。私もロードバイク興味あるから欲しいな。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りえ（女性）",
+      "text": "いいね。買ったら一緒に乗ろうよ。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "えつこ（女性）",
+      "text": "海沿いを走るの将来の夢なんだよね。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "りえ（女性）",
+      "text": "いいね、絶対楽しいよね。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えつこ（女性）",
+      "text": "一緒に走りたいよ。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りえ（女性）",
+      "text": "早く買いなよ！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "えつこ（女性）",
+      "text": "今バイトしてないから、工場のバイトしてお金貯めようかな。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りえ（女性）",
+      "text": "早くしておいで！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あかりは、れいこが半年前からよくしているアウトドアの趣味がBBQだと思っているか。",
+      "correct_answer": "あかりは、れいこが半年前からよくしているアウトドアの趣味がBBQだということを知らない。",
+      "wrong_answer": "れいこが半年前からよくしているアウトドアの趣味は、BBQだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "りえは、れいこが半年前からよくしているアウトドアの趣味がBBQだと思っているか。",
+      "correct_answer": "りえは、れいこが半年前からよくしているアウトドアの趣味がBBQだというと思っている。",
+      "wrong_answer": "りえは、れいこが半年前からよくしているアウトドアの趣味がBBQだということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あかりは、えつこが一年前くらいから登山をしていると思っているか。",
+      "correct_answer": "あかりは、えつこが一年前くらいから登山をしていることを知らない。",
+      "wrong_answer": "えつこは、一年前くらいから登山をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えつこは、えつこが一年前くらいから登山をしていると思っているか。",
+      "correct_answer": "えつこは、えつこが一年前くらいから登山をしていると思っている。",
+      "wrong_answer": "えつこは、えつこが一年前くらいから登山をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あかりは、りえがタコを釣ってみたいと考えていると思っているか。",
+      "correct_answer": "あかりは、りえがタコを釣ってみたいと考えていることを知らない。",
+      "wrong_answer": "りえは、タコを釣ってみたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "れいこは、りえがタコを釣ってみたいと考えていると思っているか。",
+      "correct_answer": "れいこは、りえがタコを釣ってみたいと考えていると思っている。",
+      "wrong_answer": "れいこは、りえがタコを釣ってみたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あかりは、りえが1ヶ月前くらいから自転車にハマっていると思っているか。",
+      "correct_answer": "あかりは、りえが1ヶ月前くらいから自転車にハマっていることを知らない。",
+      "wrong_answer": "りえは、1ヶ月前くらいから自転車にハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りえは、りえが1ヶ月前くらいから自転車にハマっていると思っているか。",
+      "correct_answer": "りえは、りえが1ヶ月前くらいから自転車にハマっていると思っている。",
+      "wrong_answer": "りえは、りえが1ヶ月前くらいから自転車にハマっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あかりは、えつこが工場のバイトをしようかと考えていると思っているか。",
+      "correct_answer": "あかりは、えつこが工場のバイトをしようかと考えていることを知らない。",
+      "wrong_answer": "えつこは、工場のバイトをしようかと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れいこは、えつこが工場のバイトをしようかと考えていると思っているか。",
+      "correct_answer": "れいこは、えつこが工場のバイトをしようかと考えていることを知らない。",
+      "wrong_answer": "れいこは、えつこが工場のバイトをしようかと考えていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "れいこが半年前からよくしているアウトドアの趣味は、何か。",
+        "answer": "れいこが半年前からよくしているアウトドアの趣味は、BBQだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "えつこは、何年前くらいから登山をしているか。",
+        "answer": "えつこは、一年前くらいから登山をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "りえは、何を釣ってみたいと考えているか。",
+        "answer": "りえは、タコを釣ってみたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りえは、1ヶ月前くらいから何にハマっているか。",
+        "answer": "りえは、1ヶ月前くらいから自転車にハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "えつこは、何のバイトをしようかと考えているのか。",
+        "answer": "えつこは、工場のバイトをしようかと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "れいこが半年前からよくしているアウトドアの趣味は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "えつこは、何年前くらいから登山をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "りえは、何を釣ってみたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ",
+        "れいこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りえは、1ヶ月前くらいから何にハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "えつこは、何のバイトをしようかと考えているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "りえ"
+      ]
+    }
+  ]
+}

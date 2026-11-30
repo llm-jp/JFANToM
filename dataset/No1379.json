@@ -1,0 +1,651 @@
+{
+  "id": 1379,
+  "pattern": "3->5->4->3",
+  "topic": "スマホアプリ",
+  "subtopics": [
+    "カードゲーム",
+    "シミュレーションゲーム",
+    "パズルゲーム",
+    "ミュージック",
+    "ロールプレイングゲーム",
+    "写真、ビデオ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "さだつぐ（男性）",
+    "きみあき（男性）",
+    "ひびき（男性）",
+    "れいか（女性）",
+    "めぐ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きみあき",
+        "さだつぐ",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひびき",
+          "めぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "れいか"
+        ]
+      },
+      "members": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "きみあき"
+        ]
+      },
+      "members": [
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きみあき（男性）",
+      "text": "俺さー、最近よくスマホで写真撮るんだけど、写真を整理するためのアプリって、良いの知らない？",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さだつぐ（男性）",
+      "text": "俺はMicrosoft OneDriveを使ってるよ！Officeアプリと連携しやすいし、バックアップが楽だからね。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きみあき（男性）",
+      "text": "なるほどー。れいかは何使ってるの？",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れいか（女性）",
+      "text": "私は普通にスマホに入ってたアプリ使ってる。でも、編集アプリなら、おすすめできるのがあるよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみあき（男性）",
+      "text": "あ、編集アプリも聞きたいな！教えて。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れいか（女性）",
+      "text": "ユーカムっていうアプリなんだけど、プロ向け画像編集ソフト並みの画像加工ができちゃうからおすすめだよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きみあき（男性）",
+      "text": "それは気になるなぁ。ありがとう！ちょっと見てみるよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "さだつぐ（男性）",
+      "text": "そういえば、きみあきが使ってるスマホって、Android？それともiPhone？",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きみあき（男性）",
+      "text": "Androidだよ。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さだつぐ（男性）",
+      "text": "それなら、Pixlrも良いよ！本格的な画像編集は難しいけど、初心者でも操作しやすいアプリだから。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみあき（男性）",
+      "text": "なるほどー！そっちもチェックしてみるよ。ありがとね。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れいか（女性）",
+      "text": "自分にあったアプリが見つかると良いね。",
+      "subtopic": "写真、ビデオ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "めぐ（女性）",
+      "text": "久しぶりー！みんな、元気にしてた？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "れいか（女性）",
+      "text": "あ、めぐ、久しぶり。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひびき（男性）",
+      "text": "俺もいるぞ。みんなと会うのは、半年振りか？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さだつぐ（男性）",
+      "text": "そうだね。そのくらいじゃない？相変わらず、元気にしてた？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひびき（男性）",
+      "text": "もちろん！そういえば、この前、すごいことがあったんだ。聞いてよ。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きみあき（男性）",
+      "text": "すごいことって何？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひびき（男性）",
+      "text": "TETRISの100人プレイでラスト2人のところまで残ったんだ！",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さだつぐ（男性）",
+      "text": "へー！すごいじゃん。ひびきってパズルゲーム得意だったんだ？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひびき（男性）",
+      "text": "まぁね。パズルゲームは色々やってるよ。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "れいか（女性）",
+      "text": "他にどんなのやってるの？",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひびき（男性）",
+      "text": "最近は、ぷよぷよクエストにハマってるよ。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "めぐ（女性）",
+      "text": "ぷよぷよかぁ！懐かしいね、それ。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "れいか（女性）",
+      "text": "ふーん。あ、私、ちょっと買ってこないといけない物があるから、一旦抜けるね。",
+      "subtopic": "パズルゲーム",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "めぐ（女性）",
+      "text": "そうなの？わかったー。いってらっしゃーい！",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひびき（男性）",
+      "text": "みんなは、スマホアプリのゲームって、やってないの？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さだつぐ（男性）",
+      "text": "俺はPokémon Trading Card Game Pocketっていうゲームをやってるよ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "めぐ（女性）",
+      "text": "何それ？ポケモンのゲームなの？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さだつぐ（男性）",
+      "text": "トレーディングカードゲームで、ポケモンカードってあるじゃん？それのデジタル版かな。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "めぐ（女性）",
+      "text": "あ！そういえばCMで観たことあるかも！町田啓太と、女性お笑い芸人の人が出てるやつだよね？誰だっけ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "きみあき（男性）",
+      "text": "ぼる塾の田辺じゃなかったっけ？",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "めぐ（女性）",
+      "text": "そうそう！その人！あれかぁ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひびき（男性）",
+      "text": "カードゲームかぁ。カードゲームはシャドウバースくらいしかやったことないな。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きみあき（男性）",
+      "text": "シャドウバースも有名だよね。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひびき（男性）",
+      "text": "でも俺にはカードゲームは合わなくて、続かなかったな。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみあき（男性）",
+      "text": "俺もカードゲームはあんまりハマらなかったけど、中高でサッカーやってたこともあって、ウイニングイレブンカードコレクションはプレイしたよ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "めぐ（女性）",
+      "text": "へー、きみあきってサッカーやってたんだ？知らなかったー。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみあき（男性）",
+      "text": "実は県大会まで行ったこともあったりする。あ、ごめん！ちょっとトイレ。",
+      "subtopic": "カードゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひびき（男性）",
+      "text": "いってらっしゃい。トイレならレジ横にあったよ。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "めぐ（女性）",
+      "text": "ねぇそういえば、2人は音楽アプリって使ってる？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さだつぐ（男性）",
+      "text": "使ってるよ。俺はAmazon Music使ってる。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "めぐ（女性）",
+      "text": "Amazon Musicかー。プライム契約してれば使えるアプリなんだけど、私契約してないからいまいちなんだよね。ひびきは？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひびき（男性）",
+      "text": "俺はSpotify使ってる。広告は流れるけど、無料でも使えるアプリだと思うよ。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "めぐ（女性）",
+      "text": "Spotifyかぁ。試してみようかな。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さだつぐ（男性）",
+      "text": "めぐって、カラオケ好き？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "めぐ（女性）",
+      "text": "うん！好きだよ。一人カラオケにもよく行くし。どうして？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さだつぐ（男性）",
+      "text": "カラオケ好きなら、music.jpとか良いかも。",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "めぐ（女性）",
+      "text": "どういうこと？",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さだつぐ（男性）",
+      "text": "ボーカルをカットするカラオケモードっていうのがあるからだよ。スマホアプリでカラオケできちゃうんだ！",
+      "subtopic": "ミュージック",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "めぐ（女性）",
+      "text": "へー！良いね、それ！それもチェックしてみるよ。ありがとう！",
+      "subtopic": "ミュージック",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひびきは、きみあきが使っているスマホがAndroidであると思っているか。",
+      "correct_answer": "ひびきは、きみあきが使っているスマホがAndroidであることを知らない。",
+      "wrong_answer": "きみあきが使っているスマホはAndroidである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きみあきは、きみあきが使っているスマホがAndroidであると思っているか。",
+      "correct_answer": "きみあきは、きみあきが使っているスマホがAndroidであると思っている。",
+      "wrong_answer": "きみあきは、きみあきが使っているスマホがAndroidであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "れいかは、さだつぐがPokémon Trading Card Game Pocketというスマホアプリのゲームをやっていると思っているか。",
+      "correct_answer": "れいかは、さだつぐがPokémon Trading Card Game Pocketというスマホアプリのゲームをやっていることを知らない。",
+      "wrong_answer": "さだつぐはPokémon Trading Card Game Pocketというスマホアプリのゲームをやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さだつぐは、さだつぐがPokémon Trading Card Game Pocketというスマホアプリのゲームをやっていると思っているか。",
+      "correct_answer": "さだつぐは、さだつぐがPokémon Trading Card Game Pocketというスマホアプリのゲームをやっていると思っている。",
+      "wrong_answer": "さだつぐは、さだつぐがPokémon Trading Card Game Pocketというスマホアプリのゲームをやっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "れいかは、きみあきがサッカーで県大会まで行ったことがあると思っているか。",
+      "correct_answer": "れいかは、きみあきがサッカーで県大会まで行ったことがあることを知らない。",
+      "wrong_answer": "きみあきはサッカーで県大会まで行ったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "めぐは、きみあきがサッカーで県大会まで行ったことがあると思っているか。",
+      "correct_answer": "めぐは、きみあきがサッカーで県大会まで行ったことがあると思っている。",
+      "wrong_answer": "めぐは、きみあきがサッカーで県大会まで行ったことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "れいかは、さだつぐがAmazon Musicを使っていると思っているか。",
+      "correct_answer": "れいかは、さだつぐがAmazon Musicを使っていることを知らない。",
+      "wrong_answer": "さだつぐはAmazon Musicを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きみあきは、さだつぐがAmazon Musicを使っていると思っているか。",
+      "correct_answer": "きみあきは、さだつぐがAmazon Musicを使っていることを知らない。",
+      "wrong_answer": "きみあきは、さだつぐがAmazon Musicを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "れいかは、めぐがカラオケが好きであると思っているか。",
+      "correct_answer": "れいかは、めぐがカラオケが好きであることを知らない。",
+      "wrong_answer": "めぐはカラオケが好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さだつぐは、めぐがカラオケが好きであると思っているか。",
+      "correct_answer": "さだつぐは、めぐがカラオケが好きであると思っている。",
+      "wrong_answer": "さだつぐは、めぐがカラオケが好きであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きみあきが使っているスマホは何のOSか。",
+        "answer": "きみあきが使っているスマホはAndroidである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "さだつぐは何というスマホアプリのゲームをやっているか。",
+        "answer": "さだつぐはPokémon Trading Card Game Pocketというスマホアプリのゲームをやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "きみあきは何のスポーツで県大会まで行ったことがあるか。",
+        "answer": "きみあきはサッカーで県大会まで行ったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さだつぐは何という音楽アプリを使っているか。",
+        "answer": "さだつぐはAmazon Musicを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "めぐは何が好きか。",
+        "answer": "めぐはカラオケが好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きみあきが使っているスマホは何のOSか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "さだつぐは何というスマホアプリのゲームをやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "きみあきは何のスポーツで県大会まで行ったことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さだつぐは何という音楽アプリを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "めぐは何が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "ひびき",
+        "めぐ"
+      ]
+    }
+  ]
+}

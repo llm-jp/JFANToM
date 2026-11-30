@@ -1,0 +1,684 @@
+{
+  "id": 227,
+  "pattern": "3->4->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきひと（男性）",
+    "きたろう（男性）",
+    "やすてる（男性）",
+    "じゅんこ（女性）",
+    "ともひで（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきひと",
+        "じゅんこ",
+        "やすてる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ともひで"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきひと",
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきひと"
+        ]
+      },
+      "members": [
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "あきひと",
+          "きたろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきひと",
+        "きたろう",
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきひと（男性）",
+      "text": "ところで、二人は動画サービスって何か使ってるの？",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅんこ（女性）",
+      "text": "私はNetflixだけかなあ、有料のやつは。無料だったらTikTokも。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "やすてる（男性）",
+      "text": "僕は特定のサービスを使うっていうより、ゲーム実況が好きだな。以前はUstreamをよく使っていたよ。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきひと（男性）",
+      "text": "聞いたことないけれど、Ustreamってどんなサービスなの？",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "やすてる（男性）",
+      "text": "もうサービス終了しちゃったけれど、YouTubeのライブみたいな配信ができるサービスだったよ。ビジネス利用が中心だと思うけれど。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "じゅんこ（女性）",
+      "text": "やすてるもUstreamでゲーム実況を見ていたの？",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "やすてる（男性）",
+      "text": "そうだよ。あと、2回だけだけど僕が実況したこともある。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あきひと（男性）",
+      "text": "やすてるがゲーム実況してたなんて意外だなあ。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "やすてる（男性）",
+      "text": "いや、2回とも10人くらいしか見てくれなかったからすぐやめちゃった。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "じゅんこ（女性）",
+      "text": "そうなんだ。UstreamとYouTubeって何が違うの？",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "やすてる（男性）",
+      "text": "何が違うんだろうね。YouTubeとかでもライブ配信できるし、はっきり言って違いはわからないな。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あきひと（男性）",
+      "text": "違いがないからこそ廃れてしまったのかもしれないね。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "やすてる（男性）",
+      "text": "そう思うよ。しいて言えば、政治や経済分野の配信が多かった気がするけれど。",
+      "subtopic": "Ustream",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ともひで（男性）",
+      "text": "なになに？何の話をしていたのかな？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じゅんこ（女性）",
+      "text": "どういう動画サービスを使っているかっていう話だよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ともひで（男性）",
+      "text": "僕はニコニコ動画一筋だね。唯一課金している動画サービスだよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "やすてる（男性）",
+      "text": "ああ、なんとなくわかる気がする。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきひと（男性）",
+      "text": "ニコニコ動画っていうのはどういう特徴があるの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ともひで（男性）",
+      "text": "なんといってもニコニコ動画最大の特徴は流れる字幕だね。YouTubeとかだと動画の下にコメントが表示されるけど、ニコニコ動画だと動画に重なるようにコメントが流れて、大勢が一度にコメントする時は煙幕って呼んだりするんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "じゅんこ（女性）",
+      "text": "それ面白そうだね。ライブみたいな一体感がありそう。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ともひで（男性）",
+      "text": "実際一体感があるよ。あとはボカロPが結構活動してたりして、米津玄師もニコニコ動画出身なんだよ。あと小林幸子がイベントに登場したりとかね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "やすてる（男性）",
+      "text": "僕は、そういう一体感ってちょっと苦手だから、コメントは別の箇所で読みたいかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんこ（女性）",
+      "text": "私はコメント読むのも結構好きだよ。というより、動画自体よりコメントを読むほうがメインの目的になっているかもしれない。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ともひで（男性）",
+      "text": "その通りだよ。コメントがない動画なんてチーズがないチーズバーガーみたいなものだからね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あきひと（男性）",
+      "text": "みんな詳しいんだね。僕は先月iPhoneを買ったばかりで、いろいろ動画を見てみたいけれど何をすればいいのかよくわからないんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "やすてる（男性）",
+      "text": "今までiPhoneじゃなかったの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あきひと（男性）",
+      "text": "ずっとAndroidだったんだけど動画は見てなかったんだよ。だからみんなに教えてもらいたかったんだけど、時間だからもう行かなくちゃ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "じゅんこ（女性）",
+      "text": "もう行っちゃうの？また話そうね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ともひで（男性）",
+      "text": "あきひとみたいな初心者だと、やっぱりYouTubeがいいのかな。僕はニコニコ動画一筋だけど。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "やすてる（男性）",
+      "text": "YouTubeは良くも悪くもデファクトスタンダードだよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "じゅんこ（女性）",
+      "text": "YouTubeといえば、私は先月YouTubeで一番見たのは総理の動画だったな。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "やすてる（男性）",
+      "text": "ニュースで話題になっていたね。僕は、その動画は見ていないけれど。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ともひで（男性）",
+      "text": "ニコニコ動画でも流れたよ。そういう意味では、YouTubeとニコニコ動画ってトレンドは似ているのかな？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やすてる（男性）",
+      "text": "日本語の動画に限ればそうだろうね。でも、言語設定を変えると全然違う内容になりそうだけど。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ともひで（男性）",
+      "text": "実は、僕もニコニコ動画一筋ではあるんだけど、YouTubeでもヨーロッパの風景動画だけはよく見るんだ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんこ（女性）",
+      "text": "ああ、NHKで早朝に流れてそうな、風景だけずっと流す動画だよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やすてる（男性）",
+      "text": "僕もそういう動画は好きだよ。というか、よく考えたら僕が一番使う動画サービスってNHKプラスだった。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ともひで（男性）",
+      "text": "それはNHK版のYouTubeみたいなものなの？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "やすてる（男性）",
+      "text": "いや、NHKの総合テレビとEテレで放送された番組を視聴できるだけだから、YouTubeとはちょっと違うかな。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともひで（男性）",
+      "text": "じゃあ見なくてもいいかな。テレビも5年くらい前から持ってないし、サブスクはニコニコ動画だけでいいよ僕は。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あきひと（男性）",
+      "text": "さっきはごめん、時間を勘違いしてたからもうちょっと話せるみたいだ。きたろうにも会ったよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きたろう（男性）",
+      "text": "あきひとに連れられてやって来ました、きたろうでーす。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じゅんこ（女性）",
+      "text": "きたろう、いらっしゃい。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あきひと（男性）",
+      "text": "えーと、まだ動画サービスの話してくれてるんだよね？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ともひで（男性）",
+      "text": "うん、今はどういうサブスクを使ってるかっていう話だよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きたろう（男性）",
+      "text": "僕はHuluを使ってるけど、みんなはどう？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすてる（男性）",
+      "text": "今、Huluって日本テレビ傘下だよね。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きたろう（男性）",
+      "text": "そうそう。だから日テレ系のドラマとかバラエティが多いんだけど、結構昔の珍しい映画とかもあるよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あきひと（男性）",
+      "text": "Netflixとはどう違うの？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きたろう（男性）",
+      "text": "Netflixは自社制作の作品が多いけど、Huluは今言ったようにテレビ番組中心で、あとはNetflixにはないアメリカのドラマや韓国ドラマもあったりするね。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じゅんこ（女性）",
+      "text": "サービスの使い方自体はどの動画サービスでも大体同じだから、ラインナップで差別化してるんだよね。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あきひと（男性）",
+      "text": "ねえ、戻って来たばかりだけど今度こそ時間みたいだ。先に失礼するよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "きたろう（男性）",
+      "text": "ごめん、僕も来たばかりだけど行かなくちゃ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "やすてる（男性）",
+      "text": "まだまだ話し足りないよ。今月中にもう一回集まろう。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ともひで（男性）",
+      "text": "僕も、今度はタブレット持ってきてみんなに動画を見せてあげるよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "じゅんこ（女性）",
+      "text": "うん、わかった。みんな、また会おうね。",
+      "subtopic": "Hulu",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "きたろうは、やすてるがUstreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかったと思っているか。",
+      "correct_answer": "きたろうは、やすてるがUstreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかったことを知らない。",
+      "wrong_answer": "やすてるは、Ustreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ともひでは、やすてるがUstreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかったと思っているか。",
+      "correct_answer": "ともひでは、やすてるがUstreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかったことを知らない。",
+      "wrong_answer": "ともひでは、やすてるがUstreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "きたろうは、やすてるがUstreamには政治や経済分野の配信が多かった気がしていると思っているか。",
+      "correct_answer": "きたろうは、やすてるがUstreamには政治や経済分野の配信が多かった気がしていることを知らない。",
+      "wrong_answer": "やすてるは、Ustreamには政治や経済分野の配信が多かった気がしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ともひでは、やすてるがUstreamには政治や経済分野の配信が多かった気がしていると思っているか。",
+      "correct_answer": "ともひでは、やすてるがUstreamには政治や経済分野の配信が多かった気がしていることを知らない。",
+      "wrong_answer": "ともひでは、やすてるがUstreamには政治や経済分野の配信が多かった気がしていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きたろうは、じゅんこがニコニコ動画はライブみたいな一体感がありそうだと感じていると思っているか。",
+      "correct_answer": "きたろうは、じゅんこがニコニコ動画はライブみたいな一体感がありそうだと感じていることを知らない。",
+      "wrong_answer": "じゅんこは、ニコニコ動画はライブみたいな一体感がありそうだと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "やすてるは、じゅんこがニコニコ動画はライブみたいな一体感がありそうだと感じていると思っているか。",
+      "correct_answer": "やすてるは、じゅんこがニコニコ動画はライブみたいな一体感がありそうだと感じていると思っている。",
+      "wrong_answer": "やすてるは、じゅんこがニコニコ動画はライブみたいな一体感がありそうだと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きたろうは、ともひでがYouTubeとニコニコ動画のトレンドが似ていると考えていると思っているか。",
+      "correct_answer": "きたろうは、ともひでがYouTubeとニコニコ動画のトレンドが似ていると考えていることを知らない。",
+      "wrong_answer": "ともひでは、YouTubeとニコニコ動画のトレンドが似ていると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "じゅんこは、ともひでがYouTubeとニコニコ動画のトレンドが似ていると考えていると思っているか。",
+      "correct_answer": "じゅんこは、ともひでがYouTubeとニコニコ動画のトレンドが似ていると考えていると思っている。",
+      "wrong_answer": "じゅんこは、ともひでがYouTubeとニコニコ動画のトレンドが似ていると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きたろうは、やすてるが一番使う動画サービスはNHKプラスだと思っているか。",
+      "correct_answer": "きたろうは、やすてるが一番使う動画サービスはNHKプラスだということを知らない。",
+      "wrong_answer": "やすてるが一番使う動画サービスは、NHKプラスだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じゅんこは、やすてるが一番使う動画サービスはNHKプラスだと思っているか。",
+      "correct_answer": "じゅんこは、やすてるが一番使う動画サービスはNHKプラスだというと思っている。",
+      "wrong_answer": "じゅんこは、やすてるが一番使う動画サービスはNHKプラスだということを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "やすてるは、Ustreamのゲーム実況をしたときに毎回何人くらいに見てもらえたか。",
+        "answer": "やすてるは、Ustreamのゲーム実況をしたときに毎回10人くらいにしか見てもらえなかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やすてるは、Ustreamには政治や何の分野の配信が多かった気がしているか。",
+        "answer": "やすてるは、Ustreamには政治や経済分野の配信が多かった気がしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "じゅんこがライブみたいな一体感がありそうだと感じているのは、どの動画サービスか。",
+        "answer": "じゅんこは、ニコニコ動画はライブみたいな一体感がありそうだと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ともひでは、YouTubeと何のトレンドが似ていると考えているか。",
+        "answer": "ともひでは、YouTubeとニコニコ動画のトレンドが似ていると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "やすてるが一番使う動画サービスは、何か。",
+        "answer": "やすてるが一番使う動画サービスは、NHKプラスだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "やすてるは、Ustreamのゲーム実況をしたときに毎回何人くらいに見てもらえたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やすてるは、Ustreamには政治や何の分野の配信が多かった気がしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "じゅんこがライブみたいな一体感がありそうだと感じているのは、どの動画サービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきひと",
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ともひでは、YouTubeと何のトレンドが似ていると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "やすてるが一番使う動画サービスは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんこ",
+        "ともひで",
+        "やすてる"
+      ]
+    }
+  ]
+}

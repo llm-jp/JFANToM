@@ -1,0 +1,639 @@
+{
+  "id": 94,
+  "pattern": "3->5->4",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかね（女性）",
+    "きよか（女性）",
+    "やすよし（男性）",
+    "くにこ（女性）",
+    "あつまさ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつまさ",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "くにこ",
+          "たかね"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつまさ",
+        "きよか",
+        "くにこ",
+        "たかね",
+        "やすよし"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "くにこ"
+        ]
+      },
+      "members": [
+        "あつまさ",
+        "きよか",
+        "たかね",
+        "やすよし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あつまさ（男性）",
+      "text": "最近のYouTube広告多くない？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きよか（女性）",
+      "text": "わかる！しかもいいところで広告入るんだよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "やすよし（男性）",
+      "text": "えー、俺プレミアムに入ってるから広告流れないわ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あつまさ（男性）",
+      "text": "なんかお金を払うまでではないかなとか思うんだよね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "やすよし（男性）",
+      "text": "広告だけじゃなくて、動画をダウンロードできたり色々便利な機能もついてるよ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "きよか（女性）",
+      "text": "広告だけじゃないんだね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あつまさ（男性）",
+      "text": "知らなかった！あとで調べてみるわ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "やすよし（男性）",
+      "text": "うん！一回体験したらもうこれなしでは生きれなくなるよ！",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きよか（女性）",
+      "text": "そんな大袈裟すぎるよー。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あつまさ（男性）",
+      "text": "でもダウンロードしてオフラインで見れるのはかなり便利だね！出先でも安心してみられるし。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "やすよし（男性）",
+      "text": "ね！だから絶対使った方がいいよ！",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きよか（女性）",
+      "text": "そこまでいうなら試してみる！",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "くにこ（女性）",
+      "text": "お待たせ！遅れてごめん！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかね（女性）",
+      "text": "くにこが遅れてきてさー。みんなごめんね。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あつまさ（男性）",
+      "text": "くにこが遅れるなんて珍しいね。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "くにこ（女性）",
+      "text": "ツイキャス見てたらついつい時間忘れちゃって。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きよか（女性）",
+      "text": "ツイキャスって何？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "やすよし（男性）",
+      "text": "俺も聞いたことない！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くにこ（女性）",
+      "text": "ライブ配信とかラジオ配信をしたり、視聴できるやつなんだけど知らない？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あつまさ（男性）",
+      "text": "何年か前に聞いたことあるけどまだ使ってる人いるんだ！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くにこ（女性）",
+      "text": "意外とね。誰かライブ配信みたいなのしたことある？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きよか（女性）",
+      "text": "ないない！私喋るの苦手だし！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "やすよし（男性）",
+      "text": "楽しそうじゃん！みんなでやってみる？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかね（女性）",
+      "text": "最近ラジオ系のコンテンツ流行ってるしね！いいじゃん！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "くにこ（女性）",
+      "text": "わたしはいつも聴くだけだけど、話す側も楽しそうだね。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "やすよし（男性）",
+      "text": "うん！テーマ決めて早速始めようよ！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あつまさ（男性）",
+      "text": "うーん、日本の経済についてとか？",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかね（女性）",
+      "text": "そんな堅苦しいテーマじゃ誰も聞かないでしょ！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "くにこ（女性）",
+      "text": "でもわたしそういうのも結構きくよ！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たかね（女性）",
+      "text": "本当に？じゃあ一回それでやってみようか。",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きよか（女性）",
+      "text": "私話すの苦手だからみんなたくさん話してよね！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くにこ（女性）",
+      "text": "ごめん、職場から急に呼び出されたから行かなきゃ、ツイキャスはまた今度で！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あつまさ（男性）",
+      "text": "まじか！残念だけど仕事頑張ってな！",
+      "subtopic": "ツイキャス",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やすよし（男性）",
+      "text": "そういえば最近サブスクでドラマを見たいんだけど、おすすめなにかある？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きよか（女性）",
+      "text": "私はHulu使ってる！日本のドラマ多くてすごくいいよ！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あつまさ（男性）",
+      "text": "俺使ったことないや、料金ていくらくらいなの？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きよか（女性）",
+      "text": "多分一千円くらいだったかな。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかね（女性）",
+      "text": "そんなに高くないんだね、日本のドラマって言ってたけどアニメとかもある？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きよか（女性）",
+      "text": "うん！私アニメもよくみる！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "やすよし（男性）",
+      "text": "あつまさとたかねは何かサブスク使ってる？",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あつまさ（男性）",
+      "text": "昔契約してたけど結局そんなに見てなくて解約しちゃった。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかね（女性）",
+      "text": "うちも同じ感じ。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすよし（男性）",
+      "text": "月額制だとなんか勿体無い気持ちになるよね。すごいわかる。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あつまさ（男性）",
+      "text": "そうなんだよ、なかったらそれはそれで不自由しないから必要じゃなかったのかな。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きよか（女性）",
+      "text": "えー、私毎日ドラマ見ながらご飯食べてるよ。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たかね（女性）",
+      "text": "毎日見るようなきよかみたいな人にはぴったりだね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あつまさ（男性）",
+      "text": "それぐらいしないと料金分使いこなせてる気がしないよね。",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きよか（女性）",
+      "text": "じゃあ今週末家でみんなでHuluで映画見ない？みんな登録したくなるはず！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "やすよし（男性）",
+      "text": "いいね！俺賛成！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あつまさ（男性）",
+      "text": "俺は仕事だから行けないや！",
+      "subtopic": "Hulu",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たかね（女性）",
+      "text": "わたしも参加できるよ！楽しみ！",
+      "subtopic": "Hulu",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "くにこは、あつまさがYouTubeの広告が多いと考えていると思っているか。",
+      "correct_answer": "くにこは、あつまさがYouTubeの広告が多いと思っていることを知らない。",
+      "wrong_answer": "あつまさは、YouTubeの広告が多いと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかねは、あつまさがYouTubeの広告が多いと考えていると思っているか。",
+      "correct_answer": "たかねは、あつまさがYouTubeの広告が多いと思っていることを知らない。",
+      "wrong_answer": "たかねは、あつまさがYouTubeの広告が多いと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "くにこは、やすよしがプレミアムに入っていて、YouTubeで広告が流れないと思っているか。",
+      "correct_answer": "くにこは、やすよしがプレミアムに入っていて、YouTubeで広告が流れないことを知らない。",
+      "wrong_answer": "やすよしはプレミアムに入っているから、YouTubeで広告が流れない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たかねは、やすよしがプレミアムに入っていて、YouTubeで広告が流れないと思っているか。",
+      "correct_answer": "たかねは、やすよしがプレミアムに入っていて、YouTubeで広告が流れないことを知らない。",
+      "wrong_answer": "たかねは、やすよしがプレミアムに入っていて、YouTubeで広告が流れないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "くにこは、やすよしがサブスクでドラマを見たいと考えていると思っているか。",
+      "correct_answer": "くにこは、やすよしがサブスクでドラマを見たいと思っていることを知らない。",
+      "wrong_answer": "やすよしはサブスクで、ドラマを見たいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかねは、やすよしがサブスクでドラマを見たいと考えていると思っているか。",
+      "correct_answer": "たかねは、やすよしがサブスクでドラマを見たいと思っていると思っている。",
+      "wrong_answer": "たかねは、やすよしがサブスクでドラマを見たいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "くにこは、きよかが、Huluのサブスクに加入していると思っているか。",
+      "correct_answer": "くにこは、きよかがHuluのサブスクに加入していることを知らない。",
+      "wrong_answer": "きよかは、Huluのサブスクに加入している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きよかは、きよかが、Huluのサブスクに加入していると思っているか。",
+      "correct_answer": "きよかは、きよかがHuluのサブスクに加入していると思っている。",
+      "wrong_answer": "きよかは、きよかがHuluのサブスクに加入していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "くにこは、きよかが毎日ドラマを見ながら、ご飯を食べていると思っているか。",
+      "correct_answer": "くにこは、きよかが毎日ドラマを見ながら、ご飯を食べていることを知らない。",
+      "wrong_answer": "きよかは、毎日ドラマを見ながらご飯を食べている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "きよかは、きよかが毎日ドラマを見ながら、ご飯を食べていると思っているか。",
+      "correct_answer": "きよかは、きよかが毎日ドラマを見ながら、ご飯を食べていると思っている。",
+      "wrong_answer": "きよかは、きよかが毎日ドラマを見ながら、ご飯を食べていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あつまさは、YouTubeで何が多いと思っているか。",
+        "answer": "あつまさは、YouTubeの広告が多いと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やすよしは何に入っていて、YouTubeで広告が流れないか。",
+        "answer": "やすよしはプレミアムに入っているから、YouTubeで広告が流れない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "やすよしはサブスクで、何を見たいと思っているか。",
+        "answer": "やすよしはサブスクで、ドラマを見たいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きよかは、どのサブスクに加入しているか。",
+        "answer": "きよかは、Huluのサブスクに加入している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きよかは毎日ドラマを見ながら、何をしているか。",
+        "answer": "きよかは、毎日ドラマを見ながらご飯を食べている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あつまさは、YouTubeで何が多いと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やすよしは何に入っていて、YouTubeで広告が流れないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "やすよしはサブスクで、何を見たいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きよかは、どのサブスクに加入しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きよかは毎日ドラマを見ながら、何をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつまさ",
+        "たかね",
+        "きよか",
+        "やすよし"
+      ]
+    }
+  ]
+}

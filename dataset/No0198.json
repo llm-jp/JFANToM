@@ -1,0 +1,651 @@
+{
+  "id": 198,
+  "pattern": "3->4->3->2",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 4,
+  "characters": [
+    "そうま（男性）",
+    "しゅう（男性）",
+    "のぶき（男性）",
+    "こうや（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しゅう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こうや",
+        "しゅう",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "のぶき"
+        ]
+      },
+      "members": [
+        "こうや",
+        "しゅう",
+        "そうま"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "しゅう"
+        ]
+      },
+      "members": [
+        "こうや",
+        "そうま"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "こうや（男性）",
+      "text": "そういえばさ、久しぶりにMy Yahoo!のページ見たら、昔設定してたニュースとかそのまま残っててちょっと懐かしくなった。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "そうま（男性）",
+      "text": "あー、カスタマイズできるやつだよね。天気とかニュース並べられるやつ。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "のぶき（男性）",
+      "text": "あったあった。高校２年生の時毎日それ見てた気がする。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "こうや（男性）",
+      "text": "俺はプロ野球ニュースの欄作ってたな。甲子園終わるとすぐドラフトの記事出てきて。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "そうま（男性）",
+      "text": "野球好きだもんな。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶき（男性）",
+      "text": "俺はグルメ情報ばっかり並べてた。それ見て、美味しいラーメン屋探してたよ。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "こうや（男性）",
+      "text": "それは飯テロだな。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "そうま（男性）",
+      "text": "でもMy Yahoo!って、あれだけで情報見れる感じがよかったよな。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のぶき（男性）",
+      "text": "当時はポータルサイトって感じだったよね。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "こうや（男性）",
+      "text": "朝起きてニュース、天気、交通情報って順番で見てた。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "そうま（男性）",
+      "text": "電車の遅延情報とかもチェックしてたな。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶき（男性）",
+      "text": "スマホが浸透してない時代は、ああいうサイトが便利だったよね。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "こうや（男性）",
+      "text": "なんか昔のネットの雰囲気思い出して、ちょっと懐かしくなったわ。",
+      "subtopic": "My Yahoo!",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "そうま（男性）",
+      "text": "てか、昔の家のインターネットってYahoo!BBだったんだよな。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶき（男性）",
+      "text": "あー、ADSLのやつだよね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "こうや（男性）",
+      "text": "モデム置いてた記憶ある。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しゅう（男性）",
+      "text": "ごめん、遅れた。Yahoo!BBの話？懐かしいなそれ。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "そうま（男性）",
+      "text": "ちょうどその話してた。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しゅう（男性）",
+      "text": "俺の家もそうだった。最初にネット繋がった時感動した。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "のぶき（男性）",
+      "text": "ダイアルアップの時代より速いって聞いてびっくりした。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "こうや（男性）",
+      "text": "今の光回線と比べたら遅いけどね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "そうま（男性）",
+      "text": "でも当時は革命的だったよな。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しゅう（男性）",
+      "text": "街でモデム配ってるキャンペーンもあったよね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "のぶき（男性）",
+      "text": "家電量販店の前とかでよく見た。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "こうや（男性）",
+      "text": "あれで一気にネット普及した気がする。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "そうま（男性）",
+      "text": "ネットで甲子園の情報とか調べるようになったのもその頃だった。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しゅう（男性）",
+      "text": "今思うと、あれがネット生活の始まりだったな。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶき（男性）",
+      "text": "あ、俺そろそろバイト行かないとだ。先に帰るね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しゅう（男性）",
+      "text": "OK、またねー。昔は、Yahoo!ゲームでもよく遊んでたな。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "こうや（男性）",
+      "text": "あー、ブラウザゲームのやつ。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "そうま（男性）",
+      "text": "オセロとか将棋とかあったよね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しゅう（男性）",
+      "text": "そうそう。将棋は結構強い人多かった。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "こうや（男性）",
+      "text": "ネット将棋って独特の緊張感あるよな。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "そうま（男性）",
+      "text": "俺は麻雀ばっかりやってた。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しゅう（男性）",
+      "text": "オンライン麻雀は時間溶ける。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "こうや（男性）",
+      "text": "昔のブラウザゲームってシンプルだけどハマるんだよ。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "そうま（男性）",
+      "text": "放課後に家帰ってすぐやってたな。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しゅう（男性）",
+      "text": "チャット機能とかもあった気がする。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "こうや（男性）",
+      "text": "ネットの友達できたりしてたよね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "そうま（男性）",
+      "text": "あの頃のネットゲームは、なんかのんびりしてた気がする。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しゅう（男性）",
+      "text": "ごめんちょっとトイレ行ってくる。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "こうや（男性）",
+      "text": "行ってきな！そういえば、Yahoo!っていろんなサービスあるよな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "そうま（男性）",
+      "text": "そうだな。Yahoo!ニュースを毎朝見てるよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "こうや（男性）",
+      "text": "俺は天気よく見るかな。台風情報とかわかりやすい。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "そうま（男性）",
+      "text": "あと乗換案内も便利。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "こうや（男性）",
+      "text": "電車遅れた時すぐ確認できるしね。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "そうま（男性）",
+      "text": "日本の生活に結構入り込んでるサービス多いよな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "こうや（男性）",
+      "text": "PayPayとかもYahoo!系列だし。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "そうま（男性）",
+      "text": "昔はポータルサイトのイメージだったけど、今は生活インフラっぽい。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "こうや（男性）",
+      "text": "ニュース、天気、交通、買い物まで全部揃ってる。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "そうま（男性）",
+      "text": "気づけば毎日どれかのYahoo!サービス使ってる気がする。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "こうや（男性）",
+      "text": "長い間、日本のネット文化の中心にあるサービスだよな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しゅうは、のぶきが高校２年生の時、毎日My Yahoo!を見ていたと思っているか。",
+      "correct_answer": "しゅうは、のぶきが高校２年生の時、毎日My Yahoo!を見ていたことを知らない。",
+      "wrong_answer": "のぶきは高校２年生の時、毎日My Yahoo!を見ていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "のぶきは、のぶきが高校２年生の時、毎日My Yahoo!を見ていたと思っているか。",
+      "correct_answer": "のぶきは、のぶきが高校２年生の時、毎日My Yahoo!を見ていたと思っている。",
+      "wrong_answer": "のぶきは、のぶきが高校２年生の時、毎日My Yahoo!を見ていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しゅうは、こうやが、My Yahoo!にプロ野球のニュース欄を作っていたと思っているか。",
+      "correct_answer": "しゅうは、こうやがMy Yahoo!にプロ野球のニュース欄を作っていたことを知らない。",
+      "wrong_answer": "こうやは、My Yahoo!にプロ野球のニュース欄を作っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "そうまは、こうやが、My Yahoo!にプロ野球のニュース欄を作っていたと思っているか。",
+      "correct_answer": "そうまは、こうやがMy Yahoo!にプロ野球のニュース欄を作っていたと思っている。",
+      "wrong_answer": "そうまは、こうやがMy Yahoo!にプロ野球のニュース欄を作っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しゅうは、のぶきがMy Yahoo!にグルメ情報ばかり並べていたと思っているか。",
+      "correct_answer": "しゅうは、のぶきがMy Yahoo!にグルメ情報ばかり並べていたことを知らない。",
+      "wrong_answer": "のぶきは、My Yahoo!にグルメ情報ばかり並べていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "そうまは、のぶきがMy Yahoo!にグルメ情報ばかり並べていたと思っているか。",
+      "correct_answer": "そうまは、のぶきがMy Yahoo!にグルメ情報ばかり並べていたと思っている。",
+      "wrong_answer": "そうまは、のぶきがMy Yahoo!にグルメ情報ばかり並べていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しゅうは、そうまが、Yahoo!ニュースを毎朝見ていると思っているか。",
+      "correct_answer": "しゅうは、そうまがYahoo!ニュースを毎朝見ていることを知らない。",
+      "wrong_answer": "そうまは、Yahoo!ニュースを毎朝見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "のぶきは、そうまが、Yahoo!ニュースを毎朝見ていると思っているか。",
+      "correct_answer": "のぶきは、そうまがYahoo!ニュースを毎朝見ていることを知らない。",
+      "wrong_answer": "のぶきは、そうまがYahoo!ニュースを毎朝見ていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しゅうは、そうまがYahoo!が昔はポータルサイトのイメージだったが、今は生活インフラのようだと感じていると思っているか。",
+      "correct_answer": "しゅうは、そうまがYahoo!が昔はポータルサイトのイメージだったが、今は生活インフラのようだと感じていることを知らない。",
+      "wrong_answer": "そうまは、Yahoo!が昔はポータルサイトのイメージだったが、今は生活インフラっぽいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "のぶきは、そうまがYahoo!が昔はポータルサイトのイメージだったが、今は生活インフラのようだと感じていると思っているか。",
+      "correct_answer": "のぶきは、そうまがYahoo!が昔はポータルサイトのイメージだったが、今は生活インフラのようだと感じていることを知らない。",
+      "wrong_answer": "のぶきは、そうまがYahoo!が昔はポータルサイトのイメージだったが、今は生活インフラのようだと感じていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶきは高校何年生の時、毎日My Yahoo!を見ていたか。",
+        "answer": "のぶきは高校２年生の時、毎日My Yahoo!を見ていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "こうやは、My Yahoo!に何のニュース欄を作っていたか。",
+        "answer": "こうやは、My Yahoo!にプロ野球のニュース欄を作っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のぶきは、My Yahoo!にどの情報ばかり並べていたか。",
+        "answer": "のぶきは、My Yahoo!にグルメ情報ばかり並べていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "そうまは、Yahoo!ニュースをいつ見ているか。",
+        "answer": "そうまは、Yahoo!ニュースを毎朝見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "そうまは、Yahoo!が昔はポータルサイトのイメージだったが、今は何のようだと感じているのか。",
+        "answer": "そうまは、Yahoo!が昔はポータルサイトのイメージだったが、今は生活インフラっぽいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶきは高校何年生の時、毎日My Yahoo!を見ていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "こうやは、My Yahoo!に何のニュース欄を作っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のぶきは、My Yahoo!にどの情報ばかり並べていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま",
+        "のぶき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "そうまは、Yahoo!ニュースをいつ見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "そうまは、Yahoo!が昔はポータルサイトのイメージだったが、今は何のようだと感じているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうや",
+        "そうま"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "id": 738,
+  "pattern": "3->2->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たくま（男性）",
+    "のぞみ（女性）",
+    "かの（女性）",
+    "ひろこ（女性）",
+    "あきな（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきな",
+        "かの",
+        "ひろこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "かの"
+        ]
+      },
+      "members": [
+        "あきな",
+        "ひろこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "のぞみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきな",
+        "のぞみ",
+        "ひろこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かの",
+          "たくま"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきな",
+        "かの",
+        "たくま",
+        "のぞみ",
+        "ひろこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきな（女性）",
+      "text": "ねえ、ひろこがおすすめしてくれたドラマって、どの配信サイトで見れるんだっけ？",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろこ（女性）",
+      "text": "アメリカのやつ？Huluだよ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきな（女性）",
+      "text": "よかったー！間違ってサブスク購入したかと思っちゃった。あってたわ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かの（女性）",
+      "text": "Huluってたまに聞くけど、どんな作品が多い？",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひろこ（女性）",
+      "text": "どうだろう、何でもドラマは多い気がするな。私の好きなドラマもHuluにばっかりあるよ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かの（女性）",
+      "text": "そうなんだ。私も最近、ドラマって面白いなーと思い始めてさ。この前見終わった、刑事ドラマが最高に面白かったの！",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきな（女性）",
+      "text": "それって日本のドラマ？",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かの（女性）",
+      "text": "うん。あっ、もしかして、海外の作品しかないとか？",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひろこ（女性）",
+      "text": "ううん、私はむしろ日本のドラマのほうが多い印象だよー！テレビ番組の見逃し配信も多いよね。バイトの時間と被っていつも見れない漫才の番組があるんだけど、私いっつもHuluで見てる。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきな（女性）",
+      "text": "さすが、ひろこは詳しいねー。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かの（女性）",
+      "text": "あっ、ごめん2人とも、ちょっとあそこの友達に話があるから、ちょっとだけ抜けるね。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろこ（女性）",
+      "text": "うん、行ってらっしゃい。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきな（女性）",
+      "text": "ひろこは、ほかのサービスも使ってる？ドラマも番組も映画も、たくさん見てるよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろこ（女性）",
+      "text": "うん。最近よく使うのはニコニコ動画かなー。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あきな（女性）",
+      "text": "へー、ちょっと珍しくない？ニコニコ動画ってどんな感じ？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろこ（女性）",
+      "text": "アニメがいっぱい見れるよ！あと、YouTubeみたいに、一般の人の投稿もいっぱい見れる。でも私はそっちはあんまり見てないかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あきな（女性）",
+      "text": "前はアニメ見てなかったよね？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろこ（女性）",
+      "text": "うん、弟の影響で、最近好きになり出したんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきな（女性）",
+      "text": "ひろこ、弟がいるんだ！何歳？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろこ（女性）",
+      "text": "10歳。かわいいよー。弟はバトル系のアニメが好きで、よく強制的に一緒に見せられてる。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あきな（女性）",
+      "text": "そうなんだ。でも最近のアニメって、絵がすごくて見入っちゃうよね！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひろこ（女性）",
+      "text": "そうそう、それでニコニコに登録したんだー。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あきな（女性）",
+      "text": "お金はかかるの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひろこ（女性）",
+      "text": "ううん、新作なら無料で見れるのが多いから、私はお金は入れてないよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あきな（女性）",
+      "text": "便利だねえ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "のぞみ（女性）",
+      "text": "やっほー、2人とも、何話してるの？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひろこ（女性）",
+      "text": "のぞみ！いま、いろんな動画サービスとか、サブスクの話をしてたの。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきな（女性）",
+      "text": "のぞみはなんかおすすめとかある？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぞみ（女性）",
+      "text": "あー、私、ドラマとか映画とかあんまり見ないからなあ。ずっとツイキャス見てる。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひろこ（女性）",
+      "text": "聞いたことはあるけど、どういうのか知らないなあ。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきな（女性）",
+      "text": "ライブ配信とかのやつじゃない？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぞみ（女性）",
+      "text": "そうそう！それで、好きなアイドルとか、配信者さんのライブを見てることが多いよー。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひろこ（女性）",
+      "text": "へえー、配信ってどんなことをするの？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぞみ（女性）",
+      "text": "普通の雑談が多いよ。あとは、歌を歌ったり、ゲーム配信する人もたくさんいる！",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あきな（女性）",
+      "text": "あれ、もしかしたら、私の友達が配信する側で使ってるかも。そういえば、ツイキャスで歌ってるって言ってたような……。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひろこ（女性）",
+      "text": "そっか、有名人だけじゃなくて、一般の人も使えるもんね。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のぞみ（女性）",
+      "text": "すごいじゃん！あきなの友達の配信、見てみたいな。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あきな（女性）",
+      "text": "私も！今度アカウント教えてもらうね。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かの（女性）",
+      "text": "ただいまー。ついでに、そこでたくまと会ったから一緒に来ちゃった。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろこ（女性）",
+      "text": "おー、たくま久しぶり！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たくま（男性）",
+      "text": "久しぶり。みんなで何話してたの？",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぞみ（女性）",
+      "text": "よく使ってる動画サービスのことかな。たくまは？",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たくま（男性）",
+      "text": "いやー、俺はyoutubeだけ。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あきな（女性）",
+      "text": "王道だね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かの（女性）",
+      "text": "安心感がある。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たくま（男性）",
+      "text": "結局何でも揃ってる感じするよな。あと、好きなユーチューバーがいるからさ！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のぞみ（女性）",
+      "text": "なるほど。たくまはどんな動画が好きなの？",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たくま（男性）",
+      "text": "大食い系とかは結構見るな。なんか、食べっぷりが気持ちよくて。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろこ（女性）",
+      "text": "あの、食べ物がいっぱい並んであるの、夢があるよね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あきな（女性）",
+      "text": "実際にできないからこそ、ってところもあるしね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たくまは、ひろこがHuluにはドラマが多いと感じていると思っているか。",
+      "correct_answer": "たくまは、ひろこがHuluにはドラマが多いと感じていることを知らない。",
+      "wrong_answer": "ひろこは、Huluにはドラマが多いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろこは、ひろこがHuluにはドラマが多いと感じていると思っているか。",
+      "correct_answer": "ひろこは、ひろこがHuluにはドラマが多いと感じていると思っている。",
+      "wrong_answer": "ひろこは、ひろこがHuluにはドラマが多いと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たくまは、ひろこが最近よく使うのがニコニコ動画だと思っているか。",
+      "correct_answer": "たくまは、ひろこが最近よく使うのがニコニコ動画だということを知らない。",
+      "wrong_answer": "ひろこが最近よく使うのは、ニコニコ動画だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぞみは、ひろこが最近よく使うのがニコニコ動画だと思っているか。",
+      "correct_answer": "のぞみは、ひろこが最近よく使うのがニコニコ動画だということを知らない。",
+      "wrong_answer": "のぞみは、ひろこが最近よく使うのがニコニコ動画だというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たくまは、ひろこの弟がバトル系のアニメが好きだと思っているか。",
+      "correct_answer": "たくまは、ひろこの弟がバトル系のアニメが好きなことを知らない。",
+      "wrong_answer": "ひろこの弟はバトル系のアニメが好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "のぞみは、ひろこの弟がバトル系のアニメが好きだと思っているか。",
+      "correct_answer": "のぞみは、ひろこの弟がバトル系のアニメが好きなことを知らない。",
+      "wrong_answer": "のぞみは、ひろこの弟がバトル系のアニメが好きなと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たくまは、のぞみがドラマや映画をあまり見ないため、ずっとツイキャスを見ていると思っているか。",
+      "correct_answer": "たくまは、のぞみがドラマや映画をあまり見ないため、ずっとツイキャスを見ていることを知らない。",
+      "wrong_answer": "のぞみは、ドラマや映画をあまり見ないため、ずっとツイキャスを見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "のぞみは、のぞみがドラマや映画をあまり見ないため、ずっとツイキャスを見ていると思っているか。",
+      "correct_answer": "のぞみは、のぞみがドラマや映画をあまり見ないため、ずっとツイキャスを見ていると思っている。",
+      "wrong_answer": "のぞみは、のぞみがドラマや映画をあまり見ないため、ずっとツイキャスを見ていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たくまは、のぞみがあきなの友達の配信を見てみたいと考えていると思っているか。",
+      "correct_answer": "たくまは、のぞみがあきなの友達の配信を見てみたいと考えていることを知らない。",
+      "wrong_answer": "のぞみは、あきなの友達の配信を見てみたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひろこは、のぞみがあきなの友達の配信を見てみたいと考えていると思っているか。",
+      "correct_answer": "ひろこは、のぞみがあきなの友達の配信を見てみたいと考えていると思っている。",
+      "wrong_answer": "ひろこは、のぞみがあきなの友達の配信を見てみたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろこがドラマが多いと感じている動画サービスは、何か。",
+        "answer": "ひろこは、Huluにはドラマが多いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "かの",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろこが最近よく使う動画サービスは、何か。",
+        "answer": "ひろこが最近よく使うのは、ニコニコ動画だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひろこの弟は何系のアニメが好きか。",
+        "answer": "ひろこの弟はバトル系のアニメが好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぞみは、ドラマや何をあまり見ないため、ずっとツイキャスを見ているのか。",
+        "answer": "のぞみは、ドラマや映画をあまり見ないため、ずっとツイキャスを見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "のぞみ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぞみは、誰の友達の配信を見てみたいと考えているか。",
+        "answer": "のぞみは、あきなの友達の配信を見てみたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "のぞみ",
+        "ひろこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろこがドラマが多いと感じている動画サービスは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "かの",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろこが最近よく使う動画サービスは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひろこの弟は何系のアニメが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぞみは、ドラマや何をあまり見ないため、ずっとツイキャスを見ているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "のぞみ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぞみは、誰の友達の配信を見てみたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきな",
+        "のぞみ",
+        "ひろこ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "id": 7,
+  "pattern": "2->3->5",
+  "topic": "住宅",
+  "subtopics": [
+    "DIY",
+    "リフォーム",
+    "不動産",
+    "中古マンション",
+    "中古一戸建て",
+    "住宅ローン",
+    "収納",
+    "土地",
+    "害虫、ねずみ",
+    "家具、インテリア",
+    "引越し",
+    "新築マンション",
+    "新築一戸建て",
+    "注文住宅",
+    "耐震",
+    "賃貸物件"
+  ],
+  "character_count": 5,
+  "characters": [
+    "しゅうた（男性）",
+    "かずとも（男性）",
+    "おさむ（男性）",
+    "はやと（男性）",
+    "あきほ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あきほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "おさむ",
+          "はやと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきほ",
+        "おさむ",
+        "かずとも",
+        "しゅうた",
+        "はやと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずとも（男性）",
+      "text": "昨日さー、嫁さんとバトっちゃったわ。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しゅうた（男性）",
+      "text": "まじ？",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずとも（男性）",
+      "text": "うん、家を買う買わないでね。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しゅうた（男性）",
+      "text": "お、ついに夢のマイホームか！",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かずとも（男性）",
+      "text": "そうそう。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しゅうた（男性）",
+      "text": "で、なんでバトルよ？",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずとも（男性）",
+      "text": "嫁さんは買う気満々なんだけどねー。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しゅうた（男性）",
+      "text": "かずともはあんまり？",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずとも（男性）",
+      "text": "だって35年ローンとか勇気いるわ。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しゅうた（男性）",
+      "text": "確かに。気持ちはわかる。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずとも（男性）",
+      "text": "35年よ？プレッシャー半端ねーわ。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "しゅうた（男性）",
+      "text": "だよなー。奥さんは働いてるんだっけ？",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずとも（男性）",
+      "text": "うん。だからペアローンを提案したわけ。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しゅうた（男性）",
+      "text": "ペアローン？",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずとも（男性）",
+      "text": "そう。でも嫁さんは反対だって。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しゅうた（男性）",
+      "text": "女性は出産とか考えたら不安かもね。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずとも（男性）",
+      "text": "嫁さんと同じこと言うなよー。",
+      "subtopic": "住宅ローン",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あきほ（女性）",
+      "text": "あ、二人みーっけ。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かずとも（男性）",
+      "text": "おう、あきほか。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あきほ（女性）",
+      "text": "ねー2人にお願いがあるんだけどー。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しゅうた（男性）",
+      "text": "嫌な予感しかしない。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずとも（男性）",
+      "text": "それな！",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あきほ（女性）",
+      "text": "つれないこと言わないでー。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しゅうた（男性）",
+      "text": "で何？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あきほ（女性）",
+      "text": "今度の土曜日って時間ある？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かずとも（男性）",
+      "text": "あるけど。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あきほ（女性）",
+      "text": "しゅうたは？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しゅうた（男性）",
+      "text": "俺は子どもの運動会。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あきほ（女性）",
+      "text": "そっかー。じゃかずともにお願いなんだけど。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずとも（男性）",
+      "text": "おう。先に言っとくけど金は貸せないぞ！財布の紐は嫁さんがガッチリ握ってるからな。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきほ（女性）",
+      "text": "安心して！必要なのは体力気力のみ！",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずとも（男性）",
+      "text": "ほう？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あきほ（女性）",
+      "text": "実は土曜日が引越しなんだけど、まだ荷造り終わってなくて。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しゅうた（男性）",
+      "text": "詰んでるな。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずとも（男性）",
+      "text": "だな。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきほ（女性）",
+      "text": "ねー、だから手伝ってほしいわけよ。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずとも（男性）",
+      "text": "業者は？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あきほ（女性）",
+      "text": "赤帽頼んだ。",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しゅうた（男性）",
+      "text": "え、それで全部載る？きびしくない？",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かずとも（男性）",
+      "text": "俺、大学進学のときの引越しで赤帽使ったけど、確かに荷物少なかったわ",
+      "subtopic": "引越し",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "おさむ（男性）",
+      "text": "ういーっす。超久しぶり。元気してたー？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はやと（男性）",
+      "text": "どもどもー。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あきほ（女性）",
+      "text": "ほんと久しぶりだねー。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しゅうた（男性）",
+      "text": "最近どうしてた？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はやと（男性）",
+      "text": "よくぞ聞いてくれた！それがさ、おさむがなんと！",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずとも（男性）",
+      "text": "なんと？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あきほ（女性）",
+      "text": "なんと？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はやと（男性）",
+      "text": "家を建てましたー。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずとも（男性）",
+      "text": "おー！",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しゅうた（男性）",
+      "text": "そいつはおめでとう。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "おさむ（男性）",
+      "text": "ありがとう。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あきほ（女性）",
+      "text": "建てたってことは、注文住宅？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "おさむ（男性）",
+      "text": "そう。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "はやと（男性）",
+      "text": "すごいよなー。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "かずとも（男性）",
+      "text": "ハウスメーカーは？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "おさむ（男性）",
+      "text": "地元の工務店だよ。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "はやと（男性）",
+      "text": "俺は家建てるなら一条工務店がいいなー。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "しゅうた（男性）",
+      "text": "家は性能。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "はやと（男性）",
+      "text": "そうそれ！",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "かずとも（男性）",
+      "text": "そういえば嫁さんも、そこイチオシだったわ。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "あきほ（女性）",
+      "text": "有名なの？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "かずとも（男性）",
+      "text": "床暖房と太陽光パネルと言えば一条工務店的な？",
+      "subtopic": "注文住宅",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "はやと（男性）",
+      "text": "そうそう。あと高気密高断熱ね。",
+      "subtopic": "注文住宅",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "おさむは、かずともが奥さんにペアローンを提案したと思っているか。",
+      "correct_answer": "おさむは、かずともが奥さんにペアローンを提案したことを知らない。",
+      "wrong_answer": "かずともは奥さんにペアローンを提案した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "はやとは、かずともが奥さんにペアローンを提案したと思っているか。",
+      "correct_answer": "はやとは、かずともが奥さんにペアローンを提案したことを知らない。",
+      "wrong_answer": "はやとは、かずともが奥さんにペアローンを提案したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "おさむは、しゅうたが今度の土曜日に子どもの運動会に行くと思っているか。",
+      "correct_answer": "おさむは、しゅうたが今度の土曜日に子どもの運動会に行くことを知らない。",
+      "wrong_answer": "しゅうたは今度の土曜日に子どもの運動会に行く。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずともは、しゅうたが今度の土曜日に子どもの運動会に行くと思っているか。",
+      "correct_answer": "かずともは、しゅうたが今度の土曜日に子どもの運動会に行くと思っている。",
+      "wrong_answer": "かずともは、しゅうたが今度の土曜日に子どもの運動会に行くことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "おさむは、あきほが荷造りが終わっていないと思っているか。",
+      "correct_answer": "おさむは、あきほが荷造りが終わっていないことを知らない。",
+      "wrong_answer": "あきほは、荷造りが終わっていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あきほは、あきほが荷造りが終わっていないと思っているか。",
+      "correct_answer": "あきほは、あきほが荷造りが終わっていないと思っている。",
+      "wrong_answer": "あきほは、あきほが荷造りが終わっていないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "おさむは、あきほが引越しを赤帽に頼んだと思っているか。",
+      "correct_answer": "おさむは、あきほが引越しを赤帽に頼んだことを知らない。",
+      "wrong_answer": "あきほは引越しを赤帽に頼んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あきほは、あきほが引越しを赤帽に頼んだと思っているか。",
+      "correct_answer": "あきほは、あきほが引越しを赤帽に頼んだと思っている。",
+      "wrong_answer": "あきほは、あきほが引越しを赤帽に頼んだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "おさむは、かずともが、大学進学のときの引越しで赤帽を使ったと思っているか。",
+      "correct_answer": "おさむは、かずともが、大学進学の引越しで赤帽を使ったことを知らない。",
+      "wrong_answer": "かずともは、大学進学のときの引越しで赤帽を使った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやとは、かずともが、大学進学のときの引越しで赤帽を使ったと思っているか。",
+      "correct_answer": "はやとは、かずともが、大学進学の引越しで赤帽を使ったことを知らない。",
+      "wrong_answer": "はやとは、かずともが、大学進学の引越しで赤帽を使ったと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずともは奥さんに何を提案したか。",
+        "answer": "かずともは奥さんにペアローンを提案した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しゅうたは今度の土曜日に何の行事に行くか。",
+        "answer": "しゅうたは今度の土曜日に子どもの運動会に行く。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきほは、何が終わっていないか。",
+        "answer": "あきほは、荷造りが終わっていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あきほは引越しをどこの業者に頼んだか。",
+        "answer": "あきほは引越しを赤帽に頼んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずともは、いつの引越しで赤帽を使ったか。",
+        "answer": "かずともは、大学進学のときの引越しで赤帽を使った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずともは奥さんに何を提案したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しゅうたは今度の土曜日に何の行事に行くか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきほは、何が終わっていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あきほは引越しをどこの業者に頼んだか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずともは、いつの引越しで赤帽を使ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきほ",
+        "かずとも",
+        "しゅうた"
+      ]
+    }
+  ]
+}

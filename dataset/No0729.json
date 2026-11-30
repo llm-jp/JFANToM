@@ -1,0 +1,591 @@
+{
+  "id": 729,
+  "pattern": "3->2",
+  "topic": "画像、写真共有",
+  "subtopics": [
+    "Google フォト",
+    "pixiv"
+  ],
+  "character_count": 3,
+  "characters": [
+    "かづき（女性）",
+    "てるゆき（男性）",
+    "あつき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつき",
+        "かづき",
+        "てるゆき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "てるゆき"
+        ]
+      },
+      "members": [
+        "あつき",
+        "かづき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てるゆき（男性）",
+      "text": "お！見てよ、これ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あつき（男性）",
+      "text": "なになに？お、懐かしい！",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かづき（女性）",
+      "text": "宅飲みしてるとこの写真のスライドショー？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てるゆき（男性）",
+      "text": "グーグルフォトで出てきた！1年前の今日っていうタイトルで作成されたみたい。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あつき（男性）",
+      "text": "へー。一年前も飲んでたのかー。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かづき（女性）",
+      "text": "二人とも暇だねぇー。っていう私もだけどさ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "てるゆき（男性）",
+      "text": "それにしてもグーグルフォトって凄いよな。こんなのまとめてくれるって。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あつき（男性）",
+      "text": "本当だよ。わざわざ写真見返すことないから、3年前とか5年前の写真出てくるとめっちゃ懐かしい気持ちになる！",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かづき（女性）",
+      "text": "音楽ついたり、文字がついたり、切り抜きがあったりして本当に優秀だよね。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あつき（男性）",
+      "text": "でも、俺悲しいことがあってさ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "てるゆき（男性）",
+      "text": "なに？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あつき（男性）",
+      "text": "先月で容量がいっぱいになって新しい写真とか動画が保存できなくなったんだよ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かづき（女性）",
+      "text": "それは辛い！",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "てるゆき（男性）",
+      "text": "そうなると、どうなるの？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あつき（男性）",
+      "text": "とりあえず、でかい写真と動画はパソコンにバックアップして消したんだ。だからメールとかは機能してる。でも、写真と動画のグーグルフォトへのバックアップはストップしてるよ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かづき（女性）",
+      "text": "じゃあ、もし今写真撮っても、それはグーグルフォトには残らないで、本体とかsdカードに残っていくってこと？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あつき（男性）",
+      "text": "そうそう。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "てるゆき（男性）",
+      "text": "それなら良くない？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あつき（男性）",
+      "text": "でも、もし俺がトイレに行ってスマホを落としたら終わりなわけよ。もしグーグルフォトを使ってればクラウド上にバックアップされてるからデータはセーフなわけ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "てるゆき（男性）",
+      "text": "なるほどねー。それは痛いな。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かづき（女性）",
+      "text": "課金は考えてないの？",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あつき（男性）",
+      "text": "一度課金すると一生じゃん。だから課金は考えてないよ。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "てるゆき（男性）",
+      "text": "そうだよね。絶対にやめられないサブスクになるよね。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かづき（女性）",
+      "text": "月額数百円でも一生って考えるとかなり痛い出費になるな。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "てるゆき（男性）",
+      "text": "あ、ごめん、あそこに知り合いいるからちょっと抜ける。",
+      "subtopic": "Google フォト",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かづき（女性）",
+      "text": "サブスクと言えば、最近、課金を迷ってるのがあるんだよね。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あつき（男性）",
+      "text": "へー！何に悩んでるの？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かづき（女性）",
+      "text": "pixivっていうイラストサイト。知ってる？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あつき（男性）",
+      "text": "もちろん知ってるー！俺、鬼滅の刃の二次創作読むの一時期ハマってた！",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かづき（女性）",
+      "text": "私も！キャラのことよくわかってるし、絵は作者本人かと思うぐらいうまいし、めっちゃ面白いよね。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あつき（男性）",
+      "text": "ほんとそれ！スピンオフとか番外編って感じで読んでた。pixiv読んで、こんな出来事とか背景があったのかなって思うと、余計に本編も面白く感じられたよ。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かづき（女性）",
+      "text": "私もー！それがよくて、呪術廻戦とかチェンソーマンとかの二次創作も読み漁ってる！",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あつき（男性）",
+      "text": "そういう二次創作に課金しようか考えてるの？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かづき（女性）",
+      "text": "二次創作はやっぱり著作権とかで法的にちょっとね。だから普通の漫画に課金しようか考えてるのよ。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あつき（男性）",
+      "text": "おもしろいの？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かづき（女性）",
+      "text": "マンガを読み漁ってきた私が断言する、おもしろい。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あつき（男性）",
+      "text": "お、すごい自信だね。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かづき（女性）",
+      "text": "ただ、推しの作者が自分のペースで書きたいから商業販売はたぶんしないって言いきってるのよ。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あつき（男性）",
+      "text": "なるほど。だからたくさん読み続けるなら課金しかないってことか。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かづき（女性）",
+      "text": "そうなの。応援したい気持ちもあるから課金したいの。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あつき（男性）",
+      "text": "すりゃいいじゃん。なにが問題？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かづき（女性）",
+      "text": "中毒になること。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あつき（男性）",
+      "text": "どゆこと？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かづき（女性）",
+      "text": "私、漫画は紙って決めてるの。紙が好きだからってより、電子書籍でポチポチ買ってたら借金背負うことになるから。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あつき（男性）",
+      "text": "確かに、未来が想像できる。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かづき（女性）",
+      "text": "でしょ？pixivに課金したら、ほかの作家さんも気になって絶対課金しちゃうと思う。そして借金が膨らむ。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あつき（男性）",
+      "text": "ありそうだね。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かづき（女性）",
+      "text": "だから、いま、pixivに課金するかしまいかで心の中大乱闘。",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あつき（男性）",
+      "text": "課金後にポチポチしちゃわないような対策を考えれば？",
+      "subtopic": "pixiv",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かづき（女性）",
+      "text": "私だけじゃ全然思いつかないから、力を貸して！",
+      "subtopic": "pixiv",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "てるゆきは、かづきがpixivに課金するか迷っていると思っているか。",
+      "correct_answer": "てるゆきは、かづきがpixivに課金するか迷っていることを知らない。",
+      "wrong_answer": "かづきは、pixivに課金するか迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あつきは、かづきがpixivに課金するか迷っていると思っているか。",
+      "correct_answer": "あつきは、かづきがpixivに課金するか迷っていると思っている。",
+      "wrong_answer": "あつきは、かづきがpixivに課金するか迷っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "てるゆきは、あつきがpixivで鬼滅の刃の二次創作を読むのに一時期ハマっていたと思っているか。",
+      "correct_answer": "てるゆきは、あつきがpixivで鬼滅の刃の二次創作を読むのに一時期ハマっていたことを知らない。",
+      "wrong_answer": "あつきは、pixivで鬼滅の刃の二次創作を読むのに一時期ハマっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あつきは、あつきがpixivで鬼滅の刃の二次創作を読むのに一時期ハマっていたと思っているか。",
+      "correct_answer": "あつきは、あつきがpixivで鬼滅の刃の二次創作を読むのに一時期ハマっていたと思っている。",
+      "wrong_answer": "あつきは、あつきがpixivで鬼滅の刃の二次創作を読むのに一時期ハマっていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "てるゆきは、かづきの推しの作者が商業販売をたぶんしないと言っていると思っているか。",
+      "correct_answer": "てるゆきは、かづきの推しの作者が商業販売をたぶんしないと言っていることを知らない。",
+      "wrong_answer": "かづきの推しの作者は、商業販売をたぶんしないと言っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かづきは、かづきの推しの作者が商業販売をたぶんしないと言っていると思っているか。",
+      "correct_answer": "かづきは、かづきの推しの作者が商業販売をたぶんしないと言っていると思っている。",
+      "wrong_answer": "かづきは、かづきの推しの作者が商業販売をたぶんしないと言っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "てるゆきは、かづきが漫画を買うなら紙と決めていると思っているか。",
+      "correct_answer": "てるゆきは、かづきが漫画を買うなら紙と決めていることを知らない。",
+      "wrong_answer": "かづきは、漫画を買うなら紙と決めている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かづきは、かづきが漫画を買うなら紙と決めていると思っているか。",
+      "correct_answer": "かづきは、かづきが漫画を買うなら紙と決めていると思っている。",
+      "wrong_answer": "かづきは、かづきが漫画を買うなら紙と決めていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "てるゆきは、かづきが漫画を電子書籍で買ったら借金を背負うことになると考えていると思っているか。",
+      "correct_answer": "てるゆきは、かづきが漫画を電子書籍で買ったら借金を背負うことになると考えていることを知らない。",
+      "wrong_answer": "かづきは、漫画を電子書籍で買ったら借金を背負うことになると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あつきは、かづきが漫画を電子書籍で買ったら借金を背負うことになると考えていると思っているか。",
+      "correct_answer": "あつきは、かづきが漫画を電子書籍で買ったら借金を背負うことになると考えていると思っている。",
+      "wrong_answer": "あつきは、かづきが漫画を電子書籍で買ったら借金を背負うことになると考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かづきが課金するか迷っているのは、何というイラストサイトか。",
+        "answer": "かづきは、pixivに課金するか迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あつきは、pixivで何の二次創作を読むのに一時期ハマっていたのか。",
+        "answer": "あつきは、pixivで鬼滅の刃の二次創作を読むのに一時期ハマっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かづきの推しの作者がたぶんしないと言っているのは、何か。",
+        "answer": "かづきの推しの作者は、商業販売をたぶんしないと言っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かづきは、何を買うなら紙と決めているのか。",
+        "answer": "かづきは、漫画を買うなら紙と決めている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かづきは、漫画を電子書籍で買ったら何を背負うことになると考えているのか。",
+        "answer": "かづきは、漫画を電子書籍で買ったら借金を背負うことになると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かづきが課金するか迷っているのは、何というイラストサイトか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あつきは、pixivで何の二次創作を読むのに一時期ハマっていたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かづきの推しの作者がたぶんしないと言っているのは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かづきは、何を買うなら紙と決めているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かづきは、漫画を電子書籍で買ったら何を背負うことになると考えているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつき",
+        "かづき"
+      ]
+    }
+  ]
+}

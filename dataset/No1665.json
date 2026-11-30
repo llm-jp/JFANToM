@@ -1,0 +1,633 @@
+{
+  "id": 1665,
+  "pattern": "3->2->3->4",
+  "topic": "ヤフオク!",
+  "subtopics": [
+    "不動産オークション",
+    "入札、落札",
+    "出品",
+    "取引相手とのトラブル",
+    "商品の発送、受け取り",
+    "決済、ウォレット"
+  ],
+  "character_count": 4,
+  "characters": [
+    "まさあき（男性）",
+    "えり（女性）",
+    "ひなつ（女性）",
+    "ほまれ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひなつ"
+        ]
+      },
+      "members": [
+        "えり",
+        "ほまれ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "まさあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えり",
+        "ひなつ",
+        "ほまれ",
+        "まさあき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えり（女性）",
+      "text": "最近ヤフオクしてるんだけど、いらない物出品しようと思うんだよね。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひなつ（女性）",
+      "text": "何売りたいのー？",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えり（女性）",
+      "text": "もう着ない服売りたくてさ。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ほまれ（女性）",
+      "text": "そうなんだ、どれくらいで売るの？",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えり（女性）",
+      "text": "物にもよるけど、3000円くらいかなぁ。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ほまれ（女性）",
+      "text": "そうなんだ、出品て簡単？私も売りたい物ある。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えり（女性）",
+      "text": "何売りたいのー？",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ほまれ（女性）",
+      "text": "昔やってたダンス衣装売りたいんだよね。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひなつ（女性）",
+      "text": "もう使わないの？",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ほまれ（女性）",
+      "text": "ダンスやめちゃったからね。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひなつ（女性）",
+      "text": "じゃあ私ももう使わない裁縫道具売りたいな。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えり（女性）",
+      "text": "出品簡単だし、やってみなよ。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひなつ（女性）",
+      "text": "そうだね。お薬取りに行かないとだから一旦いくね。",
+      "subtopic": "出品",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ほまれ（女性）",
+      "text": "またね。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えり（女性）",
+      "text": "売る以外にも落札もできるらしいね、確か。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ほまれ（女性）",
+      "text": "そうだよ、便利だよね。何か欲しいものあるの？",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "えり（女性）",
+      "text": "今、CDが欲しいんだよね。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ほまれ（女性）",
+      "text": "何のグループ？",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "えり（女性）",
+      "text": "BTSだよ。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ほまれ（女性）",
+      "text": "いいね。ヤフオクで探してみたら？",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "えり（女性）",
+      "text": "なかなかやるのめんどくさいんだよね。欲しいの逆になんかある？",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ほまれ（女性）",
+      "text": "そうだね、高い釣り道具欲しいかも。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "えり（女性）",
+      "text": "いいのあったら落札できたらいいね。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ほまれ（女性）",
+      "text": "高いから、安く落札したいな。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "えり（女性）",
+      "text": "みんなそう思ってるよ。",
+      "subtopic": "入札、落札",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひなつ（女性）",
+      "text": "戻ってきたよ。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ほまれ（女性）",
+      "text": "おかえり。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "えり（女性）",
+      "text": "服の発送めんどくさいなぁ。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ほまれ（女性）",
+      "text": "めんどくさそうだよね。いつもどこで発送してるの？",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "えり（女性）",
+      "text": "郵便局を使うことが多いよ。手数料安いからね。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ほまれ（女性）",
+      "text": "そうなんだ、場所によって違うんだね。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "えり（女性）",
+      "text": "コンビニ発送だとちょっと高くなるよ。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひなつ（女性）",
+      "text": "へえ。違いあるんだね。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "えり（女性）",
+      "text": "今他にも欲しいものあるからさ、ちょっとでもコスト抑えたくて。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ほまれ（女性）",
+      "text": "他にも欲しいものあるの？",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "えり（女性）",
+      "text": "ギターが欲しいんだよね。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ほまれ（女性）",
+      "text": "それはお金貯めなきゃだね！",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひなつ（女性）",
+      "text": "結構ギター高いっていうもんね。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えり（女性）",
+      "text": "そうなんだよ、売って足しにできたらなって。",
+      "subtopic": "商品の発送、受け取り",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まさあき（男性）",
+      "text": "送迎で遅くなったよ。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えり（女性）",
+      "text": "お疲れさま。今ヤフオクの話してたよ。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まさあき（男性）",
+      "text": "そうなんだ、最近利用したけどトラブルになったよ。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ほまれ（女性）",
+      "text": "どんなトラブル？",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まさあき（男性）",
+      "text": "商品落札したんだけど、全然発送されなくてさ。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひなつ（女性）",
+      "text": "大変だったんだね。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まさあき（男性）",
+      "text": "何回か催促したらようやく連絡ついたよ。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えり（女性）",
+      "text": "それで結局送られてきたの？",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさあき（男性）",
+      "text": "うん。1週間以上かかったけどね。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひなつ（女性）",
+      "text": "そんなかかったの。やばいね。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ほまれ（女性）",
+      "text": "トラブルあると、嫌な気分なりそうだね。",
+      "subtopic": "取引相手とのトラブル",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まさあきは、えりがヤフオクで着ない服を売りたいと考えていると思っているか。",
+      "correct_answer": "まさあきは、えりがヤフオクで着ない服を売りたいと思っていることを知らない。",
+      "wrong_answer": "えりはヤフオクで着ない服を売りたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ほまれは、えりがヤフオクで着ない服を売りたいと考えていると思っているか。",
+      "correct_answer": "ほまれは、えりがヤフオクで着ない服を売りたいと思っていると思っている。",
+      "wrong_answer": "ほまれは、えりがヤフオクで着ない服を売りたいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まさあきは、ほまれが昔やっていたダンスの衣装を売りたいと思っているか。",
+      "correct_answer": "まさあきは、ほまれが昔やっていたダンスの衣装を売りたいことを知らない。",
+      "wrong_answer": "ほまれは、昔やっていたダンスの衣装を売りたい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ほまれは、ほまれが昔やっていたダンスの衣装を売りたいと思っているか。",
+      "correct_answer": "ほまれは、ほまれが昔やっていたダンスの衣装を売りたいと思っている。",
+      "wrong_answer": "ほまれは、ほまれが昔やっていたダンスの衣装を売りたいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まさあきは、えりがBTSのCDを欲しがっていると思っているか。",
+      "correct_answer": "まさあきは、えりがBTSのCDが欲しいことを知らない。",
+      "wrong_answer": "えりはBTSのCDが欲しい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ほまれは、えりがBTSのCDを欲しがっていると思っているか。",
+      "correct_answer": "ほまれは、えりがBTSのCDが欲しいと思っている。",
+      "wrong_answer": "ほまれは、えりがBTSのCDが欲しいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まさあきは、えりがヤフオクの発送で郵便局を使うことが多いと思っているか。",
+      "correct_answer": "まさあきは、えりがヤフオクの発送で郵便局を使うことが多いことを知らない。",
+      "wrong_answer": "えりはヤフオクの発送で、郵便局を使うことが多い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ほまれは、えりがヤフオクの発送で郵便局を使うことが多いと思っているか。",
+      "correct_answer": "ほまれは、えりがヤフオクの発送で郵便局を使うことが多いと思っている。",
+      "wrong_answer": "ほまれは、えりがヤフオクの発送で郵便局を使うことが多いことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まさあきは、えりがギターを欲しがっていると思っているか。",
+      "correct_answer": "まさあきは、えりがギターが欲しいことを知らない。",
+      "wrong_answer": "えりはギターが欲しい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えりは、えりがギターを欲しがっていると思っているか。",
+      "correct_answer": "えりは、えりがギターが欲しいと思っている。",
+      "wrong_answer": "えりは、えりがギターが欲しいことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えりはどのサイトで着ない服を売りたいと思っているか。",
+        "answer": "えりはヤフオクで着ない服を売りたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ほまれは、昔やっていた何の衣装を売りたいか。",
+        "answer": "ほまれは、昔やっていたダンスの衣装を売りたい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "えりはどのアーティストのCDが欲しいか。",
+        "answer": "えりはBTSのCDが欲しい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "えりはヤフオクの発送で、どこを使うことが多いか。",
+        "answer": "えりはヤフオクの発送で、郵便局を使うことが多い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "えりはどの楽器が欲しいか。",
+        "answer": "えりはギターが欲しい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えりはどのサイトで着ない服を売りたいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ほまれは、昔やっていた何の衣装を売りたいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "えりはどのアーティストのCDが欲しいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "えりはヤフオクの発送で、どこを使うことが多いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "えりはどの楽器が欲しいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えり",
+        "ひなつ",
+        "ほまれ"
+      ]
+    }
+  ]
+}

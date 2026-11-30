@@ -1,0 +1,620 @@
+{
+  "id": 90,
+  "pattern": "2->4->3",
+  "topic": "テレビ、ラジオ",
+  "subtopics": [
+    "CM",
+    "アジア・韓国ドラマ",
+    "アナウンサー",
+    "ドラマ",
+    "バラエティ、お笑い",
+    "ラジオ",
+    "情報番組、ワイドショー",
+    "教養、ドキュメンタリー",
+    "海外ドラマ",
+    "特撮"
+  ],
+  "character_count": 4,
+  "characters": [
+    "あかり（女性）",
+    "あい（女性）",
+    "りゅうま（男性）",
+    "かずよ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あい",
+        "りゅうま"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あかり",
+          "かずよ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あい",
+        "あかり",
+        "かずよ",
+        "りゅうま"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あかり"
+        ]
+      },
+      "members": [
+        "あい",
+        "かずよ",
+        "りゅうま"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あい（女性）",
+      "text": "最近好きな芸人さんいたりする？",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りゅうま（男性）",
+      "text": "いるよ！最近お笑いにハマっててさ。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あい（女性）",
+      "text": "とってもおもしろいよね！お笑い番組見るの大好き。誰が好き？",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りゅうま（男性）",
+      "text": "オードリーが好き！掛け合いが大好きなんだよね。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あい（女性）",
+      "text": "私もオードリーすき！どっちもキャラ立ってるよね。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りゅうま（男性）",
+      "text": "そうだよね！自分達の番組ももってるし、ラジオもやってるし。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あい（女性）",
+      "text": "へえ、ラジオもやってるんだ！それは知らなかったな。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りゅうま（男性）",
+      "text": "昔からやってるよ！オールナイトニッポンとか。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あい（女性）",
+      "text": "前はよく聴いてたけど、最近ラジオ聞いてないなー。りゅうまってラジオ聞いたりするんだね。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りゅうま（男性）",
+      "text": "聞くよ！友達から教えてもらってさ。ハマったんだよね。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あい（女性）",
+      "text": "へえ！私も聞いてみようかな。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りゅうま（男性）",
+      "text": "良いと思う！寝る前に聞くとかとってもいいよ。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あい（女性）",
+      "text": "寝る前はどんなラジオきくのがすきなの",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りゅうま（男性）",
+      "text": "寝つきがよくなる対談系ラジオを聞くといいよ！好きなんだ。",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あい（女性）",
+      "text": "どんなとこがすきなの？",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りゅうま（男性）",
+      "text": "テンポが淡々としてるから眠くなるんだよね！",
+      "subtopic": "バラエティ、お笑い",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あかり（女性）",
+      "text": "やっほー！なんの話してたの？",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずよ（女性）",
+      "text": "私たちも混ぜてよ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あい（女性）",
+      "text": "お笑いの話！ふたりは好きな芸人さんいたりする？",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あかり（女性）",
+      "text": "私、芸人さんあまり知らなくて。ドラマばかり見てる！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずよ（女性）",
+      "text": "私もいっしょ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りゅうま（男性）",
+      "text": "そうなんだ！二人は最近どんなドラマ見てるの？",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あかり（女性）",
+      "text": "じゃあお前が作ってみろよっていうドラマみてるよ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずよ（女性）",
+      "text": "え！私も同じやつ見てる！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あい（女性）",
+      "text": "あれ面白いよね！とってもすき！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りゅうま（男性）",
+      "text": "え、俺それ見てないんだけど！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あい（女性）",
+      "text": "絶対見たほうがいいよ！登場人物に個性があってとても面白いんだ。",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あかり（女性）",
+      "text": "私もそう思う！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずよ（女性）",
+      "text": "あれほど面白いドラマ、最近ほんとにないよ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りゅうま（男性）",
+      "text": "そうなんだ！見てみようかな。もう終わっちゃった？",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あい（女性）",
+      "text": "もう地上波で放送は終わっちゃってるかも！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りゅうま（男性）",
+      "text": "そっか、じゃあサブスクでみようかな。",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずよ（女性）",
+      "text": "私サブスクで見返したよ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りゅうま（男性）",
+      "text": "じゃあ何かしらで見てみるわ！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あかり（女性）",
+      "text": "ごめん、私このあと用事あるからそろそろいくね！",
+      "subtopic": "ドラマ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りゅうま（男性）",
+      "text": "わかった！またね。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あい（女性）",
+      "text": "気をつけて帰ってね！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずよ（女性）",
+      "text": "また遊ぼうね！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "りゅうま（男性）",
+      "text": "じゃあ二人は国内のドラマしか基本見ないの？",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あい（女性）",
+      "text": "そんなことないよ！最近は海外のドラマもよくみる！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずよ（女性）",
+      "text": "私も！結構長いのが多いけど。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りゅうま（男性）",
+      "text": "そうなんだ！結構長編が多いんだね。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あい（女性）",
+      "text": "シーズンが5以上あったりするからね！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りゅうま（男性）",
+      "text": "そんなに多いんだ！なんか好きなドラマある？",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あい（女性）",
+      "text": "ムービングってドラマが好きなんだ！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "りゅうま（男性）",
+      "text": "へえ、どんなドラマなの？",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "あい（女性）",
+      "text": "超能力者の日常を描いたドラマなんだ！",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りゅうま（男性）",
+      "text": "へえ！面白そう。それは完結してる？",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あい（女性）",
+      "text": "結構前に完結したけど、みてほしいな。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りゅうま（男性）",
+      "text": "それも見てみるわ！楽しみだな。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずよ（女性）",
+      "text": "私は、まだ見てないの羨ましいわ。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "りゅうま（男性）",
+      "text": "面白いドラマっていっぱいあるんだね。",
+      "subtopic": "海外ドラマ",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずよは、りゅうまが最近お笑いにハマっていると思っているか。",
+      "correct_answer": "かずよは、りゅうまが最近お笑いにハマっていることを知らない。",
+      "wrong_answer": "りゅうまは最近お笑いにハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "りゅうまは、りゅうまが最近お笑いにハマっていると思っているか。",
+      "correct_answer": "りゅうまは、りゅうまが最近お笑いにハマっていることを知らない。",
+      "wrong_answer": "りゅうまは、りゅうまが最近お笑いにハマっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かずよは、りゅうまが最近ラジオにハマっていると思っているか。",
+      "correct_answer": "かずよは、りゅうまが最近ラジオにハマっていることを知らない。",
+      "wrong_answer": "りゅうまは最近ラジオにハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りゅうまは、りゅうまが最近ラジオにハマっていると思っているか。",
+      "correct_answer": "りゅうまは、りゅうまが最近ラジオにハマっていることを知らない。",
+      "wrong_answer": "りゅうまは、りゅうまが最近ラジオにハマっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かずよは、あいがお笑い芸人のオードリーが好きであると思っているか。",
+      "correct_answer": "かずよは、あいがお笑い芸人のオードリーが好きであることを知らない。",
+      "wrong_answer": "あいはお笑い芸人のオードリーが好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あかりは、あいがお笑い芸人のオードリーが好きであると思っているか。",
+      "correct_answer": "あかりは、あいがお笑い芸人のオードリーが好きであることを知らない。",
+      "wrong_answer": "あかりは、あいがお笑い芸人のオードリーが好きであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あかりは、あいがムービングというドラマが好きであると思っているか。",
+      "correct_answer": "あかりは、あいがムービングというドラマが好きであることを知らない。",
+      "wrong_answer": "あいはムービングというドラマが好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あいは、あいがムービングというドラマが好きであると思っているか。",
+      "correct_answer": "あいは、あいがムービングというドラマが好きであることを知らない。",
+      "wrong_answer": "あいは、あいがムービングというドラマが好きであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あかりは、あいが最近海外のドラマをよく見ていると思っているか。",
+      "correct_answer": "あかりは、あいが最近海外のドラマをよく見ていることを知らない。",
+      "wrong_answer": "あいは、最近海外のドラマをよく見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "りゅうまは、あいが最近海外のドラマをよく見ていると思っているか。",
+      "correct_answer": "りゅうまは、あいが最近海外のドラマをよく見ていることを知らない。",
+      "wrong_answer": "りゅうまは、あいが最近海外のドラマをよく見ていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りゅうまは最近何にハマっているか。",
+        "answer": "りゅうまは最近お笑いにハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りゅうまは最近何にハマっているか。",
+        "answer": "りゅうまは最近ラジオにハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あいはお笑い芸人の誰が好きか。",
+        "answer": "あいはお笑い芸人のオードリーが好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "りゅうま、あい"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あいは何というドラマが好きか。",
+        "answer": "あいはムービングというドラマが好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま、かずよ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あいは、最近どのドラマをよく見ているか。",
+        "answer": "あいは、最近海外のドラマをよく見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま、かずよ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りゅうまは最近何にハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りゅうまは最近何にハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あいはお笑い芸人の誰が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "りゅうま、あい"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あいは何というドラマが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま、かずよ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あいは、最近どのドラマをよく見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あい、りゅうま、かずよ"
+      ]
+    }
+  ]
+}

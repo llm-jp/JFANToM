@@ -1,0 +1,607 @@
+{
+  "id": 1035,
+  "pattern": "3->2",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 3,
+  "characters": [
+    "しずか（女性）",
+    "むねひさ（男性）",
+    "よしこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しずか",
+        "むねひさ",
+        "よしこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "よしこ"
+        ]
+      },
+      "members": [
+        "しずか",
+        "むねひさ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しずか（女性）",
+      "text": "ねーねー、ブラウザのFirefox、windowsで使えなくなっちゃったねー。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "むねひさ（男性）",
+      "text": "しずかって、Firefox使ってたの？俺、使ったことないなー。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "よしこ（女性）",
+      "text": "私は、5年前くらいまで使ってたかな。いつ使えなくなったの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しずか（女性）",
+      "text": "2025年の1月。私、パソコンで検索するとき、Firefox高速だから愛用してたんだよねー。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "よしこ（女性）",
+      "text": "そっか。それは残念だねー。でも、スマホでは使えるんでしょ？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しずか（女性）",
+      "text": "うん、スマホではまだ使えるよー。追跡機能を自動的にブロックしてくれるから、安全だと思ってるんだ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "むねひさ（男性）",
+      "text": "へー、そうなんだ。俺、パソコンもスマホもクロームだからさ、知らなかったよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしこ（女性）",
+      "text": "でもなんで、Firefox、windowsで使えなくなったんだろうねー。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しずか（女性）",
+      "text": "いろいろ原因はあるみたいだけど、やっぱりユーザーが減ってることが一番大きいみたい。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしこ（女性）",
+      "text": "そっかー、私もそのひとりだね。昔はFirefoxだったけど、今はマイクロソフトのEdge使ってるし。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しずか（女性）",
+      "text": "そうなんだね。じゃあ、パソコンで使うとしたら、クロームとエッジどっちがいいと思う？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "むねひさ（男性）",
+      "text": "俺はクローム推しだね！Firefoxも速度が速いって聞いたけど、クロームも早いからさ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しずか（女性）",
+      "text": "へー、そうなんだ。あと何かメリットってある？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "むねひさ（男性）",
+      "text": "そうだな。パスワードやお気に入りを同期できて便利ってとこかな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しずか（女性）",
+      "text": "え、それってどういうこと？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "むねひさ（男性）",
+      "text": "俺、パソコン、スマホ、タブレットでクローム使ってるけど、アカウントでログインしたら全部同期されるってわけ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しずか（女性）",
+      "text": "へー、いいね！とっても便利そう。ちなみによしこはどう？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしこ（女性）",
+      "text": "私はね、Edge推しかなー。マイクロソフトだから安心だし、ポイント貯められるし。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "むねひさ（男性）",
+      "text": "え、なに。ポイント貯められんの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしこ（女性）",
+      "text": "そうそう。検索したり、閲覧するだけでポイント貯まって、先週もアマギフに交換しちゃった！",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "むねひさ（男性）",
+      "text": "それ知らんかった。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しずか（女性）",
+      "text": "使うだけでお得になるなら、使ってみたいなー。ちなみにクロームみたいに同期もできるの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "よしこ（女性）",
+      "text": "うんうん、できるよー。Edgeというか、スマホだとbingアプリになるんだけど、お気に入りもパスワードも同期できる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しずか（女性）",
+      "text": "そうなんだー。私、スマホで今もFirefox愛用してるけど、どうしよっかなー。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "むねひさ（男性）",
+      "text": "ま、時間が取れるならいくつかを併用して使ってみてもいいんじゃない？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしこ（女性）",
+      "text": "そうだね。まずはふたつ使ってみてさ、使い勝手で決めてもいいかもねー。あ、ごめんごめん、保育園にお迎えに行く時間だ～。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しずか（女性）",
+      "text": "よしこ、ありがとう！またEdgeで質問あったら、連絡するね！",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "むねひさ（男性）",
+      "text": "よしこ、またなー。そっかー、俺、Edge使ってないから、損してたかも。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しずか（女性）",
+      "text": "まさか、検索するだけでポイント貯まるブラウザあるなんて、知らなかったねー。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "むねひさ（男性）",
+      "text": "な！俺、家に帰ったら、Edgeのbingって言ってたっけ、インストールしてみるよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しずか（女性）",
+      "text": "うんうん、私もEdge使ってみる。もちろん、クロームもね!",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "むねひさ（男性）",
+      "text": "ああ、とりあえず両方使ってみたらいいかもね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しずか（女性）",
+      "text": "ちなみにむねひさは、クロームずっと使ってるの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "むねひさ（男性）",
+      "text": "そうだね。10年以上は使ってるね。最初にパソコンを買ったとき、先輩からお勧めされたんだ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しずか（女性）",
+      "text": "へー、そうなんだね。会社の先輩？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むねひさ（男性）",
+      "text": "そうそう。俺、広告事業部にいるんだけど、その先輩。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しずか（女性）",
+      "text": "やっぱりクロームは、検索スピードが速いのがいいのかな？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むねひさ（男性）",
+      "text": "だね。それに、さっき言ったことのほかだと、ツールで期間指定とか言語とか設定できるのがいいかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しずか（女性）",
+      "text": "なるほどね。私も、できるだけ最新の記事、読みたいって思うよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "むねひさ（男性）",
+      "text": "そうそう。検索結果ってさ、だいぶ昔のも出るじゃん？だから俺、知りたい情報は期間を24時間か1週間に設定してチェックしてる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しずか（女性）",
+      "text": "そうだよねー。あの検索結果ってさ、どういう順番になってるんだろ？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "むねひさ（男性）",
+      "text": "やっぱり、閲覧数が多いサイトから順に表示されてるんじゃない？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しずか（女性）",
+      "text": "なるほどね。じゃあそれも、一応参考にはなるってことだよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "むねひさ（男性）",
+      "text": "ま、そうだな。俺もたまには普通に検索してみるけどさ。あと、最近検索すると、上の方にＡＩがまとめた情報が出るんだ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しずか（女性）",
+      "text": "え、そうなの？それってとても便利じゃない？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "むねひさ（男性）",
+      "text": "そうそう。いろんなサイト見るより、それ見たら一目で情報がわかるからいいね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "しずか（女性）",
+      "text": "今はなんでもＡＩがやってくれるのねー。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "むねひさ（男性）",
+      "text": "だな。でも、昔の記事を参考にしてる可能性もあるんだ。俺、今年の冬季オリンピック日程を知りたくて検索したんだけど、4年前の情報、ＡＩ出してきたし。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しずか（女性）",
+      "text": "そうなんだ～。私もＡＩでたまに英語翻訳してるんだ。でも性能はだいぶ上がったけど、まだイマイチだなって思うもの。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "むねひさ（男性）",
+      "text": "だよなー。ま、参考にする程度がいいかもね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しずか（女性）",
+      "text": "そうね。あ、早速スマホにクロームをインストールしたから、わからないことあったら教えてくれる？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "むねひさ（男性）",
+      "text": "え、今話してる間にインストールしてたのか。仕事早いね！",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしこは、むねひさが家に帰ったらEdgeのbingをインストールしてみようと考えていると思っているか。",
+      "correct_answer": "よしこは、むねひさが家に帰ったらEdgeのbingをインストールしてみようと考えていることを知らない。",
+      "wrong_answer": "むねひさは家に帰ったらEdgeのbingをインストールしてみようと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "むねひさは、むねひさが家に帰ったらEdgeのbingをインストールしてみようと考えていると思っているか。",
+      "correct_answer": "むねひさは、むねひさが家に帰ったらEdgeのbingをインストールしてみようと考えていると思っている。",
+      "wrong_answer": "むねひさは、むねひさが家に帰ったらEdgeのbingをインストールしてみようと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしこは、むねひさがクロームを10年以上使っていると思っているか。",
+      "correct_answer": "よしこは、むねひさがクロームを10年以上使っていることを知らない。",
+      "wrong_answer": "むねひさはクロームを10年以上使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "むねひさは、むねひさがクロームを10年以上使っていると思っているか。",
+      "correct_answer": "むねひさは、むねひさがクロームを10年以上使っていると思っている。",
+      "wrong_answer": "むねひさは、むねひさがクロームを10年以上使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしこは、むねひさが広告事業部にいると思っているか。",
+      "correct_answer": "よしこは、むねひさが広告事業部にいることを知らない。",
+      "wrong_answer": "むねひさは広告事業部にいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しずかは、むねひさが広告事業部にいると思っているか。",
+      "correct_answer": "しずかは、むねひさが広告事業部にいると思っている。",
+      "wrong_answer": "しずかは、むねひさが広告事業部にいることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしこは、むねひさが知りたい情報は期間を24時間か1週間に設定してチェックをしていると思っているか。",
+      "correct_answer": "よしこは、むねひさが知りたい情報は期間を24時間か1週間に設定してチェックをしていることを知らない。",
+      "wrong_answer": "むねひさは知りたい情報は期間を24時間か1週間に設定してチェックをしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "むねひさは、むねひさが知りたい情報は期間を24時間か1週間に設定してチェックをしていると思っているか。",
+      "correct_answer": "むねひさは、むねひさが知りたい情報は期間を24時間か1週間に設定してチェックをしていると思っている。",
+      "wrong_answer": "むねひさは、むねひさが知りたい情報は期間を24時間か1週間に設定してチェックをしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしこは、しずかがＡＩでたまに英語翻訳をしていると思っているか。",
+      "correct_answer": "よしこは、しずかがＡＩでたまに英語翻訳をしていることを知らない。",
+      "wrong_answer": "しずかはＡＩでたまに英語翻訳をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "むねひさは、しずかがＡＩでたまに英語翻訳をしていると思っているか。",
+      "correct_answer": "むねひさは、しずかがＡＩでたまに英語翻訳をしていると思っている。",
+      "wrong_answer": "むねひさは、しずかがＡＩでたまに英語翻訳をしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "むねひさは家に帰ったらEdgeの何をインストールしてみようと考えているか。",
+        "answer": "むねひさは家に帰ったらEdgeのbingをインストールしてみようと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "むねひさはクロームを何年以上使っているか。",
+        "answer": "むねひさはクロームを10年以上使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "むねひさは何部にいるか。",
+        "answer": "むねひさは広告事業部にいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "むねひさは知りたい情報は期間を24時間か何に設定してチェックをしているか。",
+        "answer": "むねひさは知りたい情報は期間を24時間か1週間に設定してチェックをしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "しずかはＡＩでたまに何をしているか。",
+        "answer": "しずかはＡＩでたまに英語翻訳をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "むねひさは家に帰ったらEdgeの何をインストールしてみようと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "むねひさはクロームを何年以上使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "むねひさは何部にいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "むねひさは知りたい情報は期間を24時間か何に設定してチェックをしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "しずかはＡＩでたまに何をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずか",
+        "むねひさ"
+      ]
+    }
+  ]
+}

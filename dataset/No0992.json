@@ -1,0 +1,815 @@
+{
+  "id": 992,
+  "pattern": "3->2->4->3",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たつのり（男性）",
+    "もか（女性）",
+    "けいいち（男性）",
+    "さきこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "けいいち",
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいいち"
+        ]
+      },
+      "members": [
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "けいいち",
+          "たつのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "けいいち",
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいいち"
+        ]
+      },
+      "members": [
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さきこ（女性）",
+      "text": "メール整理ってどうしてる？",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "けいいち（男性）",
+      "text": "フラグとかラベル機能結構使ってるよ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もか（女性）",
+      "text": "なるほど、でも全部自分で分類するの面倒じゃない？",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "けいいち（男性）",
+      "text": "うん、でも自動振り分けルール作るとだいぶ楽になる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さきこ（女性）",
+      "text": "そうなんだ、ルール作るの難しくない？",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "けいいち（男性）",
+      "text": "最初だけちょっと設定頑張れば後は勝手に振り分けてくれる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "もか（女性）",
+      "text": "私はフォルダ分けしかしてないからまだ全部手動だわ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "さきこ（女性）",
+      "text": "迷惑メールも結構勝手に振り分けられるよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けいいち（男性）",
+      "text": "うん、最近はAIフィルタで精度上がってるし。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "もか（女性）",
+      "text": "でも間違って重要メール消しちゃったことある。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さきこ（女性）",
+      "text": "私もある、焦るよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいいち（男性）",
+      "text": "そんな時はアーカイブ使うと安心だよ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "もか（女性）",
+      "text": "アーカイブってただ別フォルダに移す感じ？",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "けいいち（男性）",
+      "text": "そうそう、受信トレイはすっきり、必要な時は検索で戻せる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さきこ（女性）",
+      "text": "検索って結構便利よね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "もか（女性）",
+      "text": "キーワード検索とかラベル検索とか使ってる？",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "けいいち（男性）",
+      "text": "両方かな。ラベル付けておくと後からすぐ出せるし。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さきこ（女性）",
+      "text": "なるほど、今度ルール作ってみようかな。",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けいいち（男性）",
+      "text": "あ、俺次会議だから先に戻るね！",
+      "subtopic": "Yahoo!メール",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さきこ（女性）",
+      "text": "ねぇねぇ、データ、共有するのって意外と大変じゃない？",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もか（女性）",
+      "text": "ファイルが重すぎて送れないこと多いよね。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さきこ（女性）",
+      "text": "Yahoo!ボックス使うと便利らしいよ。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "もか（女性）",
+      "text": "容量大きいファイルでもクラウドに置けるの？",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さきこ（女性）",
+      "text": "そうみたい、リンク送るだけでメンバーがアクセスできるんだって。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "もか（女性）",
+      "text": "でもリンクだけだと誤って外部に見えないか心配じゃない。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さきこ（女性）",
+      "text": "共有設定でパスワードとか有効期限も設定できるらしいよ。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "もか（女性）",
+      "text": "なるほど、それなら安心かも。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さきこ（女性）",
+      "text": "あと、同期アプリ入れとくとPCと自動で同期できるんだって。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もか（女性）",
+      "text": "え、便利かも、でも同期遅いとイライラしそう。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さきこ（女性）",
+      "text": "確かに。容量大きいと時間かかるのかなぁ。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "もか（女性）",
+      "text": "スマホからもアップロードできたりするのかな？",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さきこ（女性）",
+      "text": "できるらしいよ。外出先でも共有できたら便利じゃない？",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "もか（女性）",
+      "text": "じゃあ次のデータはこれで送ろうかな。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "さきこ（女性）",
+      "text": "そうしようか。リンク送るだけで済むみたいだし。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "もか（女性）",
+      "text": "権限設定とかはちゃんとやっとかないとね。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さきこ（女性）",
+      "text": "うん、閲覧だけにするか編集も許可するかとかね。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "もか（女性）",
+      "text": "これで共有トラブルは減りそう。",
+      "subtopic": "Yahoo!ボックス",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たつのり（男性）",
+      "text": "お疲れー。会議長かったー。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "もか（女性）",
+      "text": "お疲れさま。最近何か買いものした？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "けいいち（男性）",
+      "text": "Yahoo!ショッピングでコーヒーメーカー買ったよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さきこ（女性）",
+      "text": "え、ポイント還元とかあったやつ？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "けいいち（男性）",
+      "text": "そうそう、かなり安く買えた。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "もか（女性）",
+      "text": "私は結構日用品まとめ買いしてるかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たつのり（男性）",
+      "text": "セールとかキャンペーン上手く使うとお得だよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "もか（女性）",
+      "text": "最近はクーポンもたくさん配ってるし。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けいいち（男性）",
+      "text": "でも、レビューはチェックしないとね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さきこ（女性）",
+      "text": "レビュー読まなかったりしたの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "けいいち（男性）",
+      "text": "思ったよりサイズ小さかった。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たつのり（男性）",
+      "text": "家電は特にレビュー必須だねー。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さきこ（女性）",
+      "text": "ポイント貯めてお得に買い回りしてる人も多いよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "もか（女性）",
+      "text": "私は送料無料ラインを狙う派。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "けいいち（男性）",
+      "text": "まとめ買いすると送料も浮くし一石二鳥。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たつのり（男性）",
+      "text": "あと定期的にクーポンチェックも忘れずに。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "さきこ（女性）",
+      "text": "あと最近はアプリ経由でポイント2倍とかあるよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "もか（女性）",
+      "text": "それ知ってると得した気分になる。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "たつのり（男性）",
+      "text": "うん、ポイントだけでも結構変わるよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "けいいち（男性）",
+      "text": "俺、次は先輩の同行だから、先に行くね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "さきこ（女性）",
+      "text": "ところで休憩時間にゲームやったりする？",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "たつのり（男性）",
+      "text": "やるやる、Yahoo!ゲームの農園パズルとか。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "もか（女性）",
+      "text": "私、まるばつゲームにハマってる。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "さきこ（女性）",
+      "text": "簡単に遊べるやつ？",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "もか（女性）",
+      "text": "そうそう、空き時間にちょっとできるのがいいのよね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "たつのり（男性）",
+      "text": "ランキングとかあると燃えるね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "さきこ（女性）",
+      "text": "あー、私もつい競っちゃうタイプかも。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "たつのり（男性）",
+      "text": "ポイント貯めて景品もらえるやつもあるよ。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "もか（女性）",
+      "text": "それは知らなかった、ちょっと試してみようかな。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "さきこ（女性）",
+      "text": "息抜きにちょうどいい感じだね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 68,
+      "speaker": "もか（女性）",
+      "text": "スマホでも同じアカウントで遊べるし。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 69,
+      "speaker": "さきこ（女性）",
+      "text": "それはいいね！",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 70,
+      "speaker": "たつのり（男性）",
+      "text": "会社の昼休みとかスマホでやっちゃうよね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 71,
+      "speaker": "もか（女性）",
+      "text": "ちょっとした時間で終われるのもいいよね。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 72,
+      "speaker": "たつのり（男性）",
+      "text": "あと、友達とスコア競えるのも楽しい。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 73,
+      "speaker": "もか（女性）",
+      "text": "同期同士で競争したら盛り上がりそう。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 74,
+      "speaker": "さきこ（女性）",
+      "text": "私もやってみようかな。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    },
+    {
+      "utt_id": 75,
+      "speaker": "もか（女性）",
+      "text": "みんなで同時に遊ぶのも楽しそう。",
+      "subtopic": "Yahoo!ゲーム",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たつのりは、けいいちがメール整理をするためにフラグやラベル機能を使っていると思っているか。",
+      "correct_answer": "たつのりは、けいいちがメール整理をするためにフラグやラベル機能を使っていることを知らない。",
+      "wrong_answer": "けいいちはメール整理をするため、フラグやラベル機能を使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいいちは、けいいちがメール整理をするためにフラグやラベル機能を使っていると思っているか。",
+      "correct_answer": "けいいちは、けいいちがメール整理をするためにフラグやラベル機能を使っていると思っている。",
+      "wrong_answer": "けいいちは、けいいちがメール整理をするためにフラグやラベル機能を使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たつのりは、もかが間違えて重要なメールを消したことがあると思っているか。",
+      "correct_answer": "たつのりは、もかが間違えて重要なメールを消したことがあることを知らない。",
+      "wrong_answer": "もかは間違えて重要なメールを消したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "けいいちは、もかが間違えて重要なメールを消したことがあると思っているか。",
+      "correct_answer": "けいいちは、もかが間違えて重要なメールを消したことがあると思っている。",
+      "wrong_answer": "けいいちは、もかが間違えて重要なメールを消したことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "けいいちは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを、さきこが知っていると思っているか。",
+      "correct_answer": "けいいちは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを、さきこが知っていることを知らない。",
+      "wrong_answer": "さきこは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たつのりは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを、さきこが知っていると思っているか。",
+      "correct_answer": "たつのりは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを、さきこが知っていることを知らない。",
+      "wrong_answer": "たつのりは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを、さきこが知っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けいいちは、たつのりがYahoo!ゲームの農園パズルを遊ぶと思っているか。",
+      "correct_answer": "けいいちは、たつのりがYahoo!ゲームの農園パズルを遊ぶことを知らない。",
+      "wrong_answer": "たつのりはYahoo!ゲームの農園パズルを遊ぶ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たつのりは、たつのりがYahoo!ゲームの農園パズルを遊ぶと思っているか。",
+      "correct_answer": "たつのりは、たつのりがYahoo!ゲームの農園パズルを遊ぶと思っている。",
+      "wrong_answer": "たつのりは、たつのりがYahoo!ゲームの農園パズルを遊ぶことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいいちは、もかが、ポイントを貯めて景品をもらえるゲームを試そうと考えていると思っているか。",
+      "correct_answer": "けいいちは、もかがポイントを貯めて景品をもらえるゲームを試そうと思っていることを知らない。",
+      "wrong_answer": "もかは、ポイントを貯めて景品をもらえるゲームを試そうと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さきこは、もかが、ポイントを貯めて景品をもらえるゲームを試そうと考えていると思っているか。",
+      "correct_answer": "さきこは、もかがポイントを貯めて景品をもらえるゲームを試そうと思っていると思っている。",
+      "wrong_answer": "さきこは、もかがポイントを貯めて景品をもらえるゲームを試そうと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "けいいちは何をするため、フラグやラベル機能を使っているか。",
+        "answer": "けいいちはメール整理をするため、フラグやラベル機能を使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "もかは間違えて重要な何を消したことがあるか。",
+        "answer": "もかは間違えて重要なメールを消したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さきこは、何を送るだけでメンバーがYahoo!ボックスにアクセスできることを知っているか。",
+        "answer": "さきこは、リンクを送るだけでメンバーがYahoo!ボックスにアクセスできることを知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たつのりはYahoo!ゲームの何を遊ぶか。",
+        "answer": "たつのりはYahoo!ゲームの農園パズルを遊ぶ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もかは、ポイントを貯めて何をもらえるゲームを試そうと思っているか。",
+        "answer": "もかは、ポイントを貯めて景品をもらえるゲームを試そうと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "けいいちは何をするため、フラグやラベル機能を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "もかは間違えて重要な何を消したことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さきこは、何を送るだけでメンバーがYahoo!ボックスにアクセスできることを知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たつのりはYahoo!ゲームの何を遊ぶか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もかは、ポイントを貯めて何をもらえるゲームを試そうと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たつのり",
+        "もか"
+      ]
+    }
+  ]
+}

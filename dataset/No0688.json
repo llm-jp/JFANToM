@@ -1,0 +1,659 @@
+{
+  "id": 688,
+  "pattern": "3->5->3->5",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "けいいち（男性）",
+    "くみこ（女性）",
+    "あさひ（男性）",
+    "たつお（男性）",
+    "ゆずる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あさひ",
+          "くみこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あさひ",
+        "くみこ",
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あさひ",
+          "ゆずる"
+        ]
+      },
+      "members": [
+        "くみこ",
+        "けいいち",
+        "たつお"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "あさひ",
+          "ゆずる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あさひ",
+        "くみこ",
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "けいいち（男性）",
+      "text": "誰かのスマホ光ってるよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆずる（男性）",
+      "text": "俺のだ。アメリカ人の友達から久しぶりに連絡きたんだけど。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たつお（男性）",
+      "text": "ゆずる、アメリカに友達いるの？てか何で連絡取ってるの？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆずる（男性）",
+      "text": "ヒッチハイクしてるところに出会って、一晩俺の家に泊めてあげたんだよ。基本Facebookのメッセンジャーで連絡取ってるよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "けいいち（男性）",
+      "text": "ゆずる、まだFacebook現役か。俺はもう長らくログインすらしてないよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たつお（男性）",
+      "text": "俺はアカウント乗っ取られて、だいぶ前に消しちゃったよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ゆずる（男性）",
+      "text": "俺も海外の友達とメッセージのやり取りするために残してるようなものだよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "けいいち（男性）",
+      "text": "ちょっと久しぶりにFacebook開いてみようかな。うわ！今でも俺の誕生日にメッセージ投稿してくれてる人いたんだ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たつお（男性）",
+      "text": "懐かしい。俺も昔はよく友達のページに誕生日の投稿してたな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "けいいち（男性）",
+      "text": "あれ？俺がいいねしてないのに、したことになってるんだけど。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ゆずる（男性）",
+      "text": "それFacebookのバグらしい。俺もそうなってたから調べてみたら、世界中でそうなってるって書いてあったよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいいち（男性）",
+      "text": "それならいいけど、一瞬ビビったよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たつお（男性）",
+      "text": "俺と同じ乗っ取り被害にあったのかと思ったよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "くみこ（女性）",
+      "text": "お待たせ！ここめっちゃ最高の桜スポットだね！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あさひ（男性）",
+      "text": "ザ・お花見席って感じ！3人とも朝早くから席確保してくれてサンキュー。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "けいいち（男性）",
+      "text": "たつおが一番乗りして取ってくれたんだ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "たつお（男性）",
+      "text": "俺が着いた時は、まだほとんど人がいなかったから、写真もこんなに綺麗に撮れたんだよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "くみこ（女性）",
+      "text": "本当だめっちゃ綺麗！てかもうインスタに写真投稿したんだ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ゆずる（男性）",
+      "text": "え、たつおのインスタに写真なんてあがってないけど。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たつお（男性）",
+      "text": "あ、これ裏垢にあげたやつだから。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あさひ（男性）",
+      "text": "たつお裏垢持ってるんだ。俺らには内緒ってやつ？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けいいち（男性）",
+      "text": "てか裏垢ってなんのために作るの？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たつお（男性）",
+      "text": "別に深い理由はないよ。自分用に写真付き日記を残したくてさ。毎日投稿されるのもみんな引くかなと思って、裏垢を別に作ったんだ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "くみこ（女性）",
+      "text": "良い裏垢の使い方じゃん！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆずる（男性）",
+      "text": "じゃあ俺も良い感じのお花見写真撮りに、ちょっくら歩いてくるかな。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あさひ（男性）",
+      "text": "俺も一緒に行くー！",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "くみこ（女性）",
+      "text": "でも、ちゃんとお花見したのなんて久しぶりかも。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たつお（男性）",
+      "text": "俺もだよ。たぶん10年ぶりとかだと思う。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けいいち（男性）",
+      "text": "俺は家でお花見が楽しめるように、今年桜の木を庭に植えたよ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くみこ（女性）",
+      "text": "じゃあ、何年後かには、けいいちのお家でみんなでお花見出来るね！",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たつお（男性）",
+      "text": "あれ、あさひからLINE来てる。くみこがLINE電話出ないから、電話するように言ってくれってさ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くみこ（女性）",
+      "text": "え、鳴ってたっけ？本当だ、LINE来てる。なんだろう？",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けいいち（男性）",
+      "text": "屋台で何か買って来てくれるんじゃない？",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くみこ（女性）",
+      "text": "今度は向こうが電話出ないわ。とりあえず、たこ焼き買って来て、とだけメッセージ入れといた。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たつお（男性）",
+      "text": "ちなみに俺はたこ焼きより焼きそば派だけどね。だから何って話だけど。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "けいいち（男性）",
+      "text": "LINEでさ、3人以上でテレビ電話すると、たまに固まっちゃったりしない？",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くみこ（女性）",
+      "text": "するする！私も一ヶ月に一回くらい、仲良し3人組でテレビ電話するんだけど、大体最後に入って来た人が固まる運命だよ。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "けいいち（男性）",
+      "text": "月一で話してネタ尽きないの？",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "くみこ（女性）",
+      "text": "うん、毎回なんだかんだ3時間以上話してるもん。",
+      "subtopic": "LINE",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あさひ（男性）",
+      "text": "ただいまー。くみこ何で電話出ないんだよ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ゆずる（男性）",
+      "text": "さっき、くみこの友達の韓国人の子にばったり会ったんだよ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くみこ（女性）",
+      "text": "え、お花見来てるの？",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あさひ（男性）",
+      "text": "でも、ちょうど帰る準備してるとこだったから、もう帰っちゃったと思うよ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くみこ（女性）",
+      "text": "そっか、後でカトクしておこう！",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "けいいち（男性）",
+      "text": "カトク？",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "くみこ（女性）",
+      "text": "カカオトーク。韓国版LINE的なやつ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ゆずる（男性）",
+      "text": "くみこ韓国人の友達多いから、カカオトークも使ってるんだよな。なんか着信音がLINEよりも可愛いよね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たつお（男性）",
+      "text": "どんな着信音？",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "くみこ（女性）",
+      "text": "なんか「カトッ」みたいなこと言うの。これ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "けいいち（男性）",
+      "text": "確かに可愛いかも。使い勝手はLINEと一緒？",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "くみこ（女性）",
+      "text": "ほぼね。でも、既読表示が違う。LINEだと「既読」って出ると思うんだけど、カカオトークは未読人数が数字で表示されて、既読になると数字が消えるの。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "たつお（男性）",
+      "text": "へー微妙に違うんだ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あさひは、ゆずるがFacebookのメッセンジャーでアメリカ人の友達と連絡を取っていると思っているか。",
+      "correct_answer": "あさひは、ゆずるがFacebookのメッセンジャーでアメリカ人の友達と連絡を取っていることを知らない。",
+      "wrong_answer": "ゆずるは、Facebookのメッセンジャーでアメリカ人の友達と連絡を取っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "くみこは、ゆずるがFacebookのメッセンジャーでアメリカ人の友達と連絡を取っていると思っているか。",
+      "correct_answer": "くみこは、ゆずるがFacebookのメッセンジャーでアメリカ人の友達と連絡を取っていることを知らない。",
+      "wrong_answer": "くみこは、ゆずるがFacebookのメッセンジャーでアメリカ人の友達と連絡を取っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あさひは、たつおがアカウント乗っ取られたためFacebookを消したと思っているか。",
+      "correct_answer": "あさひは、たつおがアカウント乗っ取られたためFacebookを消したことを知らない。",
+      "wrong_answer": "たつおは、アカウント乗っ取られたため、Facebookを消した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "くみこは、たつおがアカウント乗っ取られたためFacebookを消したと思っているか。",
+      "correct_answer": "くみこは、たつおがアカウント乗っ取られたためFacebookを消したことを知らない。",
+      "wrong_answer": "くみこは、たつおがアカウント乗っ取られたためFacebookを消したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あさひは、けいいちがFacebookにいいねしてないのに、したことになっていて驚いたと思っているか。",
+      "correct_answer": "あさひは、けいいちがFacebookにいいねしてないのに、したことになっていて驚いたことを知らない。",
+      "wrong_answer": "けいいちは、Facebookにいいねしてないのに、したことになっていて驚いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たつおは、けいいちがFacebookにいいねしてないのに、したことになっていて驚いたと思っているか。",
+      "correct_answer": "たつおは、けいいちがFacebookにいいねしてないのに、したことになっていて驚いたと思っている。",
+      "wrong_answer": "たつおは、けいいちがFacebookにいいねしてないのに、したことになっていて驚いたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あさひは、けいいちが3人以上でLINEのテレビ電話をするとたまに固まると考えていると思っているか。",
+      "correct_answer": "あさひは、けいいちが3人以上でLINEのテレビ電話をするとたまに固まると考えていることを知らない。",
+      "wrong_answer": "けいいちは、3人以上でLINEのテレビ電話をするとたまに固まると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいいちは、けいいちが3人以上でLINEのテレビ電話をするとたまに固まると考えていると思っているか。",
+      "correct_answer": "けいいちは、けいいちが3人以上でLINEのテレビ電話をするとたまに固まると考えていると思っている。",
+      "wrong_answer": "けいいちは、けいいちが3人以上でLINEのテレビ電話をするとたまに固まると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あさひは、くみこが一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をすると思っているか。",
+      "correct_answer": "あさひは、くみこが一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をすることを知らない。",
+      "wrong_answer": "くみこは、一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をする。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "けいいちは、くみこが一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をすると思っているか。",
+      "correct_answer": "けいいちは、くみこが一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をすると思っている。",
+      "wrong_answer": "けいいちは、くみこが一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をすることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ゆずるは、何のメッセンジャーでアメリカ人の友達と連絡を取っているか。",
+        "answer": "ゆずるは、Facebookのメッセンジャーでアメリカ人の友達と連絡を取っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たつおがFacebookを消したのは、なぜか。",
+        "answer": "たつおは、アカウント乗っ取られたため、Facebookを消した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "けいいちは、Facebookに何をしてないのに、したことになっていて驚いたのか。",
+        "answer": "けいいちは、Facebookにいいねしてないのに、したことになっていて驚いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "けいいちは、何人以上でLINEのテレビ電話をするとたまに固まると考えているか。",
+        "answer": "けいいちは、3人以上でLINEのテレビ電話をするとたまに固まると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "けいいち",
+        "たつお"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "くみこは、どのくらいの頻度で、仲良し3人組でLINEでテレビ電話をするか。",
+        "answer": "くみこは、一ヶ月に一回くらい、仲良し3人組でLINEでテレビ電話をする。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "けいいち",
+        "たつお"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ゆずるは、何のメッセンジャーでアメリカ人の友達と連絡を取っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たつおがFacebookを消したのは、なぜか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "けいいちは、Facebookに何をしてないのに、したことになっていて驚いたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "けいいち",
+        "たつお",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "けいいちは、何人以上でLINEのテレビ電話をするとたまに固まると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "けいいち",
+        "たつお"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "くみこは、どのくらいの頻度で、仲良し3人組でLINEでテレビ電話をするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くみこ",
+        "けいいち",
+        "たつお"
+      ]
+    }
+  ]
+}

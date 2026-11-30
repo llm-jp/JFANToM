@@ -1,0 +1,698 @@
+{
+  "id": 1599,
+  "pattern": "3->2->3",
+  "topic": "オークション、フリマサービス",
+  "subtopics": [
+    "Fril",
+    "メルカリ",
+    "モバオク",
+    "楽天オークション"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たつや（男性）",
+    "じろう（男性）",
+    "さだつぐ（男性）",
+    "ゆずる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さだつぐ",
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "さだつぐ"
+        ]
+      },
+      "members": [
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たつや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じろう",
+        "たつや",
+        "ゆずる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さだつぐ（男性）",
+      "text": "昨日、部屋片付けてたら昔の服めっちゃ出てきてさ。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じろう（男性）",
+      "text": "あー、あるある。捨てるか迷うやつな。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ゆずる（男性）",
+      "text": "そういうのって売るのもありじゃない？",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "さだつぐ（男性）",
+      "text": "だよね。昔、Frilってアプリあったの覚えてる？",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じろう（男性）",
+      "text": "あーあったな、ちょっと懐かしい。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ゆずる（男性）",
+      "text": "一瞬だけやってた気がするわ。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さだつぐ（男性）",
+      "text": "俺、あれで結構服売ってたんだよね。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ゆずる（男性）",
+      "text": "ブランド系？普通のやつ？",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "じろう（男性）",
+      "text": "意外とノーブランドでも売れてたりしたよな。あそこって。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さだつぐ（男性）",
+      "text": "そうそう、地味にびっくりだよね。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じろう（男性）",
+      "text": "写真とか撮るの、ちょっとめんどそう。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ゆずる（男性）",
+      "text": "俺、それがダルくて一瞬でやめたわ。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さだつぐ（男性）",
+      "text": "でも一回売れるとちょっと楽しくなるんだよなー。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ゆずる（男性）",
+      "text": "最高いくらで売れた？",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じろう（男性）",
+      "text": "そこ、ちょっと気になるな。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さだつぐ（男性）",
+      "text": "一万ちょいかな、ノーブランドのレザージャケット。ほぼ着てなかったやつ。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "じろう（男性）",
+      "text": "え、それ普通にデカくない？",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ゆずる（男性）",
+      "text": "結構いいじゃん！",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さだつぐ（男性）",
+      "text": "ただ一回発送ミスって、やらかしてるけど。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "じろう（男性）",
+      "text": "それちょっと怖いな。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さだつぐ（男性）",
+      "text": "めっちゃ謝ったわ、あれは。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ゆずる（男性）",
+      "text": "絶対評価に響いたやつだな。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さだつぐ（男性）",
+      "text": "あ、俺次セミだから先行くわ。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ゆずる（男性）",
+      "text": "おぅ、またあとでな。",
+      "subtopic": "Fril",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "じろう（男性）",
+      "text": "最近結局メルカリばっかだな。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ゆずる（男性）",
+      "text": "まあ見てる人多いしな。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "じろう（男性）",
+      "text": "出しとけば結構すぐいいねついたりするし。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ゆずる（男性）",
+      "text": "そういえば俺、この前スニーカー売ったわ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "じろう（男性）",
+      "text": "お、いくらで売れた？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆずる（男性）",
+      "text": "7000円くらい。ニューバランスのわりと状態よかったやつ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "じろう（男性）",
+      "text": "すごいじゃん！やっぱ状態いいと強いんだな。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ゆずる（男性）",
+      "text": "だね。あと写真ちゃんとしてると全然違うよ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "じろう（男性）",
+      "text": "やっぱそこなんだ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆずる（男性）",
+      "text": "ちょっと明るくするだけでもかなり変わる。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "じろう（男性）",
+      "text": "俺まだ一回しか出したことないよ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ゆずる（男性）",
+      "text": "何出したの？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "じろう（男性）",
+      "text": "ステューシーのTシャツ。けど、全然動かなくてやめた。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ゆずる（男性）",
+      "text": "値段ちょっと高すぎたんじゃない？",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "じろう（男性）",
+      "text": "かもな。適当に決めたし。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ゆずる（男性）",
+      "text": "相場見たほうがいいよ、だいぶ売れかた変わるから。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "じろう（男性）",
+      "text": "そこまでやってなかったわ。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ゆずる（男性）",
+      "text": "慣れるとちょっとゲームっぽいけどな。",
+      "subtopic": "メルカリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "じろう（男性）",
+      "text": "あ、たつやじゃん、久しぶり。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たつや（男性）",
+      "text": "久しぶり、何話してたの？",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "じろう（男性）",
+      "text": "フリマ系の話してたとこ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆずる（男性）",
+      "text": "たつやってそういうのやる？",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たつや（男性）",
+      "text": "昔ちょっとだけやってた気がする。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ゆずる（男性）",
+      "text": "どこ使ってた？",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "じろう（男性）",
+      "text": "そこちょい気になるな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たつや（男性）",
+      "text": "モバオクってやつ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じろう（男性）",
+      "text": "うわ、懐かしいな。昔よく見てたわ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆずる（男性）",
+      "text": "オークション形式のやつだよな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "じろう（男性）",
+      "text": "そうそう、入札で上がってくやつ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ゆずる（男性）",
+      "text": "あれちょっと熱くなるんだよな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "じろう（男性）",
+      "text": "気づいたら競ってるやつ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "たつや（男性）",
+      "text": "俺推しのライブグッズ、つい高く買ったことある。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "じろう（男性）",
+      "text": "あー、それやるわ。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "ゆずる（男性）",
+      "text": "売る側だと嬉しいんだけどな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "たつや（男性）",
+      "text": "あと終了間際が一番動くんだよな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "ゆずる（男性）",
+      "text": "最後の数分な。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "じろう（男性）",
+      "text": "今ああいうのあんま見ないよな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "たつや（男性）",
+      "text": "確かに、最近は即決ばっかだしな。",
+      "subtopic": "モバオク",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たつやは、さだつぐが昨日、部屋を片付けたことを知らないと思っているか。",
+      "correct_answer": "たつやは、さだつぐが昨日、部屋を片付けたことを知らない。",
+      "wrong_answer": "さだつぐは、昨日、部屋を片付けた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さだつぐは、さだつぐが昨日、部屋を片付けたことを知らないと思っているか。",
+      "correct_answer": "さだつぐは、さだつぐが昨日、部屋を片付けたと思っている。",
+      "wrong_answer": "さだつぐは、さだつぐが昨日、部屋を片付けたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さだつぐは、ゆずるがこの前メルカリでスニーカーを売ったと思っているか。",
+      "correct_answer": "さだつぐは、ゆずるがこの前メルカリでスニーカーを売ったことを知らない。",
+      "wrong_answer": "ゆずるは、この前メルカリでスニーカーを売った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じろうは、ゆずるがこの前メルカリでスニーカーを売ったと思っているか。",
+      "correct_answer": "じろうは、ゆずるがこの前メルカリでスニーカーを売ったと思っている。",
+      "wrong_answer": "じろうは、ゆずるがこの前メルカリでスニーカーを売ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さだつぐは、たつやがモバオクを使っていたことがあると思っているか。",
+      "correct_answer": "さだつぐは、たつやがモバオクを使っていたことがあるのを知らない。",
+      "wrong_answer": "たつやは、モバオクを使っていたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "じろうは、たつやがモバオクを使っていたことがあると思っているか。",
+      "correct_answer": "じろうは、たつやがモバオクを使っていたことがあると思っている。",
+      "wrong_answer": "じろうは、たつやがモバオクを使っていたことがあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たつやは、ゆずるがメルカリに慣れるとちょっとゲームっぽいと考えていると思っているか。",
+      "correct_answer": "たつやは、ゆずるがメルカリに慣れるとちょっとゲームっぽいと思っていることを知らない。",
+      "wrong_answer": "ゆずるは、メルカリに慣れるとちょっとゲームっぽいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "さだつぐは、ゆずるがメルカリに慣れるとちょっとゲームっぽいと考えていると思っているか。",
+      "correct_answer": "さだつぐは、ゆずるがメルカリに慣れるとちょっとゲームっぽいと思っていることを知らない。",
+      "wrong_answer": "さだつぐは、ゆずるがメルカリに慣れるとちょっとゲームっぽいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さだつぐは、たつやがモバオクは終了間際に一番動くと考えていると思っているか。",
+      "correct_answer": "さだつぐは、たつやがモバオクは終了間際に一番動くと思っていることを知らない。",
+      "wrong_answer": "たつやは、モバオクは終了間際に一番動くと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆずるは、たつやがモバオクは終了間際に一番動くと考えていると思っているか。",
+      "correct_answer": "ゆずるは、たつやがモバオクは終了間際に一番動くと思っていると思っている。",
+      "wrong_answer": "ゆずるは、たつやがモバオクは終了間際に一番動くと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さだつぐが、部屋を片付けたのはいつか。",
+        "answer": "さだつぐは、昨日、部屋を片付けた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ゆずるが、この前メルカリで売ったものはなにか。",
+        "answer": "ゆずるは、この前メルカリでスニーカーを売った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たつやが、使っていたことがあるのはなにか。",
+        "answer": "たつやは、モバオクを使っていたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "たつや",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ゆずるが、慣れるとちょっとゲームっぽいと思っているのはなにか。",
+        "answer": "ゆずるは、メルカリに慣れるとちょっとゲームっぽいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たつやが、終了間際に一番動くと思っているのはなにか。",
+        "answer": "たつやは、モバオクは終了間際に一番動くと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "たつや",
+        "ゆずる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さだつぐが、部屋を片付けたのはいつか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだつぐ",
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ゆずるが、この前メルカリで売ったものはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たつやが、使っていたことがあるのはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "たつや",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ゆずるが、慣れるとちょっとゲームっぽいと思っているのはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "ゆずる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たつやが、終了間際に一番動くと思っているのはなにか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じろう",
+        "たつや",
+        "ゆずる"
+      ]
+    }
+  ]
+}

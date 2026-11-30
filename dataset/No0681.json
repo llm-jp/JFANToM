@@ -1,0 +1,659 @@
+{
+  "id": 681,
+  "pattern": "3->5->3",
+  "topic": "資格、習い事",
+  "subtopics": [
+    "専門学校、職業訓練",
+    "簿記",
+    "習い事",
+    "資格"
+  ],
+  "character_count": 5,
+  "characters": [
+    "まお（女性）",
+    "わこ（女性）",
+    "のぶき（男性）",
+    "るな（女性）",
+    "まさみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさみ",
+          "わこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "のぶき",
+        "まお",
+        "まさみ",
+        "るな",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まさみ",
+          "わこ"
+        ]
+      },
+      "members": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "のぶき（男性）",
+      "text": "実はさ、先月から陶芸の習い事を始めたんだ。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まお（女性）",
+      "text": "へぇ、渋い趣味でかっこいいな。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "るな（女性）",
+      "text": "土を触るのって癒やされそうだよね。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶき（男性）",
+      "text": "最初は全然形にならなくて難しいよ。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まお（女性）",
+      "text": "お皿とか作れるようになるのが目標？",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "るな（女性）",
+      "text": "自分で食器作れたらいいね。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "のぶき（男性）",
+      "text": "まずは平皿から練習するつもりだよ。二人は習い事は？",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まお（女性）",
+      "text": "私は着付けを習ってるよ。そろそろ半年かな。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "るな（女性）",
+      "text": "まおは和服似合いそうだもんね。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶき（男性）",
+      "text": "自分一人で着られるようになった？",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まお（女性）",
+      "text": "一応ね。まだ帯を結ぶのはうまくないけど。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶき（男性）",
+      "text": "教室は仕事帰りに行ってるの？",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まお（女性）",
+      "text": "土曜日の午前中に通ってるんだ。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "るな（女性）",
+      "text": "週末に習い事があるのは充実してるね。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶき（男性）",
+      "text": "るなは何かやってみたいことはあるの？",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "るな（女性）",
+      "text": "私はお茶を習ってみたいかな。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まお（女性）",
+      "text": "そうなんだ。じゃあ、今度一緒に体験行こうよ。",
+      "subtopic": "習い事",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まさみ（女性）",
+      "text": "お待たせ、遅れてごめんね。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わこ（女性）",
+      "text": "私も到着。何の話してたの？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "るな（女性）",
+      "text": "習い事の話だよ。二人は最近どう？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まさみ（女性）",
+      "text": "私はWebデザインの専門学校を調べ中なんだ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "わこ（女性）",
+      "text": "へぇ、本格的に勉強するつもりなんだ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "のぶき（男性）",
+      "text": "専門学校って夜間クラスもあるの？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まさみ（女性）",
+      "text": "うん、働きながら通えるところを探してるよ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まお（女性）",
+      "text": "職業訓練校とかにもありそうだよね。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "わこ（女性）",
+      "text": "あ、私の友達が職業訓練に通ってたよ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "るな（女性）",
+      "text": "どんなことを学べるの？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "わこ（女性）",
+      "text": "事務スキルとか、IT関係が多いみたい。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まさみ（女性）",
+      "text": "給付金をもらいながら学べるんだよね。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "のぶき（男性）",
+      "text": "それは制度としてすごく助かるね。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "わこ（女性）",
+      "text": "私は調理の専門学校に興味があるんだ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "るな（女性）",
+      "text": "わこは料理が上手だもんね。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まお（女性）",
+      "text": "和食の職人を目指すのも良さそう。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "わこ（女性）",
+      "text": "将来、お店出来たらなあって思ってる。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "のぶき（男性）",
+      "text": "じゃあ、そんときはみんなで食べに行こうぜ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "るな（女性）",
+      "text": "絶対行くよ！",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まさみ（女性）",
+      "text": "私はそろそろバイトだから行くね。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "わこ（女性）",
+      "text": "私も買い物があるから失礼するよ。",
+      "subtopic": "資格",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "るな（女性）",
+      "text": "また連絡するねー。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶき（男性）",
+      "text": "そういえば来月、漢検を受けるんだ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まお（女性）",
+      "text": "のぶき、漢字の勉強してるんだね。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "るな（女性）",
+      "text": "何級を目指して頑張ってるの？",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "のぶき（男性）",
+      "text": "準1級だから、かなり難しいんだ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まお（女性）",
+      "text": "準1級って書けない漢字が多そう。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "るな（女性）",
+      "text": "私は秘書検定を取ろうか迷ってるよ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶき（男性）",
+      "text": "マナーが身につくから役立ちそうだね。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まお（女性）",
+      "text": "私はFPの資格を取りたいんだ。難しそうだけど。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "るな（女性）",
+      "text": "どうしてFPなの？",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "まお（女性）",
+      "text": "会社で役に立ちそうだし、尊敬してる先輩がFP2級なんだ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶき（男性）",
+      "text": "そうなんだ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "るな（女性）",
+      "text": "のぶきは毎日どのくらい勉強してるの？",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のぶき（男性）",
+      "text": "寝る前に30分は単語帳を見てるよ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "まお（女性）",
+      "text": "すばらしいね。私もがんばってみるわ。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "のぶき（男性）",
+      "text": "じゃあ、合格したらお祝いに飲みに行こう。",
+      "subtopic": "資格",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "まお（女性）",
+      "text": "それを楽しみに頑張れそうだね。",
+      "subtopic": "資格",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "わこは、のぶきが先月、陶芸の習い事を始めたと思っているか。",
+      "correct_answer": "わこは、のぶきが先月、陶芸の習い事を始めたことを知らない。",
+      "wrong_answer": "のぶきは先月、陶芸の習い事を始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "るなは、のぶきが先月、陶芸の習い事を始めたと思っているか。",
+      "correct_answer": "るなは、のぶきが先月、陶芸の習い事を始めたと思っている。",
+      "wrong_answer": "るなは、のぶきが先月、陶芸の習い事を始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "わこは、まおがここ半年、着付けを習っていると思っているか。",
+      "correct_answer": "わこは、まおがここ半年、着付けを習っていることを知らない。",
+      "wrong_answer": "まおはここ半年、着付けを習っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まさみは、まおがここ半年、着付けを習っていると思っているか。",
+      "correct_answer": "まさみは、まおがここ半年、着付けを習っていることを知らない。",
+      "wrong_answer": "まさみは、まおがここ半年、着付けを習っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "わこは、のぶきが来月、漢字検定の準1級を受けると思っているか。",
+      "correct_answer": "わこは、のぶきが来月、漢字検定の準1級を受けることを知らない。",
+      "wrong_answer": "のぶきは来月、漢字検定の準1級を受ける。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まさみは、のぶきが来月、漢字検定の準1級を受けると思っているか。",
+      "correct_answer": "まさみは、のぶきが来月、漢字検定の準1級を受けることを知らない。",
+      "wrong_answer": "まさみは、のぶきが来月、漢字検定の準1級を受けると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "わこは、るなが秘書検定を取るかどうかで迷っていると思っているか。",
+      "correct_answer": "わこは、るなが秘書検定を取るかどうかで迷っていることを知らない。",
+      "wrong_answer": "るなは秘書検定を取るかどうかで迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まおは、るなが秘書検定を取るかどうかで迷っていると思っているか。",
+      "correct_answer": "まおは、るなが秘書検定を取るかどうかで迷っていると思っている。",
+      "wrong_answer": "まおは、るなが秘書検定を取るかどうかで迷っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "わこは、まおの尊敬してる先輩がFP2級を持っていると思っているか。",
+      "correct_answer": "わこは、まおの尊敬してる先輩がFP2級を持っていることを知らない。",
+      "wrong_answer": "まおの尊敬してる先輩は、FP2級を持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "るなは、まおの尊敬してる先輩がFP2級を持っていると思っているか。",
+      "correct_answer": "るなは、まおの尊敬してる先輩がFP2級を持っていると思っている。",
+      "wrong_answer": "るなは、まおの尊敬してる先輩がFP2級を持っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶきは、いつ陶芸の習い事を始めたか。",
+        "answer": "のぶきは先月、陶芸の習い事を始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まおはここ半年、何を習っているか。",
+        "answer": "まおはここ半年、着付けを習っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のぶきは来月、漢字検定の何級を受けるか。",
+        "answer": "のぶきは来月、漢字検定の準1級を受ける。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "るなはどの検定を取るかどうかで迷っているか。",
+        "answer": "るなは秘書検定を取るかどうかで迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まおの尊敬してる誰が、FP2級を持っているか。",
+        "answer": "まおの尊敬してる先輩は、FP2級を持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶきは、いつ陶芸の習い事を始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まおはここ半年、何を習っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のぶきは来月、漢字検定の何級を受けるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "るなはどの検定を取るかどうかで迷っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まおの尊敬してる誰が、FP2級を持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "のぶき",
+        "まお",
+        "るな"
+      ]
+    }
+  ]
+}

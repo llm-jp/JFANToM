@@ -1,0 +1,672 @@
+{
+  "id": 1719,
+  "pattern": "3->5->3->4",
+  "topic": "おしゃべり、雑談",
+  "subtopics": [
+    "クイズ",
+    "ユーモア、ネタ",
+    "大喜利",
+    "投稿練習",
+    "雑談"
+  ],
+  "character_count": 5,
+  "characters": [
+    "きよみ（女性）",
+    "じゅりあ（女性）",
+    "たかなり（男性）",
+    "てつや（男性）",
+    "れいか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "てつや",
+          "れいか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "てつや",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "じゅりあ",
+          "てつや"
+        ]
+      },
+      "members": [
+        "きよみ",
+        "たかなり",
+        "れいか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "じゅりあ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "れいか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きよみ（女性）",
+      "text": "ちょっと面白いクイズ見つけたんだけどやる？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅりあ（女性）",
+      "text": "やるやる！私クイズ好きなんだよね。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかなり（男性）",
+      "text": "俺も得意だから遠慮なく出して。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きよみ（女性）",
+      "text": "じゃあ最初。100から7を引き続けると？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかなり（男性）",
+      "text": "93、86、79、72、余裕じゃん。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "じゅりあ（女性）",
+      "text": "私そっちより引っかけ系が好き！",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きよみ（女性）",
+      "text": "じゃあ引っかけ。池に石を投げると？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たかなり（男性）",
+      "text": "波紋が広がる、だろ？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きよみ（女性）",
+      "text": "正解は濡れる！波紋は余計。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかなり（男性）",
+      "text": "それ正解にするのズルくない？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅりあ（女性）",
+      "text": "なんで正確に答えようとするの！",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きよみ（女性）",
+      "text": "そのツッコミより思考プロセスが面白い。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかなり（男性）",
+      "text": "なんか漫才みたいになってきたな。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "てつや（男性）",
+      "text": "お待たせ！何の話してたの？",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "れいか（女性）",
+      "text": "ごめんね遅くなっちゃった。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きよみ（女性）",
+      "text": "最初クイズだったんだけど、お笑いの会話みたいになってきてる。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "てつや（男性）",
+      "text": "お笑いね。ナイスタイミング！俺昨日ネタになる話あったわ。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかなり（男性）",
+      "text": "なになに？",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "てつや（男性）",
+      "text": "コンビニで温めますかって聞かれてコーラ差し出した。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れいか（女性）",
+      "text": "店員さんびっくりだね。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "じゅりあ（女性）",
+      "text": "それSNSに投稿できるやつだ！",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きよみ（女性）",
+      "text": "私もあるよ。カフェでホットコーヒーって言うつもりが、ほっといてくださいって言っちゃったの。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "れいか（女性）",
+      "text": "店員さんの反応は？",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "きよみ（女性）",
+      "text": "かしこまりましたって言って、水だけ置いて行っちゃった。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかなり（男性）",
+      "text": "接客のプロだな。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "じゅりあ（女性）",
+      "text": "おもしろすぎる！あーもっと話していたいけど、ちょっと用事。あとで戻る。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "てつや（男性）",
+      "text": "俺もそろそろだから、一緒に出るよ。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きよみ（女性）",
+      "text": "了解、また今度ね。",
+      "subtopic": "ユーモア、ネタ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "れいか（女性）",
+      "text": "じゃあこの流れで、大喜利にしてみよう。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きよみ（女性）",
+      "text": "いいね、やろう！お題どうする？",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかなり（男性）",
+      "text": "コンビニで一番恥ずかしい注文はどう？",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "れいか（女性）",
+      "text": "大盛りサラダを泣きながら買う。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きよみ（女性）",
+      "text": "それ状況が生々しすぎる！",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかなり（男性）",
+      "text": "店員に好きな割引シール教えてと聞く。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きよみ（女性）",
+      "text": "渋すぎる、天才かよ。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "れいか（女性）",
+      "text": "アイスを5個まとめ買いして一人ですと言う。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかなり（男性）",
+      "text": "それは笑えない、リアルすぎて。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "れいか（女性）",
+      "text": "私の経験だからリアルなんだよ！",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きよみ（女性）",
+      "text": "え、本当にやったの？",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "たかなり（男性）",
+      "text": "そっちのほうが絶対ネタになる。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きよみ（女性）",
+      "text": "もう大喜利より実話のほうが強い。",
+      "subtopic": "大喜利",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "じゅりあ（女性）",
+      "text": "ただいまー。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たかなり（男性）",
+      "text": "早かったじゃん、どこ行ってたの？",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "じゅりあ（女性）",
+      "text": "ヨガウェア予約してたから、受け取ってきたんだ。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きよみ（女性）",
+      "text": "ヨガ始めたって言ってたね。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "れいか（女性）",
+      "text": "私も体動かそうと思って、アウトドア始めたよ。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅりあ（女性）",
+      "text": "え、どこに行ったの？",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "れいか（女性）",
+      "text": "先週ハイキングで六甲山行ってきた。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかなり（男性）",
+      "text": "へー、俺も山好きだから今度誘って。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きよみ（女性）",
+      "text": "私はインドア派だから留守番する。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "じゅりあ（女性）",
+      "text": "たかなりが山好きなの初めて知った！",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "たかなり（男性）",
+      "text": "意外と知られてないんだよな。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "れいか（女性）",
+      "text": "次は一緒に行こうよ、楽しいよ絶対。",
+      "subtopic": "雑談",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "きよみ（女性）",
+      "text": "じゃあ私は写真係として考えとく。",
+      "subtopic": "雑談",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "てつやは、じゅりあが引っかけ系のクイズが好きであると思っているか。",
+      "correct_answer": "てつやは、じゅりあが引っかけ系のクイズが好きであることを知らない。",
+      "wrong_answer": "じゅりあは引っかけ系のクイズが好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れいかは、じゅりあが引っかけ系のクイズが好きであると思っているか。",
+      "correct_answer": "れいかは、じゅりあが引っかけ系のクイズが好きであることを知らない。",
+      "wrong_answer": "れいかは、じゅりあが引っかけ系のクイズが好きであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "てつやは、たかなりがクイズが得意であると思っているか。",
+      "correct_answer": "てつやは、たかなりがクイズが得意であることを知らない。",
+      "wrong_answer": "たかなりはクイズが得意である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "れいかは、たかなりがクイズが得意であると思っているか。",
+      "correct_answer": "れいかは、たかなりがクイズが得意であることを知らない。",
+      "wrong_answer": "れいかは、たかなりがクイズが得意であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "てつやは、れいかがアイスを5個まとめ買いして一人ですと言った経験があると思っているか。",
+      "correct_answer": "てつやは、れいかがアイスを5個まとめ買いして一人ですと言った経験があることを知らない。",
+      "wrong_answer": "れいかはアイスを5個まとめ買いして一人ですと言った経験がある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きよみは、れいかがアイスを5個まとめ買いして一人ですと言った経験があると思っているか。",
+      "correct_answer": "きよみは、れいかがアイスを5個まとめ買いして一人ですと言った経験があると思っている。",
+      "wrong_answer": "きよみは、れいかがアイスを5個まとめ買いして一人ですと言った経験があることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "てつやは、じゅりあがヨガウェアを予約していたと思っているか。",
+      "correct_answer": "てつやは、じゅりあがヨガウェアを予約していたことを知らない。",
+      "wrong_answer": "じゅりあはヨガウェアを予約していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "れいかは、じゅりあがヨガウェアを予約していたと思っているか。",
+      "correct_answer": "れいかは、じゅりあがヨガウェアを予約していたと思っている。",
+      "wrong_answer": "れいかは、じゅりあがヨガウェアを予約していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "てつやは、れいかが先週ハイキングで六甲山に行ってきたと思っているか。",
+      "correct_answer": "てつやは、れいかが先週ハイキングで六甲山に行ってきたことを知らない。",
+      "wrong_answer": "れいかは先週ハイキングで六甲山に行ってきた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じゅりあは、れいかが先週ハイキングで六甲山に行ってきたと思っているか。",
+      "correct_answer": "じゅりあは、れいかが先週ハイキングで六甲山に行ってきたと思っている。",
+      "wrong_answer": "じゅりあは、れいかが先週ハイキングで六甲山に行ってきたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅりあは何系のクイズが好きか。",
+        "answer": "じゅりあは引っかけ系のクイズが好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかなりは何が得意か。",
+        "answer": "たかなりはクイズが得意である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れいかはアイスを何個まとめ買いして一人ですと言った経験があるか。",
+        "answer": "れいかはアイスを5個まとめ買いして一人ですと言った経験がある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "たかなり",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅりあはどんな服を予約していたか。",
+        "answer": "じゅりあはヨガウェアを予約していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "れいかは先週ハイキングでどこの山に行ってきたか。",
+        "answer": "れいかは先週ハイキングで六甲山に行ってきた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "れいか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅりあは何系のクイズが好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかなりは何が得意か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れいかはアイスを何個まとめ買いして一人ですと言った経験があるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "たかなり",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅりあはどんな服を予約していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "れいか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "れいかは先週ハイキングでどこの山に行ってきたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよみ",
+        "じゅりあ",
+        "たかなり",
+        "れいか"
+      ]
+    }
+  ]
+}

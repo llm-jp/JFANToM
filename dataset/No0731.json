@@ -1,0 +1,691 @@
+{
+  "id": 731,
+  "pattern": "2->4->2->3",
+  "topic": "株と経済",
+  "subtopics": [
+    "外国為替、FX",
+    "株式",
+    "経済、景気",
+    "資産運用、投資信託、NISA"
+  ],
+  "character_count": 4,
+  "characters": [
+    "さだよし（男性）",
+    "まあや（女性）",
+    "ひなこ（女性）",
+    "じゅら（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだよし",
+          "じゅら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだよし",
+        "じゅら",
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "じゅら",
+          "ひなこ"
+        ]
+      },
+      "members": [
+        "さだよし",
+        "まあや"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "じゅら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだよし",
+        "じゅら",
+        "まあや"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひなこ（女性）",
+      "text": "ねー、まあや、何見てるの？ゲーム？",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まあや（女性）",
+      "text": "あー、ごめん。株の動き見てた。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひなこ（女性）",
+      "text": "え、まあや、株やってるの？",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まあや（女性）",
+      "text": "うん、去年から。最近は昼休みにアプリ開くのが癖だよ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひなこ（女性）",
+      "text": "すごーい。前やろうとしたけど、会社が多すぎて途中で閉じた。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まあや（女性）",
+      "text": "最初そうなるよね。私は優待が欲しいとこのばっか買ってる。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひなこ（女性）",
+      "text": "あー、それ惹かれる！まあやのは、どんなのが届くの？",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まあや（女性）",
+      "text": "お米でしょー、ファーストフードのクーポンでしょー。あと地味に助かるのがQUOカード。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひなこ（女性）",
+      "text": "いいな。それあったら気軽にコンビニ入れるね。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まあや（女性）",
+      "text": "そうなんだよー。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひなこ（女性）",
+      "text": "でも私はファーストフードのクーポンほしい！マックラブー！",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まあや（女性）",
+      "text": "あー、それ。私も好きだけど、有効期限ぎりになって連続で使うから、体重気になっちゃう。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひなこ（女性）",
+      "text": "ご利用は計画的にって？",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まあや（女性）",
+      "text": "なんか違うけどそう！あと他に何があったかなー。ちょっと待って、今見てみる。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さだよし（男性）",
+      "text": "あれ、二人で何のぞき込んでるの？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "じゅら（女性）",
+      "text": "面白い動画？私にも見せてー。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まあや（女性）",
+      "text": "株のアプリ見てただけだよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひなこ（女性）",
+      "text": "さだよしって投資はなにかやってる？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さだよし（男性）",
+      "text": "ちょっとだけね。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひなこ（女性）",
+      "text": "おー。株とかってこと？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さだよし（男性）",
+      "text": "ううん、FX。夜にチャート眺めるのが趣味みたいなもん。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "じゅら（女性）",
+      "text": "チャートってあのギザギザのやつ？私、見てもさっぱりだよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さだよし（男性）",
+      "text": "俺も正直よく分かってない時ある。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まあや（女性）",
+      "text": "え、そうなの？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さだよし（男性）",
+      "text": "なんとなく、今いける気がするみたいな瞬間に賭ける！",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひなこ（女性）",
+      "text": "ただの勘じゃん。ギャンブラーすぎない？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さだよし（男性）",
+      "text": "いいの！今までこれでなんとかなってきたんだから。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "じゅら（女性）",
+      "text": "それ、逆に天才。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひなこ（女性）",
+      "text": "あー、ねー、私化粧直しに行くけど、誰か一緒行かない？",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "じゅら（女性）",
+      "text": "私行く！またすぐに戻るね。",
+      "subtopic": "外国為替、FX",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さだよし（男性）",
+      "text": "あの2人、仲良しだね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "まあや（女性）",
+      "text": "なんか雰囲気似てるよね。おっとりしてるっていうか。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さだよし（男性）",
+      "text": "だね。まあやはしっかり者っぽいけど。節約とかきっちりしてそう。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まあや（女性）",
+      "text": "どういうイメージ？褒めてんのかけなしてんのか。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "さだよし（男性）",
+      "text": "褒めてるって。最近、景気がいいみたいな雰囲気だけど、庶民は節約しないとやっていけないもん。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まあや（女性）",
+      "text": "だよね。スーパーの値段見ると、上がってるのは景気じゃなくて物価だけって思う。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "さだよし（男性）",
+      "text": "そう！卵また上がってない？",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まあや（女性）",
+      "text": "上がってる！1パック300円くらいする。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さだよし（男性）",
+      "text": "100円で買えてた時代が懐かしすぎる。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まあや（女性）",
+      "text": "物価が上がるのは仕方ないと思うんだけどさ。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さだよし（男性）",
+      "text": "おお、冷静。うんうん。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まあや（女性）",
+      "text": "自分の懐事情と景気がリンクしてないんだよね。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さだよし（男性）",
+      "text": "そこね！給料も初任給は上がったらしいけど、俺らのは？って聞きたい！",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まあや（女性）",
+      "text": "ほんと、右に同じだわ。",
+      "subtopic": "経済、景気",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "じゅら（女性）",
+      "text": "ただいま。コーヒーも買ってきたんだけど行列だった。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まあや（女性）",
+      "text": "おかえり。ひなこは？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "じゅら（女性）",
+      "text": "なんかお客さんから電話かかってきてた。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まあや（女性）",
+      "text": "そういえばじゅらはNISAやってる？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "じゅら（女性）",
+      "text": "あー、今年始めた。よく分からないまま。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まあや（女性）",
+      "text": "みんなそんな感じじゃない？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さだよし（男性）",
+      "text": "俺も母ちゃんに、とりあえず積み立てとけって言われた。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "じゅら（女性）",
+      "text": "あれさ、結局何買えばいいか分からなくて。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "さだよし（男性）",
+      "text": "オルカン、オルカンって皆言うよね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まあや（女性）",
+      "text": "それ！でも私もそれにしてる。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "じゅら（女性）",
+      "text": "うちの夫もだ。私、なんか同じにするの癪だから違うのにしたけど。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "まあや（女性）",
+      "text": "そうなの？じゃどんなのにしてる？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "さだよし（男性）",
+      "text": "エスピーなんちゃらとか？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "じゅら（女性）",
+      "text": "ううん。国内株、銘柄指定で買ってる。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "まあや（女性）",
+      "text": "ごめん、なんかじゅらのこと勘違いしてた。めっちゃ投資家だ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "じゅらは、まあやが去年から株をやっていると思っているか。",
+      "correct_answer": "じゅらは、まあやが去年から株をやっていることを知らない。",
+      "wrong_answer": "まあやは去年から株をやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さだよしは、まあやが去年から株をやっていると思っているか。",
+      "correct_answer": "さだよしは、まあやが去年から株をやっていることを知らない。",
+      "wrong_answer": "さだよしは、まあやが去年から株をやっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "じゅらは、まあやが株は優待が欲しいところのばかり買っていると思っているか。",
+      "correct_answer": "じゅらは、まあやが株は優待が欲しいところのばかり買っていることを知らない。",
+      "wrong_answer": "まあやは株は優待が欲しいところのばかり買っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さだよしは、まあやが株は優待が欲しいところのばかり買っていると思っているか。",
+      "correct_answer": "さだよしは、まあやが株は優待が欲しいところのばかり買っていることを知らない。",
+      "wrong_answer": "さだよしは、まあやが株は優待が欲しいところのばかり買っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "じゅらは、まあやがスーパーの値段見ると、上がってるのは物価だけだと感じると思っているか。",
+      "correct_answer": "じゅらは、まあやがスーパーの値段見ると、上がってるのは物価だけだと感じることを知らない。",
+      "wrong_answer": "まあやはスーパーの値段見ると、上がってるのは物価だけだと感じる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひなこは、まあやがスーパーの値段見ると、上がってるのは物価だけだと感じると思っているか。",
+      "correct_answer": "ひなこは、まあやがスーパーの値段見ると、上がってるのは物価だけだと感じることを知らない。",
+      "wrong_answer": "ひなこは、まあやがスーパーの値段見ると、上がってるのは物価だけだと感じると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひなこは、じゅらがNISAを今年始めたと思っているか。",
+      "correct_answer": "ひなこは、じゅらがNISAを今年始めたことを知らない。",
+      "wrong_answer": "じゅらはNISAを今年始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "さだよしは、じゅらがNISAを今年始めたと思っているか。",
+      "correct_answer": "さだよしは、じゅらがNISAを今年始めたと思っている。",
+      "wrong_answer": "さだよしは、じゅらがNISAを今年始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひなこは、まあやがNISAでオルカンを選んでいると思っているか。",
+      "correct_answer": "ひなこは、まあやがNISAでオルカンを選んでいることを知らない。",
+      "wrong_answer": "まあやはNISAでオルカンを選んでいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さだよしは、まあやがNISAでオルカンを選んでいると思っているか。",
+      "correct_answer": "さだよしは、まあやがNISAでオルカンを選んでいると思っている。",
+      "wrong_answer": "さだよしは、まあやがNISAでオルカンを選んでいることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まあやはいつから株をやっているか。",
+        "answer": "まあやは去年から株をやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まあやは株は何が欲しいところのばかり買っているか。",
+        "answer": "まあやは株は優待が欲しいところのばかり買っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まあやはスーパーの値段見ると、上がってるのは何の価格だけだと感じるか。",
+        "answer": "まあやはスーパーの値段見ると、上がってるのは物価だけだと感じる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅらは何を今年始めたか。",
+        "answer": "じゅらはNISAを今年始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "じゅら",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まあやはNISAでどの銘柄を選んでいるか。",
+        "answer": "まあやはNISAでオルカンを選んでいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "じゅら",
+        "まあや"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まあやはいつから株をやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まあやは株は何が欲しいところのばかり買っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひなこ",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まあやはスーパーの値段見ると、上がってるのは何の価格だけだと感じるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅらは何を今年始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "じゅら",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まあやはNISAでどの銘柄を選んでいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "じゅら",
+        "まあや"
+      ]
+    }
+  ]
+}

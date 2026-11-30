@@ -1,0 +1,622 @@
+{
+  "id": 463,
+  "pattern": "3->2->4",
+  "topic": "Office系ソフトウェア",
+  "subtopics": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+  ],
+  "character_count": 4,
+  "characters": [
+    "はるの（女性）",
+    "たかこ（女性）",
+    "みえこ（女性）",
+    "ともみち（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ともみち"
+        ]
+      },
+      "members": [
+        "たかこ",
+        "はるの"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ともみち",
+          "みえこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たかこ",
+        "ともみち",
+        "はるの",
+        "みえこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "はるの（女性）",
+      "text": "仕事でExcelを使って集計したいんだけど、Windowsのパソコンが壊れちゃって、Macのローカルで編集できなくて困ってるんだ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ともみち（男性）",
+      "text": "Windowsでは、Officeのサブスクか買い切り版で作業してたの？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "はるの（女性）",
+      "text": "パソコンに最初からOfficeが付いてきたから、そのまま使えてたんだけど、Macでは新たに有償利用しないと使えないの？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかこ（女性）",
+      "text": "無料のWeb版にファイルをアップロードすれば、使えると思うよ。私もMacなんだけど、Googleドライブ内でいつも編集しているよ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ともみち（男性）",
+      "text": "Googleでも使えるよね。俺は普段はあまりローカルでExcelを使うことなくて、SharePointの共有フォルダ上で作業してるよ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はるの（女性）",
+      "text": "そっか。クラウド上で作業すれば編集できるんだね。ちょっと試してみるよ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかこ（女性）",
+      "text": "やってみて。以前は会社でもExcelでいろんな関数使って作業したり、資料作ったりしてたけど、最近はWeb上で作業することが増えたな。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ともみち（男性）",
+      "text": "そうだよね。俺も最近集計とか表作る時は、もっぱらスプレッドシートの方が多いかも。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はるの（女性）",
+      "text": "うちの会社ではExcelが主流で、データを抽出したりするためのマクロを組んでもらって利用してるよ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかこ（女性）",
+      "text": "私はフリーランスになってから、めっきりExcelを使うことが減っちゃって、使い方をちょっと忘れてしまったかも。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみち（男性）",
+      "text": "確かに。昔は何の資料作るとしても、WordやPowerPointより、Excelばっかり使ってたな。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はるの（女性）",
+      "text": "使い勝手が良いもんね。でも私なんてずっとExcel使ってるけど、なかなか関数とか覚えられない。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかこ（女性）",
+      "text": "必要になった時にネットで調べて使えばいいと思うよ。でもマクロは組めるようになりたいけどね。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はるの（女性）",
+      "text": "会社でもそういうのをやってくれる人が派遣の方で、すごいなっていつも思って見てる。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ともみち（男性）",
+      "text": "そうだね。以前はVBAの知識が必要だったけど、今はAIがマクロコード作ってくれたりするから便利だよね",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかこ（女性）",
+      "text": "AIでもできるんだね。VBAは今後廃止されないけど、クラウドにやっぱり移行されつつあるみたいだよね。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ともみち（男性）",
+      "text": "そうなんだ。あ、ちょっと電話かけないといけないから、一旦抜けるね。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はるの（女性）",
+      "text": "オッケー。また時間できたらおいでね。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかこ（女性）",
+      "text": "はーい、また話しましょう。ところで、はるのは会議資料とかプレゼン資料なんかはPowerPointで作ってるの？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はるの（女性）",
+      "text": "簡単な資料はWordを使うことが多いかな。PowerPointって私にはちょっと難しくて。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たかこ（女性）",
+      "text": "そうなんだ、慣れてくると、パワポで資料作るの楽しくなるんだよね。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "はるの（女性）",
+      "text": "たかこは結構PowerPointで資料づくりしてるのかな。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかこ（女性）",
+      "text": "そうだね、PowerPointで画像を差し込んだり、いろんなデザインを入れ込んだりして、オシャレなプレゼン資料や会議資料を作るのが好きなんだ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "はるの（女性）",
+      "text": "上手に作れたら楽しいだろうね。私は見るばっかりで、自分ではあまり作業したことないんだ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかこ（女性）",
+      "text": "そっか。私も元々全然使えなかったんだけど、やむなくマニュアル作ったり、アニメーションを使った動画を作ることになって。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "はるの（女性）",
+      "text": "動画まで作れるんだ。私はCanvaを使っても大丈夫な案件は、テンプレートを編集して資料作ることが多いの。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たかこ（女性）",
+      "text": "その方が早く作れて便利な場合もあるもんね。でもいまだに企業ではパワポが資料作成の主流みたいだよね。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "はるの（女性）",
+      "text": "そうなんだよね。だから自分でも上手に作れるようになりたいんだよな。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかこ（女性）",
+      "text": "最近は文字や画像を入れ込むと、AIがデザインをつけてくれる機能もあるから、Wordと同じ感覚で使ってみたら？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "はるの（女性）",
+      "text": "前より便利になったんだね。どこに配置したらいいのかいつも迷ってたから、AIにやってもらえるなら助かるな。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかこ（女性）",
+      "text": "うん、私は本当は1から作るのが好きだったから、そのスキルももう必要なくなるのかと思うと、ちょっと残念ではあるんだけどね。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はるの（女性）",
+      "text": "元々デザインスキルがある人は、より良い資料が作れるんじゃないかな。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たかこ（女性）",
+      "text": "そうだといいんだけど。これからマニュアルを作らなくちゃいけないから、久々にパワポと格闘してくるよ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "はるの（女性）",
+      "text": "頑張って。私も資料をうまく作れるように勉強しよう。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ともみち（男性）",
+      "text": "お疲れ〜、何を話してたのかな。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みえこ（女性）",
+      "text": "遅くなりました。何の話？",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "はるの（女性）",
+      "text": "Office系ソフトについて話してたんだ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかこ（女性）",
+      "text": "みんなWordって使う？私は他のOfficeソフトに比べて、使うことが少ないんだよね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ともみち（男性）",
+      "text": "俺は段落を作って、長文の文章を書く時にはWordを使ってるね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "みえこ（女性）",
+      "text": "Wordの段落とか改行って、一度やるとなかなか元に戻らなくない？",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "はるの（女性）",
+      "text": "そうだよね。段落がずれてしまったり、行間の広さが変わってしまったり、使い勝手が悪いと思う。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかこ（女性）",
+      "text": "確かに。一番最初に覚えたOffice系のソフトなのに、一番使い方をマスターできないのはなぜだろう。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ともみち（男性）",
+      "text": "ある程度使う機能は覚えておけば、俺はそんなに苦労することはないかな。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みえこ（女性）",
+      "text": "よく使う人はどうしてずれちゃったかとか、すぐ分かるもんね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかこ（女性）",
+      "text": "私なんて、設定がずれちゃうと、元のWordの設定をコピーしてきて使ったりすることあるんだよね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はるの（女性）",
+      "text": "その方が早かったりする場合あるよね。会社でも案内状や送付状を作る時は、Wordでテンプレート作って印刷してるよ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みえこ（女性）",
+      "text": "いっぱい送らなくちゃいけない書類とかで、宛先を変えたい時には便利だよね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともみち（男性）",
+      "text": "そうだね。ラベル印刷や封筒印刷する時にもWordは便利だよな。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "はるの（女性）",
+      "text": "そうかもね。テンプレートの設定も、私には難しいからいつも他の人にやってもらってるけど。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかこ（女性）",
+      "text": "毎日請求書や案内資料なんかを発送してると慣れてくるよね。最近やってないから忘れてしまったな。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みえこ（女性）",
+      "text": "今後もたぶんWordでしかできないこと以外は、Excelで全部資料作ると思うな。",
+      "subtopic": "Word",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みえこは、はるののWindowsパソコンが壊れて、Macのローカル編集ができていないと思っているか。",
+      "correct_answer": "みえこは、はるののWindowsパソコンが壊れて、Macのローカル編集ができないことを知らない。",
+      "wrong_answer": "はるのはWindowsのパソコンが壊れて、Macのローカル編集ができない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかこは、はるののWindowsパソコンが壊れて、Macのローカル編集ができていないと思っているか。",
+      "correct_answer": "たかこは、はるののWindowsパソコンが壊れて、Macのローカル編集ができないと思っている。",
+      "wrong_answer": "たかこは、はるののWindowsパソコンが壊れて、Macのローカル編集ができないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みえこは、たかこがMacを使って、Googleドライブ内で編集をしていると思っているか。",
+      "correct_answer": "みえこは、たかこがMacを使って、Googleドライブ内で編集をしていることを知らない。",
+      "wrong_answer": "たかこはMacを使って、Googleドライブ内で編集をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ともみちは、たかこがMacを使って、Googleドライブ内で編集をしていると思っているか。",
+      "correct_answer": "ともみちは、たかこがMacを使って、Googleドライブ内で編集をしていると思っている。",
+      "wrong_answer": "ともみちは、たかこがMacを使って、Googleドライブ内で編集をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "みえこは、ともみちがVBAの代わりにAIがマクロコード作ってくれるから、便利だと感じていると思っているか。",
+      "correct_answer": "みえこは、ともみちがVBAの代わりにAIがマクロコード作ってくれるから、便利だと感じていることを知らない。",
+      "wrong_answer": "ともみちは、VBAの代わりにAIがマクロコード作ってくれるから便利だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はるのは、ともみちがVBAの代わりにAIがマクロコード作ってくれるから、便利だと感じていると思っているか。",
+      "correct_answer": "はるのは、ともみちがVBAの代わりにAIがマクロコード作ってくれるから、便利だと感じていると思っている。",
+      "wrong_answer": "はるのは、ともみちがVBAの代わりにAIがマクロコード作ってくれるから、便利だと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "みえこは、たかこがパワーポイントで資料を作るのが楽しいと思っているか。",
+      "correct_answer": "みえこは、たかこがパワーポイントで資料を作るのが楽しいことを知らない。",
+      "wrong_answer": "たかこは、パワーポイントで資料を作るのが楽しい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともみちは、たかこがパワーポイントで資料を作るのが楽しいと思っているか。",
+      "correct_answer": "ともみちは、たかこがパワーポイントで資料を作るのが楽しいことを知らない。",
+      "wrong_answer": "ともみちは、たかこがパワーポイントで資料を作るのが楽しいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "みえこは、はるのがCanvaの使用が大丈夫な案件で、テンプレートを編集して資料を作っていると思っているか。",
+      "correct_answer": "みえこは、はるのがCanvaの使用が大丈夫な案件で、テンプレートを編集して資料を作っていることを知らない。",
+      "wrong_answer": "はるのは、Canvaの使用が大丈夫な案件は、テンプレートを編集して資料を作っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たかこは、はるのがCanvaの使用が大丈夫な案件で、テンプレートを編集して資料を作っていると思っているか。",
+      "correct_answer": "たかこは、はるのがCanvaの使用が大丈夫な案件で、テンプレートを編集して資料を作っていると思っている。",
+      "wrong_answer": "たかこは、はるのがCanvaの使用が大丈夫な案件で、テンプレートを編集して資料を作っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "はるのはWindowsのパソコンが壊れて、Macのどんな編集ができないか。",
+        "answer": "はるのはWindowsのパソコンが壊れて、Macのローカル編集ができない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかこは何を使って、Googleドライブ内で編集をしているか。",
+        "answer": "たかこはMacを使って、Googleドライブ内で編集をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともみちは、何の代わりにAIがマクロコード作ってくれるから便利だと感じているか。",
+        "answer": "ともみちは、VBAの代わりにAIがマクロコード作ってくれるから便利だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかこは、何で資料を作るのが楽しいか。",
+        "answer": "たかこは、パワーポイントで資料を作るのが楽しい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はるのは、Canvaの使用が大丈夫な案件は、何を編集して資料を作っているか。",
+        "answer": "はるのは、Canvaの使用が大丈夫な案件は、テンプレートを編集して資料を作っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "はるの"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "はるのはWindowsのパソコンが壊れて、Macのどんな編集ができないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかこは何を使って、Googleドライブ内で編集をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともみちは、何の代わりにAIがマクロコード作ってくれるから便利だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "ともみち",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかこは、何で資料を作るのが楽しいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はるのは、Canvaの使用が大丈夫な案件は、何を編集して資料を作っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかこ",
+        "はるの"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "id": 676,
+  "pattern": "3->5->4->2",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "おさむ（男性）",
+    "みお（女性）",
+    "なみこ（女性）",
+    "きみのぶ（男性）",
+    "よしみち（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みお",
+          "よしみち"
+        ],
+        "exit": []
+      },
+      "members": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "なみこ"
+        ]
+      },
+      "members": [
+        "おさむ",
+        "きみのぶ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "おさむ",
+          "きみのぶ"
+        ]
+      },
+      "members": [
+        "みお",
+        "よしみち"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "おさむ（男性）",
+      "text": "今度、ドコモの料金プラン見直そうと思ってるんだけど、どう思う？",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きみのぶ（男性）",
+      "text": "俺もドコモだけど、ドコモってちょっと高いイメージあるもんな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なみこ（女性）",
+      "text": "私も１年前はドコモだったけど、料金の事考えてやめた。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "おさむ（男性）",
+      "text": "やっぱりそうか。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみのぶ（男性）",
+      "text": "でも、どこに行ってもつながりやすいよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なみこ（女性）",
+      "text": "私、ドコモから変えても困ってないけどね。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "おさむ（男性）",
+      "text": "プランが複雑なんだよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "きみのぶ（男性）",
+      "text": "そうそう、もっとシンプルにして欲しいよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なみこ（女性）",
+      "text": "家族割とか条件読んでると訳分かんなくなる。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "おさむ（男性）",
+      "text": "家族いないと恩恵少ないしな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみのぶ（男性）",
+      "text": "でも長く使ってるとキャリア変更が面倒くさいんだよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "おさむ（男性）",
+      "text": "やっぱそうだよな。",
+      "subtopic": "ドコモ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みお（女性）",
+      "text": "お疲れ！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしみち（男性）",
+      "text": "おつかれ～。何の話？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "なみこ（女性）",
+      "text": "携帯キャリアの話。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしみち（男性）",
+      "text": "俺、au使ってる。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "おさむ（男性）",
+      "text": "auってどう？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "みお（女性）",
+      "text": "私もauだけど、全然不満ないよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きみのぶ（男性）",
+      "text": "通信速度は？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしみち（男性）",
+      "text": "俺は使ってて困ったことないな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みお（女性）",
+      "text": "私も！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なみこ（女性）",
+      "text": "私も今auだけど、ドコモと全然変わんないよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "おさむ（男性）",
+      "text": "料金はだいぶ安くなった？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なみこ（女性）",
+      "text": "私は家のネットや電話も変えたから、だいぶ割引が効いてる。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きみのぶ（男性）",
+      "text": "そういうセット契約が多いんだよな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なみこ（女性）",
+      "text": "あっ、私お迎えの時間だから先に失礼するね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みお（女性）",
+      "text": "了解、またね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "おさむ（男性）",
+      "text": "なぁ、誰かソフトバンク使ってる人の話知らない？",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしみち（男性）",
+      "text": "俺の友達使ってる。キャンペーンが多いって言ってたな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きみのぶ（男性）",
+      "text": "割引多そうなイメージあるよな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "みお（女性）",
+      "text": "うちの近所で見ると、店舗は比較的空いてる。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "おさむ（男性）",
+      "text": "それはいいな。店舗での待ち時間が嫌なんだよな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしみち（男性）",
+      "text": "でも、キャンペーン終わったら見直さないと思ったより高くなったって。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "みお（女性）",
+      "text": "それは困るね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きみのぶ（男性）",
+      "text": "俺は携帯料金こまめにチェックしないから、ずっとそのままにしちゃうな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "おさむ（男性）",
+      "text": "どのキャリアも一長一短だな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみのぶ（男性）",
+      "text": "キャリア変更って面倒だから、しっかり検討しないとな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "よしみち（男性）",
+      "text": "検討してるうちにお得なキャンペーン終わったりしてな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みお（女性）",
+      "text": "そういう時あるよね。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "おさむ（男性）",
+      "text": "あっ、そろそろ時間だ。抜けるな。",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きみのぶ（男性）",
+      "text": "俺も出なきゃ。また！",
+      "subtopic": "ソフトバンク",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "みお（女性）",
+      "text": "またね～！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしみち（男性）",
+      "text": "気をつけてな！",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みお（女性）",
+      "text": "私の親、最近Y!mobileに変えたんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしみち（男性）",
+      "text": "格安系な。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みお（女性）",
+      "text": "うん、料金がかなり違うんだって。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしみち（男性）",
+      "text": "通信は？",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "みお（女性）",
+      "text": "困んないって言ってた。私たち世代とは使い方が違うだろうけど。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしみち（男性）",
+      "text": "それはあるよな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みお（女性）",
+      "text": "コスパを考えるとY!mobileもありかなぁ。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしみち（男性）",
+      "text": "使い方次第だよね。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "みお（女性）",
+      "text": "うん、でも脱デジタルしたい気もするから、ちょうどいいかも。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "よしみち（男性）",
+      "text": "なるほど、環境を変えたいなら、いいかもな。",
+      "subtopic": "Y!mobile",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みおは、おさむがドコモの料金プランを見直そうと考えていると思っているか。",
+      "correct_answer": "みおは、おさむがドコモの料金プランを見直そうと思っていることを知らない。",
+      "wrong_answer": "おさむは、ドコモの料金プランを見直そうと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なみこは、おさむがドコモの料金プランを見直そうと考えていると思っているか。",
+      "correct_answer": "なみこは、おさむがドコモの料金プランを見直そうと思っていると思っている。",
+      "wrong_answer": "なみこは、おさむがドコモの料金プランを見直そうと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みおは、なみこが１年前までドコモを使っていたと思っているか。",
+      "correct_answer": "みおは、なみこが１年前までドコモを使っていたことを知らない。",
+      "wrong_answer": "なみこは１年前までドコモを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "おさむは、なみこが１年前までドコモを使っていたと思っているか。",
+      "correct_answer": "おさむは、なみこが１年前までドコモを使っていたと思っている。",
+      "wrong_answer": "おさむは、なみこが１年前までドコモを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "なみこは、よしみちの友達が、ソフトバンクにはキャンペーンが多いと言っていたと思っているか。",
+      "correct_answer": "なみこは、よしみちの友達が、ソフトバンクにはキャンペーンが多いと言っていたことを知らない。",
+      "wrong_answer": "よしみちの友達は、ソフトバンクはキャンペーンが多いと言っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしみちは、よしみちの友達が、ソフトバンクにはキャンペーンが多いと言っていたと思っているか。",
+      "correct_answer": "よしみちは、よしみちの友達が、ソフトバンクにはキャンペーンが多いと言っていたと思っている。",
+      "wrong_answer": "よしみちは、よしみちの友達が、ソフトバンクにはキャンペーンが多いと言っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "なみこは、おさむが店舗での待ち時間が嫌であると思っているか。",
+      "correct_answer": "なみこは、おさむが店舗での待ち時間が嫌であることを知らない。",
+      "wrong_answer": "おさむは、店舗での待ち時間が嫌だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "おさむは、おさむが店舗での待ち時間が嫌であると思っているか。",
+      "correct_answer": "おさむは、おさむが店舗での待ち時間が嫌であると思っている。",
+      "wrong_answer": "おさむは、おさむが店舗での待ち時間が嫌であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なみこは、みおの親が最近Y!mobileに変えたと思っているか。",
+      "correct_answer": "なみこは、みおの親が最近Y!mobileに変えたことを知らない。",
+      "wrong_answer": "みおの親は、最近Y!mobileに変えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "よしみちは、みおの親が最近Y!mobileに変えたと思っているか。",
+      "correct_answer": "よしみちは、みおの親が最近Y!mobileに変えたと思っている。",
+      "wrong_answer": "よしみちは、みおの親が最近Y!mobileに変えたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "おさむは、どのキャリアの料金プランを見直そうと思っているか。",
+        "answer": "おさむは、ドコモの料金プランを見直そうと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なみこは何年前までドコモを使っていたか。",
+        "answer": "なみこは１年前までドコモを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "よしみちの友達は、ソフトバンクは何が多いと言っていたか。",
+        "answer": "よしみちの友達は、ソフトバンクはキャンペーンが多いと言っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "おさむは、店舗での何が嫌か。",
+        "answer": "おさむは、店舗での待ち時間が嫌だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みおの家族の誰が、最近Y!mobileに変えたか。",
+        "answer": "みおの親は、最近Y!mobileに変えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "みお",
+        "よしみち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "おさむは、どのキャリアの料金プランを見直そうと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なみこは何年前までドコモを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "なみこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "よしみちの友達は、ソフトバンクは何が多いと言っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "おさむは、店舗での何が嫌か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "おさむ",
+        "きみのぶ",
+        "みお",
+        "よしみち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みおの家族の誰が、最近Y!mobileに変えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "みお",
+        "よしみち"
+      ]
+    }
+  ]
+}

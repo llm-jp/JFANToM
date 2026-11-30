@@ -1,0 +1,660 @@
+{
+  "id": 747,
+  "pattern": "2->3->5",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あい（女性）",
+    "ひろちか（男性）",
+    "はやた（男性）",
+    "いずみ（女性）",
+    "のりこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "いずみ",
+        "ひろちか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "はやた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "あい",
+          "のりこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あい",
+        "いずみ",
+        "のりこ",
+        "はやた",
+        "ひろちか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "いずみ（女性）",
+      "text": "Firefoxって使ったことある？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ひろちか（男性）",
+      "text": "俺はメインで使ってるよ。でもなんで？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "いずみ（女性）",
+      "text": "会社の子が使ってたから。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろちか（男性）",
+      "text": "自分好みに改造できるのがいいところかな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "いずみ（女性）",
+      "text": "改造って難しくないの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろちか（男性）",
+      "text": "アドオンを入れるだけだよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "いずみ（女性）",
+      "text": "便利になるの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろちか（男性）",
+      "text": "うん、使い勝手がすごく良くなる。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "いずみ（女性）",
+      "text": "動作は重くないのかな？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろちか（男性）",
+      "text": "今はかなり改善されてるよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "いずみ（女性）",
+      "text": "プライバシーに強いって聞いたけど、そうなの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろちか（男性）",
+      "text": "そう、安心感があるんだよね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "いずみ（女性）",
+      "text": "使ってる人少ないような気がするけど。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろちか（男性）",
+      "text": "そうかもな。俺の周りでは結構使ってるけど。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "いずみ（女性）",
+      "text": "私も一度試してみようかな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろちか（男性）",
+      "text": "使い方わからなかったら、また聞いてよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "いずみ（女性）",
+      "text": "うん、そうする。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろちか（男性）",
+      "text": "お、はやたが来たみたい。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "はやた（男性）",
+      "text": "お待たせ！何の話してたの？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろちか（男性）",
+      "text": "ブラウザの話。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "いずみ（女性）",
+      "text": "はやたは何のブラウザ使ってる？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "はやた（男性）",
+      "text": "iPhoneだとSafariが楽だよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひろちか（男性）",
+      "text": "たしかに。Macとの相性も抜群だしね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "いずみ（女性）",
+      "text": "私もスマホはSafariばかりだ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はやた（男性）",
+      "text": "Apple製品なら同期が早いよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "いずみ（女性）",
+      "text": "パソコン版もあるんだっけ？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひろちか（男性）",
+      "text": "うん、今はMac専用になっちゃったけどね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "はやた（男性）",
+      "text": "そういや、昔はWindows版もあったね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "いずみ（女性）",
+      "text": "そうなんだ、知らなかった。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "はやた（男性）",
+      "text": "省電力なのが大きなメリットなんだよね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひろちか（男性）",
+      "text": "電池の持ちが良いのは助かる。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "いずみ（女性）",
+      "text": "リーダー表示が読みやすくて好き。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "はやた（男性）",
+      "text": "ああ、それね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろちか（男性）",
+      "text": "ニュース読む時に重宝する。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "いずみ（女性）",
+      "text": "iPhoneユーザーにはこれが一番だね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のりこ（女性）",
+      "text": "お待たせ！あいも一緒に来たよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あい（女性）",
+      "text": "みんなお疲れ。遅れてごめんね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "はやた（男性）",
+      "text": "大丈夫。今ブラウザの話してた。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひろちか（男性）",
+      "text": "二人は何を使ってるの？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のりこ（女性）",
+      "text": "私はずっとChromeを使ってる。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あい（女性）",
+      "text": "私もパソコンはそれが入ってる。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のりこ（女性）",
+      "text": "動作が軽くて好きなの。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "いずみ（女性）",
+      "text": "スマホとの同期が便利だよね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あい（女性）",
+      "text": "同期ってどういうことかな？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "いずみ（女性）",
+      "text": "別の端末でも同じ履歴が見れるんだよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あい（女性）",
+      "text": "そんなことができるんだ、凄い。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "のりこ（女性）",
+      "text": "パスワードも保存してくれるよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "いずみ（女性）",
+      "text": "私も仕事ではChromeを使ってる。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "はやた（男性）",
+      "text": "シェアは今一番高いんじゃない？",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひろちか（男性）",
+      "text": "世界中で使われてるからね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "のりこ（女性）",
+      "text": "翻訳機能も付いてるから便利。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あい（女性）",
+      "text": "勝手に日本語になるやつだよね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "いずみ（女性）",
+      "text": "たまに変な日本語になるけどね。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "あい（女性）",
+      "text": "みんな詳しいな。私ももっと使いこなせるようになりたい。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ひろちか（男性）",
+      "text": "少しずつ触っていけば大丈夫。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "はやた（男性）",
+      "text": "色々試すのが一番の近道だよ。",
+      "subtopic": "Google Chrome",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あいは、いずみがFirefoxはプライバシーに強いと聞いたことがあると思っているか。",
+      "correct_answer": "あいは、いずみがFirefoxはプライバシーに強いと聞いたことがあるのを知らない。",
+      "wrong_answer": "いずみは、Firefoxはプライバシーに強いと聞いたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "いずみは、いずみがFirefoxはプライバシーに強いと聞いたことがあると思っているか。",
+      "correct_answer": "いずみは、いずみがFirefoxはプライバシーに強いと聞いたことがあると思っている。",
+      "wrong_answer": "いずみは、いずみがFirefoxはプライバシーに強いと聞いたことがあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あいは、いずみがFirefoxを一度試してみようかと考えていると思っているか。",
+      "correct_answer": "あいは、いずみがFirefoxを一度試してみようかと考えていることを知らない。",
+      "wrong_answer": "いずみは、Firefoxを一度試してみようかと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "はやたは、いずみがFirefoxを一度試してみようかと考えていると思っているか。",
+      "correct_answer": "はやたは、いずみがFirefoxを一度試してみようかと考えていることを知らない。",
+      "wrong_answer": "はやたは、いずみがFirefoxを一度試してみようかと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あいは、省電力なのがSafariの大きなメリットだとはやたが考えていると思っているか。",
+      "correct_answer": "あいは、省電力なのがSafariの大きなメリットだとはやたが考えていることを知らない。",
+      "wrong_answer": "はやたは、省電力なのがSafariの大きなメリットだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はやたは、省電力なのがSafariの大きなメリットだとはやたが考えていると思っているか。",
+      "correct_answer": "はやたは、省電力なのがSafariの大きなメリットだとはやたが考えていると思っている。",
+      "wrong_answer": "はやたは、省電力なのがSafariの大きなメリットだとはやたが考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あいは、ひろちかがニュースを読む時にSafariのリーダー表示が重宝すると考えていると思っているか。",
+      "correct_answer": "あいは、ひろちかがニュースを読む時にSafariのリーダー表示が重宝すると考えていることを知らない。",
+      "wrong_answer": "ひろちかは、ニュースを読む時にSafariのリーダー表示が重宝すると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "はやたは、ひろちかがニュースを読む時にSafariのリーダー表示が重宝すると考えていると思っているか。",
+      "correct_answer": "はやたは、ひろちかがニュースを読む時にSafariのリーダー表示が重宝すると考えていると思っている。",
+      "wrong_answer": "はやたは、ひろちかがニュースを読む時にSafariのリーダー表示が重宝すると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あいは、iPhoneユーザーにはSafariが一番だといずみが考えていると思っているか。",
+      "correct_answer": "あいは、iPhoneユーザーにはSafariが一番だといずみが考えていることを知らない。",
+      "wrong_answer": "いずみは、iPhoneユーザーにはSafariが一番だと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやたは、iPhoneユーザーにはSafariが一番だといずみが考えていると思っているか。",
+      "correct_answer": "はやたは、iPhoneユーザーにはSafariが一番だといずみが考えていると思っている。",
+      "wrong_answer": "はやたは、iPhoneユーザーにはSafariが一番だといずみが考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "いずみは、Firefoxは何に強いと聞いたことがあるのか。",
+        "answer": "いずみは、Firefoxはプライバシーに強いと聞いたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "いずみが一度試してみようかと考えているブラウザは、何か。",
+        "answer": "いずみは、Firefoxを一度試してみようかと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "何がSafariの大きなメリットだと、はやたは考えているか。",
+        "answer": "はやたは、省電力なのがSafariの大きなメリットだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひろちかは、何を読む時にSafariのリーダー表示が重宝すると考えているか。",
+        "answer": "ひろちかは、ニュースを読む時にSafariのリーダー表示が重宝すると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "いずみがiPhoneユーザーには一番だと考えているブラウザは、何か。",
+        "answer": "いずみは、iPhoneユーザーにはSafariが一番だと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "いずみは、Firefoxは何に強いと聞いたことがあるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "いずみが一度試してみようかと考えているブラウザは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "何がSafariの大きなメリットだと、はやたは考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひろちかは、何を読む時にSafariのリーダー表示が重宝すると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "いずみがiPhoneユーザーには一番だと考えているブラウザは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いずみ",
+        "はやた",
+        "ひろちか"
+      ]
+    }
+  ]
+}

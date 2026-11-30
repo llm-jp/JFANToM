@@ -1,0 +1,616 @@
+{
+  "id": 152,
+  "pattern": "3->5",
+  "topic": "生き方、人生相談",
+  "subtopics": [
+    "シニアライフ、シルバーライフ",
+    "一人暮らし、シングルライフ",
+    "将来の夢",
+    "移住、田舎暮らし"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかとも（男性）",
+    "としろう（男性）",
+    "なつみ（女性）",
+    "ゆいか（女性）",
+    "さちえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "としろう",
+          "ゆいか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さちえ",
+        "たかとも",
+        "としろう",
+        "なつみ",
+        "ゆいか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかとも（男性）",
+      "text": "子どもの頃の将来の夢って何だった？",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なつみ（女性）",
+      "text": "私はケーキ屋さん！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "たかとも（男性）",
+      "text": "かわいいね。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "さちえ（女性）",
+      "text": "私はOL！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかとも（男性）",
+      "text": "OL？現実的だね！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "さちえ（女性）",
+      "text": "だってお母さんがOLで、あんたもなりなさいって言われてたんだもん。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なつみ（女性）",
+      "text": "じゃあ夢叶ったじゃん！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "さちえ（女性）",
+      "text": "たしかに。将来の夢叶っちゃった。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なつみ（女性）",
+      "text": "たかともは子どもの頃の将来の夢はなんだったの？",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たかとも（男性）",
+      "text": "僕は恐竜博士になりたかった。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なつみ（女性）",
+      "text": "恐竜好きだったんだね。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかとも（男性）",
+      "text": "うん、今も好きだよ。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なつみ（女性）",
+      "text": "そうだったんだ！知らなかった。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかとも（男性）",
+      "text": "でも、今の将来の夢は恐竜博士じゃないんだ。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さちえ（女性）",
+      "text": "なになに？",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかとも（男性）",
+      "text": "結婚して、家庭を持ちたい。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なつみ（女性）",
+      "text": "めっちゃいいじゃん！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さちえ（女性）",
+      "text": "私も結婚とかしてみたい。なんなら今すぐにでも！",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかとも（男性）",
+      "text": "子供も欲しい。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さちえ（女性）",
+      "text": "私も！３人とかいたら最高だなー。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たかとも（男性）",
+      "text": "考えるだけでもワクワクするよね。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なつみ（女性）",
+      "text": "私３人兄弟だから、私ももし産むなら３人産みたいな。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかとも（男性）",
+      "text": "僕は２人がいいかな。その２人をたくさん愛してあげたい。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なつみ（女性）",
+      "text": "たかともらしくて素敵だね。",
+      "subtopic": "将来の夢",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆいか（女性）",
+      "text": "遅くなってごめん！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "としろう（男性）",
+      "text": "渋滞にハマっちゃった！ごめんね遅れて。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さちえ（女性）",
+      "text": "ううん、大丈夫だよ！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なつみ（女性）",
+      "text": "まだ始まるまでに時間あるし。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかとも（男性）",
+      "text": "さっき子供は何人欲しいかって話してたじゃん？僕さ、家族と田舎に移住して暮らしたいんだよね。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さちえ（女性）",
+      "text": "えー、素敵！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "なつみ（女性）",
+      "text": "なんで田舎なの？",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかとも（男性）",
+      "text": "子供に自然を知って欲しいし、時間の流れがゆったりな気がする。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "としろう（男性）",
+      "text": "自然、いいよね。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆいか（女性）",
+      "text": "私田舎出身だから子どもの時毎朝虫取りしてたよ。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "としろう（男性）",
+      "text": "毎朝！すごいね！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さちえ（女性）",
+      "text": "実は私も田舎に移住したいなと思って調べたことある。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかとも（男性）",
+      "text": "どうだった？",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さちえ（女性）",
+      "text": "なんか、移住体験っていうのが結構出てきた！体験ツアーがあるの。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "なつみ（女性）",
+      "text": "そんなのあるんだ！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さちえ（女性）",
+      "text": "内見できたり、農業体験とか。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たかとも（男性）",
+      "text": "すごく移住した後のイメージできそう。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さちえ（女性）",
+      "text": "あと、仕事相談とかもあった気がする！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "としろう（男性）",
+      "text": "それはありがたいよね。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さちえ（女性）",
+      "text": "それにね、小学校とか、学童の立地を見ることもできるらしい。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ゆいか（女性）",
+      "text": "じゃあ家族連れで移住する人もいるってことだね。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さちえ（女性）",
+      "text": "うん、あと、年配の夫婦のイラストもあったよ。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "なつみ（女性）",
+      "text": "色んな年代の人が移住を検討してるんだ。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ゆいか（女性）",
+      "text": "もし移住したら家行ってもいい？",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さちえ（女性）",
+      "text": "私も行きたい！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかとも（男性）",
+      "text": "いいよ。みんな呼ぶね。",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ゆいか（女性）",
+      "text": "やったー！",
+      "subtopic": "移住、田舎暮らし",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "としろうは、さちえの子どもの頃の将来の夢がOLだった理由が、お母さんがOLで「あんたもなりなさい」と言われていたからだと思っているか。",
+      "correct_answer": "としろうは、さちえの子どもの頃の将来の夢がOLだった理由が、お母さんがOLで「あんたもなりなさい」と言われていたからだということを知らない。",
+      "wrong_answer": "さちえの子どもの頃の将来の夢がOLだった理由は、お母さんがOLで「あんたもなりなさい」と言われていたからである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ゆいかは、さちえの子どもの頃の将来の夢がOLだった理由が、お母さんがOLで「あんたもなりなさい」と言われていたからだと思っているか。",
+      "correct_answer": "ゆいかは、さちえの子どもの頃の将来の夢がOLだった理由が、お母さんがOLで「あんたもなりなさい」と言われていたからだということを知らない。",
+      "wrong_answer": "ゆいかは、さちえの子どもの頃の将来の夢がOLだった理由が、お母さんがOLで「あんたもなりなさい」と言われていたからだというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "としろうは、たかともの子どもの頃の将来の夢が恐竜博士だと思っているか。",
+      "correct_answer": "としろうは、たかともの子どもの頃の将来の夢が恐竜博士だということを知らない。",
+      "wrong_answer": "たかともの子どもの頃の将来の夢は、恐竜博士である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たかともは、たかともの子どもの頃の将来の夢が恐竜博士だと思っているか。",
+      "correct_answer": "たかともは、たかともの子どもの頃の将来の夢が恐竜博士だというと思っている。",
+      "wrong_answer": "たかともは、たかともの子どもの頃の将来の夢が恐竜博士だということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "としろうは、さちえが今すぐにでも結婚したいと考えていると思っているか。",
+      "correct_answer": "としろうは、さちえが今すぐにでも結婚したいと思っていることを知らない。",
+      "wrong_answer": "さちえは、今すぐにでも結婚したいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかともは、さちえが今すぐにでも結婚したいと考えていると思っているか。",
+      "correct_answer": "たかともは、さちえが今すぐにでも結婚したいと思っていると思っている。",
+      "wrong_answer": "たかともは、さちえが今すぐにでも結婚したいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "としろうは、なつみが３人兄弟だと思っているか。",
+      "correct_answer": "としろうは、なつみが３人兄弟だということを知らない。",
+      "wrong_answer": "なつみは、３人兄弟である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ゆいかは、なつみが３人兄弟だと思っているか。",
+      "correct_answer": "ゆいかは、なつみが３人兄弟だということを知らない。",
+      "wrong_answer": "ゆいかは、なつみが３人兄弟だというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "としろうは、たかともが子供を２人欲しがっていると思っているか。",
+      "correct_answer": "としろうは、たかともが子供を２人欲しがっていることを知らない。",
+      "wrong_answer": "たかともは、子供を２人欲しがっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たかともは、たかともが子供を２人欲しがっていると思っているか。",
+      "correct_answer": "たかともは、たかともが子供を２人欲しがっていると思っている。",
+      "wrong_answer": "たかともは、たかともが子供を２人欲しがっていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さちえの子どもの頃の将来の夢がOLだった理由は、なぜか。",
+        "answer": "さちえの子どもの頃の将来の夢がOLだった理由は、お母さんがOLで「あんたもなりなさい」と言われていたからである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかともの子どもの頃の将来の夢は、何か。",
+        "answer": "たかともの子どもの頃の将来の夢は、恐竜博士である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さちえは、いつ結婚したいと思っているか。",
+        "answer": "さちえは、今すぐにでも結婚したいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "なつみは、何人兄弟か。",
+        "answer": "なつみは、３人兄弟である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかともは、何人の子供を欲しがっているか。",
+        "answer": "たかともは、子供を２人欲しがっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さちえの子どもの頃の将来の夢がOLだった理由は、なぜか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかともの子どもの頃の将来の夢は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さちえは、いつ結婚したいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "なつみは、何人兄弟か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかともは、何人の子供を欲しがっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さちえ",
+        "たかとも",
+        "なつみ"
+      ]
+    }
+  ]
+}

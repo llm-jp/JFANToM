@@ -1,0 +1,652 @@
+{
+  "id": 1727,
+  "pattern": "3->5->4->2",
+  "topic": "就職、転職",
+  "subtopics": [
+    "公務員試験",
+    "就職活動",
+    "転職",
+    "退職"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ほまれ（女性）",
+    "きらり（女性）",
+    "みきお（男性）",
+    "てるき（男性）",
+    "よしひこ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きらり",
+          "ほまれ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きらり",
+        "てるき",
+        "ほまれ",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "みきお"
+        ]
+      },
+      "members": [
+        "きらり",
+        "てるき",
+        "ほまれ",
+        "よしひこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "てるき",
+          "ほまれ"
+        ]
+      },
+      "members": [
+        "きらり",
+        "よしひこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "てるき（男性）",
+      "text": "俺、公務員試験受けようと思うんだ。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みきお（男性）",
+      "text": "えー、そうなの？意外だな。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "よしひこ（男性）",
+      "text": "てるきが公務員かあ。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てるき（男性）",
+      "text": "安定してるじゃん。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "みきお（男性）",
+      "text": "確かにそうだけど、勉強大変でしょ？",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "てるき（男性）",
+      "text": "数学が全然ダメで困ってる。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "よしひこ（男性）",
+      "text": "俺も数学苦手だから気持ちわかる。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "てるき（男性）",
+      "text": "毎日3時間は勉強してるんだけどね。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "みきお（男性）",
+      "text": "3時間もやってるのすごいな。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "てるき（男性）",
+      "text": "コーヒー飲みながらじゃないと集中できないけどさ。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "よしひこ（男性）",
+      "text": "そっか、俺もコーヒーでがんばれるかな。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みきお（男性）",
+      "text": "まあ、飲みすぎは注意だけどな。",
+      "subtopic": "公務員試験",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ほまれ（女性）",
+      "text": "遅れちゃったわ。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きらり（女性）",
+      "text": "私も遅くなっちゃった。お待たせ。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "てるき（男性）",
+      "text": "おつかれ。きらり久しぶりじゃん！最近どうしてたの？",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きらり（女性）",
+      "text": "私、今就活の真っ最中。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ほまれ（女性）",
+      "text": "えー、どんな会社狙ってるの？",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きらり（女性）",
+      "text": "実はね、アパレル系を考えてる。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしひこ（男性）",
+      "text": "きらり、おしゃれだもんな。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きらり（女性）",
+      "text": "でも面接で緊張しちゃって。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ほまれ（女性）",
+      "text": "わかるわ！私も震え声になる。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みきお（男性）",
+      "text": "俺は緊張すると汗が出るんだ。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "きらり（女性）",
+      "text": "練習しても本番は違うの。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "てるき（男性）",
+      "text": "面接って独特の雰囲気あるしね。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ほまれ（女性）",
+      "text": "でも乗り切るしかないね。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "よしひこ（男性）",
+      "text": "きらりなら絶対大丈夫だよ。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みきお（男性）",
+      "text": "そうだよ、きらりがんばれよ。俺も転職するかも。今日はそろそろ失礼するわ。",
+      "subtopic": "就職活動",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしひこ（男性）",
+      "text": "おう、またな、みきお。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きらり（女性）",
+      "text": "みきお、転職考えてるんだ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ほまれ（女性）",
+      "text": "なんか、最後に言ってたね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "よしひこ（男性）",
+      "text": "転職って勇気いるよな。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "てるき（男性）",
+      "text": "俺の姉貴も転職したらしい。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ほまれ（女性）",
+      "text": "へー、うまくいったの？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "てるき（男性）",
+      "text": "給料上がったみたいで喜んでるよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きらり（女性）",
+      "text": "それはよかったね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "よしひこ（男性）",
+      "text": "俺は今の会社気に入ってるんだ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ほまれ（女性）",
+      "text": "それが一番だよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "てるき（男性）",
+      "text": "俺はそろそろ帰るね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ほまれ（女性）",
+      "text": "あ、私も。てるき、途中まで一緒に帰ろうよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きらり（女性）",
+      "text": "二人ともおつかれさま。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "よしひこ（男性）",
+      "text": "うちの会社は、転職とかでやめる人少ないよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きらり（女性）",
+      "text": "いい会社だからじゃない？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしひこ（男性）",
+      "text": "それもあると思うけど、長くいる人が多いんだよね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きらり（女性）",
+      "text": "へえ、定着率がいいんだ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "よしひこ（男性）",
+      "text": "そうそう。気づいたら１０年以上働いている人とかたくさんいる。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きらり（女性）",
+      "text": "それはすごいね。居心地いいんだろうな。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "よしひこ（男性）",
+      "text": "ただ、たまに思い切って転職する人もいるけどね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きらり（女性）",
+      "text": "やっぱりキャリアアップとか？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "よしひこ（男性）",
+      "text": "うん、別の業界に挑戦したいって人もいたよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きらり（女性）",
+      "text": "それはそれで前向きな退職だね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしひこ（男性）",
+      "text": "そうだね。円満に送り出す感じだったよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "きらり（女性）",
+      "text": "そういう会社なら、なおさら辞めにくいかもね。",
+      "subtopic": "退職",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ほまれは、よしひこが数学が苦手だと思っているか。",
+      "correct_answer": "ほまれは、よしひこが数学が苦手であることを知らない。",
+      "wrong_answer": "よしひこは数学が苦手だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしひこは、よしひこが数学が苦手だと思っているか。",
+      "correct_answer": "よしひこは、よしひこが数学が苦手であると思っている。",
+      "wrong_answer": "よしひこは、よしひこが数学が苦手であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ほまれは、てるきが公務員試験の勉強を毎日3時間していると思っているか。",
+      "correct_answer": "ほまれは、てるきが公務員試験の勉強を毎日3時間していることを知らない。",
+      "wrong_answer": "てるきは公務員試験の勉強を、毎日3時間している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きらりは、てるきが公務員試験の勉強を毎日3時間していると思っているか。",
+      "correct_answer": "きらりは、てるきが公務員試験の勉強を毎日3時間していることを知らない。",
+      "wrong_answer": "きらりは、てるきが公務員試験の勉強を毎日3時間していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ほまれは、てるきがコーヒーを飲みながら勉強をしていると思っているか。",
+      "correct_answer": "ほまれは、てるきがコーヒーを飲みながら勉強をしていることを知らない。",
+      "wrong_answer": "てるきはコーヒーを飲みながら勉強をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしひこは、てるきがコーヒーを飲みながら勉強をしていると思っているか。",
+      "correct_answer": "よしひこは、てるきがコーヒーを飲みながら勉強をしていると思っている。",
+      "wrong_answer": "よしひこは、てるきがコーヒーを飲みながら勉強をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "みきおは、てるきの姉が転職をしたと思っているか。",
+      "correct_answer": "みきおは、てるきの姉が転職をしたことを知らない。",
+      "wrong_answer": "てるきの姉は転職をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "よしひこは、てるきの姉が転職をしたと思っているか。",
+      "correct_answer": "よしひこは、てるきの姉が転職をしたと思っている。",
+      "wrong_answer": "よしひこは、てるきの姉が転職をしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ほまれは、よしひこの会社に１０年以上働いている人が多いと思っているか。",
+      "correct_answer": "ほまれは、よしひこの会社に１０年以上働いている人が多いことを知らない。",
+      "wrong_answer": "よしひこの会社には、１０年以上働いている人が多い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みきおは、よしひこの会社に１０年以上働いている人が多いと思っているか。",
+      "correct_answer": "みきおは、よしひこの会社に１０年以上働いている人が多いことを知らない。",
+      "wrong_answer": "みきおは、よしひこの会社に１０年以上働いている人が多いと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "よしひこはどの教科が苦手か。",
+        "answer": "よしひこは数学が苦手だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "てるきは公務員試験の勉強を、毎日何時間しているか。",
+        "answer": "てるきは公務員試験の勉強を、毎日3時間している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "てるきは何を飲みながら勉強をしているか。",
+        "answer": "てるきはコーヒーを飲みながら勉強をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "てるきの家族の誰が転職をしたか。",
+        "answer": "てるきの姉は転職をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きらり",
+        "てるき",
+        "ほまれ",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしひこの会社には、何年以上働いている人が多いか。",
+        "answer": "よしひこの会社には、１０年以上働いている人が多い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きらり",
+        "よしひこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "よしひこはどの教科が苦手か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "てるきは公務員試験の勉強を、毎日何時間しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "てるきは何を飲みながら勉強をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "てるき",
+        "みきお",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "てるきの家族の誰が転職をしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きらり",
+        "てるき",
+        "ほまれ",
+        "よしひこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしひこの会社には、何年以上働いている人が多いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きらり",
+        "よしひこ"
+      ]
+    }
+  ]
+}

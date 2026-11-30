@@ -1,0 +1,702 @@
+{
+  "id": 250,
+  "pattern": "2->4->5->4",
+  "topic": "OS",
+  "subtopics": [
+    "Linux系",
+    "Macintosh（Mac)",
+    "Unix系",
+    "Windows 10",
+    "Windows 7",
+    "Windows 8",
+    "Windows Vista",
+    "Windows XP",
+    "Windows 全般",
+    "Windows系"
+  ],
+  "character_count": 5,
+  "characters": [
+    "かのこ（女性）",
+    "あくあ（女性）",
+    "えり（女性）",
+    "なつき（女性）",
+    "さつき（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あくあ",
+        "なつき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かのこ",
+          "さつき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "えり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あくあ",
+        "えり",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "えり"
+        ]
+      },
+      "members": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あくあ（女性）",
+      "text": "ねえ、なつきがパソコンで使ってるOSって何？",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なつき（女性）",
+      "text": "私は多分Windowsかな、自分のじゃなくて職場のだからよくわからないけど。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あくあ（女性）",
+      "text": "えっ、じゃあ家ではパソコン使ってないんだ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "なつき（女性）",
+      "text": "そうだね、家にはパソコンがなかったし、今もプライベートだとスマホしか使わないよ。中学校の授業で使うまでパソコンなんて触ったことなかったもん。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あくあ（女性）",
+      "text": "そうなんだね。私は、記憶にはないんだけど、2歳くらいの時に父が持っていたWindows 3.1のパソコンを使っていたらしいよ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なつき（女性）",
+      "text": "Windows 3.1って結構昔のやつだよね。お父さんは仕事で使っていたの？",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あくあ（女性）",
+      "text": "うん、私に触らせてくれたのは個人用のだったと思うけれど、家電メーカーに勤めていたからパソコンにも詳しかったんだと思うよ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "なつき（女性）",
+      "text": "そうなんだね。Windows 3.1は、今のWindowsとは何が違うのかな。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あくあ（女性）",
+      "text": "今のWindows 11とかは、起動したらすぐにグラフィカルな画面になるじゃない。3.1の頃は、CUIっていう真っ黒な画面に白い文字がズラーっと並ぶのが基本で、それを今のWindowsみたいにわかりやすくするのがWindowsの役割だったんだよ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "なつき（女性）",
+      "text": "そうなんだ。あくあは、子供の頃はパソコンで何をしていたの？",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あくあ（女性）",
+      "text": "ゲームばかりしていたよ。でも、10歳の時に簡単なプログラミングを始めたかな。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "なつき（女性）",
+      "text": "すごいね、だからこんなにパソコンに詳しいんだ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あくあ（女性）",
+      "text": "ふふふ、こう見えてもシステムエンジニアだからね。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なつき（女性）",
+      "text": "そうだったの？システムエンジニアってなんだかかっこいいなあ。",
+      "subtopic": "Windows 全般",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かのこ（女性）",
+      "text": "なつきとあくあじゃん、ひさしぶりー。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さつき（女性）",
+      "text": "二人とも元気だった？",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あくあ（女性）",
+      "text": "ひさしぶりだね、かのこ、さつき。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "なつき（女性）",
+      "text": "今日はね、あくあがOSについて話したいんだって。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かのこ（女性）",
+      "text": "OSって、WindowsとかMacとかのこと？",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "あくあ（女性）",
+      "text": "あと、スマホ用のAndroidとiOSもあるよね。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さつき（女性）",
+      "text": "Windowsっていえば、私はXPを一番長く使ってたよ。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あくあ（女性）",
+      "text": "ああ、XPってかなり安定してたよね。サポート延長されたんだっけ？",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さつき（女性）",
+      "text": "そうそう、ちょっとスマホで調べるから待っててね。えーと、2001年発売で延長サポートが2014年までだから、私は13年も使っていたのか。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なつき（女性）",
+      "text": "よくわからないけれど、OSって結構新しいやつが出るよね？13年ってすごいじゃない。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かのこ（女性）",
+      "text": "すごいよね。XPっていうのはそれまでのWindowsとどう違ったの？",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あくあ（女性）",
+      "text": "98とかMEまではMS-DOSがベースだったけど、XPからは家庭用でもカーネルがNTベースになったんだよね。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さつき（女性）",
+      "text": "そうだね、だからサーバー向けのOSと同じでネットワーク接続が前提でシステム全体が安定していたし、クラッシュすることも少なかったと思うよ。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かのこ（女性）",
+      "text": "うーん、なんだか難しいなあ。",
+      "subtopic": "Windows XP",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えり（女性）",
+      "text": "遅くなっちゃってごめんね、みんなもう話してたの？",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なつき（女性）",
+      "text": "私たちもさっき来たばかりだよ。きょうはあくあと一緒にOSの話をしているんだ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えり（女性）",
+      "text": "OSって、やっぱりWindowsのこと？私はMacメインだけどね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さつき（女性）",
+      "text": "Macって使いにくくない？メーカーもAppleしかないじゃん。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えり（女性）",
+      "text": "でもフォントが見やすいし、色の再現性とか解像度はMacのほうが高いんだよ、Windowsよりも。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あくあ（女性）",
+      "text": "Macがデザイナー向けだって言われる所以だよね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かのこ（女性）",
+      "text": "Macを使ってる人っておしゃれなイメージがあるよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さつき（女性）",
+      "text": "でも、MacのメリットってXcode使えることくらいしか思いつかないけど。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "えり（女性）",
+      "text": "そのXcodeっていうのは使ったことないけど、iPhoneとMacの連携が便利なんだよ。カレンダーもiCloudの画像も自動的に連携してくれるからね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あくあ（女性）",
+      "text": "でも、それならWindowsだってAndroidと簡単に連携できるよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えり（女性）",
+      "text": "そうだけど、やっぱり日本はiPhoneユーザーが多いしMacのほうがいいと思うよ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あくあ（女性）",
+      "text": "私はGalaxy使ってるからWindowsのほうがいいけどね。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えり（女性）",
+      "text": "うーん、だから、人によって違うってことだと思うけどね。ごめん、来たばかりだけど上司に呼ばれたからもう行かなくちゃ。",
+      "subtopic": "Macintosh（Mac)",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かのこ（女性）",
+      "text": "うん、また今度話そうね。ところで、私もiPhone使ってるけど三人はどう？",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "なつき（女性）",
+      "text": "私もiPhoneだよ。4sからずっと使ってる。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さつき（女性）",
+      "text": "あくあはGalaxyだって言ったよね？私はXperiaを使ってるよ。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かのこ（女性）",
+      "text": "Xperiaって、なんだかプロっぽい感じがする。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あくあ（女性）",
+      "text": "プロっぽいっていえば、iOSは全部OSっていうかiPhoneがやってくれるけれど、Androidのほうがユーザーが自分でできることが多いからプロっぽいかもね。マニュアル車みたいっていうか。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さつき（女性）",
+      "text": "あと、さっきのOSの話に戻ると、AndroidはLinuxカーネルを採用しているんだよね。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なつき（女性）",
+      "text": "LinuxっていうのもOSの名前なの？",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さつき（女性）",
+      "text": "そうだよ。サーバー向けに使われることが多いけれど、私はLubuntuっていうディストリビューションをインストールしたPCをメインで使っているんだ。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あくあ（女性）",
+      "text": "私もデスクトップ向けのLinuxは使ったことがあるけれど、結局Windowsでもできることばかりだから、Windowsに戻っちゃった。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かのこ（女性）",
+      "text": "私となつきは、あくあとさつきよりもパソコンの素人だと思うけれど、LinuxっていうのはWindowsやMacとどう違うの？",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "さつき（女性）",
+      "text": "Linuxはもともとサーバーを動かすためにUNIXベースで開発されたOSだから、今でもサーバーとか、あとはテレビみたいな家電にも組み込まれることが多いかな。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "なつき（女性）",
+      "text": "難しいんだね。私には縁がなさそう。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "かのこ（女性）",
+      "text": "うん、MacとWindowsはみんなが使っているOSって感じだけど、Linuxは職人とか裏方向けって感じがするね。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "あくあ（女性）",
+      "text": "そうだね。私から誘っておいたのに悪いんだけど、もうすぐ閉店だから帰らなくちゃ。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "かのこ（女性）",
+      "text": "本当だ、いつのまにこんな時間になったんだろう。じゃあ、またね。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "さつき（女性）",
+      "text": "うん、今日は楽しく話せたよ。また会おう。",
+      "subtopic": "Linux系",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "なつき（女性）",
+      "text": "難しかったけれど、いろいろな面白い話を聞けて良かったよ。バイバイ。",
+      "subtopic": "Linux系",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "えりは、なつきの職場のパソコンのOSが、たぶんwindowsだと思っているか。",
+      "correct_answer": "えりは、なつきの職場のパソコンのOSが、たぶんwindowsであることを知らない。",
+      "wrong_answer": "なつきの職場のパソコンのOSは、たぶんwindowsだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あくあは、なつきの職場のパソコンのOSが、たぶんwindowsだと思っているか。",
+      "correct_answer": "あくあは、なつきの職場のパソコンのOSが、たぶんwindowsであると思っている。",
+      "wrong_answer": "あくあは、なつきの職場のパソコンのOSが、たぶんwindowsであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "えりは、あくあが2歳くらいの時に父親のWindows 3.1パソコンを使っていたと思っているか。",
+      "correct_answer": "えりは、あくあが2歳くらいの時に父親のWindows 3.1パソコンを使っていたことを知らない。",
+      "wrong_answer": "あくあは、2歳くらいの時に父親のWindows 3.1パソコンを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かのこは、あくあが2歳くらいの時に父親のWindows 3.1パソコンを使っていたと思っているか。",
+      "correct_answer": "かのこは、あくあが2歳くらいの時に父親のWindows 3.1パソコンを使っていたことを知らない。",
+      "wrong_answer": "かのこは、あくあが2歳くらいの時に父親のWindows 3.1パソコンを使っていたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "えりは、さつきがWindowsのXPを一番長く使っていたと思っているか。",
+      "correct_answer": "えりは、さつきがWindowsのXPを一番長く使っていたことを知らない。",
+      "wrong_answer": "さつきは、WindowsのXPを一番長く使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あくあは、さつきがWindowsのXPを一番長く使っていたと思っているか。",
+      "correct_answer": "あくあは、さつきがWindowsのXPを一番長く使っていたと思っている。",
+      "wrong_answer": "あくあは、さつきがWindowsのXPを一番長く使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "えりは、さつきがLubuntuをインストールしたPCをメインで使っていると思っているか。",
+      "correct_answer": "えりは、さつきがLubuntuをインストールしたPCをメインで使っていることを知らない。",
+      "wrong_answer": "さつきは、LubuntuをインストールしたPCをメインで使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かのこは、さつきがLubuntuをインストールしたPCをメインで使っていると思っているか。",
+      "correct_answer": "かのこは、さつきがLubuntuをインストールしたPCをメインで使っていると思っている。",
+      "wrong_answer": "かのこは、さつきがLubuntuをインストールしたPCをメインで使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "えりは、かのこがLinuxは職人などの裏方向けと感じていると思っているか。",
+      "correct_answer": "えりは、かのこがLinuxは職人などの裏方向けと感じていることを知らない。",
+      "wrong_answer": "かのこは、Linuxが職人などの裏方向けと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さつきは、かのこがLinuxは職人などの裏方向けと感じていると思っているか。",
+      "correct_answer": "さつきは、かのこがLinuxは職人などの裏方向けと感じていると思っている。",
+      "wrong_answer": "さつきは、かのこがLinuxは職人などの裏方向けと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なつきのどこのパソコンのOSは、たぶんwindowsか。",
+        "answer": "なつきの職場のパソコンのOSは、たぶんwindowsだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あくあは、2歳くらいの時に誰のWindows 3.1パソコンを使っていたか。",
+        "answer": "あくあは、2歳くらいの時に父親のWindows 3.1パソコンを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さつきは、Windowsのどれを一番長く使っていたか。",
+        "answer": "さつきは、WindowsのXPを一番長く使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さつきは、何をインストールしたPCをメインで使っているか。",
+        "answer": "さつきは、LubuntuをインストールしたPCをメインで使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かのこは、何が職人などの裏方向けと感じているか。",
+        "answer": "かのこは、Linuxが職人などの裏方向けと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なつきのどこのパソコンのOSは、たぶんwindowsか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あくあは、2歳くらいの時に誰のWindows 3.1パソコンを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さつきは、Windowsのどれを一番長く使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さつきは、何をインストールしたPCをメインで使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かのこは、何が職人などの裏方向けと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "かのこ",
+        "さつき",
+        "なつき"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "id": 436,
+  "pattern": "3->4->2",
+  "topic": "おしゃべり、雑談",
+  "subtopics": [
+    "クイズ",
+    "ユーモア、ネタ",
+    "大喜利",
+    "投稿練習",
+    "雑談"
+  ],
+  "character_count": 4,
+  "characters": [
+    "けんいち（男性）",
+    "ともみち（男性）",
+    "えま（女性）",
+    "しの（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えま",
+        "けんいち",
+        "ともみち"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しの"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えま",
+        "けんいち",
+        "しの",
+        "ともみち"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "けんいち",
+          "しの"
+        ]
+      },
+      "members": [
+        "えま",
+        "ともみち"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えま（女性）",
+      "text": "ねぇ、クイズ出していい？最近ハマってるんだ。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "けんいち（男性）",
+      "text": "いいね、俺結構得意！",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ともみち（男性）",
+      "text": "難しいのなしでお願い。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "えま（女性）",
+      "text": "じゃ、簡単なのからね。日本で一番長い川はどこでしょう。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "けんいち（男性）",
+      "text": "信濃川！",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ともみち（男性）",
+      "text": "それは俺も分かるよ。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えま（女性）",
+      "text": "簡単過ぎたね。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ともみち（男性）",
+      "text": "じゃ、少し難しくしてもいいよ。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えま（女性）",
+      "text": "それじゃ、四角形で対角線が直角に交わるのは何でしょう。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "けんいち（男性）",
+      "text": "ひし形！",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともみち（男性）",
+      "text": "正方形もじゃない？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えま（女性）",
+      "text": "２人とも正解！算数忘れてなかったね。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ともみち（男性）",
+      "text": "クイズっていうか、小学校の復習みたいだな。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えま（女性）",
+      "text": "改めて聞かれると忘れてること多いでしょ？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "けんいち（男性）",
+      "text": "俺、ちゃんと覚えてるだろ？",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えま（女性）",
+      "text": "うん、すごいね。",
+      "subtopic": "クイズ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しの（女性）",
+      "text": "おつかれ～。何の話？",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えま（女性）",
+      "text": "クイズ出してた。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しの（女性）",
+      "text": "私、苦手だから、大喜利がいい！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ともみち（男性）",
+      "text": "いいねぇ～、やろうやろう！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "けんいち（男性）",
+      "text": "やったことないからやってみたい！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "えま（女性）",
+      "text": "じゃ、お題出します。絶対に売れないパンの名前を考えて。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "けんいち（男性）",
+      "text": "硬すぎて噛めないパン！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "えま（女性）",
+      "text": "それは名前じゃなくて売れない理由じゃない？",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "けんいち（男性）",
+      "text": "あっ、そうか大喜利難しいな。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ともみち（男性）",
+      "text": "ゲロスティック！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しの（女性）",
+      "text": "嫌過ぎる。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "えま（女性）",
+      "text": "ともみち、食べ物に付ける名前じゃないでしょ！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ともみち（男性）",
+      "text": "ごめん、ごめん。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しの（女性）",
+      "text": "じゃ、私から出すね。朝起きたら、部屋が海だった時の一言！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "けんいち（男性）",
+      "text": "今日は仕事休みだな。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しの（女性）",
+      "text": "現実的過ぎるって。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "けんいち（男性）",
+      "text": "やっぱ大喜利苦手だな。そろそろ時間だから抜けるわ。",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しの（女性）",
+      "text": "私も戻んないと。またね！",
+      "subtopic": "大喜利",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えま（女性）",
+      "text": "うん、またね～。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ともみち（男性）",
+      "text": "おつかれ～。また大喜利やろうな～。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "えま（女性）",
+      "text": "こういう雑談て楽しいね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ともみち（男性）",
+      "text": "どっちも頭の体操にいいよな。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えま（女性）",
+      "text": "笑いのセンスも必要だけどね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともみち（男性）",
+      "text": "雑談って仕事のこと忘れられていいな。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えま（女性）",
+      "text": "たまにはこういう時間が必要だよね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ともみち（男性）",
+      "text": "忙しいとなかなか時間ないしな。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えま（女性）",
+      "text": "でもリフレッシュしないと良いアイデアは浮かばないよね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともみち（男性）",
+      "text": "それも一理ある！",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "えま（女性）",
+      "text": "それに、雑談の中から生まれるアイデアもありそう。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ともみち（男性）",
+      "text": "分かる！一人で考えてても煮詰まるだけだからな。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えま（女性）",
+      "text": "誰かと話すってことがいいよね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともみち（男性）",
+      "text": "人数多いと更にいい！",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "えま（女性）",
+      "text": "じゃ、次は社内大喜利大会だね。",
+      "subtopic": "雑談",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ともみち（男性）",
+      "text": "それはやり過ぎ。",
+      "subtopic": "雑談",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しのは、けんいちはクイズが得意だと思っているか。",
+      "correct_answer": "しのは、けんいちがクイズが得意なことを知らない。",
+      "wrong_answer": "けんいちは、クイズが得意だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けんいちは、けんいちはクイズが得意だと思っているか。",
+      "correct_answer": "けんいちは、けんいちがクイズが得意なと思っている。",
+      "wrong_answer": "けんいちは、けんいちがクイズが得意なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しのは、ともみちがえまのクイズは小学校の復習みたいだと感じたと思っているか。",
+      "correct_answer": "しのは、ともみちがえまのクイズは小学校の復習みたいだと感じたことを知らない。",
+      "wrong_answer": "ともみちは、えまのクイズは小学校の復習みたいだと感じた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "けんいちは、ともみちがえまのクイズは小学校の復習みたいだと感じたと思っているか。",
+      "correct_answer": "けんいちは、ともみちがえまのクイズは小学校の復習みたいだと感じたと思っている。",
+      "wrong_answer": "けんいちは、ともみちがえまのクイズは小学校の復習みたいだと感じたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しのは、ともみちが雑談は仕事を忘れられていいと考えたと思っているか。",
+      "correct_answer": "しのは、ともみちが雑談は仕事を忘れられていいと思ったことを知らない。",
+      "wrong_answer": "ともみちは、雑談は仕事を忘れられていいと思った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "けんいちは、ともみちが雑談は仕事を忘れられていいと考えたと思っているか。",
+      "correct_answer": "けんいちは、ともみちが雑談は仕事を忘れられていいと思ったことを知らない。",
+      "wrong_answer": "けんいちは、ともみちが雑談は仕事を忘れられていいと思ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しのは、えまが雑談から生まれるアイデアがありそうだと感じたと思っているか。",
+      "correct_answer": "しのは、えまが雑談から生まれるアイデアがありそうだと感じたことを知らない。",
+      "wrong_answer": "えまは、雑談から生まれるアイデアがありそうだと感じた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともみちは、えまが雑談から生まれるアイデアがありそうだと感じたと思っているか。",
+      "correct_answer": "ともみちは、えまが雑談から生まれるアイデアがありそうだと感じたと思っている。",
+      "wrong_answer": "ともみちは、えまが雑談から生まれるアイデアがありそうだと感じたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しのは、えまが社内で大喜利大会をしたいと考えたと思っているか。",
+      "correct_answer": "しのは、えまが社内で大喜利大会をしたいと思ったことを知らない。",
+      "wrong_answer": "えまは、社内で大喜利大会をしたいと思った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えまは、えまが社内で大喜利大会をしたいと考えたと思っているか。",
+      "correct_answer": "えまは、えまが社内で大喜利大会をしたいと思ったと思っている。",
+      "wrong_answer": "えまは、えまが社内で大喜利大会をしたいと思ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "けんいちは、何が得意か。",
+        "answer": "けんいちは、クイズが得意だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "けんいち",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ともみちは、誰のクイズは小学校の復習みたいだと感じたか。",
+        "answer": "ともみちは、えまのクイズは小学校の復習みたいだと感じた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "けんいち",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともみちは、何は仕事を忘れられていいと思ったか。",
+        "answer": "ともみちは、雑談は仕事を忘れられていいと思った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "えまは、雑談から生まれる何がありそうだと感じたか。",
+        "answer": "えまは、雑談から生まれるアイデアがありそうだと感じた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "えまは、社内でどの大会をしたいと思ったか。",
+        "answer": "えまは、社内で大喜利大会をしたいと思った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "けんいちは、何が得意か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "けんいち",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ともみちは、誰のクイズは小学校の復習みたいだと感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "けんいち",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともみちは、何は仕事を忘れられていいと思ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "えまは、雑談から生まれる何がありそうだと感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "えまは、社内でどの大会をしたいと思ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "ともみち"
+      ]
+    }
+  ]
+}

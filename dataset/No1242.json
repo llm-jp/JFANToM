@@ -1,0 +1,635 @@
+{
+  "id": 1242,
+  "pattern": "3->4->3",
+  "topic": "保険",
+  "subtopics": [
+    "国民健康保険",
+    "学資保険",
+    "生命保険",
+    "社会保険",
+    "自動車保険"
+  ],
+  "character_count": 4,
+  "characters": [
+    "かずし（男性）",
+    "まい（女性）",
+    "さだつぐ（男性）",
+    "あつしげ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつしげ",
+        "かずし",
+        "まい"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "かずし",
+        "さだつぐ",
+        "まい"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずし"
+        ]
+      },
+      "members": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あつしげ（男性）",
+      "text": "この前、市役所で国民健康保険の手続きしてきたんだ。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まい（女性）",
+      "text": "なんで？もしかして会社辞めたの？",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あつしげ（男性）",
+      "text": "うん、先週。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずし（男性）",
+      "text": "そっか。その間は国民健康保険になるんだね。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あつしげ（男性）",
+      "text": "そう。それで切り替えてきた。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まい（女性）",
+      "text": "手続きってその日に終わる？",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あつしげ（男性）",
+      "text": "うん。書類出したら1時間くらいですぐだったよ。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かずし（男性）",
+      "text": "保険証もすぐもらえた？",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あつしげ（男性）",
+      "text": "後日郵送って言われた。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まい（女性）",
+      "text": "保険料どれくらいだった？",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あつしげ（男性）",
+      "text": "月2万ちょっとくらい。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずし（男性）",
+      "text": "俺と一緒だね。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "まい（女性）",
+      "text": "私は会社の健康保険だけど、金額気にしたことないから分からないや。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あつしげ（男性）",
+      "text": "かずしも国民健康保険なの？",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずし（男性）",
+      "text": "うん、自営業だとずっとそうなんだよね。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あつしげ（男性）",
+      "text": "そうなんだ。",
+      "subtopic": "国民健康保険",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さだつぐ（男性）",
+      "text": "なになに？何の話？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "あつしげ（男性）",
+      "text": "さだつぐ遅いよ。保険の話してたとこ。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まい（女性）",
+      "text": "そういえばこの前、学資保険の資料もらって考えてるんだよね。誰か入ってる？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずし（男性）",
+      "text": "うち入ってるよ。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "まい（女性）",
+      "text": "月いくら払ってる？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずし（男性）",
+      "text": "1万5千円くらい。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まい（女性）",
+      "text": "いつ頃から始めたの？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずし（男性）",
+      "text": "生後半年くらい。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さだつぐ（男性）",
+      "text": "それって満期ってどれくらい受け取れるの？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かずし（男性）",
+      "text": "300万くらい。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あつしげ（男性）",
+      "text": "すご、それっていつ満期？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かずし（男性）",
+      "text": "子どもが大学に入る頃だよ。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さだつぐ（男性）",
+      "text": "へえ、良さそうだね。うちも産まれたら考えようかな。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あつしげ（男性）",
+      "text": "もうすぐだっけ？",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さだつぐ（男性）",
+      "text": "うん、ちょうど1ヶ月後が予定日。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あつしげ（男性）",
+      "text": "いいね。楽しみだね。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さだつぐ（男性）",
+      "text": "そういえば、うちの姉貴も多分学資保険入ってるな。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まい（女性）",
+      "text": "じゃあお姉さんにも色々聞けそうだね。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "さだつぐ（男性）",
+      "text": "そうだね。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かずし（男性）",
+      "text": "そろそろ子どものお迎え行かなきゃ。またね。",
+      "subtopic": "学資保険",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まい（女性）",
+      "text": "保険といえば、この前、生命保険の見直ししてきたよ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あつしげ（男性）",
+      "text": "どんな内容にしたの？",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まい（女性）",
+      "text": "医療保険中心のプランに変えたんだ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さだつぐ（男性）",
+      "text": "うちも去年入り直したよ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あつしげ（男性）",
+      "text": "さだつぐのとこはどんな保険にしたの？",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さだつぐ（男性）",
+      "text": "死亡保障3000万の定期保険。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あつしげ（男性）",
+      "text": "それって月いくらくらい？",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さだつぐ（男性）",
+      "text": "1万2千円くらい払ってる。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あつしげ（男性）",
+      "text": "結構いい値段するね。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さだつぐ（男性）",
+      "text": "2ヶ月前から保障額上げたんだ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まい（女性）",
+      "text": "入院の保障もつけてる？",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さだつぐ（男性）",
+      "text": "うん。1日1万円の入院保障。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あつしげ（男性）",
+      "text": "みんなちゃんと考えてんだな。俺は会社の団体保険だけだ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まい（女性）",
+      "text": "それだと保険料抑えられるから、それもアリだと思うよ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さだつぐ（男性）",
+      "text": "奥さんに見直せって言われたから、見直したんだ。",
+      "subtopic": "生命保険",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あつしげ（男性）",
+      "text": "あー、俺もそろそろちゃんと見直そうかな。",
+      "subtopic": "生命保険",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さだつぐは、あつしげが、先週会社を辞めたと思っているか。",
+      "correct_answer": "さだつぐは、あつしげが、先週会社を辞めたことを知らない。",
+      "wrong_answer": "あつしげは、先週会社を辞めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あつしげは、あつしげが、先週会社を辞めたと思っているか。",
+      "correct_answer": "あつしげは、あつしげが、先週会社を辞めたと思っている。",
+      "wrong_answer": "あつしげは、あつしげが、先週会社を辞めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さだつぐは、まいが、会社の健康保険の金額がいくらかわからないと思っているか。",
+      "correct_answer": "さだつぐは、まいが、会社の健康保険の金額がいくらかわからないことを知らない。",
+      "wrong_answer": "まいは、会社の健康保険の金額がいくらかわからない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずしは、まいが、会社の健康保険の金額がいくらかわからないと思っているか。",
+      "correct_answer": "かずしは、まいが、会社の健康保険の金額がいくらかわからないと思っている。",
+      "wrong_answer": "かずしは、まいが、会社の健康保険の金額がいくらかわからないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "かずしは、まいが、生命保険の見直しをして、医療保険中心のプランに内容を変えたと思っているか。",
+      "correct_answer": "かずしは、まいが、生命保険の見直しをして、医療保険中心のプランに内容を変えたことを知らない。",
+      "wrong_answer": "まいは、生命保険の見直しをして、医療保険中心のプランに内容を変えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まいは、まいが、生命保険の見直しをして、医療保険中心のプランに内容を変えたと思っているか。",
+      "correct_answer": "まいは、まいが、生命保険の見直しをして、医療保険中心のプランに内容を変えたと思っている。",
+      "wrong_answer": "まいは、まいが、生命保険の見直しをして、医療保険中心のプランに内容を変えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かずしは、さだつぐが、死亡保障3000万の定期保険に去年入りなおしたと思っているか。",
+      "correct_answer": "かずしは、さだつぐが、死亡保障3000万の定期保険に去年入りなおしたことを知らない。",
+      "wrong_answer": "さだつぐは、死亡保障3000万の定期保険に去年入りなおした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まいは、さだつぐが、死亡保障3000万の定期保険に去年入りなおしたと思っているか。",
+      "correct_answer": "まいは、さだつぐが、死亡保障3000万の定期保険に去年入りなおしたと思っている。",
+      "wrong_answer": "まいは、さだつぐが、死亡保障3000万の定期保険に去年入りなおしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずしは、あつしげが、会社の団体保険にだけ入っていると思っているか。",
+      "correct_answer": "かずしは、あつしげが、会社の団体保険にだけ入っていることを知らない。",
+      "wrong_answer": "あつしげは、会社の団体保険にだけ入っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あつしげは、あつしげが、会社の団体保険にだけ入っていると思っているか。",
+      "correct_answer": "あつしげは、あつしげが、会社の団体保険にだけ入っていると思っている。",
+      "wrong_answer": "あつしげは、あつしげが、会社の団体保険にだけ入っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あつしげは、いつ会社を辞めたか。",
+        "answer": "あつしげは、先週会社を辞めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "かずし",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まいは、会社の何の保険の金額がいくらかわからないのか。",
+        "answer": "まいは、会社の健康保険の金額がいくらかわからない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "かずし",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まいは、生命保険の見直しをして、何中心のプランに内容を変えたか。",
+        "answer": "まいは、生命保険の見直しをして、医療保険中心のプランに内容を変えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さだつぐは、死亡保障いくらの定期保険に去年入りなおしたのか。",
+        "answer": "さだつぐは、死亡保障3000万の定期保険に去年入りなおした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あつしげは、会社の何の保険にだけ入っているのか。",
+        "answer": "あつしげは、会社の団体保険にだけ入っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あつしげは、いつ会社を辞めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "かずし",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まいは、会社の何の保険の金額がいくらかわからないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "かずし",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まいは、生命保険の見直しをして、何中心のプランに内容を変えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さだつぐは、死亡保障いくらの定期保険に去年入りなおしたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あつしげは、会社の何の保険にだけ入っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "さだつぐ",
+        "まい"
+      ]
+    }
+  ]
+}

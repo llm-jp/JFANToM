@@ -1,0 +1,636 @@
+{
+  "id": 1387,
+  "pattern": "2->4->3->4",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 4,
+  "characters": [
+    "れいら（女性）",
+    "いぶき（女性）",
+    "れな（女性）",
+    "あくあ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "いぶき",
+          "れいら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あくあ",
+        "いぶき",
+        "れいら",
+        "れな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "れな"
+        ]
+      },
+      "members": [
+        "あくあ",
+        "いぶき",
+        "れいら"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "れな"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あくあ",
+        "いぶき",
+        "れいら",
+        "れな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あくあ（女性）",
+      "text": "れなってどこの携帯使ってる？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "れな（女性）",
+      "text": "私は、Y!mobile使ってるよ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あくあ（女性）",
+      "text": "昔からY!mobileだっけ？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れな（女性）",
+      "text": "ううん、昨年の12月からだよ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あくあ（女性）",
+      "text": "なんで変えたの？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れな（女性）",
+      "text": "一番の理由は料金が安かったからかな。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あくあ（女性）",
+      "text": "そんなに違う？どれくらい安くなったの？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "れな（女性）",
+      "text": "昔は携帯料金で、月に8000円くらいかかってたけど、今は半額以下になってるよ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あくあ（女性）",
+      "text": "えええ、そんなに安くなったの？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れな（女性）",
+      "text": "うんうん、あくまでも私の場合だけど、かなりお得になった。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あくあ（女性）",
+      "text": "半額以下はすごいね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "いぶき（女性）",
+      "text": "二人ともお待たせー。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "れいら（女性）",
+      "text": "お待たせー、遅くなっちゃった。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あくあ（女性）",
+      "text": "いらっしゃーい、待ってたよー。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "れな（女性）",
+      "text": "携帯キャリアの話をしてたんだけど、いぶきってどこの携帯キャリア使ってる？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "いぶき（女性）",
+      "text": "私はau使ってるよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "れな（女性）",
+      "text": "昔からauだっけ？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "いぶき（女性）",
+      "text": "ううん、結婚した時にうちの旦那がauだったし旦那の親もauだったから、私もauに変えたの。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あくあ（女性）",
+      "text": "家族割って、やっぱり安くなる？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "いぶき（女性）",
+      "text": "うんうん、月々1000円以上安くなってるかなー。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "れいら（女性）",
+      "text": "あれ？でも旦那さんとの親とは別居だよね？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "いぶき（女性）",
+      "text": "うん、auの家族割は別居してても適用されるのよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "れいら（女性）",
+      "text": "そうなんだー、知らなかった。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あくあ（女性）",
+      "text": "別居しててもオッケーって魅力的だね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "れな（女性）",
+      "text": "ごめん、ちょっとお手洗い行ってくるね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あくあ（女性）",
+      "text": "いってらっしゃーい。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "いぶき（女性）",
+      "text": "あくあはどこ使ってるの？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あくあ（女性）",
+      "text": "私は普段Dカードゴールドでお買い物するから、ドコモの携帯使ってるよ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "れいら（女性）",
+      "text": "ポイント、結構溜まる？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あくあ（女性）",
+      "text": "使った携帯料金によってポイント還元もあるし、普段のお買い物でもポイント溜まるし、結構お得に感じてる。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "いぶき（女性）",
+      "text": "携帯料金で、ポイント還元あるのはいいよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "れいら（女性）",
+      "text": "私もクレジットカードは持ってるけど、やっぱりそういう特典あるやつに変えたほうがいいのかな。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あくあ（女性）",
+      "text": "1年間で使った金額で、クーポンがもらえたりもするから、いいと思うよ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "いぶき（女性）",
+      "text": "なるほど、携帯以外でもお得が多いのはいいよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あくあ（女性）",
+      "text": "うんうん、せっかくなら特典が多いほうがいいと思う。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "れいら（女性）",
+      "text": "そうだよね、ポイント溜まるのに越したことないし、それが還元率高いなら最高だね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "れな（女性）",
+      "text": "ただいまー、まだ携帯キャリアの話してたの？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あくあ（女性）",
+      "text": "うんうん。れいらはどこの携帯キャリア使ってるの？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "れいら（女性）",
+      "text": "私はずっとソフトバンクだよ。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "いぶき（女性）",
+      "text": "ソフトバンクいい？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "れいら（女性）",
+      "text": "ギガが無制限のプランがあるのが魅力的かな。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れな（女性）",
+      "text": "きいたことあるかも。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "れいら（女性）",
+      "text": "私の場合、家で動画見たり、ネットでドラマ見たりするから、無制限プランはありがたい。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "いぶき（女性）",
+      "text": "私外出先でちょっと動画見ただけで数ギガ使っててびっくりしたことあるわ。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あくあ（女性）",
+      "text": "わかるわかる、無料Wi-Fiあるところならいいけど、ないところも多いしね。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "れな（女性）",
+      "text": "うんうん、前に旅行に行ったときに、携帯使うこと多くて、結構使っちゃっててびっくりしたことある。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "れいら（女性）",
+      "text": "うちの場合、家でネット回線も契約してないから、ギガは絶対無制限がいいなって思って。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あくあ（女性）",
+      "text": "なるほどー、それなら絶対無制限だね。でもソフトバンクって、光もあるよね？",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "れいら（女性）",
+      "text": "うんうん、それも検討したけど、私1人だし、外にいる時間も多いから、まだいいかなって思って。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "いぶき（女性）",
+      "text": "なるほどー、家族増えたらだね。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "れいら（女性）",
+      "text": "うんうん、そのときは検討しようと思ってる。",
+      "subtopic": "ソフトバンク",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "いぶきは、れなが、昨年の12月からY!mobileを使っていると思っているか。",
+      "correct_answer": "いぶきは、れなが、昨年の12月からY!mobileを使っていることを知らない。",
+      "wrong_answer": "れなは、昨年の12月からY!mobileを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れいらは、れなが、昨年の12月からY!mobileを使っていると思っているか。",
+      "correct_answer": "れいらは、れなが、昨年の12月からY!mobileを使っていることを知らない。",
+      "wrong_answer": "れいらは、れなが、昨年の12月からY!mobileを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "いぶきは、れながY!mobileに変えた一番の理由が料金が安かったからであると思っているか。",
+      "correct_answer": "いぶきは、れながY!mobileに変えた一番の理由が料金が安かったからであることを知らない。",
+      "wrong_answer": "れながY!mobileに変えた一番の理由は料金が安かったからである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あくあは、れながY!mobileに変えた一番の理由が料金が安かったからであると思っているか。",
+      "correct_answer": "あくあは、れながY!mobileに変えた一番の理由が料金が安かったからであると思っている。",
+      "wrong_answer": "あくあは、れながY!mobileに変えた一番の理由が料金が安かったからであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "いぶきは、れなが、昔、携帯料金が月に8000円くらいかかっていたと思っているか。",
+      "correct_answer": "いぶきは、れなが、昔、携帯料金が月に8000円くらいかかっていたことを知らない。",
+      "wrong_answer": "れなは、昔、携帯料金が月に8000円くらいかかっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "れなは、れなが、昔、携帯料金が月に8000円くらいかかっていたと思っているか。",
+      "correct_answer": "れなは、れなが、昔、携帯料金が月に8000円くらいかかっていたと思っている。",
+      "wrong_answer": "れなは、れなが、昔、携帯料金が月に8000円くらいかかっていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "れなは、あくあが、普段Dカードゴールドで買い物をしていると思っているか。",
+      "correct_answer": "れなは、あくあが、普段Dカードゴールドで買い物をしていることを知らない。",
+      "wrong_answer": "あくあは、普段Dカードゴールドで買い物をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あくあは、あくあが、普段Dカードゴールドで買い物をしていると思っているか。",
+      "correct_answer": "あくあは、あくあが、普段Dカードゴールドで買い物をしていると思っている。",
+      "wrong_answer": "あくあは、あくあが、普段Dカードゴールドで買い物をしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "れなは、あくあが、使った携帯料金によってポイント還元があるのはお得だと感じていると思っているか。",
+      "correct_answer": "れなは、あくあが、使った携帯料金によってポイント還元があるのはお得だと感じていることを知らない。",
+      "wrong_answer": "あくあは、使った携帯料金によってポイント還元があるのはお得だと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れいらは、あくあが、使った携帯料金によってポイント還元があるのはお得だと感じていると思っているか。",
+      "correct_answer": "れいらは、あくあが、使った携帯料金によってポイント還元があるのはお得だと感じていると思っている。",
+      "wrong_answer": "れいらは、あくあが、使った携帯料金によってポイント還元があるのはお得だと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "れなは、昨年の何月からY!mobileを使っているか。",
+        "answer": "れなは、昨年の12月からY!mobileを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "れながY!mobileに変えた一番の理由は何が安かったからか。",
+        "answer": "れながY!mobileに変えた一番の理由は料金が安かったからである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れなは、昔、携帯料金が月に何円くらいかかっていたか。",
+        "answer": "れなは、昔、携帯料金が月に8000円くらいかかっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あくあは、普段何のカードで買い物をしているか。",
+        "answer": "あくあは、普段Dカードゴールドで買い物をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "いぶき",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あくあは、使った携帯料金によって何の還元があるのがお得だと感じているか。",
+        "answer": "あくあは、使った携帯料金によってポイント還元があるのはお得だと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "いぶき",
+        "れいら"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "れなは、昨年の何月からY!mobileを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "れながY!mobileに変えた一番の理由は何が安かったからか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れなは、昔、携帯料金が月に何円くらいかかっていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あくあは、普段何のカードで買い物をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "いぶき",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あくあは、使った携帯料金によって何の還元があるのがお得だと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あくあ",
+        "いぶき",
+        "れいら"
+      ]
+    }
+  ]
+}

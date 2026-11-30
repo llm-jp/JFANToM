@@ -1,0 +1,768 @@
+{
+  "id": 598,
+  "pattern": "2->4->3->4",
+  "topic": "ソフトウェア",
+  "subtopics": [
+    "CAD",
+    "Illustrator",
+    "Photoshop",
+    "ファイル共有、P2P",
+    "動画、映像",
+    "圧縮、解凍",
+    "画像処理、制作",
+    "音声、音楽"
+  ],
+  "character_count": 4,
+  "characters": [
+    "みさき（女性）",
+    "さきこ（女性）",
+    "りつこ（女性）",
+    "しげたか（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しげたか",
+        "りつこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さきこ",
+          "みさき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さきこ",
+        "しげたか",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "しげたか"
+        ]
+      },
+      "members": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "しげたか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さきこ",
+        "しげたか",
+        "みさき",
+        "りつこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しげたか（男性）",
+      "text": "最近さ、写真とかいじるのにハマってるんだ。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りつこ（女性）",
+      "text": "え、何それ、加工とか？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しげたか（男性）",
+      "text": "色味変えたりして遊んでみた。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りつこ（女性）",
+      "text": "それって何のソフト？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しげたか（男性）",
+      "text": "Photoshopっていうやつだよ。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りつこ（女性）",
+      "text": "聞いたことあるけど、難しそう。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しげたか（男性）",
+      "text": "慣れると結構楽しいよ。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りつこ（女性）",
+      "text": "どんなことできるの？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しげたか（男性）",
+      "text": "明るさ変えたり、いらないもの消したりとか。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りつこ（女性）",
+      "text": "え、それすごくない？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しげたか（男性）",
+      "text": "しかも、消したいものも結構自然に消せるんだよね。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りつこ（女性）",
+      "text": "課題とかで使ったりするの？",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげたか（男性）",
+      "text": "うん、レポートとかでちょっと画像直したりするのに使ってる。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りつこ（女性）",
+      "text": "細かい調整できるの便利そう。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しげたか（男性）",
+      "text": "最初は機能多すぎて迷うけどね。",
+      "subtopic": "Photoshop",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さきこ（女性）",
+      "text": "おはよう、何の話してるの？",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しげたか（男性）",
+      "text": "ソフトの使い方とかでちょっと盛り上がってた。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "りつこ（女性）",
+      "text": "あのさ、実験データをメンバーに送りたいんだけど重すぎて困ってるんだ。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しげたか（男性）",
+      "text": "あーわかる、俺も授業資料とか送るとき重くて大変だった。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さきこ（女性）",
+      "text": "zipで圧縮すると軽くなるよ。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りつこ（女性）",
+      "text": "でも解凍できない人がいると困るんだよね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みさき（女性）",
+      "text": "そしたら、クラウドに上げるほうが安心かも。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りつこ（女性）",
+      "text": "確かに、リンク送るだけだしね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さきこ（女性）",
+      "text": "でも人数多いと遅くなるときあるよね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しげたか（男性）",
+      "text": "まあでも容量気にしなくていいから便利かも。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りつこ（女性）",
+      "text": "じゃあ今回はクラウドで送ることにするわ。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みさき（女性）",
+      "text": "そしたらみんな開ける感じになるね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "りつこ（女性）",
+      "text": "うん、たぶん大丈夫だと思う。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さきこ（女性）",
+      "text": "あと、リンクの設定もちゃんと見といたほうがいいかも。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りつこ（女性）",
+      "text": "あー、共有範囲ちゃんと設定しとかないとだね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しげたか（男性）",
+      "text": "そうそう、そうしとけば変な人に見られる心配も減るし。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りつこ（女性）",
+      "text": "じゃあそれでやってみる！",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みさき（女性）",
+      "text": "うまくいくといいね。",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しげたか（男性）",
+      "text": "あ、俺次授業だから、行くね！",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "りつこ（女性）",
+      "text": "またあとでね！",
+      "subtopic": "ファイル共有、P2P",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さきこ（女性）",
+      "text": "ねぇねぇ、Illustratorって聞いたことある？",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りつこ（女性）",
+      "text": "それってどんなソフト？",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さきこ（女性）",
+      "text": "線とか図形で絵を描くやつらしいよ。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みさき（女性）",
+      "text": "じゃあロゴとか作るのにいいのかな？",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さきこ（女性）",
+      "text": "そうそう、デザイン系でよく使うみたい。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みさき（女性）",
+      "text": "課題で使うこともあるかもね。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りつこ（女性）",
+      "text": "今のうちにちょっと触っとくのもありかも。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さきこ（女性）",
+      "text": "でも、操作ちょっと難しそうじゃない？",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みさき（女性）",
+      "text": "最初どこ押せばいいか迷いそうだね。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りつこ（女性）",
+      "text": "他のソフトと何が違うんだろう？",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みさき（女性）",
+      "text": "写真じゃなくてイラスト寄りって感じみたい。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さきこ（女性）",
+      "text": "拡大しても画質落ちないらしいよ。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "みさき（女性）",
+      "text": "それ便利だね。ポスターとかに使えそう。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りつこ（女性）",
+      "text": "なるほど、大きく印刷するときとか便利そう。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みさき（女性）",
+      "text": "チラシとか作る人が使うイメージかもね。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りつこ（女性）",
+      "text": "ちょっと興味出てきたかも。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "さきこ（女性）",
+      "text": "体験版とかあったらちょっと試せるのにねー。",
+      "subtopic": "Illustrator",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "しげたか（男性）",
+      "text": "授業、休講になってたから戻ってきちゃった。何の話してるの？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "みさき（女性）",
+      "text": "ソフトの話で盛り上がってたよ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しげたか（男性）",
+      "text": "俺、趣味で動画編集ちょっとやったことあるんだ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "りつこ（女性）",
+      "text": "へー、どんなことできるの？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "しげたか（男性）",
+      "text": "短い動画をつないで、BGMやテロップも入れてる感じ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "りつこ（女性）",
+      "text": "スマホでもできるアプリあるよね。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "みさき（女性）",
+      "text": "そうそう、簡単に編集できるやつ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "しげたか（男性）",
+      "text": "やってみたことある？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "みさき（女性）",
+      "text": "うん、ちょっとだけどBGM入れたりカットして遊んだよ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "しげたか（男性）",
+      "text": "できあがると意外と楽しいよね。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "さきこ（女性）",
+      "text": "そこがハマるポイントでもあるのかな。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "しげたか（男性）",
+      "text": "テロップ入れると雰囲気が結構変わるんだよ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "みさき（女性）",
+      "text": "うん、結構凝ったのも作れちゃうしね。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "さきこ（女性）",
+      "text": "手軽にできるなら私もやってみたいな。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "みさき（女性）",
+      "text": "アプリなら割と簡単にできるよ。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 68,
+      "speaker": "りつこ（女性）",
+      "text": "じゃあ今度みんなで一緒に作ってみる？",
+      "subtopic": "動画、映像",
+      "scene": 4
+    },
+    {
+      "utt_id": 69,
+      "speaker": "さきこ（女性）",
+      "text": "それいいね、楽しそう。",
+      "subtopic": "動画、映像",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みさきは、しげたかが写真をいじるのに使っているソフトがPhotoshopだと思っているか。",
+      "correct_answer": "みさきは、しげたかが写真をいじるのに使っているソフトがPhotoshopだということを知らない。",
+      "wrong_answer": "しげたかが写真をいじるのに使っているソフトは、Photoshopだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しげたかは、しげたかが写真をいじるのに使っているソフトがPhotoshopだと思っているか。",
+      "correct_answer": "しげたかは、しげたかが写真をいじるのに使っているソフトがPhotoshopだというと思っている。",
+      "wrong_answer": "しげたかは、しげたかが写真をいじるのに使っているソフトがPhotoshopだということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みさきは、しげたかが最初にPhotoshopを使うとき機能が多すぎて迷うと考えていると思っているか。",
+      "correct_answer": "みさきは、しげたかが最初にPhotoshopを使うとき機能が多すぎて迷うと考えていることを知らない。",
+      "wrong_answer": "しげたかは、最初にPhotoshopを使うとき機能が多すぎて迷うと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さきこは、しげたかが最初にPhotoshopを使うとき機能が多すぎて迷うと考えていると思っているか。",
+      "correct_answer": "さきこは、しげたかが最初にPhotoshopを使うとき機能が多すぎて迷うと考えていることを知らない。",
+      "wrong_answer": "さきこは、しげたかが最初にPhotoshopを使うとき機能が多すぎて迷うと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しげたかは、さきこがIllustratorで作ったものは拡大しても画質が落ちないと考えていると思っているか。",
+      "correct_answer": "しげたかは、さきこがIllustratorで作ったものは拡大しても画質が落ちないと考えていることを知らない。",
+      "wrong_answer": "さきこは、Illustratorで作ったものは拡大しても画質が落ちないと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "りつこは、さきこがIllustratorで作ったものは拡大しても画質が落ちないと考えていると思っているか。",
+      "correct_answer": "りつこは、さきこがIllustratorで作ったものは拡大しても画質が落ちないと考えていると思っている。",
+      "wrong_answer": "りつこは、さきこがIllustratorで作ったものは拡大しても画質が落ちないと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しげたかは、大きく印刷するときにIllustratorが便利そうだとりつこが考えていると思っているか。",
+      "correct_answer": "しげたかは、大きく印刷するときにIllustratorが便利そうだとりつこが考えていることを知らない。",
+      "wrong_answer": "りつこは、大きく印刷するときにIllustratorが便利そうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みさきは、大きく印刷するときにIllustratorが便利そうだとりつこが考えていると思っているか。",
+      "correct_answer": "みさきは、大きく印刷するときにIllustratorが便利そうだとりつこが考えていると思っている。",
+      "wrong_answer": "みさきは、大きく印刷するときにIllustratorが便利そうだとりつこが考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しげたかは、さきこがIllustratorに体験版があったらいいと考えていると思っているか。",
+      "correct_answer": "しげたかは、さきこがIllustratorに体験版があったらいいと考えていることを知らない。",
+      "wrong_answer": "さきこは、Illustratorに体験版があったらいいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みさきは、さきこがIllustratorに体験版があったらいいと考えていると思っているか。",
+      "correct_answer": "みさきは、さきこがIllustratorに体験版があったらいいと考えていると思っている。",
+      "wrong_answer": "みさきは、さきこがIllustratorに体験版があったらいいと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しげたかが写真をいじるのに使っているソフトは、何か。",
+        "answer": "しげたかが写真をいじるのに使っているソフトは、Photoshopだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげたか",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しげたかは、最初にPhotoshopを使うとき何が多すぎて迷うと考えているか。",
+        "answer": "しげたかは、最初にPhotoshopを使うとき機能が多すぎて迷うと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげたか",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さきこは、どのソフトで作ったものは拡大しても画質が落ちないと考えているのか。",
+        "answer": "さきこは、Illustratorで作ったものは拡大しても画質が落ちないと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りつこは、どのように印刷するときにIllustratorが便利そうだと考えているか。",
+        "answer": "りつこは、大きく印刷するときにIllustratorが便利そうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さきこは、Illustratorにどんなバージョンがあったらいいと考えているか。",
+        "answer": "さきこは、Illustratorに体験版があったらいいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しげたかが写真をいじるのに使っているソフトは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげたか",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しげたかは、最初にPhotoshopを使うとき何が多すぎて迷うと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげたか",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さきこは、どのソフトで作ったものは拡大しても画質が落ちないと考えているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りつこは、どのように印刷するときにIllustratorが便利そうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さきこは、Illustratorにどんなバージョンがあったらいいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "みさき",
+        "りつこ"
+      ]
+    }
+  ]
+}

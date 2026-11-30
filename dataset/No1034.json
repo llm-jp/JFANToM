@@ -1,0 +1,638 @@
+{
+  "id": 1034,
+  "pattern": "3->2->4->5",
+  "topic": "バイク",
+  "subtopics": [
+    "カスタマイズ",
+    "中古車",
+    "新車",
+    "車検、メンテナンス",
+    "運転免許"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかすみ（男性）",
+    "さきこ（女性）",
+    "さなえ（女性）",
+    "あかり（女性）",
+    "ひかり（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さきこ",
+        "さなえ",
+        "たかすみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "さなえ"
+        ]
+      },
+      "members": [
+        "さきこ",
+        "たかすみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "あかり",
+          "ひかり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あかり",
+        "さきこ",
+        "たかすみ",
+        "ひかり"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "さなえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あかり",
+        "さきこ",
+        "さなえ",
+        "たかすみ",
+        "ひかり"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さきこ（女性）",
+      "text": "ねぇ、バイクの運転免許持ってる？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たかすみ（男性）",
+      "text": "俺持ってる。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さなえ（女性）",
+      "text": "私、原付なら持ってる。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "さきこ（女性）",
+      "text": "私も原付は持ってる。たかすみは大型？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかすみ（男性）",
+      "text": "うん、俺は大型持ってるよ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "さなえ（女性）",
+      "text": "すごいね！",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さきこ（女性）",
+      "text": "たいへんだった？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たかすみ（男性）",
+      "text": "そうでもなかったよ。でも、倒れたバイク起こすのがたいへんそうな女性がいたよ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さきこ（女性）",
+      "text": "それよく聞く。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さなえ（女性）",
+      "text": "力が無いと無理かなぁ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "たかすみ（男性）",
+      "text": "いや、そんなことないよ。コツを掴めばいけると思うよ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "さなえ（女性）",
+      "text": "あっ、電話だ。ごめん、ちょっと抜けるね。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さきこ（女性）",
+      "text": "分かった。あとでね！",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかすみ（男性）",
+      "text": "みんな免許取ったらツーリング行けて楽しいのになぁ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さきこ（女性）",
+      "text": "楽しそう！でも免許取れても、すぐには買えないかなぁ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかすみ（男性）",
+      "text": "中古車ならお手頃だと思うよ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さきこ（女性）",
+      "text": "新品より安いよね。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかすみ（男性）",
+      "text": "うん、走行距離とか整備記録に注意すれば良い買い物できると思うよ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さきこ（女性）",
+      "text": "たかすみは新車で買ったの？",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかすみ（男性）",
+      "text": "ううん。中古車。それも親父のお下がり。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さきこ（女性）",
+      "text": "買ってないんだ。羨ましい。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかすみ（男性）",
+      "text": "でもやっぱ自分で好きなの選んで買いたいよ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さきこ（女性）",
+      "text": "じゃ、たかすみのお下がりを私に安く譲ってよ。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかすみ（男性）",
+      "text": "いや、まだ買える予算はない。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "さきこ（女性）",
+      "text": "なぁんだ残念。",
+      "subtopic": "中古車",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あかり（女性）",
+      "text": "お待たせ！",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひかり（女性）",
+      "text": "遅くなってごめん。何の話？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さきこ（女性）",
+      "text": "バイクの話。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あかり（女性）",
+      "text": "私、免許取ったばっかり！",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひかり（女性）",
+      "text": "えっ？いつの間に？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あかり（女性）",
+      "text": "驚かせたくて、こっそり通ってた。普通二輪取ったんだ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかすみ（男性）",
+      "text": "俺、大型。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あかり（女性）",
+      "text": "おぉ、先輩！メンテナンスとか教えて下さい！",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかすみ（男性）",
+      "text": "そんな本格的にやってないよ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あかり（女性）",
+      "text": "でも全然やらないわけじゃないでしょ？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかすみ（男性）",
+      "text": "オイル交換とか空気圧チェックとかしかやんないよ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あかり（女性）",
+      "text": "やっぱお店にお願いする方が無難かなぁ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかすみ（男性）",
+      "text": "最初はそうだよ。少しずつ工具とか揃えてからじゃないかな。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さなえ（女性）",
+      "text": "ただいま～。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さきこ（女性）",
+      "text": "おかえり。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さなえ（女性）",
+      "text": "まだバイクの話してる？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかすみ（男性）",
+      "text": "うん、メンテナンスの話になってた。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あかり（女性）",
+      "text": "カスタマイズとかしてる？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかすみ（男性）",
+      "text": "マフラー変えたり？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひかり（女性）",
+      "text": "あの爆音出すやつ？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さきこ（女性）",
+      "text": "暴走族みたいなのは迷惑だよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たかすみ（男性）",
+      "text": "ミラーとかグリップとかおしゃれに変えるのはいいよな。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さなえ（女性）",
+      "text": "色変えるのも雰囲気変わっていいよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あかり（女性）",
+      "text": "見た目にこだわるのいいね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひかり（女性）",
+      "text": "確かに。可愛くしたら愛着湧くだろうね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひかりは、さなえが原付の免許を持っていると思っているか。",
+      "correct_answer": "ひかりは、さなえが原付の免許を持っていることを知らない。",
+      "wrong_answer": "さなえは原付の免許を持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たかすみは、さなえが原付の免許を持っていると思っているか。",
+      "correct_answer": "たかすみは、さなえが原付の免許を持っていると思っている。",
+      "wrong_answer": "たかすみは、さなえが原付の免許を持っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひかりは、たかすみがみんなが免許を取ったらツーリングに行けて楽しいと考えていると思っているか。",
+      "correct_answer": "ひかりは、たかすみがみんなが免許を取ったらツーリングに行けて楽しいと考えていることを知らない。",
+      "wrong_answer": "たかすみはみんなが免許を取ったらツーリングに行けて楽しいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さきこは、たかすみがみんなが免許を取ったらツーリングに行けて楽しいと考えていると思っているか。",
+      "correct_answer": "さきこは、たかすみがみんなが免許を取ったらツーリングに行けて楽しいと考えていると思っている。",
+      "wrong_answer": "さきこは、たかすみがみんなが免許を取ったらツーリングに行けて楽しいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひかりは、たかすみのバイクが親父のお下がりであると思っているか。",
+      "correct_answer": "ひかりは、たかすみのバイクが親父のお下がりであることを知らない。",
+      "wrong_answer": "たかすみのバイクは親父のお下がりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あかりは、たかすみのバイクが親父のお下がりであると思っているか。",
+      "correct_answer": "あかりは、たかすみのバイクが親父のお下がりであることを知らない。",
+      "wrong_answer": "あかりは、たかすみのバイクが親父のお下がりであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さなえは、あかりが普通二輪の免許を取ったばかりであると思っているか。",
+      "correct_answer": "さなえは、あかりが普通二輪の免許を取ったばかりであることを知らない。",
+      "wrong_answer": "あかりは普通二輪の免許を取ったばかりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あかりは、あかりが普通二輪の免許を取ったばかりであると思っているか。",
+      "correct_answer": "あかりは、あかりが普通二輪の免許を取ったばかりであると思っている。",
+      "wrong_answer": "あかりは、あかりが普通二輪の免許を取ったばかりであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "さなえは、たかすみがバイクのメンテナンスでオイル交換をすると思っているか。",
+      "correct_answer": "さなえは、たかすみがバイクのメンテナンスでオイル交換をすることを知らない。",
+      "wrong_answer": "たかすみはバイクのメンテナンスでオイル交換をする。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たかすみは、たかすみがバイクのメンテナンスでオイル交換をすると思っているか。",
+      "correct_answer": "たかすみは、たかすみがバイクのメンテナンスでオイル交換をすると思っている。",
+      "wrong_answer": "たかすみは、たかすみがバイクのメンテナンスでオイル交換をすることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さなえは何の免許を持っているか。",
+        "answer": "さなえは原付の免許を持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "さなえ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかすみはみんなが免許を取ったら何をしに行けて楽しいと考えているか。",
+        "answer": "たかすみはみんなが免許を取ったらツーリングに行けて楽しいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかすみのバイクは誰のお下がりか。",
+        "answer": "たかすみのバイクは親父のお下がりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あかりはどの区分の免許を取ったばかりか。",
+        "answer": "あかりは普通二輪の免許を取ったばかりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかり",
+        "さきこ",
+        "たかすみ",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかすみはバイクのメンテナンスで何の交換をするか。",
+        "answer": "たかすみはバイクのメンテナンスでオイル交換をする。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかり",
+        "さきこ",
+        "たかすみ",
+        "ひかり"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さなえは何の免許を持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "さなえ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかすみはみんなが免許を取ったら何をしに行けて楽しいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかすみのバイクは誰のお下がりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さきこ",
+        "たかすみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あかりはどの区分の免許を取ったばかりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかり",
+        "さきこ",
+        "たかすみ",
+        "ひかり"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかすみはバイクのメンテナンスで何の交換をするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あかり",
+        "さきこ",
+        "たかすみ",
+        "ひかり"
+      ]
+    }
+  ]
+}

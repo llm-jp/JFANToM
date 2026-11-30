@@ -1,0 +1,611 @@
+{
+  "id": 100,
+  "pattern": "2->3",
+  "topic": "コスメ、美容",
+  "subtopics": [
+    "エステ、脱毛",
+    "スキンケア",
+    "ネイルケア",
+    "ヘアケア",
+    "ヘアスタイル",
+    "メイク、コスメ",
+    "美容整形",
+    "香水"
+  ],
+  "character_count": 3,
+  "characters": [
+    "めぐ（女性）",
+    "はるか（女性）",
+    "たかこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たかこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たかこ",
+        "はるか",
+        "めぐ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "はるか（女性）",
+      "text": "ねえ、めぐは美容整形ってどう思う？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "めぐ（女性）",
+      "text": "私は全然肯定派！はるかはどうなの？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "はるか（女性）",
+      "text": "私も肯定派！っていうか、自分もやっちゃおうかなって思ってるんだよね。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "めぐ（女性）",
+      "text": "そうなんだ！ちなみにどこを整形したい感じ？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "はるか（女性）",
+      "text": "目かな。ずっとコンプレックスでさ。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "めぐ（女性）",
+      "text": "そっかー。でも、整形でコンプレックスが解消されて、前向きになれるなら、いいんじゃない？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "はるか（女性）",
+      "text": "そうだよね。実は病院も結構探し始めてて。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "めぐ（女性）",
+      "text": "もう候補は見つかったの？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はるか（女性）",
+      "text": "それがまだ全然で。病院がたくさんありすぎて、レビューを見てもどれがいいのかわかんない。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "めぐ（女性）",
+      "text": "なら私が知ってる病院、紹介しようか？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はるか（女性）",
+      "text": "え、めぐって病院詳しいの？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "めぐ（女性）",
+      "text": "実は私、整形経験者なんだよね。5年前に整形したの。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "はるか（女性）",
+      "text": "そうだったの！？知らなかったよ。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "めぐ（女性）",
+      "text": "誰にも言ってなかったからね。はるかと出会ったのも整形後だし。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はるか（女性）",
+      "text": "ちなみに整形ってどこを？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "めぐ（女性）",
+      "text": "目と鼻かな。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "はるか（女性）",
+      "text": "そうなの？全然わからないね。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "めぐ（女性）",
+      "text": "めっちゃ調べて、腕の良さそうな渋谷のお医者さん選んだからね！",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "はるか（女性）",
+      "text": "それは心強いわ。え、ちょっと詳しく聞いていい？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "めぐ（女性）",
+      "text": "なんでも聞いて！",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "はるか（女性）",
+      "text": "目はさ、埋没？それとも切開？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "めぐ（女性）",
+      "text": "実は両方やってるんだけど。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はるか（女性）",
+      "text": "そうなんだ！めぐ的にはどっちがおすすめ？",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "めぐ（女性）",
+      "text": "私は埋没がとれちゃって、結局切開にした感じなんだよね。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はるか（女性）",
+      "text": "埋没って取れやすいっていうもんね。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "めぐ（女性）",
+      "text": "目の形とかにもよるから、その辺は先生と相談するといいよ。",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はるか（女性）",
+      "text": "本当に参考になる！ありがとう！",
+      "subtopic": "美容整形",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかこ（女性）",
+      "text": "おー、なんか盛り上がてるじゃん。何の話？",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はるか（女性）",
+      "text": "あ、たかこ！めぐとちょっと美容の話をね。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "めぐ（女性）",
+      "text": "あれ？たかこ、髪切った？",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかこ（女性）",
+      "text": "そうなの！結構バッサリいったんだけど、どう？似合う？",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はるか（女性）",
+      "text": "めっちゃ似合う！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "めぐ（女性）",
+      "text": "でもなんで？しばらくは伸ばすって言ってなかった？",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかこ（女性）",
+      "text": "なんか長いの面倒になっちゃって。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "めぐ（女性）",
+      "text": "ああ、確かに洗うのも乾かすのも面倒だよね。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかこ（女性）",
+      "text": "で、そう思ってた時に、インスタで良さそうな美容師さん見つけたんだよね。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "はるか（女性）",
+      "text": "へー、どんな人なの？",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかこ（女性）",
+      "text": "ショートとかボブ系のカットが得意って人。その人のスタイリングがめっちゃ好みで。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "めぐ（女性）",
+      "text": "いいね！たしかにカット上手かも。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はるか（女性）",
+      "text": "うん、上手。ショートとかボブって、下手な人だと、もっさりしちゃうことあるもんね。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たかこ（女性）",
+      "text": "でしょー！思い切って行ってみてよかったよ。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "めぐ（女性）",
+      "text": "髪形も似合ってるけど、髪色もいい感じだね！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たかこ（女性）",
+      "text": "髪が綺麗に見えるように、オリーブ系の色味にしてもらったんだ。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "はるか（女性）",
+      "text": "オリーブか！いいね。今度私も試してみようかな。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかこ（女性）",
+      "text": "はるかもこういう色似合いそう。お揃いにしよー！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "めぐ（女性）",
+      "text": "えー、いいな。私も仲間に入れてー！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たかこ（女性）",
+      "text": "じゃあさ、私が行った美容室紹介するから、今度みんなで行ってみようよ。",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はるか（女性）",
+      "text": "それ、めっちゃ楽しそう！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "めぐ（女性）",
+      "text": "行こう行こう！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかこ（女性）",
+      "text": "ちなみに美容師さんイケメンだから、それも楽しみにしてて！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "めぐ（女性）",
+      "text": "それ最高じゃん！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "はるか（女性）",
+      "text": "ね！今すぐ行きたい！",
+      "subtopic": "ヘアスタイル",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかこは、はるかがコンプレックスがある目を整形したいと思っているか。",
+      "correct_answer": "たかこは、はるかがコンプレックスがある目を整形したいことを知らない。",
+      "wrong_answer": "はるかは、コンプレックスがある目を整形したい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "めぐは、はるかがコンプレックスがある目を整形したいと思っているか。",
+      "correct_answer": "めぐは、はるかがコンプレックスがある目を整形したいと思っている。",
+      "wrong_answer": "めぐは、はるかがコンプレックスがある目を整形したいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかこは、はるかが整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからないと思っているか。",
+      "correct_answer": "たかこは、はるかが整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからないことを知らない。",
+      "wrong_answer": "はるかは、整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "めぐは、はるかが整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからないと思っているか。",
+      "correct_answer": "めぐは、はるかが整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからないと思っている。",
+      "wrong_answer": "めぐは、はるかが整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかこは、めぐが5年前に整形をしたと思っているか。",
+      "correct_answer": "たかこは、めぐが5年前に整形をしたことを知らない。",
+      "wrong_answer": "めぐは、5年前に整形をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はるかは、めぐが5年前に整形をしたと思っているか。",
+      "correct_answer": "はるかは、めぐが5年前に整形をしたと思っている。",
+      "wrong_answer": "はるかは、めぐが5年前に整形をしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかこは、めぐが目と鼻を整形したと思っているか。",
+      "correct_answer": "たかこは、めぐが目と鼻を整形したことを知らない。",
+      "wrong_answer": "めぐは、目と鼻を整形した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "はるかは、めぐが目と鼻を整形したと思っているか。",
+      "correct_answer": "はるかは、めぐが目と鼻を整形したと思っている。",
+      "wrong_answer": "はるかは、めぐが目と鼻を整形したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかこは、めぐが腕の良さそうな渋谷の医者を整形で選んだと思っているか。",
+      "correct_answer": "たかこは、めぐが腕の良さそうな渋谷の医者を整形で選んだことを知らない。",
+      "wrong_answer": "めぐは、腕の良さそうな渋谷の医者を整形で選んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はるかは、めぐが腕の良さそうな渋谷の医者を整形で選んだと思っているか。",
+      "correct_answer": "はるかは、めぐが腕の良さそうな渋谷の医者を整形で選んだと思っている。",
+      "wrong_answer": "はるかは、めぐが腕の良さそうな渋谷の医者を整形で選んだことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "はるかは、コンプレックスがあるどこを整形したいか。",
+        "answer": "はるかは、コンプレックスがある目を整形したい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はるかは、整形の病院がたくさんありすぎて、何を見てもどれがいいのかわからないのか。",
+        "answer": "はるかは、整形の病院がたくさんありすぎて、レビューを見てもどれがいいのかわからない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "めぐは、何年前に整形をしたか。",
+        "answer": "めぐは、5年前に整形をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "めぐは、目とどこを整形したか。",
+        "answer": "めぐは、目と鼻を整形した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "めぐは、腕の良さそうなどこの医者を整形で選んだか。",
+        "answer": "めぐは、腕の良さそうな渋谷の医者を整形で選んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "はるかは、コンプレックスがあるどこを整形したいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はるかは、整形の病院がたくさんありすぎて、何を見てもどれがいいのかわからないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "めぐは、何年前に整形をしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "めぐは、目とどこを整形したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "めぐは、腕の良さそうなどこの医者を整形で選んだか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるか",
+        "めぐ"
+      ]
+    }
+  ]
+}

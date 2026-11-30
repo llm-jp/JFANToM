@@ -1,0 +1,627 @@
+{
+  "id": 511,
+  "pattern": "2->3->2",
+  "topic": "クラウドサービス",
+  "subtopics": [
+    "Dropbox",
+    "Evernote",
+    "Google ドライブ",
+    "iCloud"
+  ],
+  "character_count": 3,
+  "characters": [
+    "たくろう（男性）",
+    "じゅんか（女性）",
+    "ちさと（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "じゅんか",
+        "たくろう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ちさと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じゅんか",
+        "たくろう",
+        "ちさと"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たくろう"
+        ]
+      },
+      "members": [
+        "じゅんか",
+        "ちさと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅんか（女性）",
+      "text": "うわー、この忙しいときにパソコン買い替えるんじゃなかった！",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たくろう（男性）",
+      "text": "なんで？いいじゃん、いつ買ったの？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "じゅんか（女性）",
+      "text": "先週買って昨日届いたんだけど。データの入れ替えが超面倒だー。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たくろう（男性）",
+      "text": "あー、そういうこと。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅんか（女性）",
+      "text": "私、子供の頃から整理整頓が苦手で親に怒られてたくらいでさ、パソコンの中もとっ散らかってる！",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "たくろう（男性）",
+      "text": "ありがちだな。俺も昔はそうだった。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅんか（女性）",
+      "text": "今は？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "たくろう（男性）",
+      "text": "今は基本、データはネット上のストレージに保管してるから。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "じゅんか（女性）",
+      "text": "ネット上って？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "たくろう（男性）",
+      "text": "Googleドライブ。じゅんかは使ってないの？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅんか（女性）",
+      "text": "スマホでちょっとくらい。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たくろう（男性）",
+      "text": "便利なのに。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "じゅんか（女性）",
+      "text": "でも容量とかあっという間にいっぱいにならない？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たくろう（男性）",
+      "text": "そこまでデータある？俺、今見たらまだ10ギガ以上空き残ってるよ。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じゅんか（女性）",
+      "text": "えー、だって私、動画いっぱいあるんだもん。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たくろう（男性）",
+      "text": "そかそか。だとしても、容量増やせばよくね？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "じゅんか（女性）",
+      "text": "高いんじゃないの？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たくろう（男性）",
+      "text": "いや、そこまでよ？俺、サークルの撮影係しててそのデータもGoogleドライブに置いてるけど、月数百円で100ギガとかそんな単位よ？",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "じゅんか（女性）",
+      "text": "あ、結構安い。じゃ私も一旦、Googleドライブに移動しようかなー。",
+      "subtopic": "Google ドライブ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ちさと（女性）",
+      "text": "お待たせ！たくろうは緑茶で、じゅんかは紅茶ね、はい。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たくろう（男性）",
+      "text": "お、さんきゅー。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "じゅんか（女性）",
+      "text": "ごめんね、なんかパシらせちゃって。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちさと（女性）",
+      "text": "全然、全然。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "じゅんか（女性）",
+      "text": "ちさとはさー、データはネットとかに置いてる？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ちさと（女性）",
+      "text": "そうだね。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たくろう（男性）",
+      "text": "どこ使ってる？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ちさと（女性）",
+      "text": "私はiCloudかな。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たくろう（男性）",
+      "text": "スマホ、iPhoneだっけ？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ちさと（女性）",
+      "text": "そうそう。でもさー、ちょっと不便だなって思うことある。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "じゅんか（女性）",
+      "text": "たとえば？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ちさと（女性）",
+      "text": "私、パソコンはWindowsなんだよね、Macじゃなくて。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たくろう（男性）",
+      "text": "あそうなんだ。俺、学生時代からずっとMac。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ちさと（女性）",
+      "text": "いいなー。私も前はMacだったんだけど仕事関係でWindowsPCに変えたら、iCloudが使いづらくなっちゃって。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "じゅんか（女性）",
+      "text": "WindowsのパソコンからでもiCloudって使えるの？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ちさと（女性）",
+      "text": "うん、ブラウザで見てる。逆にそれ以外の方法ってある？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たくろう（男性）",
+      "text": "いや、俺のほう見られてもわからんわ。俺Windows使ってないし。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "じゅんか（女性）",
+      "text": "あれ？あそこの人、たくろう呼んでるくない？",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たくろう（男性）",
+      "text": "おっ、やべー、サークルの部長だ！ちょっと行ってくる。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちさと（女性）",
+      "text": "はーい。",
+      "subtopic": "iCloud",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "じゅんか（女性）",
+      "text": "ねー、ちさとWindowsPC使ってるなら、ここの設定分かる？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちさと（女性）",
+      "text": "んー、どれどれ？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "じゅんか（女性）",
+      "text": "なんか、Dropboxに同期するとかなんとかって出てきた。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちさと（女性）",
+      "text": "あーこれか。じゅんかはDropbox使ってるの？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "じゅんか（女性）",
+      "text": "ううん、使ってない。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ちさと（女性）",
+      "text": "じゃ、同期しないようにしといたほうがいいかもね。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "じゅんか（女性）",
+      "text": "なんで？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ちさと（女性）",
+      "text": "私、今のパソコンに変えたの2年前なんだけど、気づかずに同期するってしちゃってたみたいでさ。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "じゅんか（女性）",
+      "text": "へー、ちさとでもそんなことあるんだね。で？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちさと（女性）",
+      "text": "パソコンのドライブには全然余裕があるのに、データ保存できなくなっちゃって。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "じゅんか（女性）",
+      "text": "それ焦るね。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ちさと（女性）",
+      "text": "でしょー？仕方ないから兄貴にZoomして助けてもらった。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "じゅんか（女性）",
+      "text": "ちさと、お兄さんがいたんだね。お兄さんはWindowsに詳しいの？",
+      "subtopic": "Dropbox",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ちさと（女性）",
+      "text": "私から見たら筋金入りだね！中学のときから自作PC、構築してたもん。",
+      "subtopic": "Dropbox",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ちさとは、じゅんかが買い替えたパソコンが、昨日届いたと思っているか。",
+      "correct_answer": "ちさとは、じゅんかが買い替えたパソコンが、昨日届いたことを知らない。",
+      "wrong_answer": "じゅんかが買い替えたパソコンは、昨日届いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "たくろうは、じゅんかが買い替えたパソコンが、昨日届いたと思っているか。",
+      "correct_answer": "たくろうは、じゅんかが買い替えたパソコンが、昨日届いたと思っている。",
+      "wrong_answer": "たくろうは、じゅんかが買い替えたパソコンが、昨日届いたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ちさとは、たくろうが、データをGoogleドライブに保管していると思っているか。",
+      "correct_answer": "ちさとは、たくろうが、データをGoogleドライブに保管していることを知らない。",
+      "wrong_answer": "たくろうは、データをGoogleドライブに保管している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じゅんかは、たくろうが、データをGoogleドライブに保管していると思っているか。",
+      "correct_answer": "じゅんかは、たくろうが、データをGoogleドライブに保管していると思っている。",
+      "wrong_answer": "じゅんかは、たくろうが、データをGoogleドライブに保管していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たくろうは、じゅんかがストレージにDropboxを使っていないと思っているか。",
+      "correct_answer": "たくろうは、じゅんかがストレージにDropboxを使っていないことを知らない。",
+      "wrong_answer": "じゅんかはストレージにDropboxを使っていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちさとは、じゅんかがストレージにDropboxを使っていないと思っているか。",
+      "correct_answer": "ちさとは、じゅんかがストレージにDropboxを使っていないと思っている。",
+      "wrong_answer": "ちさとは、じゅんかがストレージにDropboxを使っていないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たくろうは、ちさとが今のパソコンに変えたのが、2年前のことだと思っているか。",
+      "correct_answer": "たくろうは、ちさとが今のパソコンに変えたのが、2年前のことだと知らない。",
+      "wrong_answer": "ちさとが今のパソコンに変えたのは、2年前のことだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "じゅんかは、ちさとが今のパソコンに変えたのが、2年前のことだと思っているか。",
+      "correct_answer": "じゅんかは、ちさとが今のパソコンに変えたのが、2年前のことだと思っている。",
+      "wrong_answer": "じゅんかは、ちさとが今のパソコンに変えたのが、2年前のことだと知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たくろうは、ちさとのお兄さんが、中学のときから自作PCを作るほどWindowsには詳しいと思っているか。",
+      "correct_answer": "たくろうは、ちさとのお兄さんが、中学のときから自作PCを作るほどWindowsには詳しいことを知らない。",
+      "wrong_answer": "ちさとのお兄さんは、中学のときから自作PCを作るほどWindowsには詳しい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "じゅんかは、ちさとのお兄さんが、中学のときから自作PCを作るほどWindowsには詳しいと思っているか。",
+      "correct_answer": "じゅんかは、ちさとのお兄さんが、中学のときから自作PCを作るほどWindowsには詳しいと思っている。",
+      "wrong_answer": "じゅんかは、ちさとのお兄さんが、中学のときから自作PCを作るほどWindowsには詳しいことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅんかが買い替えたパソコンは、いつ届いたか？",
+        "answer": "じゅんかが買い替えたパソコンは、昨日届いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "たくろう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たくろうは、データをどこへ保管しているか。",
+        "answer": "たくろうは、データをGoogleドライブに保管している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "たくろう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "じゅんかはストレージにどういうアプリを使っていないのか。",
+        "answer": "じゅんかはストレージにDropboxを使っていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ちさとが今のパソコンに変えたのは、どれ位前のことか。",
+        "answer": "ちさとが今のパソコンに変えたのは、2年前のことだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ちさとのお兄さんは、どの程度Windowsに詳しいのか。",
+        "answer": "ちさとのお兄さんは、中学のときから自作PCを作るほどWindowsには詳しい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅんかが買い替えたパソコンは、いつ届いたか？",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "たくろう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たくろうは、データをどこへ保管しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "たくろう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "じゅんかはストレージにどういうアプリを使っていないのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ちさとが今のパソコンに変えたのは、どれ位前のことか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ちさとのお兄さんは、どの程度Windowsに詳しいのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ちさと"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "id": 1471,
+  "pattern": "3->5->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "のりよし（男性）",
+    "かずし（男性）",
+    "かずひこ（男性）",
+    "やまと（男性）",
+    "きみこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずし",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずひこ",
+          "のりよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "かずひこ",
+        "きみこ",
+        "のりよし",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずし",
+          "のりよし"
+        ]
+      },
+      "members": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "かずし",
+          "のりよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "かずひこ",
+        "きみこ",
+        "のりよし",
+        "やまと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずし（男性）",
+      "text": "最近昔見てた動画サイトにハマっててさ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きみこ（女性）",
+      "text": "なんてサイト？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずし（男性）",
+      "text": "ニコニコ動画ってサイトなんだけど。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "やまと（男性）",
+      "text": "僕も見てた。好きだったな、ニコニコ動画。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみこ（女性）",
+      "text": "私も見てたよ！面白いコンテンツ多いよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずし（男性）",
+      "text": "そうなんだよ、急に懐かしくなってさ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きみこ（女性）",
+      "text": "どんな動画見てたの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かずし（男性）",
+      "text": "ゲーム実況とか見てたよ。面白かった。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "やまと（男性）",
+      "text": "面白いよね、久々に見たくなってきた。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "きみこ（女性）",
+      "text": "私も見たいな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずし（男性）",
+      "text": "みんなで見てみようか。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずひこ（男性）",
+      "text": "面白そうだね、混ぜてよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "のりよし（男性）",
+      "text": "僕も混ぜて。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずし（男性）",
+      "text": "動画サイトの話してたんだ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずひこ（男性）",
+      "text": "動画サイトなら最近Huluよく見てるよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きみこ（女性）",
+      "text": "サブスクの動画サイトだっけ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずひこ（男性）",
+      "text": "そうそう、面白いのが多くて。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "やまと（男性）",
+      "text": "アニメとかもある？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かずひこ（男性）",
+      "text": "いっぱいあるよ！",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "のりよし（男性）",
+      "text": "いいな、アニメ好きだからいっぱい見たいな。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "やまと（男性）",
+      "text": "僕もアニメ好きなんだよね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きみこ（女性）",
+      "text": "みんなアニメ好きなんだね、私見たことないや。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずひこ（男性）",
+      "text": "そうなんだ、面白いから見て欲しいな。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずし（男性）",
+      "text": "ハマったら抜け出せなくなるかもよ。そろそろ行くね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のりよし（男性）",
+      "text": "僕もそろそろ行くね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きみこ（女性）",
+      "text": "またね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずひこ（男性）",
+      "text": "動画サイトといえば、やっぱりYouTubeも外せないよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "やまと（男性）",
+      "text": "めっちゃ好き。毎日見てる。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きみこ（女性）",
+      "text": "私も毎日見てるかも！",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずひこ（男性）",
+      "text": "やめられないよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きみこ（女性）",
+      "text": "いつもどんなの見てる？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずひこ（男性）",
+      "text": "動物が好きだから、動物の動画よく見てるよ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やまと（男性）",
+      "text": "いっしょだ、可愛いよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きみこ（女性）",
+      "text": "ずっと見ちゃうよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずひこ（男性）",
+      "text": "ショート動画とか、中毒性あるよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きみこ（女性）",
+      "text": "わかる、時間一瞬で溶けるね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やまと（男性）",
+      "text": "毎日何時間くらい見てるんだろ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずひこ（男性）",
+      "text": "数えれないくらい見てるよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみこ（女性）",
+      "text": "生活の一部だよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かずひこ（男性）",
+      "text": "ほんとにそう思うよ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずし（男性）",
+      "text": "戻ってきたわ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のりよし（男性）",
+      "text": "ただいま。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きみこ（女性）",
+      "text": "おかえり！まだ動画の話してたよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずし（男性）",
+      "text": "動画といえばツイキャスって知ってる？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やまと（男性）",
+      "text": "配信サイトだっけ？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずひこ（男性）",
+      "text": "僕、見てるよツイキャス。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずし（男性）",
+      "text": "そうそう、最近ハマってるんだ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のりよし（男性）",
+      "text": "ずっと見てるもんね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きみこ（女性）",
+      "text": "配信って面白いんだ！",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "やまと（男性）",
+      "text": "面白いよ、みんな最近見てる。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずひこ（男性）",
+      "text": "あれも中毒性あるよね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のりよしは、かずしが昔見ていたニコニコ動画にハマっていると思っているか。",
+      "correct_answer": "のりよしは、かずしが昔見ていたニコニコ動画にハマっていることを知らない。",
+      "wrong_answer": "かずしは昔見ていたニコニコ動画にハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "やまとは、かずしが昔見ていたニコニコ動画にハマっていると思っているか。",
+      "correct_answer": "やまとは、かずしが昔見ていたニコニコ動画にハマっていると思っている。",
+      "wrong_answer": "やまとは、かずしが昔見ていたニコニコ動画にハマっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のりよしは、かずしがニコニコ動画でゲーム実況の動画を観たと思っているか。",
+      "correct_answer": "のりよしは、かずしがニコニコ動画でゲーム実況の動画を観たことを知らない。",
+      "wrong_answer": "かずしはニコニコ動画で、ゲーム実況の動画を観た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "やまとは、かずしがニコニコ動画でゲーム実況の動画を観たと思っているか。",
+      "correct_answer": "やまとは、かずしがニコニコ動画でゲーム実況の動画を観たと思っている。",
+      "wrong_answer": "やまとは、かずしがニコニコ動画でゲーム実況の動画を観たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のりよしは、かずひこが動画サイトといえばYouTubeが外せないと考えていると思っているか。",
+      "correct_answer": "のりよしは、かずひこが動画サイトといえばYouTubeが外せないと思っていることを知らない。",
+      "wrong_answer": "かずひこは、動画サイトといえばYouTubeが外せないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きみこは、かずひこが動画サイトといえばYouTubeが外せないと考えていると思っているか。",
+      "correct_answer": "きみこは、かずひこが動画サイトといえばYouTubeが外せないと思っていると思っている。",
+      "wrong_answer": "きみこは、かずひこが動画サイトといえばYouTubeが外せないと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のりよしは、かずひこがYouTubeで動物の動画を観ると思っているか。",
+      "correct_answer": "のりよしは、かずひこがYouTubeで動物の動画を観ることを知らない。",
+      "wrong_answer": "かずひこはYouTubeで動物の動画を観る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "やまとは、かずひこがYouTubeで動物の動画を観ると思っているか。",
+      "correct_answer": "やまとは、かずひこがYouTubeで動物の動画を観ると思っている。",
+      "wrong_answer": "やまとは、かずひこがYouTubeで動物の動画を観ることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のりよしは、かずひこがYouTubeのショート動画に中毒性あると感じていると思っているか。",
+      "correct_answer": "のりよしは、かずひこがYouTubeのショート動画に中毒性あると感じていることを知らない。",
+      "wrong_answer": "かずひこは、YouTubeのショート動画に中毒性あると感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "やまとは、かずひこがYouTubeのショート動画に中毒性あると感じていると思っているか。",
+      "correct_answer": "やまとは、かずひこがYouTubeのショート動画に中毒性あると感じていると思っている。",
+      "wrong_answer": "やまとは、かずひこがYouTubeのショート動画に中毒性あると感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずしは昔見ていたどの動画サイトにハマっているか。",
+        "answer": "かずしは昔見ていたニコニコ動画にハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずしはニコニコ動画で、何の動画を観たか。",
+        "answer": "かずしはニコニコ動画で、ゲーム実況の動画を観た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずひこは、動画サイトといえばどのサイトが外せないと思っているか。",
+        "answer": "かずひこは、動画サイトといえばYouTubeが外せないと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずひこはYouTubeで何の動画を観るか。",
+        "answer": "かずひこはYouTubeで動物の動画を観る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずひこは、YouTubeのどの動画に中毒性あると感じているか。",
+        "answer": "かずひこは、YouTubeのショート動画に中毒性あると感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずしは昔見ていたどの動画サイトにハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずしはニコニコ動画で、何の動画を観たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずひこは、動画サイトといえばどのサイトが外せないと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずひこはYouTubeで何の動画を観るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずひこは、YouTubeのどの動画に中毒性あると感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "きみこ",
+        "やまと"
+      ]
+    }
+  ]
+}

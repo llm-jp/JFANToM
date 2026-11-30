@@ -1,0 +1,663 @@
+{
+  "id": 682,
+  "pattern": "2->3->4->3",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "えいさく（男性）",
+    "まさし（男性）",
+    "よしお（男性）",
+    "たかのり（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えいさく",
+        "まさし"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "よしお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいさく",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たかのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えいさく",
+        "たかのり",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "よしお"
+        ]
+      },
+      "members": [
+        "えいさく",
+        "たかのり",
+        "まさし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えいさく（男性）",
+      "text": "最近の時代の進歩って凄いな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まさし（男性）",
+      "text": "そうだな、俺らの子供の頃から考えると想像できない物がいっぱいあるものな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えいさく（男性）",
+      "text": "スマートフォンとか、子供の頃の俺らに見せたらビックリするだろうな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まさし（男性）",
+      "text": "確かに。俺らが子供の頃なんて、黒電話だったもんな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えいさく（男性）",
+      "text": "黒電話、懐かしいな。俺、電話かける時にダイヤル回して、そのダイヤルが戻ってくるの見ているの好きだったわ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まさし（男性）",
+      "text": "その気持ち、何となくわかる。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えいさく（男性）",
+      "text": "黒電話っていえば、電話の横に電話帳作っておいてなかったか？",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まさし（男性）",
+      "text": "ああ、あった、あった。たまに電話する所の電話番号とかまとめて書いてあったよ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えいさく（男性）",
+      "text": "たまに？良くかける所じゃなくて？",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まさし（男性）",
+      "text": "良くかける所の番号は暗記してたから、見る必要なかったよ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "えいさく（男性）",
+      "text": "あ～確かに。今みたいに携帯を開いたら、電話番号が載っている訳ではなかったから、良くかける所は必然的に覚えてたわ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まさし（男性）",
+      "text": "携帯を知った今だと、もう覚えられないよな。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "えいさく（男性）",
+      "text": "ほんとだな。なあ、電話っていつからデジタルに変わったっけ。",
+      "subtopic": "固定電話",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしお（男性）",
+      "text": "よう、お二人さん、何の話をしてるの？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えいさく（男性）",
+      "text": "時代は変わったなって。なあ、よしお、電話がアナログからデジタルに変わったのっていつ頃だったか、覚えているか？",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしお（男性）",
+      "text": "家は、俺が大学生の頃にデジタルに変わったな。パソコンにつないだモデムの音がジリジリから、ピポパに変わった時に感動したのを覚えているよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "まさし（男性）",
+      "text": "モデム！懐かしいな。パソコンを使って、初めてメールを送った時に未来に行った気持ちになったよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えいさく（男性）",
+      "text": "確かに、あの時は感動したな。ところで、二人は初めて買ったパソコンて何だった。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしお（男性）",
+      "text": "俺は、PC-8801MRだな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさし（男性）",
+      "text": "それは古いな。俺はPC-9801Fだったよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "えいさく（男性）",
+      "text": "両方DOSじゃん、二人とも古いよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "よしお（男性）",
+      "text": "そう言う、えいさくはどうなのさ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "えいさく（男性）",
+      "text": "俺は、パソコン買ったの遅かったから、window3.1になってからだったよ。確か、PC-9821。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしお（男性）",
+      "text": "9821も十分に古いと思うよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まさし（男性）",
+      "text": "フロッピーディスクが使える時点で、十分に古いよ。今なんて、外部メディアはUSBポートぐらいだもんな。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "えいさく（男性）",
+      "text": "そりゃ、今のスタイリッシュなパソコンに比べたら、そうなるよ。",
+      "subtopic": "パソコン",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たかのり（男性）",
+      "text": "ふ～、やっと終わった。あれ、何か楽しそうだな。何の話。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさし（男性）",
+      "text": "たかのり、お疲れ。今、ちょうど昔のパソコンの話で盛り上がってった所。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしお（男性）",
+      "text": "でも、windows3.1が出てからの進化は凄かったな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "えいさく（男性）",
+      "text": "確かに。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかのり（男性）",
+      "text": "そうだな、3.1が出て、まだマックの方が性能良いなって思ってたら、windows95で飛躍的に良くなったもんな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "まさし（男性）",
+      "text": "それで、これからはもうwindowsの独壇場かと思っていたら、iphoneの登場で、またビックリだもんな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "よしお（男性）",
+      "text": "でも、まさか携帯電話がパソコンの代わりになる時代がくるとは思いもしなかったわ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "えいさく（男性）",
+      "text": "他社の追従が凄かったもんな。iphoneに追いつき追い越せで、iOSに代わるOSとして、Android OSを開発して、そこから一気に裾野が広がった感じ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まさし（男性）",
+      "text": "確かにAppleは一社独占でやってたから、オープンソースのAndroid OSが出てきたのは大きかったよな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかのり（男性）",
+      "text": "でも、よくオープンソースにしたものだ。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしお（男性）",
+      "text": "そこは、Googleに先見の明があったんじゃないか。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "えいさく（男性）",
+      "text": "確かに、あそこからGoogle一気に伸びたもんな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "よしお（男性）",
+      "text": "あ、そろそろ、娘を迎えに行かないと、それじゃまたな。",
+      "subtopic": "OS",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まさし（男性）",
+      "text": "よしお、また明日。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えいさく（男性）",
+      "text": "それで、スマホがだいたい普及したと思ったら、今度はスマートウォッチだもんな。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかのり（男性）",
+      "text": "あれ、便利だよな。睡眠時間とか自動的に記録してくれるんだぜ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えいさく（男性）",
+      "text": "たかのりもスマートウォッチ使っているのか？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかのり（男性）",
+      "text": "fitbit使っているよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まさし（男性）",
+      "text": "たかのりって、携帯、iphoneじゃなかったけ。Apple Watchじゃないの？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たかのり（男性）",
+      "text": "Apple Watchは毎日充電しないといけないから、それが面倒でfitbitにした。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさし（男性）",
+      "text": "iphoneとfitbitってきちんと連動するの？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たかのり（男性）",
+      "text": "別に問題ないよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "えいさく（男性）",
+      "text": "それでも、一部機能は使えなかったりするからな。俺はやっぱりApple Watchの方が好きだな。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさし（男性）",
+      "text": "えいさくも、スマホはiphoneなんだっけ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "えいさく（男性）",
+      "text": "そうだよ。まさしは違うの？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まさし（男性）",
+      "text": "俺は、Android携帯だからね。でも、二人ともスマートウォッチ使っているんだ。俺も買おうかな？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たかのり（男性）",
+      "text": "良いんじゃないか。今度、家電量販店に見に行ってみろよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まさし（男性）",
+      "text": "そうするよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかのりは、えいさくが黒電話のダイヤルが戻ってくるのを見るのが好きだったと思っているか。",
+      "correct_answer": "たかのりは、えいさくが黒電話のダイヤルが戻ってくるのを見るのが好きだったことを知らない。",
+      "wrong_answer": "えいさくは、黒電話のダイヤルが戻ってくるのを見るのが好きだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしおは、えいさくが黒電話のダイヤルが戻ってくるのを見るのが好きだったと思っているか。",
+      "correct_answer": "よしおは、えいさくが黒電話のダイヤルが戻ってくるのを見るのが好きだったことを知らない。",
+      "wrong_answer": "よしおは、えいさくが黒電話のダイヤルが戻ってくるのを見るのが好きだったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかのりは、まさしが初めてメールを送った時に、未来に行った気持ちになったと思っているか。",
+      "correct_answer": "たかのりは、まさしが初めてメールを送った時に、未来に行った気持ちになったことを知らない。",
+      "wrong_answer": "まさしは、初めてメールを送った時に未来に行った気持ちになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "まさしは、まさしが初めてメールを送った時に、未来に行った気持ちになったと思っているか。",
+      "correct_answer": "まさしは、まさしが初めてメールを送った時に、未来に行った気持ちになったと思っている。",
+      "wrong_answer": "まさしは、まさしが初めてメールを送った時に、未来に行った気持ちになったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかのりは、よしおが初めて買ったパソコンが、PC-8801MRだと思っているか。",
+      "correct_answer": "たかのりは、よしおが初めて買ったパソコンが、PC-8801MRであることを知らない。",
+      "wrong_answer": "よしおが初めて買ったパソコンは、PC-8801MRである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "よしおは、よしおが初めて買ったパソコンが、PC-8801MRだと思っているか。",
+      "correct_answer": "よしおは、よしおが初めて買ったパソコンが、PC-8801MRであると思っている。",
+      "wrong_answer": "よしおは、よしおが初めて買ったパソコンが、PC-8801MRであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしおは、たかのりがスマートウォッチのfitbitを使っていると思っているか。",
+      "correct_answer": "よしおは、たかのりがスマートウォッチのfitbitを使っていることを知らない。",
+      "wrong_answer": "たかのりは、スマートウォッチのfitbitを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まさしは、たかのりがスマートウォッチのfitbitを使っていると思っているか。",
+      "correct_answer": "まさしは、たかのりがスマートウォッチのfitbitを使っていると思っている。",
+      "wrong_answer": "まさしは、たかのりがスマートウォッチのfitbitを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしおは、えいさくのスマホがiphoneなので、Apple Watchの方が好きだと思っているか。",
+      "correct_answer": "よしおは、えいさくのスマホがiphoneなので、Apple Watchの方が好きであることを知らない。",
+      "wrong_answer": "えいさくのスマホはiphoneなので、Apple Watchの方が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えいさくは、えいさくのスマホがiphoneなので、Apple Watchの方が好きだと思っているか。",
+      "correct_answer": "えいさくは、えいさくのスマホがiphoneなので、Apple Watchの方が好きであると思っている。",
+      "wrong_answer": "えいさくは、えいさくのスマホがiphoneなので、Apple Watchの方が好きであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えいさくは、何のダイヤルが戻ってくるのを見るのが好きだったか。",
+        "answer": "えいさくは、黒電話のダイヤルが戻ってくるのを見るのが好きだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まさしは、初めて何を送った時に未来に行った気持ちになったか。",
+        "answer": "まさしは、初めてメールを送った時に未来に行った気持ちになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "よしおが初めて買ったパソコンは、何か。",
+        "answer": "よしおが初めて買ったパソコンは、PC-8801MRである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかのりは、スマートウォッチの何を使っているか。",
+        "answer": "たかのりは、スマートウォッチのfitbitを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "たかのり",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "えいさくのスマホは何だから、Apple Watchの方が好きなのか。",
+        "answer": "えいさくのスマホはiphoneなので、Apple Watchの方が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "たかのり",
+        "まさし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えいさくは、何のダイヤルが戻ってくるのを見るのが好きだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まさしは、初めて何を送った時に未来に行った気持ちになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "よしおが初めて買ったパソコンは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "まさし",
+        "よしお"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかのりは、スマートウォッチの何を使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "たかのり",
+        "まさし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "えいさくのスマホは何だから、Apple Watchの方が好きなのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えいさく",
+        "たかのり",
+        "まさし"
+      ]
+    }
+  ]
+}

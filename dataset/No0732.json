@@ -1,0 +1,671 @@
+{
+  "id": 732,
+  "pattern": "3->5->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "はつね（女性）",
+    "なつみ（女性）",
+    "ようじ（男性）",
+    "あつよし（男性）",
+    "あつしげ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "あつよし",
+          "ようじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "あつよし",
+        "なつみ",
+        "はつね",
+        "ようじ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "はつね",
+          "ようじ"
+        ]
+      },
+      "members": [
+        "あつしげ",
+        "あつよし",
+        "なつみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "はつね",
+          "ようじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "あつよし",
+        "なつみ",
+        "はつね",
+        "ようじ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なつみ（女性）",
+      "text": "最近GYAO!観てないなー。誰か観てる？",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あつしげ（男性）",
+      "text": "え？GYAO！って何年も前にサービス終了したよ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なつみ（女性）",
+      "text": "え！そうなの？知らなかったー！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "はつね（女性）",
+      "text": "私が初めて無料動画観たのがGYAO！だったから、配信終了する時ちょっと泣いちゃった。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あつしげ（男性）",
+      "text": "そうなんだ。思い入れがあったんだな。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はつね（女性）",
+      "text": "うん、当時高校生でさ。あの時期、人間関係に悩んでてね。GYAO！観てる時は忘れて楽しめたよ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なつみ（女性）",
+      "text": "GYAO！に救われてたんだね。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "はつね（女性）",
+      "text": "そうだよ！しかし、ああやってドラマとか無料で観れたのはすごかったね！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あつしげ（男性）",
+      "text": "ただ、期間限定多くなかった？",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "なつみ（女性）",
+      "text": "そうそう！あと３日とか出たらすごい焦ってた！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あつしげ（男性）",
+      "text": "で、全部観切れなくて悔しい思いしたなー。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はつね（女性）",
+      "text": "私も！最終回だけ観れなかったのとかあったー。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なつみ（女性）",
+      "text": "それ、悔しいよね！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あつよし（男性）",
+      "text": "お、なんか悔しがってるけど、なんの話してるのー？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ようじ（男性）",
+      "text": "あつよし、ダメだよ人が話してるのに割り込んじゃ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なつみ（女性）",
+      "text": "え、いいよいいよ。今、昔観てた動画について話してたんだよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あつよし（男性）",
+      "text": "俺は、ニコニコ動画一択だったなー。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はつね（女性）",
+      "text": "私、ニコニコ動画観た事ないんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あつよし（男性）",
+      "text": "それはもったいないなあ。俺はコメントしまくりだったよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はつね（女性）",
+      "text": "コメント？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あつしげ（男性）",
+      "text": "ニコニコ動画は、自分のコメントを動画上に流せるんだよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なつみ（女性）",
+      "text": "あれ、私最初ビックリしたよ。え？誰？って感じだった。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ようじ（男性）",
+      "text": "みんなで同じ動画観てる感があるし、ツッコミとか共感できるから面白いんだよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あつよし（男性）",
+      "text": "きっと俺が流したコメントだな。なんてったって、３秒ごとにコメントしてたからな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あつしげ（男性）",
+      "text": "３秒でコメント流れてくからだな。手が疲れそー。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あつよし（男性）",
+      "text": "おう、終わった後、手が腱鞘炎みたくなったよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はつね（女性）",
+      "text": "あ、携帯の充電終わりそう。向こうで充電してくるね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ようじ（男性）",
+      "text": "俺はトイレ。行ってくるー。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あつしげ（男性）",
+      "text": "俺は、動画と言えばやっぱYouTubeだな。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なつみ（女性）",
+      "text": "そうだよねー。あの、気軽に観れるのがいいんだよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あつよし（男性）",
+      "text": "ショート観るなら俺もYouTubeだよ。見始めたら時間が溶けるけどな。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なつみ（女性）",
+      "text": "そうそう！え、もう２時間経ってるーなんてこと、よくある。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あつしげ（男性）",
+      "text": "実は俺、YouTubeに動画アップさせた事があるんだ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なつみ（女性）",
+      "text": "え！どんな動画なの？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あつしげ（男性）",
+      "text": "よくある開封動画だよ。みんなしてるからやってみたくてね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あつよし（男性）",
+      "text": "公開したって事だよな。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あつしげ（男性）",
+      "text": "いや、それがよ。ただアップしてみたかっただけだから非公開にしたつもりだったんだけど、公開の設定になってた。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "なつみ（女性）",
+      "text": "えー、再生回数どうだった？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あつしげ（男性）",
+      "text": "ん？６人。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あつよし（男性）",
+      "text": "おお。それは１ヶ月間でかな？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あつしげ（男性）",
+      "text": "いや、動画公開してたのは１年間だけど。なにか？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はつね（女性）",
+      "text": "携帯、充電器に置いてきたー。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ようじ（男性）",
+      "text": "戻ったよ。あれ、なんか空気が重いねえ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なつみ（女性）",
+      "text": "おかえり！まだ動画の話してるんだよ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ようじ（男性）",
+      "text": "まだしてたのか。じゃあHuluはみんな観てるか？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あつよし（男性）",
+      "text": "時々な。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "はつね（女性）",
+      "text": "私はお金かかるから契約してないよ。どお？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ようじ（男性）",
+      "text": "俺は海外ドラマも好きだからHuluで毎日観てるよ。あとはライブ。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あつしげ（男性）",
+      "text": "ライブが観れるのか？",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ようじ（男性）",
+      "text": "そうそう、お金はかかるけど、チケット取れなかったライブを家で観れるからな。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "なつみ（女性）",
+      "text": "それいいね！どうしてもチケット取れない時あるもんね！",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あつしげ（男性）",
+      "text": "でも、家でライブってちょっと寂しいよな。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ようじ（男性）",
+      "text": "寂しくないよ。ペンライトや推しのカラーバルーンやうちわを飾ってピザも用意しておく。",
+      "subtopic": "Hulu",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "あつよし（男性）",
+      "text": "ライブ会場行くよりも盛り上がりそうだな。",
+      "subtopic": "Hulu",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ようじは、はつねが初めて無料動画を観たのがGYAO！だったと思っているか。",
+      "correct_answer": "ようじは、はつねが初めて無料動画を観たのがGYAO！だったことを知らない。",
+      "wrong_answer": "はつねが初めて無料動画を観たのは、GYAO！だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あつよしは、はつねが初めて無料動画を観たのがGYAO！だったと思っているか。",
+      "correct_answer": "あつよしは、はつねが初めて無料動画を観たのがGYAO！だったことを知らない。",
+      "wrong_answer": "あつよしは、はつねが初めて無料動画を観たのがGYAO！だったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ようじは、はつねが人間関係に悩んでいた時期にGYAO！を観ていたと思っているか。",
+      "correct_answer": "ようじは、はつねが人間関係に悩んでいた時期にGYAO！を観ていたことを知らない。",
+      "wrong_answer": "はつねは、人間関係に悩んでいた時期にGYAO！を観ていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なつみは、はつねが人間関係に悩んでいた時期にGYAO！を観ていたと思っているか。",
+      "correct_answer": "なつみは、はつねが人間関係に悩んでいた時期にGYAO！を観ていたと思っている。",
+      "wrong_answer": "なつみは、はつねが人間関係に悩んでいた時期にGYAO！を観ていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ようじは、はつねが期間限定のせいで動画の最終回だけ観れなかったことがあったと思っているか。",
+      "correct_answer": "ようじは、はつねが期間限定のせいで動画の最終回だけ観れなかったことがあったということを知らない。",
+      "wrong_answer": "はつねは、期間限定のせいで動画の最終回だけ観れなかったことがあった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はつねは、はつねが期間限定のせいで動画の最終回だけ観れなかったことがあったと思っているか。",
+      "correct_answer": "はつねは、はつねが期間限定のせいで動画の最終回だけ観れなかったことがあったというと思っている。",
+      "wrong_answer": "はつねは、はつねが期間限定のせいで動画の最終回だけ観れなかったことがあったということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ようじは、あつしげがYouTubeに動画をアップさせたことがあると思っているか。",
+      "correct_answer": "ようじは、あつしげがYouTubeに動画をアップさせたことがあるのを知らない。",
+      "wrong_answer": "あつしげは、YouTubeに動画をアップさせたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "あつしげは、あつしげがYouTubeに動画をアップさせたことがあると思っているか。",
+      "correct_answer": "あつしげは、あつしげがYouTubeに動画をアップさせたことがあると思っている。",
+      "wrong_answer": "あつしげは、あつしげがYouTubeに動画をアップさせたことがあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ようじは、あつしげが公開したYouTube動画の再生回数が1年間で6人だったと思っているか。",
+      "correct_answer": "ようじは、あつしげが公開したYouTube動画の再生回数が1年間で6人だったことを知らない。",
+      "wrong_answer": "あつしげが公開したYouTube動画の再生回数は、1年間で6人だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はつねは、あつしげが公開したYouTube動画の再生回数が1年間で6人だったと思っているか。",
+      "correct_answer": "はつねは、あつしげが公開したYouTube動画の再生回数が1年間で6人だったことを知らない。",
+      "wrong_answer": "はつねは、あつしげが公開したYouTube動画の再生回数が1年間で6人だったと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "はつねが初めて無料動画を観たのは、どの動画サービスだったか。",
+        "answer": "はつねが初めて無料動画を観たのは、GYAO！だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はつねは、何に悩んでいた時期にGYAO！を観ていたか。",
+        "answer": "はつねは、人間関係に悩んでいた時期にGYAO！を観ていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はつねは、何のせいで動画の最終回だけ観れなかったことがあったのか。",
+        "answer": "はつねは、期間限定のせいで動画の最終回だけ観れなかったことがあった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あつしげが動画をアップさせたことがあるのは、どの動画サービスか。",
+        "answer": "あつしげは、YouTubeに動画をアップさせたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "あつよし",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あつしげが公開したYouTube動画の再生回数は、どのくらいの期間で6人だったのか。",
+        "answer": "あつしげが公開したYouTube動画の再生回数は、1年間で6人だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "あつよし",
+        "なつみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "はつねが初めて無料動画を観たのは、どの動画サービスだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はつねは、何に悩んでいた時期にGYAO！を観ていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はつねは、何のせいで動画の最終回だけ観れなかったことがあったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "なつみ",
+        "はつね"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あつしげが動画をアップさせたことがあるのは、どの動画サービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "あつよし",
+        "なつみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あつしげが公開したYouTube動画の再生回数は、どのくらいの期間で6人だったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "あつよし",
+        "なつみ"
+      ]
+    }
+  ]
+}

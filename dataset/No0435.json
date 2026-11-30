@@ -1,0 +1,693 @@
+{
+  "id": 435,
+  "pattern": "3->4->2->4",
+  "topic": "株と経済",
+  "subtopics": [
+    "外国為替、FX",
+    "株式",
+    "経済、景気",
+    "資産運用、投資信託、NISA"
+  ],
+  "character_count": 5,
+  "characters": [
+    "るい（女性）",
+    "つぐみ（女性）",
+    "みつあき（男性）",
+    "たかつぐ（男性）",
+    "くにひこ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "くにひこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くにひこ",
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "みつあき",
+          "るい"
+        ]
+      },
+      "members": [
+        "くにひこ",
+        "つぐみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "たかつぐ",
+          "みつあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くにひこ",
+        "たかつぐ",
+        "つぐみ",
+        "みつあき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "つぐみ（女性）",
+      "text": "最近さ、買い物行くたびに物価上がってると思わない？",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みつあき（男性）",
+      "text": "思う思う。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "るい（女性）",
+      "text": "私なんてスーパーのお惣菜の値段見てのけぞったよ。手抜きしようと思ったのに結局自炊した。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "つぐみ（女性）",
+      "text": "私も。昨日なんてカゴ持ってレジ行ったら、いままでの感覚より1000円くらい高くてさ。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "みつあき（男性）",
+      "text": "それある。ビールとつまみ2、3個しか入れてないのに2、3千円したり。何年か前に立ち飲み行ったときくらいの値段でビビる。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "つぐみ（女性）",
+      "text": "ニュースでも景気とか物価の話よく出るけども、実際のところどう？ふたりは。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "るい（女性）",
+      "text": "でも景気いいのか悪いのか、正直よくわからない。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "みつあき（男性）",
+      "text": "数字では回復って言われてるみたいだけどね。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "るい（女性）",
+      "text": "体感は全然だよ。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "みつあき（男性）",
+      "text": "給料が一緒だと余計に感じるな。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "るい（女性）",
+      "text": "ため息出るよねぇ。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "つぐみ（女性）",
+      "text": "来月、夏のボーナスだけど、そっちも望み薄かなぁ。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みつあき（男性）",
+      "text": "だとしたら、俺、カードの引き落としがやばいかも。",
+      "subtopic": "経済、景気",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "くにひこ（男性）",
+      "text": "なんのため息？みんなして。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "つぐみ（女性）",
+      "text": "物価の話してた。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みつあき（男性）",
+      "text": "地味にきつい。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "くにひこ（男性）",
+      "text": "そういう時こそ投資って言う人いるよね。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "つぐみ（女性）",
+      "text": "株とか？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くにひこ（男性）",
+      "text": "うん。やってる？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "みつあき（男性）",
+      "text": "実は去年ちょっとだけ買った。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "るい（女性）",
+      "text": "え、ほんと？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "みつあき（男性）",
+      "text": "最初めちゃくちゃ緊張した。ボタン押す間際になっても、これでお金減ったらどうしようってしばらく画面見てたもん。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "つぐみ（女性）",
+      "text": "気持ちわかる。くにひこはやってる？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "くにひこ（男性）",
+      "text": "うん。大学のときからやってるよ。最初はみんなそんな感じだよね。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "るい（女性）",
+      "text": "なんかかっこよくて悔しい。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くにひこ（男性）",
+      "text": "なんだよそれ。で、みつあきは結局どうなった？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みつあき（男性）",
+      "text": "一度下がって冷や汗かいたけど、今はプラスになってる。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "るい（女性）",
+      "text": "羨ましすぎる！今度どの銘柄買ったか教えて！",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "くにひこ（男性）",
+      "text": "駄目だよ。そういうのは自己責任なんだから。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "るい（女性）",
+      "text": "あれ？部長がこっち見てる。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "みつあき（男性）",
+      "text": "なんか呼んでるんじゃない？俺かな？",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "るい（女性）",
+      "text": "私かも？ちょっと行ってくる。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みつあき（男性）",
+      "text": "うん。俺かもだから一緒行く。",
+      "subtopic": "株式",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くにひこ（男性）",
+      "text": "あとでねー。つぐみは投資は？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "つぐみ（女性）",
+      "text": "うーん。興味はある。でも株はちょっと怖いんだよなぁ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "くにひこ（男性）",
+      "text": "じゃあNISAとか投資信託は？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "つぐみ（女性）",
+      "text": "それよく聞くよね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "くにひこ（男性）",
+      "text": "少しずつ積み立てるやつだから、長期的に考えたら株より安心なんじゃない？",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "つぐみ（女性）",
+      "text": "らしいよねぇ。昨日大学の同期とzoomしたんだけど、その子もNISAやってるって言ってた。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにひこ（男性）",
+      "text": "俺たちみたいに30代はほとんどやってる気がする。俺の周りだけかもだけど。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "つぐみ（女性）",
+      "text": "やっぱり？Xとか見てても、その辺の界隈は盛り上がってるもんね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くにひこ（男性）",
+      "text": "うん。俺もやってるけど、毎月自動で引き落とされるから気づいたら貯金みたいに増えてる感じだよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "つぐみ（女性）",
+      "text": "それ聞くとちょっと興味出てきた。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くにひこ（男性）",
+      "text": "まぁ余裕資金でやるのが基本だと思うけど、ただ貯金するよりは断然いいと思う。長期的にって意味だけどね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "つぐみ（女性）",
+      "text": "私がやり始めたら、毎日見ては一喜一憂しちゃう気がする。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "みつあき（男性）",
+      "text": "ごめん、戻ってきた。結局俺じゃなくてるいに用事だった。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たかつぐ（男性）",
+      "text": "ついでに俺もついてきちゃったけど、俺いても大丈夫な話？",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "つぐみ（女性）",
+      "text": "全然大丈夫。いまくにひことNISAの話してた。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかつぐ（男性）",
+      "text": "資産運用ね。みんないろいろやってるよな。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みつあき（男性）",
+      "text": "そういうたかつぐはどうなの？",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たかつぐ（男性）",
+      "text": "俺じゃないけど、同期のやつがFXやってるってタバコ部屋で言ってたよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "つぐみ（女性）",
+      "text": "FXってなんか怖いってイメージあるんだけど。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "みつあき（男性）",
+      "text": "初心者には難しそうだよな。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "たかつぐ（男性）",
+      "text": "そのときの話だと、夜中にレート見て寝れなくなるときあるって。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "つぐみ（女性）",
+      "text": "やっぱそうなるよね。私、絶対そのタイプ。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "くにひこ（男性）",
+      "text": "精神的にきついよな、そうなると。俺、株で2、3回大暴落経験してるからすげぇ身にしみて分かる。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "たかつぐ（男性）",
+      "text": "スマホの通知が鳴るたびにドキッとするらしいよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "みつあき（男性）",
+      "text": "俺、無理だぁ。話聞くだけでお腹いっぱいって感じ。",
+      "subtopic": "外国為替、FX",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかつぐは、るいがスーパーのお惣菜が高すぎて自炊をしたと思っているか。",
+      "correct_answer": "たかつぐは、るいがスーパーのお惣菜が高すぎて自炊をしたことを知らない。",
+      "wrong_answer": "るいは、スーパーのお惣菜が高すぎて自炊をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "くにひこは、るいがスーパーのお惣菜が高すぎて自炊をしたと思っているか。",
+      "correct_answer": "くにひこは、るいがスーパーのお惣菜が高すぎて自炊をしたことを知らない。",
+      "wrong_answer": "くにひこは、るいがスーパーのお惣菜が高すぎて自炊をしたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかつぐは、みつあきが去年、株を少しだけ買ったと思っているか。",
+      "correct_answer": "たかつぐは、みつあきが去年、株を少しだけ買ったことを知らない。",
+      "wrong_answer": "みつあきは去年、株を少しだけ買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "くにひこは、みつあきが去年、株を少しだけ買ったと思っているか。",
+      "correct_answer": "くにひこは、みつあきが去年、株を少しだけ買ったと思っている。",
+      "wrong_answer": "くにひこは、みつあきが去年、株を少しだけ買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "るいは、つぐみが昨日、大学の同期とzoomで話したと思っているか。",
+      "correct_answer": "るいは、つぐみが昨日、大学の同期とzoomで話したことを知らない。",
+      "wrong_answer": "つぐみは昨日、大学の同期とzoomで話した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たかつぐは、つぐみが昨日、大学の同期とzoomで話したと思っているか。",
+      "correct_answer": "たかつぐは、つぐみが昨日、大学の同期とzoomで話したことを知らない。",
+      "wrong_answer": "たかつぐは、つぐみが昨日、大学の同期とzoomで話したと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "るいは、くにひこが貯金するよりNISAのほうがいいと考えていると思っているか。",
+      "correct_answer": "るいは、くにひこが貯金するよりNISAのほうがいいと思っていることを知らない。",
+      "wrong_answer": "くにひこは、貯金するよりNISAのほうがいいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みつあきは、くにひこが貯金するよりNISAのほうがいいと考えていると思っているか。",
+      "correct_answer": "みつあきは、くにひこが貯金するよりNISAのほうがいいと思っていることを知らない。",
+      "wrong_answer": "みつあきは、くにひこが貯金するよりNISAのほうがいいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "るいは、たかつぐがタバコ部屋で、同期がFXをしていることを聞いたと思っているか。",
+      "correct_answer": "るいは、たかつぐがタバコ部屋で、同期がFXをしていることを聞いたことを知らない。",
+      "wrong_answer": "たかつぐはタバコ部屋で、同期がFXをしていることを聞いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たかつぐは、たかつぐがタバコ部屋で、同期がFXをしていることを聞いたと思っているか。",
+      "correct_answer": "たかつぐは、たかつぐがタバコ部屋で、同期がFXをしていることを聞いたと思っている。",
+      "wrong_answer": "たかつぐは、たかつぐがタバコ部屋で、同期がFXをしていることを聞いたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "るいは、スーパーの何が高すぎて自炊をしたか。",
+        "answer": "るいは、スーパーのお惣菜が高すぎて自炊をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "みつあきはいつ、株を少しだけ買ったか。",
+        "answer": "みつあきは去年、株を少しだけ買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "つぐみは昨日、大学の誰とzoomで話したか。",
+        "answer": "つぐみは昨日、大学の同期とzoomで話した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "くにひこは、何するよりNISAのほうがいいと思っているか。",
+        "answer": "くにひこは、貯金するよりNISAのほうがいいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たかつぐはどこで、同期がFXをしていることを聞いたか。",
+        "answer": "たかつぐはタバコ部屋で、同期がFXをしていることを聞いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "たかつぐ",
+        "つぐみ",
+        "みつあき"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "るいは、スーパーの何が高すぎて自炊をしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "みつあきはいつ、株を少しだけ買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ",
+        "みつあき",
+        "るい"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "つぐみは昨日、大学の誰とzoomで話したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "くにひこは、何するよりNISAのほうがいいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たかつぐはどこで、同期がFXをしていることを聞いたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "たかつぐ",
+        "つぐみ",
+        "みつあき"
+      ]
+    }
+  ]
+}

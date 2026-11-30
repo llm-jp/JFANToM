@@ -1,0 +1,623 @@
+{
+  "id": 328,
+  "pattern": "3->4",
+  "topic": "プログラミング",
+  "subtopics": [
+    "C言語関連",
+    "HTML、CSS",
+    "Java",
+    "JavaScript",
+    "PHP",
+    "Ruby",
+    "Visual Basic"
+  ],
+  "character_count": 4,
+  "characters": [
+    "あきの（女性）",
+    "こうめ（女性）",
+    "ここあ（女性）",
+    "えつこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "えつこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきの",
+        "えつこ",
+        "こうめ",
+        "ここあ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきの（女性）",
+      "text": "最近、プログラミングを学ぼうと思ってJavaの勉強を始めたんだ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "こうめ（女性）",
+      "text": "名前は聞いたことある！本格的なシステムとかでよく使われるやつだよね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ここあ（女性）",
+      "text": "難しそうなイメージだけど、あきのが選ぶなんて意外かも。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきの（女性）",
+      "text": "基礎をしっかり固めるのに良いって聞いたから、挑戦してみようと思って。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "こうめ（女性）",
+      "text": "実際にやってみてどう？やっぱりルールとか厳しいのかな。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ここあ（女性）",
+      "text": "英語の文章みたいに、カチッとした書き方をしなきゃいけないんだよね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきの（女性）",
+      "text": "そうなの。でもその分、書き間違いがあるとすぐに教えてくれるから安心だよ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "こうめ（女性）",
+      "text": "厳しい先生みたいだね！どんなものが作れるようになるの？",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ここあ（女性）",
+      "text": "スマホのアプリとか、お仕事で使う大きなシステムとかが得意なんだっけ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきの（女性）",
+      "text": "正解！一度覚えればいろんな場所で使える、頼もしい言語なんだって。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "こうめ（女性）",
+      "text": "オブジェクト指向とかいう、部品を組み立てる考え方が難しいって聞いたよ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ここあ（女性）",
+      "text": "料理のレシピを先に作っておいて、それを使ってたくさん料理を作る感じかな。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきの（女性）",
+      "text": "二人とも詳しいね。最初はパズルみたいで、慣れるまで時間がかかりそう。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "こうめ（女性）",
+      "text": "でも、自分で書いたコードが思い通りに動いたら感動しそうじゃない？",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ここあ（女性）",
+      "text": "分かる！エラーが消えた瞬間のスッキリ感はすごそうだよね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あきの（女性）",
+      "text": "まさにそれ。昨日は画面に、こんにちはって出すだけで1時間悩んだよ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "こうめ（女性）",
+      "text": "その1時間が大事なんだよ。着実にレベルアップしてる証拠だね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ここあ（女性）",
+      "text": "私も隣で一緒に勉強しようかな。一人よりは心強いでしょ？",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきの（女性）",
+      "text": "嬉しい！ぜひお願い。みんなで教え合いながら進められたら最高。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "こうめ（女性）",
+      "text": "プログラミング女子会だね。可愛いノートとか揃えちゃおうかな。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ここあ（女性）",
+      "text": "形から入るのも大事だよね。モチベーションが上がるし。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "あきの（女性）",
+      "text": "これで挫折せずに続けられそうな気がしてきたわ。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "こうめ（女性）",
+      "text": "分からないところがあったら、みんなで知恵を出し合えばいいし。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ここあ（女性）",
+      "text": "ネットで調べればヒントもたくさん出てくる時代だしね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あきの（女性）",
+      "text": "よし、まずは明日までに最初の章を終わらせるのを目標にするね。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "こうめ（女性）",
+      "text": "応援してるよ！私も明日、本屋さんで入門書を見てみる。",
+      "subtopic": "Java",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えつこ（女性）",
+      "text": "こんにちは。なんだか楽しそうなお話してるわね。もしかしてプログラミングのこと？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきの（女性）",
+      "text": "えつこさん！そうです、Javaの勉強会をしようって話してたんです。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "こうめ（女性）",
+      "text": "えつこさんはお仕事でもパソコンのコードを書いたりするんですよね？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ここあ（女性）",
+      "text": "以前、ホームページに動きをつける方法を教えてくれましたよね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えつこ（女性）",
+      "text": "ええ。私はJavaScriptっていう言葉をよく使っているわ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "あきの（女性）",
+      "text": "それ、Javaと名前が似てるから同じものだと思ってました！",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "こうめ（女性）",
+      "text": "違うものなの？お姉さんと妹みたいな関係とかじゃなくて？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ここあ（女性）",
+      "text": "全然別物だって聞いたことがあるよ。役割も違うのよね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "えつこ（女性）",
+      "text": "そうなの。JavaScriptは、ネットの画面をキラキラさせたり動かしたりするのが得意。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきの（女性）",
+      "text": "画像がスライドしたり、ボタンの色が変わったりするあれですね！",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "こうめ（女性）",
+      "text": "華やかな感じがして楽しそう。Javaよりも親しみやすいのかな。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ここあ（女性）",
+      "text": "特別な準備がなくても、ブラウザがあればすぐに試せるのがいいよね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えつこ（女性）",
+      "text": "その手軽さが魅力なの。書いた結果がすぐ目に見えるから楽しいわよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あきの（女性）",
+      "text": "私も最初はそっちから入ればよかったかな。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "こうめ（女性）",
+      "text": "でも、Javaで基礎を学んでおけば、JavaScriptも理解しやすいんじゃない？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ここあ（女性）",
+      "text": "確かに、土台がしっかりしている方が応用も効きそうだよね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えつこ（女性）",
+      "text": "二つのいいとこ取りをすれば、自分だけのサイトが作れるようになるわ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あきの（女性）",
+      "text": "えつこさん、今度簡単な動きのつけ方を教えてもらえませんか？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "こうめ（女性）",
+      "text": "私も！クリックしたら文字が飛び出すような遊び心がほしいです。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ここあ（女性）",
+      "text": "自分のアイデアが形になるのって、一番の楽しみだよね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えつこ（女性）",
+      "text": "もちろん。まずは短い文から始めてみましょう。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あきの（女性）",
+      "text": "魔法使いの修行みたいでワクワクしますね！",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "こうめ（女性）",
+      "text": "難しい用語を覚えるより、まずは動かして遊んでみるのが近道かも。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ここあ（女性）",
+      "text": "プログラミングへのハードルが、えつこさんのおかげで低くなったよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "えつこ（女性）",
+      "text": "失敗してもパソコンが壊れるわけじゃないし、どんどん試してみて。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "あきの（女性）",
+      "text": "はい！みんなで楽しみながら、プログラミングをマスターしましょう！",
+      "subtopic": "JavaScript",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "えつこは、あきのが最近、Javaの勉強を始めたと思っているか。",
+      "correct_answer": "えつこは、あきのが最近、Javaの勉強を始めたことを知らない。",
+      "wrong_answer": "あきのは最近、Javaの勉強を始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ここあは、あきのが最近、Javaの勉強を始めたと思っているか。",
+      "correct_answer": "ここあは、あきのが最近、Javaの勉強を始めたと思っている。",
+      "wrong_answer": "ここあは、あきのが最近、Javaの勉強を始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "えつこは、あきのがJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えたと思っているか。",
+      "correct_answer": "えつこは、あきのがJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えたことを知らない。",
+      "wrong_answer": "あきのはJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきのは、あきのがJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えたと思っているか。",
+      "correct_answer": "あきのは、あきのがJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えたと思っている。",
+      "wrong_answer": "あきのは、あきのがJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "えつこは、あきのがJavaが最初はパズルみたいで、慣れるまで時間がかかりそうだと考えていると思っているか。",
+      "correct_answer": "えつこは、あきのがJavaがパズルみたいで、慣れるまで時間がかかりそうだと考えていることを知らない。",
+      "wrong_answer": "あきのはJavaがパズルみたいで、慣れるまで時間がかかりそうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "あきのは、あきのがJavaが最初はパズルみたいで、慣れるまで時間がかかりそうだと考えていると思っているか。",
+      "correct_answer": "あきのは、あきのがJavaがパズルみたいで、慣れるまで時間がかかりそうだと考えていると思っている。",
+      "wrong_answer": "あきのは、あきのがJavaがパズルみたいで、慣れるまで時間がかかりそうだと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "えつこは、あきのが昨日画面に、こんにちはと出すだけで1時間悩んだと思っているか。",
+      "correct_answer": "えつこは、あきのが昨日画面に、こんにちはと出すだけで1時間悩んだことを知らない。",
+      "wrong_answer": "あきのは昨日画面に、こんにちはと出すだけで1時間悩んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ここあは、あきのが昨日画面に、こんにちはと出すだけで1時間悩んだと思っているか。",
+      "correct_answer": "ここあは、あきのが昨日画面に、こんにちはと出すだけで1時間悩んだと思っている。",
+      "wrong_answer": "ここあは、あきのが昨日画面に、こんにちはと出すだけで1時間悩んだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "えつこは、あきのが明日までに最初の章を終わらせるのを目標にしたと思っているか。",
+      "correct_answer": "えつこは、あきのが明日までに最初の章を終わらせるのを目標にしたことを知らない。",
+      "wrong_answer": "あきのは明日までに最初の章を終わらせるのを目標にした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "こうめは、あきのが明日までに最初の章を終わらせるのを目標にしたと思っているか。",
+      "correct_answer": "こうめは、あきのが明日までに最初の章を終わらせるのを目標にしたと思っている。",
+      "wrong_answer": "こうめは、あきのが明日までに最初の章を終わらせるのを目標にしたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきのは最近、何の言語の勉強を始めたか。",
+        "answer": "あきのは最近、Javaの勉強を始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきのはJavaが何に良いと聞いたから、挑戦してみようと考えたか。",
+        "answer": "あきのはJavaが基礎をしっかり固めるのに良いと聞いたから、挑戦してみようと考えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきのはJavaがパズルみたいで、どうだと考えているか。",
+        "answer": "あきのはJavaがパズルみたいで、慣れるまで時間がかかりそうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "あきのは昨日画面に、こんにちはと出すだけで何時間悩んだか。",
+        "answer": "あきのは昨日画面に、こんにちはと出すだけで1時間悩んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "あきのは明日までにどこの章を終わらせるのを目標にしたか。",
+        "answer": "あきのは明日までに最初の章を終わらせるのを目標にした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきのは最近、何の言語の勉強を始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきのはJavaが何に良いと聞いたから、挑戦してみようと考えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきのはJavaがパズルみたいで、どうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "あきのは昨日画面に、こんにちはと出すだけで何時間悩んだか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "あきのは明日までにどこの章を終わらせるのを目標にしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきの",
+        "こうめ",
+        "ここあ"
+      ]
+    }
+  ]
+}

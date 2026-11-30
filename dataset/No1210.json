@@ -1,0 +1,644 @@
+{
+  "id": 1210,
+  "pattern": "3->4->5->4",
+  "topic": "オークション、フリマサービス",
+  "subtopics": [
+    "Fril",
+    "メルカリ",
+    "モバオク",
+    "楽天オークション"
+  ],
+  "character_count": 5,
+  "characters": [
+    "えつこ（女性）",
+    "けいし（男性）",
+    "やたろう（男性）",
+    "ひろふみ（男性）",
+    "ひでみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えつこ",
+        "けいし",
+        "ひろふみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひでみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "やたろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ",
+        "やたろう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいし"
+        ]
+      },
+      "members": [
+        "えつこ",
+        "ひでみ",
+        "ひろふみ",
+        "やたろう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "えつこ（女性）",
+      "text": "最近モバオク始めたんだ！",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "けいし（男性）",
+      "text": "そうなの？何目的で？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "えつこ（女性）",
+      "text": "いらないぬいぐるみを売ろうと思って始めたんだ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "けいし（男性）",
+      "text": "そうなんだ。もう売れたの？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えつこ（女性）",
+      "text": "それがなかなか売れないんだよね。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろふみ（男性）",
+      "text": "僕もやってるけど、開始価格が高いんじゃない？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "えつこ（女性）",
+      "text": "そうなのかな。ひろふみは何か売ったことある？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろふみ（男性）",
+      "text": "僕モバオクだと、いつもトレカを売ってるよ！",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えつこ（女性）",
+      "text": "そうなんだ、売れるの？",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろふみ（男性）",
+      "text": "結構高値で売れるよ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "けいし（男性）",
+      "text": "すごいね、うらやましいよ。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひろふみ（男性）",
+      "text": "なかなか大変だけどね。",
+      "subtopic": "モバオク",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひでみ（女性）",
+      "text": "お腹痛くて遅くなっちゃった。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えつこ（女性）",
+      "text": "やあ。今モバオクの話してたよ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひでみ（女性）",
+      "text": "モバオクはしてないけど、Frilならしてるよ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうなんだ！何か売ったことある？",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひでみ（女性）",
+      "text": "古着とか売ってるよ！",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "けいし（男性）",
+      "text": "すごいね。売れるの？",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひでみ（女性）",
+      "text": "物によるね。アウターとかはよく売れるかな。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうなんだ、売れるのいいね。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひでみ（女性）",
+      "text": "後、欲しいものあったら買ったりもするよ。",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けいし（男性）",
+      "text": "どんなの買ったことある？",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひでみ（女性）",
+      "text": "ゲームとかよく買ってるよ！",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "えつこ（女性）",
+      "text": "それって結構安くなるの？",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひでみ（女性）",
+      "text": "すごい安く買えるよ！",
+      "subtopic": "Fril",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "やたろう（男性）",
+      "text": "実家の手伝いしてたら遅れたよ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えつこ（女性）",
+      "text": "やほ。今フリマアプリの話してた。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "やたろう（男性）",
+      "text": "いいね。楽天オークションならよく使うよ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けいし（男性）",
+      "text": "やったことないや。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "やたろう（男性）",
+      "text": "結構いいよ。売り買いどっちもする。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひでみ（女性）",
+      "text": "最近何買った？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "やたろう（男性）",
+      "text": "ペットグッズかな。安くて。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひろふみ（男性）",
+      "text": "やたろうってペット飼ってたっけ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やたろう（男性）",
+      "text": "犬飼ってるよ！",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうなんだ、知らなかったよ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ひでみ（女性）",
+      "text": "私も飼ってるんだ。奇遇だね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やたろう（男性）",
+      "text": "犬ってほんとに癒されるよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "けいし（男性）",
+      "text": "僕も家の手伝いしないといけないから、そろそろ行くね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えつこ（女性）",
+      "text": "気をつけてね！",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "やたろう（男性）",
+      "text": "他のフリマアプリしてる人いる？",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひろふみ（男性）",
+      "text": "僕メルカリもやってるよ！",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "やたろう（男性）",
+      "text": "有名だよね。何か売った？",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひろふみ（男性）",
+      "text": "ヘッドフォン売ったよ。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "やたろう（男性）",
+      "text": "そうなんだ、高く売れた？",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひろふみ（男性）",
+      "text": "思ったより高く売れて嬉しかったよ。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ひでみ（女性）",
+      "text": "いいなー、私もいまヘッドフォン欲しいんだよね。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひろふみ（男性）",
+      "text": "譲ってあげればよかったね。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひでみ（女性）",
+      "text": "いいやつ使ってたよね、確か。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひろふみ（男性）",
+      "text": "そうだよ、いいの見つかるといいね。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひでみ（女性）",
+      "text": "頑張って探してみる。",
+      "subtopic": "メルカリ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "やたろうは、えつこがモバオクでぬいぐるみを売ろうと思ったが売れていないと思っているか。",
+      "correct_answer": "やたろうは、えつこがモバオクでぬいぐるみを売ろうと思ったが売れていないことを知らない。",
+      "wrong_answer": "えつこはモバオクでぬいぐるみを売ろうと思ったが売れない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひでみは、えつこがモバオクでぬいぐるみを売ろうと思ったが売れていないと思っているか。",
+      "correct_answer": "ひでみは、えつこがモバオクでぬいぐるみを売ろうと思ったが売れていないことを知らない。",
+      "wrong_answer": "ひでみは、えつこがモバオクでぬいぐるみを売ろうと思ったが売れていないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "やたろうは、ひろふみがモバオクではいつもトレーディングカードを売っていると思っているか。",
+      "correct_answer": "やたろうは、ひろふみがモバオクではいつもトレーディングカードを売っていることを知らない。",
+      "wrong_answer": "ひろふみは、モバオクではいつもトレーディングカードを売っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひでみは、ひろふみがモバオクではいつもトレーディングカードを売っていると思っているか。",
+      "correct_answer": "ひでみは、ひろふみがモバオクではいつもトレーディングカードを売っていることを知らない。",
+      "wrong_answer": "ひでみは、ひろふみがモバオクではいつもトレーディングカードを売っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "やたろうは、ひでみがフリルで、アウターがよく売れると思っているか。",
+      "correct_answer": "やたろうは、ひでみがフリルで、アウターがよく売れることを知らない。",
+      "wrong_answer": "ひでみはフリルで、アウターがよく売れる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろふみは、ひでみがフリルで、アウターがよく売れると思っているか。",
+      "correct_answer": "ひろふみは、ひでみがフリルで、アウターがよく売れると思っている。",
+      "wrong_answer": "ひろふみは、ひでみがフリルで、アウターがよく売れることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "やたろうは、ひでみがフリルでゲームをよく買っていると思っているか。",
+      "correct_answer": "やたろうは、ひでみがフリルでゲームをよく買っていることを知らない。",
+      "wrong_answer": "ひでみはフリルで、ゲームをよく買っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "けいしは、ひでみがフリルでゲームをよく買っていると思っているか。",
+      "correct_answer": "けいしは、ひでみがフリルでゲームをよく買っていると思っている。",
+      "wrong_answer": "けいしは、ひでみがフリルでゲームをよく買っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいしは、ひろふみがメルカリでヘッドフォンを売ったと思っているか。",
+      "correct_answer": "けいしは、ひろふみがメルカリでヘッドフォンを売ったことを知らない。",
+      "wrong_answer": "ひろふみはメルカリでヘッドフォンを売った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひでみは、ひろふみがメルカリでヘッドフォンを売ったと思っているか。",
+      "correct_answer": "ひでみは、ひろふみがメルカリでヘッドフォンを売ったと思っている。",
+      "wrong_answer": "ひでみは、ひろふみがメルカリでヘッドフォンを売ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "えつこはモバオクで何を売ろうと思ったが売れないか。",
+        "answer": "えつこはモバオクでぬいぐるみを売ろうと思ったが売れない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろふみは、どのサイトではいつもトレーディングカードを売っているか。",
+        "answer": "ひろふみは、モバオクではいつもトレーディングカードを売っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひでみはフリルで、何がよく売れるか。",
+        "answer": "ひでみはフリルで、アウターがよく売れる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひでみはどこで、ゲームをよく買っているか。",
+        "answer": "ひでみはフリルで、ゲームをよく買っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひろふみはどのサイトでヘッドフォンを売ったか。",
+        "answer": "ひろふみはメルカリでヘッドフォンを売った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "ひでみ",
+        "ひろふみ",
+        "やたろう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "えつこはモバオクで何を売ろうと思ったが売れないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろふみは、どのサイトではいつもトレーディングカードを売っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひでみはフリルで、何がよく売れるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひでみはどこで、ゲームをよく買っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "けいし",
+        "ひでみ",
+        "ひろふみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひろふみはどのサイトでヘッドフォンを売ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えつこ",
+        "ひでみ",
+        "ひろふみ",
+        "やたろう"
+      ]
+    }
+  ]
+}

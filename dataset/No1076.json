@@ -1,0 +1,643 @@
+{
+  "id": 1076,
+  "pattern": "2->3->2->4",
+  "topic": "恋愛相談、人間関係の悩み",
+  "subtopics": [
+    "ご近所の悩み",
+    "友人関係の悩み",
+    "学校の悩み",
+    "家族関係の悩み",
+    "恋愛相談",
+    "職場の悩み"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ひでよし（男性）",
+    "むねひろ（男性）",
+    "かずひこ（男性）",
+    "みのる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みのる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずひこ",
+        "みのる",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "みのる"
+        ]
+      },
+      "members": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ひでよし",
+          "みのる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずひこ",
+        "ひでよし",
+        "みのる",
+        "むねひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずひこ（男性）",
+      "text": "なんかさ、向かいの家にすげー家族が越してきたんだ。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "むねひろ（男性）",
+      "text": "すごいってなにが？",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずひこ（男性）",
+      "text": "イヌが六匹いる。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "むねひろ（男性）",
+      "text": "数えたの？",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かずひこ（男性）",
+      "text": "まーな。全部チワワで、鳴き声がめちゃくちゃうるせー！",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "むねひろ（男性）",
+      "text": "うわっ。かずひこの家って、閑静な住宅街にあるよね。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずひこ（男性）",
+      "text": "そう。静かで生活しやすかったけど、もうムリだ。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "むねひろ（男性）",
+      "text": "ほかの住民からの苦情とかはないの？",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずひこ（男性）",
+      "text": "あるよ。近所の人と挨拶する度その話になる。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "むねひろ（男性）",
+      "text": "だれか注意してくれる人とかいないんだ？",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずひこ（男性）",
+      "text": "いないね。うるさくて窓も開けらんねーよ。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "むねひろ（男性）",
+      "text": "それは辛いね。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずひこ（男性）",
+      "text": "だろ？無駄吠えしないようにしつけてほしーよ。",
+      "subtopic": "ご近所の悩み",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "みのる（男性）",
+      "text": "あれー！険しい顔してどうしたの？",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "むねひろ（男性）",
+      "text": "みのる！なんか、かずひこの家が大変みたい。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かずひこ（男性）",
+      "text": "俺はいいんだよ。それより、みのるも元気ねーな！",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "みのる（男性）",
+      "text": "んー。なんかさ、年賀状どうしようかと思って。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずひこ（男性）",
+      "text": "出すか出さないか？",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "みのる（男性）",
+      "text": "そう。それほど親しくもない友達に出すのをやめたいんだよ。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "むねひろ（男性）",
+      "text": "僕は二年前に年賀状じまいをしたよ。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "みのる（男性）",
+      "text": "えっ、親しい友人も含めて、誰にも出さないの？",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "むねひろ（男性）",
+      "text": "そうだよ。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずひこ（男性）",
+      "text": "ってか、親しくない友達って、もう友達じゃねーだろ。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "むねひろ（男性）",
+      "text": "だね。年賀状も出さずに、関係を断ち切ってもよさそう。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かずひこ（男性）",
+      "text": "俺もそう思う。",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みのる（男性）",
+      "text": "そっか、ありがとう！年賀状の注文キャンセルしてくる！",
+      "subtopic": "友人関係の悩み",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずひこ（男性）",
+      "text": "おー！がんばれ！",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "むねひろ（男性）",
+      "text": "みのるは行動が早いね！",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずひこ（男性）",
+      "text": "むねひろんとこの、過保護な母親はどうだ？",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "むねひろ（男性）",
+      "text": "相変わらずだよ。いまさらだけど、家を出ようと思ってる。",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かずひこ（男性）",
+      "text": "あのかーちゃんが許すとは思えねーけど。",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "むねひろ（男性）",
+      "text": "許されなくてもいいんだ。もう、新居は決めてあるからね。",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずひこ（男性）",
+      "text": "かーちゃんに話したのか？",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "むねひろ（男性）",
+      "text": "話してないよ。新居も秘密にしておくつもり。",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずひこ（男性）",
+      "text": "マジか。親なんだから縁が切れるわけじゃねーぞ？",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "むねひろ（男性）",
+      "text": "わかってる。二月に引っ越すから、遊びに来てよ。",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずひこ（男性）",
+      "text": "おう！むねひろの好きな日本酒手土産に持ってくわ！",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むねひろ（男性）",
+      "text": "楽しみだな！",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずひこ（男性）",
+      "text": "かーちゃんに話すときは冷静にな！",
+      "subtopic": "家族関係の悩み",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひでよし（男性）",
+      "text": "よっ！みのるのこと見かけて、ついてきた！",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みのる（男性）",
+      "text": "ただいまー！ひでよしが離れてくれないんだよ。",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かずひこ（男性）",
+      "text": "ま、いーじゃねーか！",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "むねひろ（男性）",
+      "text": "ひでよしは仕事、どうするか決めた？",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "みのる（男性）",
+      "text": "仕事？どうするって、なに？",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひでよし（男性）",
+      "text": "転勤の打診があったんだよ。",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずひこ（男性）",
+      "text": "子ども生まれたばっかだよな？",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひでよし（男性）",
+      "text": "だから、転勤を受けるか、転職するか悩んでる。",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "むねひろ（男性）",
+      "text": "転勤受けたら、家族はどうするの？",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひでよし（男性）",
+      "text": "今、嫁の実家の近くに住んでるから、単身赴任になるだろうな。",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みのる（男性）",
+      "text": "お子さん生まれたばっかなのに単身赴任って！",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずひこ（男性）",
+      "text": "ひでよしのスキルがあれば、転職もありじゃね？",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "むねひろ（男性）",
+      "text": "確かに。",
+      "subtopic": "職場の悩み",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひでよしは、かずひこの向かいの家にはイヌが六匹いると思っているか。",
+      "correct_answer": "ひでよしは、かずひこの向かいの家にはイヌが六匹いることを知らない。",
+      "wrong_answer": "かずひこの向かいの家にはイヌが六匹いる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "むねひろは、かずひこの向かいの家にはイヌが六匹いると思っているか。",
+      "correct_answer": "むねひろは、かずひこの向かいの家にはイヌが六匹いると思っている。",
+      "wrong_answer": "むねひろは、かずひこの向かいの家にはイヌが六匹いることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひでよしは、みのるがそれほど親しくもない友達に年賀状を出すのをやめたいと考えていると思っているか。",
+      "correct_answer": "ひでよしは、みのるがそれほど親しくもない友達に年賀状を出すのをやめたいと考えていることを知らない。",
+      "wrong_answer": "みのるはそれほど親しくもない友達に年賀状を出すのをやめたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "みのるは、みのるがそれほど親しくもない友達に年賀状を出すのをやめたいと考えていると思っているか。",
+      "correct_answer": "みのるは、みのるがそれほど親しくもない友達に年賀状を出すのをやめたいと考えていると思っている。",
+      "wrong_answer": "みのるは、みのるがそれほど親しくもない友達に年賀状を出すのをやめたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひでよしは、むねひろが二年前に年賀状じまいをしたと思っているか。",
+      "correct_answer": "ひでよしは、むねひろが二年前に年賀状じまいをしたことを知らない。",
+      "wrong_answer": "むねひろは二年前に年賀状じまいをした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "みのるは、むねひろが二年前に年賀状じまいをしたと思っているか。",
+      "correct_answer": "みのるは、むねひろが二年前に年賀状じまいをしたと思っている。",
+      "wrong_answer": "みのるは、むねひろが二年前に年賀状じまいをしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひでよしは、むねひろの母親が過保護であると思っているか。",
+      "correct_answer": "ひでよしは、むねひろの母親が過保護であることを知らない。",
+      "wrong_answer": "むねひろの母親は過保護である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みのるは、むねひろの母親が過保護であると思っているか。",
+      "correct_answer": "みのるは、むねひろの母親が過保護であることを知らない。",
+      "wrong_answer": "みのるは、むねひろの母親が過保護であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひでよしは、むねひろが二月に引っ越すと思っているか。",
+      "correct_answer": "ひでよしは、むねひろが二月に引っ越すことを知らない。",
+      "wrong_answer": "むねひろは二月に引っ越す。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みのるは、むねひろが二月に引っ越すと思っているか。",
+      "correct_answer": "みのるは、むねひろが二月に引っ越すことを知らない。",
+      "wrong_answer": "みのるは、むねひろが二月に引っ越すと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずひこの向かいの家にはイヌが何匹いるか。",
+        "answer": "かずひこの向かいの家にはイヌが六匹いる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "みのるはどんな友達に年賀状を出すのをやめたいと考えているか。",
+        "answer": "みのるはそれほど親しくもない友達に年賀状を出すのをやめたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "みのる",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "むねひろはいつ年賀状じまいをしたか。",
+        "answer": "むねひろは二年前に年賀状じまいをした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "みのる",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "むねひろの母親はどんな感じか。",
+        "answer": "むねひろの母親は過保護である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "むねひろは二月に何をするか。",
+        "answer": "むねひろは二月に引っ越す。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずひこの向かいの家にはイヌが何匹いるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "みのるはどんな友達に年賀状を出すのをやめたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "みのる",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "むねひろはいつ年賀状じまいをしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "みのる",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "むねひろの母親はどんな感じか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "むねひろは二月に何をするか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひこ",
+        "むねひろ"
+      ]
+    }
+  ]
+}

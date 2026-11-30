@@ -1,0 +1,654 @@
+{
+  "id": 1251,
+  "pattern": "2->3->5->4",
+  "topic": "受験、進学",
+  "subtopics": [
+    "中学受験",
+    "予備校、進学塾",
+    "大学受験",
+    "幼稚園・小学受験",
+    "高校受験"
+  ],
+  "character_count": 5,
+  "characters": [
+    "かずさ（女性）",
+    "たかひと（男性）",
+    "のぶはる（男性）",
+    "かづき（女性）",
+    "しゅうへい（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "かずさ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずさ",
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たかひと",
+          "のぶはる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずさ",
+        "かづき",
+        "しゅうへい",
+        "たかひと",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "しゅうへい"
+        ]
+      },
+      "members": [
+        "かずさ",
+        "かづき",
+        "たかひと",
+        "のぶはる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しゅうへい（男性）",
+      "text": "最近、中学受験する子増えてるらしいよ。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "かづき（女性）",
+      "text": "そういえば、小学生なのに塾行ってる子多いかも。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しゅうへい（男性）",
+      "text": "俺の甥っ子も今度中学受験するって。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かづき（女性）",
+      "text": "小学生なのに受験ってすごいね。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しゅうへい（男性）",
+      "text": "ほんとだよね。毎日塾行ってるって言ってた。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かづき（女性）",
+      "text": "遊ぶ時間なくなりそう。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しゅうへい（男性）",
+      "text": "そうだよね。かわいそうだなって思うけど、受験は本人が決めたことらしいからね。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かづき（女性）",
+      "text": "あ、親が行きなさいってことじゃないんだ。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しゅうへい（男性）",
+      "text": "行きたい学校があるらしい。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かづき（女性）",
+      "text": "なるほどね。それだと頑張れるかも。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しゅうへい（男性）",
+      "text": "最近は中学から私立行く子も多いし。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かづき（女性）",
+      "text": "私のときはそんなに多くなかった気がするな。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しゅうへい（男性）",
+      "text": "時代変わったなって感じするよ。",
+      "subtopic": "中学受験",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "かずさ（女性）",
+      "text": "ちょっと遅れちゃった。ごめんね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かづき（女性）",
+      "text": "大丈夫だよ。そうだ、かずさって子どもの頃塾行ってた？",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かずさ（女性）",
+      "text": "うん、行ってたよ。進学塾。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しゅうへい（男性）",
+      "text": "週に何日くらい？",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずさ（女性）",
+      "text": "ほぼ毎日だった。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かづき（女性）",
+      "text": "それは大変そう。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずさ（女性）",
+      "text": "勉強は大変だったけど、友達もいたから楽しかったよ。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しゅうへい（男性）",
+      "text": "塾って勉強だけじゃないんだね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずさ（女性）",
+      "text": "うん。帰りにみんなで話したりしてた。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かづき（女性）",
+      "text": "寄り道とかしてたの？",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずさ（女性）",
+      "text": "たまにコンビニ寄ってお菓子買ってたなあ。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しゅうへい（男性）",
+      "text": "結構楽しみながら塾通ってたんだね。",
+      "subtopic": "予備校、進学塾",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかひと（男性）",
+      "text": "遅くなった。ごめん。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "のぶはる（男性）",
+      "text": "何の話ししてるの？",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しゅうへい（男性）",
+      "text": "今受験の話ししてたんだ。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかひと（男性）",
+      "text": "俺、大学受験大変だったな。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずさ（女性）",
+      "text": "そんなに大変だったの？",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかひと（男性）",
+      "text": "毎日夜遅くまで勉強してたし。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぶはる（男性）",
+      "text": "俺もそうだった。いつも眠くて大変だったよ。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かづき（女性）",
+      "text": "そんなに勉強してたの？",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかひと（男性）",
+      "text": "人生で一番勉強したと思う。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しゅうへい（男性）",
+      "text": "やっぱり大学受験は違うんだね。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "のぶはる（男性）",
+      "text": "でも、試験の前日は全然寝られなかったな。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかひと（男性）",
+      "text": "俺も結果出るまで落ち着かなかったよ。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "のぶはる（男性）",
+      "text": "そうそう。終わった瞬間、すごい安心したの覚えてる。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずさ（女性）",
+      "text": "大きなイベントって感じだね。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しゅうへい（男性）",
+      "text": "ごめん、そろそろバイト行かないと。先帰るね。",
+      "subtopic": "大学受験",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かづき（女性）",
+      "text": "あ、もうそんな時間なんだ。お疲れ。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たかひと（男性）",
+      "text": "そういえば、高校受験のときはどうだった？",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずさ（女性）",
+      "text": "初めての受験だったからすごく不安だったのを覚えてる。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かづき（女性）",
+      "text": "面接とかも緊張したよね。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶはる（男性）",
+      "text": "そうそう。あと合格発表の日も忘れられない。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "たかひと（男性）",
+      "text": "あー、俺も。合格って見たとき本当に安心したなあ。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずさ（女性）",
+      "text": "高校受験って思い出に残るよね。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぶはる（男性）",
+      "text": "あのときが一番緊張したかも。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかひと（男性）",
+      "text": "大学受験より緊張した気がするな。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かづき（女性）",
+      "text": "一番最初の受験だから余計にね。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずさ（女性）",
+      "text": "今思うとよく乗り越えたなって思う。",
+      "subtopic": "高校受験",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のぶはる（男性）",
+      "text": "うん。いい経験だったよな。",
+      "subtopic": "高校受験",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かずさは、しゅうへいの甥っ子が中学受験をすると思っているか。",
+      "correct_answer": "かずさは、しゅうへいの甥っ子が中学受験をすることを知らない。",
+      "wrong_answer": "しゅうへいの甥っ子は中学受験をする。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しゅうへいは、しゅうへいの甥っ子が中学受験をすると思っているか。",
+      "correct_answer": "しゅうへいは、しゅうへいの甥っ子が中学受験をすると思っている。",
+      "wrong_answer": "しゅうへいは、しゅうへいの甥っ子が中学受験をすることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかひとは、かずさがほぼ毎日進学塾に通っていたと思っているか。",
+      "correct_answer": "たかひとは、かずさがほぼ毎日進学塾に通っていたことを知らない。",
+      "wrong_answer": "かずさはほぼ毎日進学塾に通っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずさは、かずさがほぼ毎日進学塾に通っていたと思っているか。",
+      "correct_answer": "かずさは、かずさがほぼ毎日進学塾に通っていたと思っている。",
+      "wrong_answer": "かずさは、かずさがほぼ毎日進学塾に通っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかひとは、かずさが塾帰りにたまにコンビニへ寄っていたと思っているのか。",
+      "correct_answer": "たかひとは、かずさが塾帰りにたまにコンビニへ寄っていたことを知らない。",
+      "wrong_answer": "かずさは塾帰りにたまにコンビニへ寄っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しゅうへいは、かずさが塾帰りにたまにコンビニへ寄っていたと思っているのか。",
+      "correct_answer": "しゅうへいは、かずさが塾帰りにたまにコンビニへ寄っていたと思っている。",
+      "wrong_answer": "しゅうへいは、かずさが塾帰りにたまにコンビニへ寄っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しゅうへいは、かずさが高校受験は思い出に残ると考えていると思っているか。",
+      "correct_answer": "しゅうへいは、かずさが高校受験は思い出に残ると思っていることを知らない。",
+      "wrong_answer": "かずさは高校受験は思い出に残ると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずさは、かずさが高校受験は思い出に残ると考えていると思っているか。",
+      "correct_answer": "かずさは、かずさが高校受験は思い出に残ると思っていると思っている。",
+      "wrong_answer": "かずさは、かずさが高校受験は思い出に残ると思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しゅうへいは、のぶはるが一番緊張したのは高校受験であると思っているか。",
+      "correct_answer": "しゅうへいは、のぶはるが一番緊張したのは高校受験であることを知らない。",
+      "wrong_answer": "のぶはるが一番緊張したのは高校受験である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かづきは、のぶはるが一番緊張したのは高校受験であると思っているか。",
+      "correct_answer": "かづきは、のぶはるが一番緊張したのは高校受験であると思っている。",
+      "wrong_answer": "かづきは、のぶはるが一番緊張したのは高校受験であることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しゅうへいの甥っ子がすることは何か。",
+        "answer": "しゅうへいの甥っ子は中学受験をする。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずさがほぼ毎日通っていたのは何か。",
+        "answer": "かずさはほぼ毎日進学塾に通っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずさが塾帰りにたまに寄っていたのは何か。",
+        "answer": "かずさは塾帰りにたまにコンビニへ寄っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずさが思い出に残ると思っているのは何か。",
+        "answer": "かずさは高校受験は思い出に残ると思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "たかひと",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぶはるが一番緊張したのは何か。",
+        "answer": "のぶはるが一番緊張したのは高校受験である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "たかひと",
+        "のぶはる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しゅうへいの甥っ子がすることは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずさがほぼ毎日通っていたのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずさが塾帰りにたまに寄っていたのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "しゅうへい"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずさが思い出に残ると思っているのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "たかひと",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぶはるが一番緊張したのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずさ",
+        "かづき",
+        "たかひと",
+        "のぶはる"
+      ]
+    }
+  ]
+}

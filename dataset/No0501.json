@@ -1,0 +1,659 @@
+{
+  "id": 501,
+  "pattern": "3->5->3->4",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ちかこ（女性）",
+    "ようすけ（男性）",
+    "えりこ（女性）",
+    "じゅら（女性）",
+    "のぶあき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "じゅら",
+        "ちかこ",
+        "ようすけ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "えりこ",
+          "のぶあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えりこ",
+        "じゅら",
+        "ちかこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "じゅら",
+          "ちかこ"
+        ]
+      },
+      "members": [
+        "えりこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "じゅら"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えりこ",
+        "じゅら",
+        "のぶあき",
+        "ようすけ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅら（女性）",
+      "text": "2人は何かコミュニケーションサービス使ってる？",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ようすけ（男性）",
+      "text": "一番使ってるのはTwitterだな。移動中とか時間ができたら、いつも覗いてるかも。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちかこ（女性）",
+      "text": "そうなんだ。Twitterって他の国よりも日本人に人気なんだよね。私も結構なヘビーユーザーなんだけどね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "じゅら（女性）",
+      "text": "私は懸賞に応募するためにアカウントを作ったって感じだから、気になるアカウントのつぶやきを見るくらいだなあ。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ようすけ（男性）",
+      "text": "使う人は頻繁に使ってるけど、日本全体で考えると、そこまでTwitter内の話題が広がってないから、限定的なのかなとか思ったり。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ちかこ（女性）",
+      "text": "それはあるね。Twitterで話題になってることも、職場の人とかリアルな友達は知らなかったりするんだよね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅら（女性）",
+      "text": "そもそもほしい情報をTwitter内で探すのも、私には難しいんだよね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ようすけ（男性）",
+      "text": "気になるトピックに関するアカウントをフォローしたり、検索で調べたりしていると、おすすめに結構表示されてくるよね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちかこ（女性）",
+      "text": "そうそう。でも気になることだけでなく、Twitter内で話題になっているつぶやきもおすすめに出てくるから、そんなに興味なくても見ちゃうんだけどね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ようすけ（男性）",
+      "text": "そうだよな。一度見ちゃうと、そんな興味ないのに同じようなトピックのつぶやきだらけになるのも、困るんだよね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅら（女性）",
+      "text": "確かに。だからパンチくんに関するつぶやきばかり並んでたんだね、最近。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ちかこ（女性）",
+      "text": "パンチくんは世界的に話題になってるよね。BLACK PINKのリサがパンチくんに会いに、動物園に来たんだってね。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ようすけ（男性）",
+      "text": "なんかそうみたいだね。オラウータンのぬいぐるみ持って現れたとか。",
+      "subtopic": "Twitter",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えりこ（女性）",
+      "text": "ごめん、遅くなったよ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶあき（男性）",
+      "text": "お疲れ〜。何話してた？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ようすけ（男性）",
+      "text": "コミュケーションサービスは何を使ってるかっていう話してたよ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ちかこ（女性）",
+      "text": "やっぱり日本国民の多くが一番使ってるのって、LINEだよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅら（女性）",
+      "text": "そうじゃないかな。老若男女誰でも使ってる印象があるね。友達とか家族とは、ほとんどLINEグループを使ってるって感じだな、私は。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のぶあき（男性）",
+      "text": "そうなんだ。俺はあんまりLINEグループは使ってないなあ。個人間でもあんまり使ってないけど。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えりこ（女性）",
+      "text": "LINEって一旦アカウントをフォローしちゃうと、ブロックしても、自分の方からは表示されなくなるけど、相手側が削除しない限り、ずっとリストに自分が残ってるっていうのが嫌だよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ようすけ（男性）",
+      "text": "そうだって言うね。料金払ってもいいから、それを整理できる仕組みを作ってくれないかなっていう話題がSNSでバズってたね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちかこ（女性）",
+      "text": "確かに。公式ラインも、あまりにお知らせが多いからフォロー外したくても、ブロックするしかないっていうのが不思議な仕組みだよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "のぶあき（男性）",
+      "text": "公式からの通知が多くて、未読がたまってることが結構あるかも。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ようすけ（男性）",
+      "text": "そうだよな。親なんて、通知が来て困ってるって言うから見てあげたら、LINEに表示されてた広告をたぶん間違えて踏んだんだと思うけど、高齢男性なのに美容クリニックからメッセージ来てて笑った。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "じゅら（女性）",
+      "text": "そんなことあるんだね。あ、ちょっと電話かかってきたから一旦抜けるね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちかこ（女性）",
+      "text": "私もこれから用事があるから、今日は帰るね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えりこ（女性）",
+      "text": "分かった、またお話ししようね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶあき（男性）",
+      "text": "了解です。また時間ある時にでも話そう。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ようすけ（男性）",
+      "text": "時間できたらまたおいでね。ところで2人はInstagramを結構利用する人？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "のぶあき（男性）",
+      "text": "俺はアカウントは作ってはいるけど、ほとんど放置状態かも。たまに見るくらいかな。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "えりこ（女性）",
+      "text": "そうなんだ。私は自分でもたまに写真や文章を投稿してるし、フォローしてる芸能人の投稿を頻繁にチェックしてるよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ようすけ（男性）",
+      "text": "そっか。俺も人の投稿は見たことあるけど、まだアカウントも持ってないんだよね。いい加減に始めた方がいいのかなと思って。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えりこ（女性）",
+      "text": "写真の方が楽な人はInstagramを使ってるし、文章だけの方がいいって人は、最近だと、同じ会社が作ってるThreadsをやってる人が多いよね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶあき（男性）",
+      "text": "確かにね。Instagramは女性が使ってる方が多いイメージがあるけど、写真を出先で撮って、毎回アップするのも大変だよね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ようすけ（男性）",
+      "text": "あまり写真を撮る習慣がない人には面倒臭いよね。俺はいつも写真撮ってるのに、フォルダにたまるばっかりだなと思ってたから、これはInstagramにアップした方がいいのかなと思ってさ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "えりこ（女性）",
+      "text": "えーもったいないよね。人に見てもらえればいいけど、思い出を残す目的とかでも、気軽にアップしてもいいんじゃない？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ようすけ（男性）",
+      "text": "そうだよね。えりこはどういう写真をアップしてる感じなの？",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "えりこ（女性）",
+      "text": "私は食べ物とか、出かけた場所の景色とか、あとは家の犬とかをアップしてるよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のぶあき（男性）",
+      "text": "へえ、今度見せてほしいな。そっか、俺は見るばっかりだったけど、被写体がいっぱいあるようなところによく出かけるっちゃ出かけるんだよね。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "えりこ（女性）",
+      "text": "それなら、せっかくだからスマホで写真撮ってさ、ぜひ投稿してよ。",
+      "subtopic": "Instagram",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "じゅら（女性）",
+      "text": "ごめん、戻りました。何の話題だった？",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぶあき（男性）",
+      "text": "引き続き、いろいろ使ってるSNSについてだよ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "えりこ（女性）",
+      "text": "おかえり！ねえ、ところでさ、今でもmixiって使ってる人いるのかな。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ようすけ（男性）",
+      "text": "どうなんだろう。昔はみんな利用してたよね。コミニティに参加して、オフ会に行ったりさ。面白かった。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "のぶあき（男性）",
+      "text": "おー懐かしい。俺もmixi経由で友達になったやつとか結構いたな。今でも仲良くしてるけど。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "じゅら（女性）",
+      "text": "みんなはもう使ってないんだね。私は実は今でもたまに使ってるよ。というか、mixiで知り合った同じ歌手を好きな人たちと、今でも一緒にライブに参戦してるんだ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "えりこ（女性）",
+      "text": "すごいね。やっぱりまだmixiは残ってるんだね。ちょっとパスワードとか忘れちゃったけど、久々にログインして、見てみたいかも。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ようすけ（男性）",
+      "text": "俺も家に帰ったらチェックしてみよう。何十年も仲良くできる友達ができるって、mixiって趣味の友達を見つけるのに最適なコミュニケーションサービスだったよな。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "のぶあき（男性）",
+      "text": "そうだな。俺も音楽友達ができて、世界が広がったなって思う。mixiみたいな日本発信のSNSってもう出てこないのかな。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "じゅら（女性）",
+      "text": "そうだね。なんだかんだ言って使いやすいんだよね。他のSNSより、開けた感じではないけど、クローズドな感じで、日本人にとってはやり取りしやすい環境なんだと思う。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "えりこ（女性）",
+      "text": "それはあるかもね。でも足跡をつけるとかつけないかとか、いろいろあったよね。何十年も使ってないけど、アカウントって残ってるんだよね。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ようすけ（男性）",
+      "text": "残ってるでしょう。だって使ってる人もいるんだしね。今日確認してみなきゃ。",
+      "subtopic": "mixi",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "えりこは、ちかこがTwitterのヘビーユーザーであると思っているか。",
+      "correct_answer": "えりこは、ちかこがTwitterのヘビーユーザーであることを知らない。",
+      "wrong_answer": "ちかこはTwitterのヘビーユーザーである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ようすけは、ちかこがTwitterのヘビーユーザーであると思っているか。",
+      "correct_answer": "ようすけは、ちかこがTwitterのヘビーユーザーであると思っている。",
+      "wrong_answer": "ようすけは、ちかこがTwitterのヘビーユーザーであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "えりこは、じゅらが懸賞に応募するために、Twitterのアカウントを作ったと思っているか。",
+      "correct_answer": "えりこは、じゅらが懸賞に応募するために、Twitterのアカウントを作ったことを知らない。",
+      "wrong_answer": "じゅらは懸賞に応募するために、Twitterのアカウントを作った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちかこは、じゅらが懸賞に応募するために、Twitterのアカウントを作ったと思っているか。",
+      "correct_answer": "ちかこは、じゅらが懸賞に応募するために、Twitterのアカウントを作ったと思っている。",
+      "wrong_answer": "ちかこは、じゅらが懸賞に応募するために、Twitterのアカウントを作ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "じゅらは、のぶあきがInstagramのアカウントを持っているが、放置状態だと思っているか。",
+      "correct_answer": "じゅらは、のぶあきがInstagramのアカウントを持っているが、放置状態であることを知らない。",
+      "wrong_answer": "のぶあきはInstagramのアカウントを持っているが、放置状態だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちかこは、のぶあきがInstagramのアカウントを持っているが、放置状態だと思っているか。",
+      "correct_answer": "ちかこは、のぶあきがInstagramのアカウントを持っているが、放置状態であることを知らない。",
+      "wrong_answer": "ちかこは、のぶあきがInstagramのアカウントを持っているが、放置状態であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "じゅらは、えりこがInstagramに景色や犬の写真をアップしていると思っているか。",
+      "correct_answer": "じゅらは、えりこがInstagramに景色や犬の写真をアップしていることを知らない。",
+      "wrong_answer": "えりこはInstagramに、景色や犬の写真をアップしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちかこは、えりこがInstagramに景色や犬の写真をアップしていると思っているか。",
+      "correct_answer": "ちかこは、えりこがInstagramに景色や犬の写真をアップしていることを知らない。",
+      "wrong_answer": "ちかこは、えりこがInstagramに景色や犬の写真をアップしていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちかこは、のぶあきがmixi経由で友達になった人と、今でも仲良くしていると思っているか。",
+      "correct_answer": "ちかこは、のぶあきがmixi経由で友達になった人と、今でも仲良くしていることを知らない。",
+      "wrong_answer": "のぶあきは、mixi経由で友達になった人と、今でも仲良くしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えりこは、のぶあきがmixi経由で友達になった人と、今でも仲良くしていると思っているか。",
+      "correct_answer": "えりこは、のぶあきがmixi経由で友達になった人と、今でも仲良くしていると思っている。",
+      "wrong_answer": "えりこは、のぶあきがmixi経由で友達になった人と、今でも仲良くしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちかこは何のヘビーユーザーか。",
+        "answer": "ちかこはTwitterのヘビーユーザーである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅら",
+        "ちかこ",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "じゅらは何に応募するために、Twitterのアカウントを作ったか。",
+        "answer": "じゅらは懸賞に応募するために、Twitterのアカウントを作った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅら",
+        "ちかこ",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のぶあきはInstagramのアカウントを持っているが、どんな状態か。",
+        "answer": "のぶあきはInstagramのアカウントを持っているが、放置状態だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "えりこはInstagramに、景色や何の写真をアップしているか。",
+        "answer": "えりこはInstagramに、景色や犬の写真をアップしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぶあきは、何経由で友達になった人と、今でも仲良くしているか。",
+        "answer": "のぶあきは、mixi経由で友達になった人と、今でも仲良くしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "じゅら",
+        "のぶあき",
+        "ようすけ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちかこは何のヘビーユーザーか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅら",
+        "ちかこ",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "じゅらは何に応募するために、Twitterのアカウントを作ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅら",
+        "ちかこ",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のぶあきはInstagramのアカウントを持っているが、どんな状態か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "えりこはInstagramに、景色や何の写真をアップしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "のぶあき",
+        "ようすけ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぶあきは、何経由で友達になった人と、今でも仲良くしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えりこ",
+        "じゅら",
+        "のぶあき",
+        "ようすけ"
+      ]
+    }
+  ]
+}

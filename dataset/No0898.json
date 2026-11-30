@@ -1,0 +1,715 @@
+{
+  "id": 898,
+  "pattern": "3->2->4->3",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかね（女性）",
+    "たつま（男性）",
+    "あきのぶ（男性）",
+    "もりたか（男性）",
+    "あきつぐ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきのぶ",
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきのぶ"
+        ]
+      },
+      "members": [
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "あきつぐ",
+          "たつま"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきつぐ",
+        "たかね",
+        "たつま",
+        "もりたか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかね"
+        ]
+      },
+      "members": [
+        "あきつぐ",
+        "たつま",
+        "もりたか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきのぶ（男性）",
+      "text": "今日はみんなでYahoo!について話したいんだけど、2人は使ったことがある？",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たかね（女性）",
+      "text": "あるけれど、私はたまにYahoo!ニュースを見るくらいだよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "もりたか（男性）",
+      "text": "僕は、ヤフオクとYahoo!ニュースっていうものがあることは知っているけれど、使ったことは全然ないよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきのぶ（男性）",
+      "text": "えっ、Yahoo!ニュースも使わないなら、どうやってニュースを見ているの？",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "もりたか（男性）",
+      "text": "XのトレンドやTikTokだったり、スマホに最初から入っているニュースを見たり、友達との会話で自然に知ったりするかな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あきのぶ（男性）",
+      "text": "もりたかくらいの年齢だとそういうものなんだね。たかねはどう？",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかね（女性）",
+      "text": "私はさっき言ったようにYahoo!ニュースを使うけど、他は全然使わなくなったな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あきのぶ（男性）",
+      "text": "じゃあ、昔は使っていたんだね。どうして使わなくなったの？",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかね（女性）",
+      "text": "どうしてって言われても困るんだけど、昔はネットで何をするにしても最初にYahoo!を見るっていう感じだったけれど、今は他に便利なサービスがいろいろできたからかな。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "もりたか（男性）",
+      "text": "Yahoo!っていうのは昔からあるサービスなの？",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきのぶ（男性）",
+      "text": "日本で始まったのは1996年だったかな。孫正義さんのソフトバンクがアメリカのYahoo!と一緒に作った合弁会社だったんだよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "もりたか（男性）",
+      "text": "僕が生まれる前からあるのか。どうして今はあまり使われていないんだろう。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "たかね（女性）",
+      "text": "使われていないっていうことはないと思うよ。確か今はLINEと同じ会社になっているんだよね。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "もりたか（男性）",
+      "text": "ああ、そういえばLYPっていう名前のサービスがあるよね。それなら知っているよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あきのぶ（男性）",
+      "text": "よく考えたら知っている、っていうサービスは多いよね。ごめん、僕から誘っておいて本当に申し訳ないんだけど、急用ができたから失礼するよ。",
+      "subtopic": "Yahoo!サービス",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかね（女性）",
+      "text": "えっ、もう行っちゃうの？どうしよう、まだYahoo!の話を続ける？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "もりたか（男性）",
+      "text": "僕はYahoo!のことは知らないけれど、少し興味が出てきたから、たかねが教えてよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかね（女性）",
+      "text": "でも、私もそんなに詳しくないよ。さっき言ったように、今はYahoo!ニュースくらいしか使っていないし。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "もりたか（男性）",
+      "text": "今は、っていうことは前は他にも使っていたんだよね？それを教えてよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかね（女性）",
+      "text": "そうだなあ、前はYahoo!ショッピングも使っていたかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "もりたか（男性）",
+      "text": "Yahoo!ショッピングはAmazonや楽天とどう違うの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかね（女性）",
+      "text": "どう、って言われても本当に困るんだけど。品揃えはAmazonや楽天と大して変わらないんだけど、PayPayとワイモバイルを組み合わせるとお得になるのかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "もりたか（男性）",
+      "text": "あまり使わなくなったのはどうして？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかね（女性）",
+      "text": "それも聞かれても困るんだけど、うーん、なんとなく楽天のほうが安い商品が多いって感じたからかな。あと、ポイントの計算方法が結構複雑なんだよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "もりたか（男性）",
+      "text": "じゃあ、今はたかねは楽天をメインに使っているんだ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかね（女性）",
+      "text": "うん、私が今使っているネットショッピング自体が楽天市場だけだよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "もりたか（男性）",
+      "text": "そうなのか。僕もネットショッピングはAmazonメインで、たまにメルカリとZOZOを使うくらいなんだけど、携帯の会社もauだしYahoo!ショッピングは使わなくていいかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかね（女性）",
+      "text": "あれっ、でも今のZOZOってYahoo!の傘下になったんじゃなかったかな？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もりたか（男性）",
+      "text": "じゃあ、僕もYahoo!ショッピングを使ったことがあるっていうこと？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あきつぐ（男性）",
+      "text": "やあ、こんにちは。あれ、2人しかいないの？",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たつま（男性）",
+      "text": "あきのぶに誘われてきたんだけど、いないみたいだね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかね（女性）",
+      "text": "2人ともいらっしゃい。今日はあきのぶとYahoo!について話していたんだけど、急用ができたって言って先に帰っちゃった。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "もりたか（男性）",
+      "text": "僕はYahoo!のことをよく知らないから、昔のYahoo!について教えてもらっていたんだ。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "あきつぐ（男性）",
+      "text": "昔のYahoo!っていうと、株価が1億円超えたとか、Yahoo! BBとかいろいろあったよね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たつま（男性）",
+      "text": "ああ、Yahoo! BBってあったよね。僕の家でも初めてインターネット接続したのがYahoo! BBだったな。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきつぐ（男性）",
+      "text": "そうだったのか。僕はあの勧誘が苦手で、NTTのフレッツADSLを使っていたんだよね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "もりたか（男性）",
+      "text": "Yahoo! BBっていうのはどういうサービスだったの？",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たつま（男性）",
+      "text": "Yahoo! BBはADSL、ADSL自体がわからないか、つまり昔からずっとある電話線があるんだけど、本来は電話しか使えないその銅線にインターネットの信号を流せるようにするのがADSLっていう技術だったんだ。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかね（女性）",
+      "text": "その頃は、今みたいなスマホも光ファイバーもなくて、インターネットの利用料金が高かったんだよね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あきつぐ（男性）",
+      "text": "そうそう、だから僕自身はNTTのフレッツを使っていたけれど、Yahoo! BBのおかげで値下がりしたから助かったよ。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "もりたか（男性）",
+      "text": "面白い話だけど、ちょっとわかりにくいなあ。固定電話自体、あまり使ったことないし。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "あきつぐ（男性）",
+      "text": "もりたかの家には固定電話がないの？",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "もりたか（男性）",
+      "text": "うん、実家にはあったんだけど、今は一人暮らしだからネットも電話もスマホしか使ってないよ。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかね（女性）",
+      "text": "ものすごく今どきの若者って感じだね。ごめん、私も家族を迎えに行く時間だから先に帰るね。",
+      "subtopic": "Yahoo! BB",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たつま（男性）",
+      "text": "ああ、ご家族によろしく。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あきつぐ（男性）",
+      "text": "それで、Yahoo!について話していたんだよね？",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "もりたか（男性）",
+      "text": "うん、Yahoo!のサービスがいつ始まったかっていうことと、Yahoo!ショッピングと、今のYahoo!のインターネットのことは聞いたよ。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "たつま（男性）",
+      "text": "じゃあ、次はYahoo!ジオシティーズについて話そうか。あきのぶが詳しいし。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あきつぐ（男性）",
+      "text": "あきのぶはいないんだけど。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たつま（男性）",
+      "text": "あっ、じゃあ僕があきのぶから聞いたことを話すよ。Yahoo!ジオシティーズっていうのはホームページを作れるサービスで、当時としては画期的だったんだ。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "もりたか（男性）",
+      "text": "それは、WordPressみたいなものなの？",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "たつま（男性）",
+      "text": "いや、WordPressみたいなCMSじゃなくて、本当にHTMLを記述したファイルを設置するだけのサービスだったんだよ。でも、当時は自分のホームページで情報発信できるっていうこと自体が画期的だったんだけどね。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "あきつぐ（男性）",
+      "text": "それで、あきのぶもジオシティーズで何か作ってたの？",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "たつま（男性）",
+      "text": "そうそう、あきのぶは好きなゲームの情報を掲載したサイトを運営していたはずだよ。クロノトリガーだったかな。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "あきつぐ（男性）",
+      "text": "懐かしいな。当時は今みたいなアフィリエイト目当てのサイトも少なくって、牧歌的というか、微笑ましいアマチュアリズムに満ちていたね。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "もりたか（男性）",
+      "text": "ジオシティーズは今でもあるの？",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "たつま（男性）",
+      "text": "いや、数年前にサービス終了したはずだよ。いろいろなブログサービスができたり、WordPressで自分でサイトを作れるようになったりしたから、機能が少なすぎて廃れたんだろうね。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "もりたか（男性）",
+      "text": "時代の変化には勝てなかったんだね。いろいろと教えてくれて嬉しかったけれど、僕もそろそろ帰らせてもらうよ。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "あきつぐ（男性）",
+      "text": "ああ、さようなら。それじゃあ、僕たちももう帰ろうか？",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "たつま（男性）",
+      "text": "そうだね。今日は懐かしい話ができて良かったよ。",
+      "subtopic": "Yahoo!ジオシティーズ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきつぐは、もりたかがヤフオクとYahoo!ニュースを使ったことがないと思っているか。",
+      "correct_answer": "あきつぐは、もりたかがヤフオクとYahoo!ニュースを使ったことがないことを知らない。",
+      "wrong_answer": "もりたかはヤフオクとYahoo!ニュースを使ったことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あきのぶは、もりたかがヤフオクとYahoo!ニュースを使ったことがないと思っているか。",
+      "correct_answer": "あきのぶは、もりたかがヤフオクとYahoo!ニュースを使ったことがないと思っている。",
+      "wrong_answer": "あきのぶは、もりたかがヤフオクとYahoo!ニュースを使ったことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきつぐは、もりたかがXのトレンドなどでニュースを見ていると思っているか。",
+      "correct_answer": "あきつぐは、もりたかがXのトレンドなどでニュースを見ていることを知らない。",
+      "wrong_answer": "もりたかはXのトレンドなどでニュースを見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たつまは、もりたかがXのトレンドなどでニュースを見ていると思っているか。",
+      "correct_answer": "たつまは、もりたかがXのトレンドなどでニュースを見ていることを知らない。",
+      "wrong_answer": "たつまは、もりたかがXのトレンドなどでニュースを見ていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あきのぶは、たかねが前はYahoo!ショッピングを使っていたけど、今は使っていないと思っているか。",
+      "correct_answer": "あきのぶは、たかねが前はYahoo!ショッピングを使っていたけど、今は使っていないことを知らない。",
+      "wrong_answer": "たかねは前はYahoo!ショッピングを使っていたけど、今は使っていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "もりたかは、たかねが前はYahoo!ショッピングを使っていたけど、今は使っていないと思っているか。",
+      "correct_answer": "もりたかは、たかねが前はYahoo!ショッピングを使っていたけど、今は使っていないと思っている。",
+      "wrong_answer": "もりたかは、たかねが前はYahoo!ショッピングを使っていたけど、今は使っていないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきのぶは、たつまが家で初めてインターネット接続したのがYahoo! BBであると思っているか。",
+      "correct_answer": "あきのぶは、たつまが家で初めてインターネット接続したのがYahoo! BBであることを知らない。",
+      "wrong_answer": "たつまが家で初めてインターネット接続したのはYahoo! BBである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "もりたかは、たつまが家で初めてインターネット接続したのがYahoo! BBであると思っているか。",
+      "correct_answer": "もりたかは、たつまが家で初めてインターネット接続したのがYahoo! BBであると思っている。",
+      "wrong_answer": "もりたかは、たつまが家で初めてインターネット接続したのがYahoo! BBであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきのぶは、もりたかの一人暮らしの家には固定電話がないと思っているか。",
+      "correct_answer": "あきのぶは、もりたかの一人暮らしの家には固定電話がないことを知らない。",
+      "wrong_answer": "もりたかの一人暮らしの家には固定電話がない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきつぐは、もりたかの一人暮らしの家には固定電話がないと思っているか。",
+      "correct_answer": "あきつぐは、もりたかの一人暮らしの家には固定電話がないと思っている。",
+      "wrong_answer": "あきつぐは、もりたかの一人暮らしの家には固定電話がないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "もりたかはヤフオクと何を使ったことがないか。",
+        "answer": "もりたかはヤフオクとYahoo!ニュースを使ったことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "もりたかは何のトレンドなどでニュースを見ているか。",
+        "answer": "もりたかはXのトレンドなどでニュースを見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかねは前はどのネットショッピングを使っていたけど、今は使っていないか。",
+        "answer": "たかねは前はYahoo!ショッピングを使っていたけど、今は使っていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たつまが家で初めてインターネット接続したのはどこのサービスか。",
+        "answer": "たつまが家で初めてインターネット接続したのはYahoo! BBである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "たかね",
+        "たつま",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もりたかの一人暮らしの家にはどんな電話がないか。",
+        "answer": "もりたかの一人暮らしの家には固定電話がない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "たかね",
+        "たつま",
+        "もりたか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "もりたかはヤフオクと何を使ったことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "もりたかは何のトレンドなどでニュースを見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきのぶ",
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかねは前はどのネットショッピングを使っていたけど、今は使っていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかね",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たつまが家で初めてインターネット接続したのはどこのサービスか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "たかね",
+        "たつま",
+        "もりたか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もりたかの一人暮らしの家にはどんな電話がないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきつぐ",
+        "たかね",
+        "たつま",
+        "もりたか"
+      ]
+    }
+  ]
+}

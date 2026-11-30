@@ -1,0 +1,827 @@
+{
+  "id": 112,
+  "pattern": "2->4->5->4",
+  "topic": "スポーツ、アウトドア、車",
+  "subtopics": [
+    "アウトドア",
+    "スポーツ",
+    "バイク",
+    "自動車",
+    "自転車、サイクリング"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ゆうか（女性）",
+    "ちあき（女性）",
+    "しげみつ（男性）",
+    "まさひこ（男性）",
+    "りあん（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しげみつ",
+        "ちあき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさひこ",
+          "ゆうか"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "りあん"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちあき"
+        ]
+      },
+      "members": [
+        "しげみつ",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ちあき（女性）",
+      "text": "しげみつ、今週末って空いてる？",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しげみつ（男性）",
+      "text": "土曜日なら1日大丈夫だよ。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちあき（女性）",
+      "text": "よかったー。実はフットサルやるんだけどさ。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しげみつ（男性）",
+      "text": "フットサル？",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ちあき（女性）",
+      "text": "うん、メンバー足りないから協力してって先輩に言われちゃったんだよね。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しげみつ（男性）",
+      "text": "ちょい待ち！",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ちあき（女性）",
+      "text": "なに？",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しげみつ（男性）",
+      "text": "俺のフットサル経験を先に聞け！",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちあき（女性）",
+      "text": "えー、だってしげみつ、運動神経良さそうだから。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しげみつ（男性）",
+      "text": "いやいやいや、俺、球技苦手なのよ。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちあき（女性）",
+      "text": "そうなんだ？球技って言うと？",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "しげみつ（男性）",
+      "text": "野球、バスケ、サッカー、全然できん。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ちあき（女性）",
+      "text": "じゃフットサルは？",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しげみつ（男性）",
+      "text": "ごめんだけど、それも全然だ。",
+      "subtopic": "スポーツ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ゆうか（女性）",
+      "text": "ちあき、ちあき！",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ちあき（女性）",
+      "text": "あ、ゆうか！",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ゆうか（女性）",
+      "text": "今さー、まさひこと話してたんだけど。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まさひこ（男性）",
+      "text": "うぃーす。あっしげみつも居たー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しげみつ（男性）",
+      "text": "やっほー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ちあき（女性）",
+      "text": "で、二人で何話してたって？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ゆうか（女性）",
+      "text": "今度の土曜日にさ、バーベキューしない？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちあき（女性）",
+      "text": "えー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しげみつ（男性）",
+      "text": "それって俺も行っていいやつ？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ゆうか（女性）",
+      "text": "もちろん！ね？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まさひこ（男性）",
+      "text": "そりゃもう大歓迎。火起こし係頼むー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しげみつ（男性）",
+      "text": "任せとけ。炭の扱いって結構めんどいもんな。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ちあき（女性）",
+      "text": "待って待って。どうしよう、私、土曜日、別の予定入れちゃってて。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ゆうか（女性）",
+      "text": "え、残念。調整できない？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ちあき（女性）",
+      "text": "うーん、ちょっと即答はできないなー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ゆうか（女性）",
+      "text": "いいよいいよ、最悪当日参加でもOKだし。ね？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさひこ（男性）",
+      "text": "おう。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちあき（女性）",
+      "text": "助かるー。サンキューね。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まさひこ（男性）",
+      "text": "俺、実家からバーベキューセット借りてくるわ。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ゆうか（女性）",
+      "text": "いいね！私は野菜切ってくよ。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しげみつ（男性）",
+      "text": "じゃ、肉は？俺買ってもいいけど、割り勘して。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まさひこ（男性）",
+      "text": "当然だろー。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ゆうか（女性）",
+      "text": "清算は当日集まってからでOK？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しげみつ（男性）",
+      "text": "おう。PayPayでいいよな？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まさひこ（男性）",
+      "text": "おう。場所はあそこだろ？",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ゆうか（女性）",
+      "text": "ん、小学校の近くの河川敷ね。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しげみつ（男性）",
+      "text": "おっけおっけ。",
+      "subtopic": "アウトドア",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "りあん（女性）",
+      "text": "やだっ、超久しぶりのメンツ揃ってる！",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちあき（女性）",
+      "text": "りあんだー！ほんと何これ、懐かしすぎる顔ぶれなんだけど。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しげみつ（男性）",
+      "text": "高校卒業以来だな。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りあん（女性）",
+      "text": "そうだよー。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆうか（女性）",
+      "text": "今、実家帰ってるの？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りあん（女性）",
+      "text": "うん、今日明日だけね。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさひこ（男性）",
+      "text": "なんか用事あったとか？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "りあん（女性）",
+      "text": "弟が車の免許取ったから家族でお祝いするって親から招集かかった。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちあき（女性）",
+      "text": "おー、おめでとー。すごいじゃん。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しげみつ（男性）",
+      "text": "え、ちあきって免許あるんだっけ？",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ちあき（女性）",
+      "text": "オートマだけどね。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ゆうか（女性）",
+      "text": "私もだよ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まさひこ（男性）",
+      "text": "俺、マニュアル。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しげみつ（男性）",
+      "text": "すげー。クラッチ操作とか、俺無理でオートマにした。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "りあん（女性）",
+      "text": "どっちでもすごいよ。私、完全にペーパーだもん。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ちあき（女性）",
+      "text": "あっ、ごめん！先輩見つけた。ちょっと話してくるね。結果によっては土曜OKになるかも！",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "しげみつ（男性）",
+      "text": "おうっ。",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "ゆうか（女性）",
+      "text": "はーい！",
+      "subtopic": "自動車",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "まさひこ（男性）",
+      "text": "んで、りあんは今、どこ住んでんだっけ？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "りあん（女性）",
+      "text": "東京。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 62,
+      "speaker": "ゆうか（女性）",
+      "text": "のどこら辺？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 63,
+      "speaker": "りあん（女性）",
+      "text": "両国。わかるかなー？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 64,
+      "speaker": "しげみつ（男性）",
+      "text": "お相撲さんの町だろ？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 65,
+      "speaker": "りあん（女性）",
+      "text": "そうそうそう。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 66,
+      "speaker": "ゆうか（女性）",
+      "text": "あの辺ってさ、どこまでも平坦な道が続いてるイメージある。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 67,
+      "speaker": "りあん（女性）",
+      "text": "確かに、それ当たってる。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 68,
+      "speaker": "しげみつ（男性）",
+      "text": "ま、東京自体、関東平野っていうくらいだもんな。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 69,
+      "speaker": "まさひこ（男性）",
+      "text": "そうすっと、さっきペーパーって言ってたけど、基本は自転車で移動？",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 70,
+      "speaker": "りあん（女性）",
+      "text": "そだね。ママチャリ酷使してる！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 71,
+      "speaker": "ゆうか（女性）",
+      "text": "いいじゃん、ママチャリ。私もちょいちょい乗るよ。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 72,
+      "speaker": "りあん（女性）",
+      "text": "バイト先が人形町だから、普通に自転車こいで毎日通ってる。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 73,
+      "speaker": "しげみつ（男性）",
+      "text": "がんばってんなー。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 74,
+      "speaker": "りあん（女性）",
+      "text": "おかげで太ももが強くなった気がする！",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 75,
+      "speaker": "まさひこ（男性）",
+      "text": "あー、俺も高校がチャリ通だったから、すげーそれわかる。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    },
+    {
+      "utt_id": 76,
+      "speaker": "ゆうか（女性）",
+      "text": "私も運動不足解消に、自転車乗るようにしようかなー。",
+      "subtopic": "自転車、サイクリング",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "りあんは、ちあきがしげみつの運動神経が良さそうだと考えていると思っているか。",
+      "correct_answer": "りあんは、ちあきがしげみつの運動神経が良さそうだと考えていることを知らない。",
+      "wrong_answer": "ちあきはしげみつの運動神経が良さそうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しげみつは、ちあきがしげみつの運動神経が良さそうだと考えていると思っているか。",
+      "correct_answer": "しげみつは、ちあきがしげみつの運動神経が良さそうだと考えていると思っている。",
+      "wrong_answer": "しげみつは、ちあきがしげみつの運動神経が良さそうだと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "りあんは、しげみつがバーベキューで火起こし係をする予定であると思っているか。",
+      "correct_answer": "りあんは、しげみつがバーベキューで火起こし係をする予定であることを知らない。",
+      "wrong_answer": "しげみつはバーベキューで火起こし係をする予定である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちあきは、しげみつがバーベキューで火起こし係をする予定であると思っているか。",
+      "correct_answer": "ちあきは、しげみつがバーベキューで火起こし係をする予定であると思っている。",
+      "wrong_answer": "ちあきは、しげみつがバーベキューで火起こし係をする予定であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "りあんは、まさひこが実家からバーベキューセットを借りてくるつもりであると思っているか。",
+      "correct_answer": "りあんは、まさひこが実家からバーベキューセットを借りてくるつもりであることを知らない。",
+      "wrong_answer": "まさひこは実家からバーベキューセットを借りてくるつもりである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まさひこは、まさひこが実家からバーベキューセットを借りてくるつもりであると思っているか。",
+      "correct_answer": "まさひこは、まさひこが実家からバーベキューセットを借りてくるつもりであると思っている。",
+      "wrong_answer": "まさひこは、まさひこが実家からバーベキューセットを借りてくるつもりであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ちあきは、りあんが東京の両国に住んでいると思っているか。",
+      "correct_answer": "ちあきは、りあんが東京の両国に住んでいることを知らない。",
+      "wrong_answer": "りあんは東京の両国に住んでいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まさひこは、りあんが東京の両国に住んでいると思っているか。",
+      "correct_answer": "まさひこは、りあんが東京の両国に住んでいると思っている。",
+      "wrong_answer": "まさひこは、りあんが東京の両国に住んでいることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちあきは、りあんが基本はママチャリで移動していると思っているか。",
+      "correct_answer": "ちあきは、りあんが基本はママチャリで移動していることを知らない。",
+      "wrong_answer": "りあんは基本はママチャリで移動している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆうかは、りあんが基本はママチャリで移動していると思っているか。",
+      "correct_answer": "ゆうかは、りあんが基本はママチャリで移動していると思っている。",
+      "wrong_answer": "ゆうかは、りあんが基本はママチャリで移動していることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちあきは誰の運動神経が良さそうだと考えているか。",
+        "answer": "ちあきはしげみつの運動神経が良さそうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "しげみつはバーベキューで何の係をする予定か。",
+        "answer": "しげみつはバーベキューで火起こし係をする予定である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まさひこは実家から何を借りてくるつもりか。",
+        "answer": "まさひこは実家からバーベキューセットを借りてくるつもりである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りあんは東京の何という町名のところに住んでいるか。",
+        "answer": "りあんは東京の両国に住んでいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りあんは基本はどんな自転車で移動しているか。",
+        "answer": "りあんは基本はママチャリで移動している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちあきは誰の運動神経が良さそうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "しげみつはバーベキューで何の係をする予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まさひこは実家から何を借りてくるつもりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "ちあき",
+        "まさひこ",
+        "ゆうか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りあんは東京の何という町名のところに住んでいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りあんは基本はどんな自転車で移動しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげみつ",
+        "まさひこ",
+        "ゆうか",
+        "りあん"
+      ]
+    }
+  ]
+}

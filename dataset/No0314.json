@@ -1,0 +1,676 @@
+{
+  "id": 314,
+  "pattern": "3->2->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "よしつぐ（男性）",
+    "ねね（女性）",
+    "ともひで（男性）",
+    "ちさこ（女性）",
+    "このは（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "このは"
+        ]
+      },
+      "members": [
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "このは"
+        ],
+        "exit": []
+      },
+      "members": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ちさこ",
+          "よしつぐ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "このは",
+        "ちさこ",
+        "ともひで",
+        "ねね",
+        "よしつぐ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "このは（女性）",
+      "text": "最近さ、YouTube見すぎてる気がする。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ともひで（男性）",
+      "text": "わかる。俺、昨日もそれで完徹しちゃった。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "このは（女性）",
+      "text": "ともひではどんなの見てる？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ともひで（男性）",
+      "text": "料理とか。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ねね（女性）",
+      "text": "意外すぎるんだけど。自炊するの？",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ともひで（男性）",
+      "text": "いや、見て満足しちゃうタイプ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "このは（女性）",
+      "text": "あるある、そういうこと。私はキャンプ動画かな。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ともひで（男性）",
+      "text": "ああ、ソロキャンとか流行ってるもんね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "このは（女性）",
+      "text": "あ、ごめんね、厳密にはキャンプじゃないな。なんかね焚き火だけ映してる動画とかあるんだよ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ねね（女性）",
+      "text": "わお。こう言ったらあれだけど、まぁ地味だね。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "このは（女性）",
+      "text": "でも見てると落ち着くから、夜とかぼーっと見ちゃうの。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ねね（女性）",
+      "text": "気づいたら30分とか経ってそう。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "このは（女性）",
+      "text": "30分ならまだいいほう。長いときは2時間くらい見てるよ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ともひで（男性）",
+      "text": "そりゃ見すぎだろ。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "このは（女性）",
+      "text": "自分でもそう思う。ちょっと失礼。子どもの様子見てくる。",
+      "subtopic": "YouTube",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ねね（女性）",
+      "text": "はーい。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ともひで（男性）",
+      "text": "動画といえば、最近うちHuluに入ったんだよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ねね（女性）",
+      "text": "ドラマ見れるやつ？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ともひで（男性）",
+      "text": "うん。子どもが寝てから嫁さんと海外ドラマみるのが日課。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ねね（女性）",
+      "text": "海外のってハマりそう。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ともひで（男性）",
+      "text": "そうそう1話だけのつもりがさ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ねね（女性）",
+      "text": "うんうん。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ともひで（男性）",
+      "text": "気づいたら3話連続で見てるなんてことはザラだね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ねね（女性）",
+      "text": "海外ドラマって、私、アリーマイラブくらいしか見たことないかも。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ともひで（男性）",
+      "text": "NHKでやってたやつだよね？俺も独身のとき見てた。よく考えたら嫁さん、アリーにちょっと似てるかも。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ねね（女性）",
+      "text": "え、すごい美人じゃん。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ともひで（男性）",
+      "text": "過去形にしとくよ、結婚前は似てた！",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "このは（女性）",
+      "text": "ごめんね、ぐっすり寝てたわ。今日、学校でプールあったから疲れてるみたい。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ともひで（男性）",
+      "text": "今動画配信の話してたんだけど。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "このは（女性）",
+      "text": "あ、ツイキャス見たことある？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ねね（女性）",
+      "text": "少しだけ。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ともひで（男性）",
+      "text": "生配信のやつだっけ？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "このは（女性）",
+      "text": "そうそう。PTAの知り合いが趣味で配信してるって聞いて、この前ちょっと見に行ったの。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ねね（女性）",
+      "text": "すごいね、顔出しでやってるってこと？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "このは（女性）",
+      "text": "うん、そう。綺麗なママさんなの。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ともひで（男性）",
+      "text": "でも知り合いが見てると恥ずかしそう。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "このは（女性）",
+      "text": "そうよね。でも面白かった。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ねね（女性）",
+      "text": "このはもやってみたりしないの？",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "このは（女性）",
+      "text": "まさかまさか。私はそういうの苦手だし、見るだけ。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ともひで（男性）",
+      "text": "ああいうのって、投げ銭あるでしょ？知り合いだとその辺をするしないで、ぎこちなくなりそうだけど。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "このは（女性）",
+      "text": "お茶爆ね。何人かやってたみたいだけど、私はしなかった。まずかったかしら。",
+      "subtopic": "ツイキャス",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ちさこ（女性）",
+      "text": "お邪魔します。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "よしつぐ（男性）",
+      "text": "呼んでくれてありがとう。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "このは（女性）",
+      "text": "いらっしゃい。お茶くらいしかお出しできないけど。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ねね（女性）",
+      "text": "いま動画サービスの話をしてたところでね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしつぐ（男性）",
+      "text": "ああ、ニコニコ動画とかあったな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ともひで（男性）",
+      "text": "コメント流れるやつか。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ねね（女性）",
+      "text": "画面に文字がバーって出るの、楽しいよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちさこ（女性）",
+      "text": "最近見てる？",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ねね（女性）",
+      "text": "ううん、全然。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "よしつぐ（男性）",
+      "text": "俺も見てないな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ともひで（男性）",
+      "text": "YouTuberみたいに、ニコニコ動画でも有名人いるのかな？",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "このは（女性）",
+      "text": "わからない。素人さんがゲームの実況やってる印象なんだけど、違う？",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ねね（女性）",
+      "text": "分かる分かる。私もそんなイメージある。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "よしつぐ（男性）",
+      "text": "昔そういうの見て夜更かしした記憶あるなあ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ちさこ（女性）",
+      "text": "動画ってつい見続けちゃうんだよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしつぐは、このはがYouTubeで焚き火の動画をよく見ると思っているか。",
+      "correct_answer": "よしつぐは、このはがYouTubeで焚き火の動画をよく見ることを知らない。",
+      "wrong_answer": "このはは、YouTubeで焚き火の動画をよく見る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ともひでは、このはがYouTubeで焚き火の動画をよく見ると思っているか。",
+      "correct_answer": "ともひでは、このはがYouTubeで焚き火の動画をよく見ると思っている。",
+      "wrong_answer": "ともひでは、このはがYouTubeで焚き火の動画をよく見ることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしつぐは、このはが焚き火の動画を長いときは2時間くらい見ていると思っているか。",
+      "correct_answer": "よしつぐは、このはが焚き火の動画を長いときは2時間くらい見ていることを知らない。",
+      "wrong_answer": "このはは、焚き火の動画を長いときは2時間くらい見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちさこは、このはが焚き火の動画を長いときは2時間くらい見ていると思っているか。",
+      "correct_answer": "ちさこは、このはが焚き火の動画を長いときは2時間くらい見ていることを知らない。",
+      "wrong_answer": "ちさこは、このはが焚き火の動画を長いときは2時間くらい見ていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしつぐは、ともひでが海外ドラマを3話連続で見ていることがザラにあると思っているか。",
+      "correct_answer": "よしつぐは、ともひでが海外ドラマを3話連続で見ていることがザラにあるのを知らない。",
+      "wrong_answer": "ともひでは、海外ドラマを3話連続で見ていることがザラにある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ともひでは、ともひでが海外ドラマを3話連続で見ていることがザラにあると思っているか。",
+      "correct_answer": "ともひでは、ともひでが海外ドラマを3話連続で見ていることがザラにあると思っている。",
+      "wrong_answer": "ともひでは、ともひでが海外ドラマを3話連続で見ていることがザラにあるのを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしつぐは、ともひでが独身のときにアリーマイラブという海外ドラマを見ていたと思っているか。",
+      "correct_answer": "よしつぐは、ともひでが独身のときにアリーマイラブという海外ドラマを見ていたことを知らない。",
+      "wrong_answer": "ともひでは、独身のときにアリーマイラブという海外ドラマを見ていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともひでは、ともひでが独身のときにアリーマイラブという海外ドラマを見ていたと思っているか。",
+      "correct_answer": "ともひでは、ともひでが独身のときにアリーマイラブという海外ドラマを見ていたと思っている。",
+      "wrong_answer": "ともひでは、ともひでが独身のときにアリーマイラブという海外ドラマを見ていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしつぐは、このはのPTAの知り合いがツイキャスで配信していると思っているか。",
+      "correct_answer": "よしつぐは、このはのPTAの知り合いがツイキャスで配信していることを知らない。",
+      "wrong_answer": "このはのPTAの知り合いは、ツイキャスで配信している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "このはは、このはのPTAの知り合いがツイキャスで配信していると思っているか。",
+      "correct_answer": "このはは、このはのPTAの知り合いがツイキャスで配信していると思っている。",
+      "wrong_answer": "このはは、このはのPTAの知り合いがツイキャスで配信していることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "このはは、YouTubeで何の動画をよく見るか。",
+        "answer": "このはは、YouTubeで焚き火の動画をよく見る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "このはは、焚き火の動画を長いときは何時間くらい見ているか。",
+        "answer": "このはは、焚き火の動画を長いときは2時間くらい見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ともひでは、何のドラマを3話連続で見ていることがザラにあるのか。",
+        "answer": "ともひでは、海外ドラマを3話連続で見ていることがザラにある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ともひでが独身のときに見ていた海外ドラマは、何というタイトルか。",
+        "answer": "ともひでは、独身のときにアリーマイラブという海外ドラマを見ていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "このはのPTAの知り合いが配信している動画サービスは、何か。",
+        "answer": "このはのPTAの知り合いは、ツイキャスで配信している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "このはは、YouTubeで何の動画をよく見るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "このはは、焚き火の動画を長いときは何時間くらい見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ともひでは、何のドラマを3話連続で見ていることがザラにあるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ともひでが独身のときに見ていた海外ドラマは、何というタイトルか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ともひで",
+        "ねね"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "このはのPTAの知り合いが配信している動画サービスは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "このは",
+        "ともひで",
+        "ねね"
+      ]
+    }
+  ]
+}

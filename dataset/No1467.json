@@ -1,0 +1,619 @@
+{
+  "id": 1467,
+  "pattern": "2->3->2",
+  "topic": "伝統文化、伝統芸能",
+  "subtopics": [
+    "歌舞伎",
+    "茶道",
+    "落語、寄席"
+  ],
+  "character_count": 3,
+  "characters": [
+    "とものり（男性）",
+    "ねんじ（男性）",
+    "のぶはる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ねんじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "とものり",
+        "ねんじ",
+        "のぶはる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "とものり"
+        ]
+      },
+      "members": [
+        "ねんじ",
+        "のぶはる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "とものり（男性）",
+      "text": "落語って聞きに行ったことある？",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶはる（男性）",
+      "text": "俺、先月初めて寄席行ったんだよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "とものり（男性）",
+      "text": "え、どうだった？",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "のぶはる（男性）",
+      "text": "最初は眠くなるかと思ったけど全然違った。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "とものり（男性）",
+      "text": "わかる、あの空気感が独特だよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶはる（男性）",
+      "text": "途中で噺家が水飲んでてそれすら面白かった。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "とものり（男性）",
+      "text": "俺が行ったときは、隣のじいさんが先に笑うんだよ。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶはる（男性）",
+      "text": "常連がいると雰囲気変わるよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "とものり（男性）",
+      "text": "落語ってひとりで何役もやるのがすごいよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶはる（男性）",
+      "text": "扇子と手ぬぐいだけで全部表現するんだよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "とものり（男性）",
+      "text": "あのシンプルさが逆に想像力を刺激する感じがある。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "のぶはる（男性）",
+      "text": "俺は熊さんと大家さんのやりとりが好きだわ。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "とものり（男性）",
+      "text": "古典の人情話は何回聞いてもいいよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "のぶはる（男性）",
+      "text": "でも俺、寄席で途中からラジオみたいに聞いてた。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "とものり（男性）",
+      "text": "それわかる、耳だけで楽しめるんだよな。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のぶはる（男性）",
+      "text": "また行きたいと思ってるんだよね最近。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "とものり（男性）",
+      "text": "次は一緒に行こうぜ。",
+      "subtopic": "落語、寄席",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ねんじ（男性）",
+      "text": "よ、来たぞ。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のぶはる（男性）",
+      "text": "おう、ねんじ。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "とものり（男性）",
+      "text": "そういえば映画の国宝見たか？",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ねんじ（男性）",
+      "text": "見た見た、あれすごかったな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "のぶはる（男性）",
+      "text": "俺は吉沢亮が女形やってるのに最初びびった。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "とものり（男性）",
+      "text": "しかも全然違和感ないんだよな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ねんじ（男性）",
+      "text": "横浜流星との二人道成寺が特によかった。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のぶはる（男性）",
+      "text": "あのシーン、本物の歌舞伎みたいだったよな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "とものり（男性）",
+      "text": "あれで本物の歌舞伎も見たくなった俺。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ねんじ（男性）",
+      "text": "実際俺、映画のあとに歌舞伎座行ったぞ。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶはる（男性）",
+      "text": "え、マジで？",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ねんじ（男性）",
+      "text": "思ったより客層若かったし席もゆったりしてた。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "とものり（男性）",
+      "text": "映画の影響で若い人増えたって聞いたな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "のぶはる（男性）",
+      "text": "花道があるのが映画と全然違う体験だよな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ねんじ（男性）",
+      "text": "役者が目の前通るのは映像では味わえないよ。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "とものり（男性）",
+      "text": "俺も行ってみようかな、敷居高いと思ってたけど。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "のぶはる（男性）",
+      "text": "字幕みたいなイヤホンガイドがあるから大丈夫だぞ。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ねんじ（男性）",
+      "text": "あれ便利だよな、話の背景説明してくれるし。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "とものり（男性）",
+      "text": "話の途中だけど、俺そろそろ行くわ。今度歌舞伎行くとき誘ってくれよな。",
+      "subtopic": "歌舞伎",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ねんじ（男性）",
+      "text": "おう、わかった。またな。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "のぶはる（男性）",
+      "text": "最近、茶道の体験教室行ったんだけどさ。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ねんじ（男性）",
+      "text": "え、のぶはるが茶道？",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "のぶはる（男性）",
+      "text": "歌舞伎とか見てたら、日本文化にどんどん興味が出てきて、友達と行ってみた。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ねんじ（男性）",
+      "text": "で、どうだった？",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のぶはる（男性）",
+      "text": "正座が30分でもう限界で全然集中できなかった。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ねんじ（男性）",
+      "text": "それは辛い、足しびれるよな。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "のぶはる（男性）",
+      "text": "でも先生がお茶点てながら話すのが面白かった。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ねんじ（男性）",
+      "text": "どんな話するんだ？",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶはる（男性）",
+      "text": "お茶碗の持ち方にも全部意味があるとか言ってた。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ねんじ（男性）",
+      "text": "そういうの知らなかったな、奥深いな。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "のぶはる（男性）",
+      "text": "俺もびっくりしたけど飲んだお茶がうまかった。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ねんじ（男性）",
+      "text": "雰囲気も影響してそうだよな。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "のぶはる（男性）",
+      "text": "なんか無になれる感じがしてよかったわ。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ねんじ（男性）",
+      "text": "俺も一回くらい行ってみてもいいかもな。",
+      "subtopic": "茶道",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のぶはる（男性）",
+      "text": "正座だけ覚悟しとけよ、本当につらかったから。",
+      "subtopic": "茶道",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ねんじは、のぶはるが落語の寄席は常連がいると雰囲気が変わると考えていると思っているか。",
+      "correct_answer": "ねんじは、のぶはるが落語の寄席は常連がいると雰囲気が変わると考えていることを知らない。",
+      "wrong_answer": "のぶはるは、落語の寄席は常連がいると雰囲気が変わると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "とものりは、のぶはるが落語の寄席は常連がいると雰囲気が変わると考えていると思っているか。",
+      "correct_answer": "とものりは、のぶはるが落語の寄席は常連がいると雰囲気が変わると考えていると思っている。",
+      "wrong_answer": "とものりは、のぶはるが落語の寄席は常連がいると雰囲気が変わると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ねんじは、のぶはるが熊さんと大家さんのやりとりが好きだと思っているか。",
+      "correct_answer": "ねんじは、のぶはるが熊さんと大家さんのやりとりが好きなことを知らない。",
+      "wrong_answer": "のぶはるは熊さんと大家さんのやりとりが好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "とものりは、のぶはるが熊さんと大家さんのやりとりが好きだと思っているか。",
+      "correct_answer": "とものりは、のぶはるが熊さんと大家さんのやりとりが好きなと思っている。",
+      "wrong_answer": "とものりは、のぶはるが熊さんと大家さんのやりとりが好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ねんじは、のぶはるが最近、寄席に行きたいと思っていると思っているか。",
+      "correct_answer": "ねんじは、のぶはるが最近、寄席に行きたいと思っていることを知らない。",
+      "wrong_answer": "のぶはるは最近、寄席に行きたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "とものりは、のぶはるが最近、寄席に行きたいと思っていると思っているか。",
+      "correct_answer": "とものりは、のぶはるが最近、寄席に行きたいと思っていると思っている。",
+      "wrong_answer": "とものりは、のぶはるが最近、寄席に行きたいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "とものりは、のぶはるは最近、茶道の体験教室に友達と行ったと思っているか。",
+      "correct_answer": "とものりは、のぶはるは最近、茶道の体験教室に友達と行ったことを知らない。",
+      "wrong_answer": "のぶはるは最近、茶道の体験教室に友達と行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ねんじは、のぶはるは最近、茶道の体験教室に友達と行ったと思っているか。",
+      "correct_answer": "ねんじは、のぶはるは最近、茶道の体験教室に友達と行ったと思っている。",
+      "wrong_answer": "ねんじは、のぶはるは最近、茶道の体験教室に友達と行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "とものりは、のぶはるが茶道の体験教室で正座がつらかったと思っているか。",
+      "correct_answer": "とものりは、のぶはるが茶道の体験教室で正座がつらかったことを知らない。",
+      "wrong_answer": "のぶはるは、茶道の体験教室で正座がつらかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ねんじは、のぶはるが茶道の体験教室で正座がつらかったと思っているか。",
+      "correct_answer": "ねんじは、のぶはるが茶道の体験教室で正座がつらかったと思っている。",
+      "wrong_answer": "ねんじは、のぶはるが茶道の体験教室で正座がつらかったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶはるは、落語の寄席は誰がいると雰囲気が変わると考えているか。",
+        "answer": "のぶはるは、落語の寄席は常連がいると雰囲気が変わると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "のぶはるが好きな落語は、熊さんと誰のやりとりの落語か。",
+        "answer": "のぶはるは熊さんと大家さんのやりとりが好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のぶはるは最近、どこに行きたいと思っているか。",
+        "answer": "のぶはるは最近、寄席に行きたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のぶはるは最近、茶道の体験教室に誰と行ったか。",
+        "answer": "のぶはるは最近、茶道の体験教室に友達と行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "のぶはるは、茶道の体験教室で何がつらかったか。",
+        "answer": "のぶはるは、茶道の体験教室で正座がつらかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "のぶはる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶはるは、落語の寄席は誰がいると雰囲気が変わると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "のぶはるが好きな落語は、熊さんと誰のやりとりの落語か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のぶはるは最近、どこに行きたいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "とものり",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のぶはるは最近、茶道の体験教室に誰と行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "のぶはる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "のぶはるは、茶道の体験教室で何がつらかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "のぶはる"
+      ]
+    }
+  ]
+}

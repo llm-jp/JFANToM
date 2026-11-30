@@ -1,0 +1,643 @@
+{
+  "id": 1287,
+  "pattern": "3->5->3->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ひろのぶ（男性）",
+    "みさき（女性）",
+    "けいし（男性）",
+    "きっぺい（男性）",
+    "あつしげ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あつしげ",
+        "けいし",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きっぺい",
+          "みさき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "きっぺい",
+        "けいし",
+        "ひろのぶ",
+        "みさき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいし",
+          "みさき"
+        ]
+      },
+      "members": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "けいし",
+          "みさき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あつしげ",
+        "きっぺい",
+        "けいし",
+        "ひろのぶ",
+        "みさき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひろのぶ（男性）",
+      "text": "最近GYAO!でドラマみるのにハマってるんだ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "けいし（男性）",
+      "text": "何が一番好き？",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひろのぶ（男性）",
+      "text": "ゲームオブスローンズかな。壮大なんだ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あつしげ（男性）",
+      "text": "いいよね！僕もGYAO !でドラマよくみるよ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひろのぶ（男性）",
+      "text": "なにかおすすめある？",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あつしげ（男性）",
+      "text": "ムービングってドラマがおすすめだよ！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひろのぶ（男性）",
+      "text": "どんな話なの？",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あつしげ（男性）",
+      "text": "超能力者の苦悩を描いたドラマなんだ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けいし（男性）",
+      "text": "それ面白そうだね。僕もみようかな。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あつしげ（男性）",
+      "text": "たしかけいしSF好きだったよね。ハマると思うよ。",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "けいし（男性）",
+      "text": "そうだよ、SF大好きなんだよね。みてみるわ！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あつしげ（男性）",
+      "text": "感想待ってるよ！",
+      "subtopic": "GYAO!",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きっぺい（男性）",
+      "text": "バイクで来たから遅れたよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "みさき（女性）",
+      "text": "私も一緒に走ってたんだー。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろのぶ（男性）",
+      "text": "やほ。今動画サイトの話してたんだ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "きっぺい（男性）",
+      "text": "動画なら最近Huluでよく映画みるんだ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あつしげ（男性）",
+      "text": "なにかおすすめあったりする？",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きっぺい（男性）",
+      "text": "クレヨンしんちゃんの映画すごくおすすめだよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あつしげ（男性）",
+      "text": "いいね！面白そうだよね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きっぺい（男性）",
+      "text": "結構感動するのも多いし！",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "けいし（男性）",
+      "text": "いいなー、僕もみてみたいよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きっぺい（男性）",
+      "text": "作品数すごいからいっぱいみれると思うよ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みさき（女性）",
+      "text": "ごめんなさい、バイト先にちょっと連絡してくるね。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けいし（男性）",
+      "text": "危ないから僕もついていくわ。",
+      "subtopic": "Hulu",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あつしげ（男性）",
+      "text": "気をつけてね！",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "きっぺい（男性）",
+      "text": "他にみてる動画サイトある？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あつしげ（男性）",
+      "text": "ニコニコ動画みてるよ！とっても好きなんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "きっぺい（男性）",
+      "text": "なにかおすすめないかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あつしげ（男性）",
+      "text": "ゲーム実況とかすごいおすすめだよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きっぺい（男性）",
+      "text": "誰のゲーム実況がおすすめ？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あつしげ（男性）",
+      "text": "レトルトって人が一番面白いからおすすめだよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひろのぶ（男性）",
+      "text": "わかる！めっちゃ面白いよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あつしげ（男性）",
+      "text": "ひろのぶも知ってるんだ！誰か他におすすめの人いない？",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろのぶ（男性）",
+      "text": "僕はTQQさんて人の動画よくみるよ。とても面白いんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あつしげ（男性）",
+      "text": "いいな。みてみようかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "きっぺい（男性）",
+      "text": "僕まだ動画サイトで唯一ニコニコ動画みたことないから登録してみようかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あつしげ（男性）",
+      "text": "ぜひ！面白いよ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "みさき（女性）",
+      "text": "すぐ終わって戻ってきたよ！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けいし（男性）",
+      "text": "無事に帰ってきた！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あつしげ（男性）",
+      "text": "おかえり！二人は他にみてる動画サイトある？",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいし（男性）",
+      "text": "やっぱりYoutubeがおすすめだよ。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひろのぶ（男性）",
+      "text": "いいよね、王道だよね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きっぺい（男性）",
+      "text": "一番コンテンツ多いよね？多分。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "けいし（男性）",
+      "text": "そうだと思う！なんでもあるよね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みさき（女性）",
+      "text": "私Youtubeで猫の動画みるの大好き！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "けいし（男性）",
+      "text": "可愛いのいっぱいあるよね、僕も大好き！",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きっぺい（男性）",
+      "text": "なんであんなに可愛いんだろうね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "みさき（女性）",
+      "text": "ほんとに癒されるよね。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あつしげ（男性）",
+      "text": "いいな、僕も調べて動物の動画みてみようかな。",
+      "subtopic": "YouTube",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "みさき（女性）",
+      "text": "帰ったらみてみて！",
+      "subtopic": "YouTube",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みさきは、ひろのぶがGYAOでゲームオブスローンズにハマっていると思っているか。",
+      "correct_answer": "みさきは、ひろのぶがGYAOでゲームオブスローンズにハマっていることを知らない。",
+      "wrong_answer": "ひろのぶはGYAOで、ゲームオブスローンズにハマっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいしは、ひろのぶがGYAOでゲームオブスローンズにハマっていると思っているか。",
+      "correct_answer": "けいしは、ひろのぶがGYAOでゲームオブスローンズにハマっていると思っている。",
+      "wrong_answer": "けいしは、ひろのぶがGYAOでゲームオブスローンズにハマっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みさきは、あつしげがGYAOだとムービングというドラマがおすすめだと思っているか。",
+      "correct_answer": "みさきは、あつしげがGYAOだとムービングというドラマがおすすめだことを知らない。",
+      "wrong_answer": "あつしげは、GYAOだとムービングというドラマがおすすめだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あつしげは、あつしげがGYAOだとムービングというドラマがおすすめだと思っているか。",
+      "correct_answer": "あつしげは、あつしげがGYAOだとムービングというドラマがおすすめだと思っている。",
+      "wrong_answer": "あつしげは、あつしげがGYAOだとムービングというドラマがおすすめだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "みさきは、あつしげがニコニコ動画のゲーム実況で、レトルトが一番おもしろいと考えていると思っているか。",
+      "correct_answer": "みさきは、あつしげがニコニコ動画のゲーム実況で、レトルトが一番おもしろいと思っていることを知らない。",
+      "wrong_answer": "あつしげは、ニコニコ動画のゲーム実況でレトルトが一番おもしろいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ひろのぶは、あつしげがニコニコ動画のゲーム実況で、レトルトが一番おもしろいと考えていると思っているか。",
+      "correct_answer": "ひろのぶは、あつしげがニコニコ動画のゲーム実況で、レトルトが一番おもしろいと思っていると思っている。",
+      "wrong_answer": "ひろのぶは、あつしげがニコニコ動画のゲーム実況で、レトルトが一番おもしろいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "みさきは、ひろのぶがTQQの動画をよくニコニコ動画でみると思っているか。",
+      "correct_answer": "みさきは、ひろのぶがTQQの動画をよくニコニコ動画でみることを知らない。",
+      "wrong_answer": "ひろのぶは、TQQの動画をよくニコニコ動画でみる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きっぺいは、ひろのぶがTQQの動画をよくニコニコ動画でみると思っているか。",
+      "correct_answer": "きっぺいは、ひろのぶがTQQの動画をよくニコニコ動画でみると思っている。",
+      "wrong_answer": "きっぺいは、ひろのぶがTQQの動画をよくニコニコ動画でみることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "みさきは、きっぺいが動画サイトで唯一、ニコニコ動画をみたことがないと思っているか。",
+      "correct_answer": "みさきは、きっぺいが動画サイトで唯一、ニコニコ動画をみたことがないことを知らない。",
+      "wrong_answer": "きっぺいは動画サイトで唯一、ニコニコ動画をみたことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひろのぶは、きっぺいが動画サイトで唯一、ニコニコ動画をみたことがないと思っているか。",
+      "correct_answer": "ひろのぶは、きっぺいが動画サイトで唯一、ニコニコ動画をみたことがないと思っている。",
+      "wrong_answer": "ひろのぶは、きっぺいが動画サイトで唯一、ニコニコ動画をみたことがないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろのぶはGYAOで、どの作品にハマっているか。",
+        "answer": "ひろのぶはGYAOで、ゲームオブスローンズにハマっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "けいし",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あつしげは、どの動画サイトだとムービングというドラマがおすすめか。",
+        "answer": "あつしげは、GYAOだとムービングというドラマがおすすめだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "けいし",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あつしげは、ニコニコ動画のゲーム実況で誰が一番おもしろいと思っているか。",
+        "answer": "あつしげは、ニコニコ動画のゲーム実況でレトルトが一番おもしろいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひろのぶは、TQQの動画をよくどの動画サイトでみるか。",
+        "answer": "ひろのぶは、TQQの動画をよくニコニコ動画でみる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きっぺいは動画サイトで唯一、どの動画サイトをみたことがないか。",
+        "answer": "きっぺいは動画サイトで唯一、ニコニコ動画をみたことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろのぶはGYAOで、どの作品にハマっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "けいし",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あつしげは、どの動画サイトだとムービングというドラマがおすすめか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "けいし",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あつしげは、ニコニコ動画のゲーム実況で誰が一番おもしろいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひろのぶは、TQQの動画をよくどの動画サイトでみるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きっぺいは動画サイトで唯一、どの動画サイトをみたことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あつしげ",
+        "きっぺい",
+        "ひろのぶ"
+      ]
+    }
+  ]
+}

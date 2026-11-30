@@ -1,0 +1,621 @@
+{
+  "id": 779,
+  "pattern": "3->4",
+  "topic": "アニメ、コミック",
+  "subtopics": [
+    "アニメ",
+    "コスプレ",
+    "コミック",
+    "同人誌、コミケ",
+    "声優"
+  ],
+  "character_count": 4,
+  "characters": [
+    "なおよし（男性）",
+    "かつひさ（男性）",
+    "かずし（男性）",
+    "りお（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なおよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずし",
+        "かつひさ",
+        "なおよし",
+        "りお"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かつひさ（男性）",
+      "text": "なぁ、かずしが小学生の時に観たアニメで、印象に残ってるのって何？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "かずし（男性）",
+      "text": "新世紀エヴァンゲリオンかな。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かつひさ（男性）",
+      "text": "あー、確かに！社会現象って言われてたくらいだしな。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずし（男性）",
+      "text": "アニメがそんなことになるなんて、びっくりだったよね。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "りお（女性）",
+      "text": "私は新劇場版の方からハマったけど、旧作も、すごい人気だったんでしょ？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずし（男性）",
+      "text": "うん。すごかった！かつひさは、何が印象に残ってる？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かつひさ（男性）",
+      "text": "俺は、SLAM DUNKかな。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りお（女性）",
+      "text": "あ、SLAM DUNKも、新たな映画が作られたよね。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かつひさ（男性）",
+      "text": "そうそう。りおはSLAM DUNKの映画観た？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りお（女性）",
+      "text": "観たよ！めっちゃ面白かった。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かつひさ（男性）",
+      "text": "良いなー。俺はまだ観てない。当時は、SLAM DUNKに影響受けて、バスケ始めるくらいハマってたのにな。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずし（男性）",
+      "text": "バスケやってたんだ？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かつひさ（男性）",
+      "text": "うん。小中学生の時はバスケ部だったよ。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りお（女性）",
+      "text": "へー。確かに、今のバスケ選手でも、SLAM DUNK読んでバスケ始めたって人いるくらいだもんね。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずし（男性）",
+      "text": "SLAM DUNKと言えば、週刊少年ジャンプだけど、他にも色んな作品がアニメ化されたよね。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かつひさ（男性）",
+      "text": "幽遊白書とか。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りお（女性）",
+      "text": "懐かしい！それは私も観てた。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かつひさ（男性）",
+      "text": "俺、週刊少年ジャンプは、兄貴と交代制で買ってたくらいだからね。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りお（女性）",
+      "text": "ねぇねぇ、どのキャラクターが好きだった？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずし（男性）",
+      "text": "俺は飛影かな。クールな所が好きだった。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "りお（女性）",
+      "text": "私は断然蔵馬派。ふふふ。懐かしい！",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かつひさ（男性）",
+      "text": "それじゃ、りおが印象に残ってるアニメは？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りお（女性）",
+      "text": "私は美少女戦士セーラームーンかなー。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かつひさ（男性）",
+      "text": "あー、確かにみんな観てたイメージあるわ。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りお（女性）",
+      "text": "2歳離れた妹と、よくごっこ遊びしてたもん。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かずし（男性）",
+      "text": "月にかわっておしおきよ！だったっけ？",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りお（女性）",
+      "text": "そう、それ！決めポーズして、遊んでた。",
+      "subtopic": "アニメ",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なおよし（男性）",
+      "text": "お疲れー。ごめん！かなり遅刻した！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かつひさ（男性）",
+      "text": "ほんとだよー。遅いよ、なおよしー。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りお（女性）",
+      "text": "何かあったの？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "なおよし（男性）",
+      "text": "いや、ちょっと道に迷っちゃって。この店の位置、わかりにくくない？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずし（男性）",
+      "text": "今度から、なおよしと集まる時は駅集合だな。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かつひさ（男性）",
+      "text": "そうだな。なおよしが方向音痴なの忘れてた。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りお（女性）",
+      "text": "4人で集まったのは久しぶりだもんねー。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "なおよし（男性）",
+      "text": "ごめんごめん。あ、そういえば、かずしに薦めてもらった漫画読んだよ！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りお（女性）",
+      "text": "へー。何て漫画？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なおよし（男性）",
+      "text": "魔男のイチって漫画だよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りお（女性）",
+      "text": "何それ？知らなーい。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずし（男性）",
+      "text": "次にくるマンガ大賞で1位になった漫画だよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りお（女性）",
+      "text": "そうなんだ！？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なおよし（男性）",
+      "text": "そうらしいね。さすが、面白かった。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かずし（男性）",
+      "text": "面白いよなー！かつひさは最近、どんな漫画読んでるんだ？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かつひさ（男性）",
+      "text": "ドッグスレッド。ゴールデンカムイを書いた人が描いてる漫画だよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "りお（女性）",
+      "text": "あ、それなら知ってる！アイスホッケーを題材にしてるんでしょ？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かつひさ（男性）",
+      "text": "そうそう。りおも読んでる？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "りお（女性）",
+      "text": "読んではいないんだけど、ゴールデンカムイが面白かったから、気にはなってた。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "なおよし（男性）",
+      "text": "へー。ドッグスレッドかぁ。それも後で読んでみよう。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "りお（女性）",
+      "text": "なおよしは、お薦めの作品ってある？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "なおよし（男性）",
+      "text": "機動警察パトレイバーがお薦めだよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずし（男性）",
+      "text": "あれ？それ、結構昔の作品じゃなかったっけ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "なおよし（男性）",
+      "text": "うん。でも今度、新作映画が発表されるらしいよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "りお（女性）",
+      "text": "へー！じゃぁ、注目しないとだね！",
+      "subtopic": "コミック",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "なおよしは、かずしが小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っていると思っているか。",
+      "correct_answer": "なおよしは、かずしが小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っていることを知らない。",
+      "wrong_answer": "かずしは小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かつひさは、かずしが小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っていると思っているか。",
+      "correct_answer": "かつひさは、かずしが小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っていると思っている。",
+      "wrong_answer": "かつひさは、かずしが小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "なおよしは、りおがSLAM DUNKの映画を観たと思っているか。",
+      "correct_answer": "なおよしは、りおがSLAM DUNKの映画を観たことを知らない。",
+      "wrong_answer": "りおはSLAM DUNKの映画を観た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かつひさは、りおがSLAM DUNKの映画を観たと思っているか。",
+      "correct_answer": "かつひさは、りおがSLAM DUNKの映画を観たと思っている。",
+      "wrong_answer": "かつひさは、りおがSLAM DUNKの映画を観たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "なおよしは、かつひさが小中学生の時はバスケ部だったと思っているか。",
+      "correct_answer": "なおよしは、かつひさが小中学生の時はバスケ部だったことを知らない。",
+      "wrong_answer": "かつひさは小中学生の時はバスケ部だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かつひさは、かつひさが小中学生の時はバスケ部だったと思っているか。",
+      "correct_answer": "かつひさは、かつひさが小中学生の時はバスケ部だったと思っている。",
+      "wrong_answer": "かつひさは、かつひさが小中学生の時はバスケ部だったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "なおよしは、かずしが幽遊白書で飛影が好きだったと思っているか。",
+      "correct_answer": "なおよしは、かずしが幽遊白書で飛影が好きだったことを知らない。",
+      "wrong_answer": "かずしは幽遊白書で飛影が好きだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かつひさは、かずしが幽遊白書で飛影が好きだったと思っているか。",
+      "correct_answer": "かつひさは、かずしが幽遊白書で飛影が好きだったと思っている。",
+      "wrong_answer": "かつひさは、かずしが幽遊白書で飛影が好きだったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なおよしは、りおが2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていたと思っているか。",
+      "correct_answer": "なおよしは、りおが2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていたことを知らない。",
+      "wrong_answer": "りおは2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "りおは、りおが2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていたと思っているか。",
+      "correct_answer": "りおは、りおが2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていたと思っている。",
+      "wrong_answer": "りおは、りおが2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずしは小学生の時に観たアニメで、何が印象に残っているか。",
+        "answer": "かずしは小学生の時に観たアニメで、新世紀エヴァンゲリオンが印象に残っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りおは何の映画を観たか。",
+        "answer": "りおはSLAM DUNKの映画を観た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かつひさは小中学生の時は何部だったか。",
+        "answer": "かつひさは小中学生の時はバスケ部だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずしは幽遊白書でどのキャラクターが好きだったか。",
+        "answer": "かずしは幽遊白書で飛影が好きだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りおは2歳離れた妹とよく何のごっこ遊びをしていたか。",
+        "answer": "りおは2歳離れた妹とよく美少女戦士セーラームーンのごっこ遊びをしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずしは小学生の時に観たアニメで、何が印象に残っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りおは何の映画を観たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かつひさは小中学生の時は何部だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずしは幽遊白書でどのキャラクターが好きだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りおは2歳離れた妹とよく何のごっこ遊びをしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずし",
+        "かつひさ",
+        "りお"
+      ]
+    }
+  ]
+}

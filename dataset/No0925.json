@@ -1,0 +1,628 @@
+{
+  "id": 925,
+  "pattern": "3->5->4",
+  "topic": "資格、習い事",
+  "subtopics": [
+    "専門学校、職業訓練",
+    "簿記",
+    "習い事",
+    "資格"
+  ],
+  "character_count": 5,
+  "characters": [
+    "しんじ（男性）",
+    "はやと（男性）",
+    "まさみ（女性）",
+    "みきこ（女性）",
+    "かずは（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しんじ",
+          "まさみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずは",
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずは"
+        ]
+      },
+      "members": [
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずは（女性）",
+      "text": "最近さ、めっちゃ勉強してるんだよね。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "はやと（男性）",
+      "text": "珍しいな。どうしたの？",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "みきこ（女性）",
+      "text": "資格とか？",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずは（女性）",
+      "text": "そう。会社がジョブ型雇用に変わってさ。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "みきこ（女性）",
+      "text": "ジョブ型雇用ってなに？",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はやと（男性）",
+      "text": "最近良く聞くね。仕事内容ベースで評価されるってやつ。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずは（女性）",
+      "text": "そうそう。で、今のポジションに残るには資格が必要だって言われちゃってさ。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "はやと（男性）",
+      "text": "そうなんだ。どんな資格なの？",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずは（女性）",
+      "text": "国家資格。しかも、3つもあるの。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "みきこ（女性）",
+      "text": "わあ、それは大変だね。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずは（女性）",
+      "text": "取得までの期限も切られてるから、もう必死で。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はやと（男性）",
+      "text": "働きながらってなると余計大変だな。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずは（女性）",
+      "text": "そうなの。朝早く起きたりしてさ。休日も全部つかってる感じ。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はやと（男性）",
+      "text": "すごいな。俺社会人になってからそんな勉強したことないわ。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずは（女性）",
+      "text": "今のポジション守るためだからね。仕方ない。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みきこ（女性）",
+      "text": "しばらく大変だと思うけど、応援してるよ！",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずは（女性）",
+      "text": "嬉しい！ありがとう。",
+      "subtopic": "資格",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しんじ（男性）",
+      "text": "みんなここにいたのか。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "まさみ（女性）",
+      "text": "探しちゃったよー！今、なんの話？",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はやと（男性）",
+      "text": "かずはが資格の勉強でいっぱいいっぱいだって話。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しんじ（男性）",
+      "text": "なんか大変そうだな。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まさみ（女性）",
+      "text": "そっか。うちは今閑散期で余裕あるからさ、私、習い事始めちゃった。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かずは（女性）",
+      "text": "いいね！何始めたの？",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まさみ（女性）",
+      "text": "ドラム！",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "みきこ（女性）",
+      "text": "えー！意外すぎる！",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まさみ（女性）",
+      "text": "子どもが習ってたんだけどさ、見てたら自分もやりたくなっちゃって。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずは（女性）",
+      "text": "あはは、そうなんだ。やってみてどう？",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさみ（女性）",
+      "text": "めっちゃ楽しい。ストレス発散にもなるし。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はやと（男性）",
+      "text": "大人になってやる習い事っていいよな。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しんじ（男性）",
+      "text": "わかる。子どもの頃は親にやらされてる感あったけど、今は自分の意思で決められるからね。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "はやと（男性）",
+      "text": "俺もなにかやろうかな？",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "みきこ（女性）",
+      "text": "スポーツ系の習い事もいいよね。",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しんじ（男性）",
+      "text": "キックボクシングとかいいかも。めっちゃ気持ちよさそう！",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずは（女性）",
+      "text": "それいい！あ、やば。ちょっと電話かかってきたから抜けるね！",
+      "subtopic": "習い事",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しんじ（男性）",
+      "text": "はいよー。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "はやと（男性）",
+      "text": "そういやさ、最近みきこもなんか忙しそうじゃない？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "みきこ（女性）",
+      "text": "実は今、専門学校に行ってるんだ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まさみ（女性）",
+      "text": "え、そうなんだ？働きながら？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みきこ（女性）",
+      "text": "そう！社会人向けのコースがあるから、それに通ってるの。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しんじ（男性）",
+      "text": "まじか！タフだな。ちなみに何の専門？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みきこ（女性）",
+      "text": "美容系だよー！ネイリストの勉強したくてさ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はやと（男性）",
+      "text": "へー。そうなんだ。でもなんでネイリスト？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "みきこ（女性）",
+      "text": "子どもの頃から憧れてたの。思い切って挑戦してみようかなって。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まさみ（女性）",
+      "text": "行動力すごい！卒業したらどうするの？",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みきこ（女性）",
+      "text": "今の会社は辞めて、ネイリストとして働きたいなって思ってる。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はやと（男性）",
+      "text": "いやー。みきこがそこまで考えてるとは驚きだわ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさみ（女性）",
+      "text": "私、お客さんとして通うね！",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しんじ（男性）",
+      "text": "俺も俺も！",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みきこ（女性）",
+      "text": "えー、嬉しい！",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "はやと（男性）",
+      "text": "応援してるよ。がんばれよ。",
+      "subtopic": "専門学校、職業訓練",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しんじは、かずはの会社がジョブ型雇用に変わったと思っているか。",
+      "correct_answer": "しんじは、かずはの会社がジョブ型雇用に変わったことを知らない。",
+      "wrong_answer": "かずはの会社はジョブ型雇用に変わった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "みきこは、かずはの会社がジョブ型雇用に変わったと思っているか。",
+      "correct_answer": "みきこは、かずはの会社がジョブ型雇用に変わったと思っている。",
+      "wrong_answer": "みきこは、かずはの会社がジョブ型雇用に変わったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しんじは、かずはが国家資格を取得しようとしていると思っているか。",
+      "correct_answer": "しんじは、かずはが国家資格を取得しようとしていることを知らない。",
+      "wrong_answer": "かずはは国家資格を取得しようとしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずはは、かずはが国家資格を取得しようとしていると思っているか。",
+      "correct_answer": "かずはは、かずはが国家資格を取得しようとしていると思っている。",
+      "wrong_answer": "かずはは、かずはが国家資格を取得しようとしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しんじは、はやとが社会人になってからそんなに勉強したことがないと思っているか。",
+      "correct_answer": "しんじは、はやとが社会人になってからそんなに勉強したことがないことを知らない。",
+      "wrong_answer": "はやとは社会人になってからそんなに勉強したことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はやとは、はやとが社会人になってからそんなに勉強したことがないと思っているか。",
+      "correct_answer": "はやとは、はやとが社会人になってからそんなに勉強したことがないと思っている。",
+      "wrong_answer": "はやとは、はやとが社会人になってからそんなに勉強したことがないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かずはは、みきこが美容系の専門学校に行っていると思っているか。",
+      "correct_answer": "かずはは、みきこが美容系の専門学校に行っていることを知らない。",
+      "wrong_answer": "みきこは美容系の専門学校に行っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しんじは、みきこが美容系の専門学校に行っていると思っているか。",
+      "correct_answer": "しんじは、みきこが美容系の専門学校に行っていると思っている。",
+      "wrong_answer": "しんじは、みきこが美容系の専門学校に行っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずはは、みきこがネイリストに子どもの頃から憧れていたと思っているか。",
+      "correct_answer": "かずはは、みきこがネイリストに子どもの頃から憧れていたことを知らない。",
+      "wrong_answer": "みきこはネイリストに子どもの頃から憧れていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやとは、みきこがネイリストに子どもの頃から憧れていたと思っているか。",
+      "correct_answer": "はやとは、みきこがネイリストに子どもの頃から憧れていたと思っている。",
+      "wrong_answer": "はやとは、みきこがネイリストに子どもの頃から憧れていたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずはの会社はどんな雇用に変わったか。",
+        "answer": "かずはの会社はジョブ型雇用に変わった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずははどんな資格を取得しようとしているか。",
+        "answer": "かずはは国家資格を取得しようとしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はやとはいつからそんなに勉強したことがないか。",
+        "answer": "はやとは社会人になってからそんなに勉強したことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みきこは何系の専門学校に行っているか。",
+        "answer": "みきこは美容系の専門学校に行っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みきこはどんな職業に子どもの頃から憧れていたか。",
+        "answer": "みきこはネイリストに子どもの頃から憧れていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずはの会社はどんな雇用に変わったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずははどんな資格を取得しようとしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はやとはいつからそんなに勉強したことがないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずは",
+        "はやと",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みきこは何系の専門学校に行っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みきこはどんな職業に子どもの頃から憧れていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんじ",
+        "はやと",
+        "まさみ",
+        "みきこ"
+      ]
+    }
+  ]
+}

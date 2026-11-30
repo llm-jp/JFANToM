@@ -1,0 +1,695 @@
+{
+  "id": 1647,
+  "pattern": "3->4->5->3",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ここあ（女性）",
+    "ちさこ（女性）",
+    "あいり（女性）",
+    "たくろう（男性）",
+    "ひなつ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あいり",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たくろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あいり",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ここあ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あいり",
+        "ここあ",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "たくろう",
+          "ひなつ"
+        ]
+      },
+      "members": [
+        "あいり",
+        "ここあ",
+        "ちさこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あいり（女性）",
+      "text": "インスタのストーリーズって、つい見ちゃうよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ちさこ（女性）",
+      "text": "私は見る専門かな。投稿するのはハードル高い。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひなつ（女性）",
+      "text": "私も。個人情報とか、どこまで出すか迷っちゃう。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あいり（女性）",
+      "text": "私、先週カフェで写真を100枚も撮っちゃった！",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ちさこ（女性）",
+      "text": "そんなに！逆にどれ使うか迷わない？",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひなつ（女性）",
+      "text": "私、自分の顔を一度も載せたことないから驚きだよ。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あいり（女性）",
+      "text": "見せ方を意識するのも、一つの趣味って感じかなぁ。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ちさこ（女性）",
+      "text": "気軽にあげてる人もいれば、作り込んでる人もいるよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひなつ（女性）",
+      "text": "その温度差が、見てて面白い時もあるんだけどね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あいり（女性）",
+      "text": "私はキラキラした日常を切り取るのが好きなんだ。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちさこ（女性）",
+      "text": "無理しない範囲で楽しむのが一番だよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ひなつ（女性）",
+      "text": "そうだね。私は風景を少し載せるくらいが安心かな。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あいり（女性）",
+      "text": "結局それぞれの楽しみ方って感じだよね。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ちさこ（女性）",
+      "text": "あはは。",
+      "subtopic": "Instagram",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たくろう（男性）",
+      "text": "お疲れ！やっと仕事終わって合流できたわ。何話してたの？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ひなつ（女性）",
+      "text": "あ、たくろう、お疲れ。インスタの話してた。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あいり（女性）",
+      "text": "投稿はインスタでも、連絡はLINEだよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ちさこ（女性）",
+      "text": "そうそう。日常の連絡はLINEが一番使いやすい。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たくろう（男性）",
+      "text": "俺、LINEの未読が気づいたら50件くらい溜まってる。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひなつ（女性）",
+      "text": "それは溜め込みすぎじゃない？",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あいり（女性）",
+      "text": "既読スルーのタイミングとか、結構気を使っちゃうな。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちさこ（女性）",
+      "text": "グループトークの通知が止まらない時、ちょっと困るよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たくろう（男性）",
+      "text": "返信速度の暗黙ルールとか、俺は苦手なんだよ。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひなつ（女性）",
+      "text": "人間関係の距離感が、画面越しだと難しいよね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あいり（女性）",
+      "text": "スタンプ一つで空気が変わるのも、LINEらしいけど。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちさこ（女性）",
+      "text": "私は実用的なやり取りができれば十分かな。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たくろう（男性）",
+      "text": "俺も、もっと気楽にやり取りしたい派だな。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひなつ（女性）",
+      "text": "便利だけど、気を使う場面も多いってことだね。",
+      "subtopic": "LINE",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ここあ（女性）",
+      "text": "遅くなっちゃった！みんな、何の話してたの？",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あいり（女性）",
+      "text": "ここあ！LINEの距離感とかの話してた。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たくろう（男性）",
+      "text": "でもさ、もっと外に向けて本音を出すなら、Twitterだよね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ここあ（女性）",
+      "text": "あ、Twitter！私、結構細かくタグ分けしてるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ちさこ（女性）",
+      "text": "ここあ、相変わらず投稿の気合がすごいね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひなつ（女性）",
+      "text": "匿名だと本音が出しやすいけど、拡散されるのが怖い。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たくろう（男性）",
+      "text": "俺、自分のつぶやきが数千くらいリツイートされたことあるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あいり（女性）",
+      "text": "それはバズりすぎてて震えるね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たくろう（男性）",
+      "text": "ウケる投稿を考えるのって、パズルみたいで楽しいよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ちさこ（女性）",
+      "text": "知らない人にまで届くのは、私にはちょっと刺激が強い。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たくろう（男性）",
+      "text": "でも、軽い気持ちで言ったことが広まる面白さもあるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひなつ（女性）",
+      "text": "言葉選び一つで、誤解されることもあるから慎重になるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たくろう（男性）",
+      "text": "やば、時間だ。俺先行くわ。またな。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ひなつ（女性）",
+      "text": "あ、私もそろそろ帰るね。みんな、楽しかったよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ここあ（女性）",
+      "text": "うん、二人とも気をつけてね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ここあ（女性）",
+      "text": "そういえばFacebookってさ、またちょっと違うよね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "あいり（女性）",
+      "text": "あ、そうだね。こっちはリアルの繋がりがメインだし。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ちさこ（女性）",
+      "text": "私、Facebookで小学校の先生と再会したことあるよ。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ここあ（女性）",
+      "text": "え、先生と！それは実名文化ならではだね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あいり（女性）",
+      "text": "仕事関係の人と繋がると、ちょっと窮屈じゃない？",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちさこ（女性）",
+      "text": "確かに。変なことは書きにくいよね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ここあ（女性）",
+      "text": "大人の使い方って感じ。私は宣伝用として割り切ってる。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "あいり（女性）",
+      "text": "実名だからこその信頼感は、他にはない強みだよね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ちさこ（女性）",
+      "text": "でも、最近はあんまり更新してない人も多い気がする。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ここあ（女性）",
+      "text": "見せ方を意識するより、同窓会みたいな場所かもね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "あいり（女性）",
+      "text": "距離感の取り方が、SNSによって全然違って面白いな。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ちさこ（女性）",
+      "text": "結局、自分に合うものを使い分けるのが一番だよね。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "ここあ（女性）",
+      "text": "そうだね。使いこなせるようになると、もっと楽しくなるよ。",
+      "subtopic": "Facebook",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "あいり（女性）",
+      "text": "今日はみんな使い方違って面白かった。",
+      "subtopic": "Facebook",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ここあは、ちさこがインスタに投稿するのはハードルが高いと考えていると思っているか。",
+      "correct_answer": "ここあは、ちさこがインスタに投稿するのはハードルが高いと考えていることを知らない。",
+      "wrong_answer": "ちさこはインスタに投稿するのはハードルが高いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "あいりは、ちさこがインスタに投稿するのはハードルが高いと考えていると思っているか。",
+      "correct_answer": "あいりは、ちさこがインスタに投稿するのはハードルが高いと考えていると思っている。",
+      "wrong_answer": "あいりは、ちさこがインスタに投稿するのはハードルが高いと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ここあは、あいりが先週カフェで写真を100枚撮ったと思っているか。",
+      "correct_answer": "ここあは、あいりが先週カフェで写真を100枚撮ったことを知らない。",
+      "wrong_answer": "あいりは先週カフェで写真を100枚撮った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひなつは、あいりが先週カフェで写真を100枚撮ったと思っているか。",
+      "correct_answer": "ひなつは、あいりが先週カフェで写真を100枚撮ったと思っている。",
+      "wrong_answer": "ひなつは、あいりが先週カフェで写真を100枚撮ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ここあは、ちさこが日常の連絡はLINEが一番使いやすいと考えていると思っているか。",
+      "correct_answer": "ここあは、ちさこが日常の連絡はLINEが一番使いやすいと考えていることを知らない。",
+      "wrong_answer": "ちさこは日常の連絡はLINEが一番使いやすいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たくろうは、ちさこが日常の連絡はLINEが一番使いやすいと考えていると思っているか。",
+      "correct_answer": "たくろうは、ちさこが日常の連絡はLINEが一番使いやすいと考えていると思っている。",
+      "wrong_answer": "たくろうは、ちさこが日常の連絡はLINEが一番使いやすいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ここあは、たくろうがLINEの未読が気づいたら50件くらい溜まっていると思っているか。",
+      "correct_answer": "ここあは、たくろうがLINEの未読が気づいたら50件くらい溜まっていることを知らない。",
+      "wrong_answer": "たくろうはLINEの未読が気づいたら50件くらい溜まっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちさこは、たくろうがLINEの未読が気づいたら50件くらい溜まっていると思っているか。",
+      "correct_answer": "ちさこは、たくろうがLINEの未読が気づいたら50件くらい溜まっていると思っている。",
+      "wrong_answer": "ちさこは、たくろうがLINEの未読が気づいたら50件くらい溜まっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひなつは、ちさこがFacebookで小学校の先生と再会したことがあると思っているか。",
+      "correct_answer": "ひなつは、ちさこがFacebookで小学校の先生と再会したことがあることを知らない。",
+      "wrong_answer": "ちさこはFacebookで小学校の先生と再会したことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たくろうは、ちさこがFacebookで小学校の先生と再会したことがあると思っているか。",
+      "correct_answer": "たくろうは、ちさこがFacebookで小学校の先生と再会したことがあることを知らない。",
+      "wrong_answer": "たくろうは、ちさこがFacebookで小学校の先生と再会したことがあると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちさこはインスタに何をするのはハードルが高いと考えているか。",
+        "answer": "ちさこはインスタに投稿するのはハードルが高いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あいりはいつカフェで写真を100枚撮ったか。",
+        "answer": "あいりは先週カフェで写真を100枚撮った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちさこは日常の連絡はどのツールが一番使いやすいと考えているか。",
+        "answer": "ちさこは日常の連絡はLINEが一番使いやすいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たくろうはLINEの未読が気づいたら何件くらい溜まっているか。",
+        "answer": "たくろうはLINEの未読が気づいたら50件くらい溜まっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ちさこはFacebookで小学校の誰と再会したことがあるか。",
+        "answer": "ちさこはFacebookで小学校の先生と再会したことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ここあ",
+        "ちさこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちさこはインスタに何をするのはハードルが高いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あいりはいつカフェで写真を100枚撮ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちさこは日常の連絡はどのツールが一番使いやすいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たくろうはLINEの未読が気づいたら何件くらい溜まっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "たくろう",
+        "ちさこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ちさこはFacebookで小学校の誰と再会したことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいり",
+        "ここあ",
+        "ちさこ"
+      ]
+    }
+  ]
+}

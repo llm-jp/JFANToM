@@ -1,0 +1,683 @@
+{
+  "id": 654,
+  "pattern": "2->3->4->5",
+  "topic": "ショッピング",
+  "subtopics": [
+    "100円ショップ",
+    "IKEA",
+    "これ、探してます",
+    "コストコ",
+    "コンビニ",
+    "ショッピングモール",
+    "スーパーマーケット",
+    "ドン・キホーテ",
+    "ニッセン",
+    "ニトリ",
+    "無印良品"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ゆうま（男性）",
+    "みさき（女性）",
+    "ただお（男性）",
+    "じゅんか（女性）",
+    "しゅうへい（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "じゅんか",
+        "ゆうま"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "みさき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "しゅうへい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しゅうへい",
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ただお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しゅうへい",
+        "じゅんか",
+        "ただお",
+        "みさき",
+        "ゆうま"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ゆうま（男性）",
+      "text": "この前さ、IKEA行ってきたよ。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "じゅんか（女性）",
+      "text": "いいなー、うち近所になくて滅多に行けないんだー。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ゆうま（男性）",
+      "text": "俺行ったの、渋谷のよ？",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "じゅんか（女性）",
+      "text": "そうなんだ。で、なんか買った？",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ゆうま（男性）",
+      "text": "とりあえずホットドッグ食った。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "じゅんか（女性）",
+      "text": "あるあるだ。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ゆうま（男性）",
+      "text": "肉団子は食べてねーな。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "じゅんか（女性）",
+      "text": "えー、あれ私かなり好き！毎回、冷凍の買うー。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ゆうま（男性）",
+      "text": "俺はマッシュポテト派だな。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "じゅんか（女性）",
+      "text": "てかさ、うちら食べ物ばっかじゃん。IKEAといえば家具とか雑貨じゃない？",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ゆうま（男性）",
+      "text": "そういや、嫁さんがジップロックみたいなの大量に買ってたな。",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "じゅんか（女性）",
+      "text": "フリーザーバッグね。あれ、せっかく遠くのIKEAまで来たのに結局買うものがないってとき、なんか悔しくてとりあえず買う！",
+      "subtopic": "IKEA",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "みさき（女性）",
+      "text": "あれ？こんなとこで立ち話？",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "じゅんか（女性）",
+      "text": "うん、みさきこそ、どっかの帰り？",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "みさき（女性）",
+      "text": "いまニトリ行ってきた。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ゆうま（男性）",
+      "text": "どれどれ？何買ったか、見せてー。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "みさき（女性）",
+      "text": "大したもの買ってないよ。えっとねー、ほれ、シャンプー、リンスの詰め替え用ボトル。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅんか（女性）",
+      "text": "あ、それ、めっちゃ気になってたやつ。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ゆうま（男性）",
+      "text": "なに？流行ってるの？",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "みさき（女性）",
+      "text": "流行ってるかは知らんが、壁にくっつけられるから、ぬめらないらしい。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ゆうま（男性）",
+      "text": "おー。うちのシャンプー、底に赤いやついっぱいよ。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "じゅんか（女性）",
+      "text": "げっ。掃除しなよ。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "みさき（女性）",
+      "text": "いやー、うちも大きな声じゃいえないけどよく生えてる！ま、うちは、旦那が風呂掃除担当だけどね。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "じゅんか（女性）",
+      "text": "ニトリのお風呂の壁にくっつくシリーズだとさ、うちは椅子を買ったな。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆうま（男性）",
+      "text": "椅子？壁に？",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "じゅんか（女性）",
+      "text": "そうそう。お風呂の椅子ね。マグネット付きの。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "みさき（女性）",
+      "text": "うちも1年前に買った！あれ、バチーンて結構がっちりくっつくよね。",
+      "subtopic": "ニトリ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しゅうへい（男性）",
+      "text": "おっと、何話してるの？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ゆうま（男性）",
+      "text": "買い物の話。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "じゅんか（女性）",
+      "text": "てかさ、しゅうへい、なんか雰囲気変わった？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しゅうへい（男性）",
+      "text": "そう？なんだろ。なんか違う？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "みさき（女性）",
+      "text": "うんうん、なんかねー、しゅっとした。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ゆうま（男性）",
+      "text": "みさきさー、なんでもシュッとしたで褒め言葉になると思ってるだろ？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "みさき（女性）",
+      "text": "バレたか。でも、ほんと清潔感あるっていうか。ね？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しゅうへい（男性）",
+      "text": "あー、きっとあれだ、この服だ。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "じゅんか（女性）",
+      "text": "そうだそうだ。服の雰囲気がいつもと違う！",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しゅうへい（男性）",
+      "text": "今日、上下、無印で揃えてみた。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ゆうま（男性）",
+      "text": "無印？あそこだと、俺、服は滅多に買わないなー。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "じゅんか（女性）",
+      "text": "じゃ何買うの？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ゆうま（男性）",
+      "text": "化粧水。高保湿タイプ、おすすめよー。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みさき（女性）",
+      "text": "私も使ってる！いま使ってるの、大容量で一向になくなる気配がない。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ただお（男性）",
+      "text": "おー、4人も集まって井戸端会議か？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しゅうへい（男性）",
+      "text": "まあそんなもんだ。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "じゅんか（女性）",
+      "text": "ただおも、どっか行ってたの？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ただお（男性）",
+      "text": "そこの角のドンキよ。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆうま（男性）",
+      "text": "ドンキは、ちょいテンション上がるんだよなー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ただお（男性）",
+      "text": "な！俺今日テンション上がりすぎて、チューナーレステレビ買っちまった。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "みさき（女性）",
+      "text": "まじか！",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "じゅんか（女性）",
+      "text": "大きいのいったね！",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しゅうへい（男性）",
+      "text": "いま手ぶらだけど？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ただお（男性）",
+      "text": "欲しかったの展示品しかなくてさ、配送にしてもらっちった。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "みさき（女性）",
+      "text": "いいないいなー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "じゅんか（女性）",
+      "text": "ドンキで電化製品ってどうなの？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ゆうま（男性）",
+      "text": "いや、俺結構買うよ。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "しゅうへい（男性）",
+      "text": "俺も。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "みさき（女性）",
+      "text": "私、モテ肌美顔器買ったことある！",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みさきは、ゆうまが、渋谷のIKEAでホットドッグを食べたと思っているか。",
+      "correct_answer": "みさきは、ゆうまが、渋谷のIKEAでホットドッグを食べたことを知らない。",
+      "wrong_answer": "ゆうまは、渋谷のIKEAでホットドッグを食べた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しゅうへいは、ゆうまが、渋谷のIKEAでホットドッグを食べたと思っているか。",
+      "correct_answer": "しゅうへいは、ゆうまが、渋谷のIKEAでホットドッグを食べたことを知らない。",
+      "wrong_answer": "しゅうへいは、ゆうまが、渋谷のIKEAでホットドッグを食べたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みさきは、ゆうまの嫁が、渋谷のIKEAでジップロックみたいなものを大量に買ったと思っているか。",
+      "correct_answer": "みさきは、ゆうまの嫁が、渋谷のIKEAでジップロックみたいなものを大量に買ったことを知らない。",
+      "wrong_answer": "ゆうまの嫁は、渋谷のIKEAでジップロックみたいなものを大量に買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じゅんかは、ゆうまの嫁が、渋谷のIKEAでジップロックみたいなものを大量に買ったと思っているか。",
+      "correct_answer": "じゅんかは、ゆうまの嫁が、渋谷のIKEAでジップロックみたいなものを大量に買ったと思っている。",
+      "wrong_answer": "じゅんかは、ゆうまの嫁が、渋谷のIKEAでジップロックみたいなものを大量に買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しゅうへいは、みさきが、ニトリでシャンプー、リンスの詰め替え用ボトルを買ったと思っているか。",
+      "correct_answer": "しゅうへいは、みさきが、ニトリでシャンプー、リンスの詰め替え用ボトルを買ったことを知らない。",
+      "wrong_answer": "みさきは、ニトリでシャンプー、リンスの詰め替え用ボトルを買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "みさきは、みさきが、ニトリでシャンプー、リンスの詰め替え用ボトルを買ったと思っているか。",
+      "correct_answer": "みさきは、みさきが、ニトリでシャンプー、リンスの詰め替え用ボトルを買ったと思っている。",
+      "wrong_answer": "みさきは、みさきが、ニトリでシャンプー、リンスの詰め替え用ボトルを買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しゅうへいは、みさきのうちでは、旦那が風呂掃除担当であると思っているか。",
+      "correct_answer": "しゅうへいは、みさきのうちでは、旦那が風呂掃除担当であることを知らない。",
+      "wrong_answer": "みさきのうちは、旦那が風呂掃除担当である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "みさきは、みさきのうちでは、旦那が風呂掃除担当であると思っているか。",
+      "correct_answer": "みさきは、みさきのうちでは、旦那が風呂掃除担当であると思っている。",
+      "wrong_answer": "みさきは、みさきのうちでは、旦那が風呂掃除担当であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ただおは、ゆうまが、無印では滅多に服を買わないと思っているか。",
+      "correct_answer": "ただおは、ゆうまが、無印では滅多に服を買わないことを知らない。",
+      "wrong_answer": "ゆうまは、無印では滅多に服を買わない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ゆうまは、ゆうまが、無印では滅多に服を買わないと思っているか。",
+      "correct_answer": "ゆうまは、ゆうまが、無印では滅多に服を買わないと思っている。",
+      "wrong_answer": "ゆうまは、ゆうまが、無印では滅多に服を買わないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ゆうまが、渋谷のIKEAで食べたのは何か。",
+        "answer": "ゆうまは、渋谷のIKEAでホットドッグを食べた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ゆうまの嫁は、渋谷のどこでジップロックみたいなものを大量に買ったか。",
+        "answer": "ゆうまの嫁は、渋谷のIKEAでジップロックみたいなものを大量に買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みさきがニトリで買ったのは何の詰め替え用ボトルか。",
+        "answer": "みさきは、ニトリでシャンプー、リンスの詰め替え用ボトルを買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みさきのうちの風呂掃除担当は誰か。",
+        "answer": "みさきのうちは、旦那が風呂掃除担当である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ゆうまが無印で滅多に買わないものは何か。",
+        "answer": "ゆうまは、無印では滅多に服を買わない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ゆうまが、渋谷のIKEAで食べたのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ゆうまの嫁は、渋谷のどこでジップロックみたいなものを大量に買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みさきがニトリで買ったのは何の詰め替え用ボトルか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みさきのうちの風呂掃除担当は誰か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ゆうまが無印で滅多に買わないものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しゅうへい",
+        "じゅんか",
+        "みさき",
+        "ゆうま"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "id": 274,
+  "pattern": "3->4->2",
+  "topic": "生物、動物、植物",
+  "subtopics": [
+    "ヒト",
+    "動物",
+    "昆虫",
+    "植物",
+    "水の生物"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ねんじ（男性）",
+    "ひろこ（女性）",
+    "まさひろ（男性）",
+    "なつえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ",
+        "まさひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "なつえ",
+          "ひろこ"
+        ]
+      },
+      "members": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なつえ（女性）",
+      "text": "最近息子が虫にはまっちゃってさー。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ねんじ（男性）",
+      "text": "小学生だったっけ？",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なつえ（女性）",
+      "text": "うん、３年。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ひろこ（女性）",
+      "text": "虫とってくるの？",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なつえ（女性）",
+      "text": "それも多少はあるけど、ネットで虫ばっかり見てる。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ねんじ（男性）",
+      "text": "なんか察したわ。画像見せてくるんだろ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なつえ（女性）",
+      "text": "それ。もう無理。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろこ（女性）",
+      "text": "私も無理！きつい！",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なつえ（女性）",
+      "text": "カブトムシとかだったらいいんだけど、青虫とかさ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ひろこ（女性）",
+      "text": "うわ、ぎゃーって言っちゃう。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ねんじ（男性）",
+      "text": "動画？",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "なつえ（女性）",
+      "text": "動画も見てるね、なんかうじゃうじゃしてるのとかさ、鳥肌立つよ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ねんじ（男性）",
+      "text": "実は俺も昆虫系YouTubeよく見るんだけどさ、おんなじの見てるかもな。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひろこ（女性）",
+      "text": "え、虫好きなの？",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ねんじ（男性）",
+      "text": "いや、前はキモイって思ってたけど、その人のYouTube癖になるんだよ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なつえ（女性）",
+      "text": "息子も似たようなこと言ってたよ。ハリガネムシとかゴキブリの動画見せられて、ほんと参ったよ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ねんじ（男性）",
+      "text": "あー、多分おんなじ人だわ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひろこ（女性）",
+      "text": "ハリガネムシって何？",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なつえ（女性）",
+      "text": "いや、検索しないほうがいいよ。",
+      "subtopic": "昆虫",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさひろ（男性）",
+      "text": "なに、怖い話でもしてんの？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なつえ（女性）",
+      "text": "ある種ね、子供に虫を見せつけられるって話。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まさひろ（男性）",
+      "text": "虫か、大変だな。うちの子は今は犬ブームだよ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ねんじ（男性）",
+      "text": "犬はいいな。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひろこ（女性）",
+      "text": "犬なら平和だね。どんな犬が好きなの？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "まさひろ（男性）",
+      "text": "一番はボーダーコリーだって。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ひろこ（女性）",
+      "text": "賢い犬が好きなんだね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "なつえ（女性）",
+      "text": "飼いたがってない？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさひろ（男性）",
+      "text": "飼いたいってうるさいよ、ボーダーコリーは諦めてるけど。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ねんじ（男性）",
+      "text": "よっぽど広いとこじゃないとかわいそうだもんな。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひろこ（女性）",
+      "text": "じゃあ他の犬にするの？",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさひろ（男性）",
+      "text": "柴かシェパードっていうんだけどね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ねんじ（男性）",
+      "text": "柴か、昔飼ってたけどしつけが簡単じゃないよね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "なつえ（女性）",
+      "text": "めちゃくちゃ可愛いけどね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ひろこ（女性）",
+      "text": "ほんと。私もいつかはお迎えしたいな。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ねんじ（男性）",
+      "text": "飼いたい犬ってキリがないから困るよな。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "なつえ（女性）",
+      "text": "そうだね、お別れが辛いけどさ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "まさひろ（男性）",
+      "text": "僕も子供のころ雑種の子飼ってたけど、今でも思い出すよ。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "なつえ（女性）",
+      "text": "私も同じ。ゴールデンだった。あ、私、そろそろ帰るね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひろこ（女性）",
+      "text": "私も電車の時間あるから帰るね。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まさひろ（男性）",
+      "text": "お疲れ、気をつけて。",
+      "subtopic": "動物",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ねんじ（男性）",
+      "text": "まさひろは犬の他に好きな動物とか飼ってた動物っている？",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まさひろ（男性）",
+      "text": "犬の他に飼ってたのは金魚ぐらいかな。今好きなのはモニター系の爬虫類。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ねんじ（男性）",
+      "text": "まじで？一緒じゃん。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まさひろ（男性）",
+      "text": "え！僕もYouTubeで見てからがっつりはまってるんだけど。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ねんじ（男性）",
+      "text": "それも一緒かも。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まさひろ（男性）",
+      "text": "今は待ち受けにしてるよ。ほら。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ねんじ（男性）",
+      "text": "うお、サルバトールモニターじゃん！",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさひろ（男性）",
+      "text": "おお、分かってくれる人がいるの嬉しい。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ねんじ（男性）",
+      "text": "これのメラニスティック見てやられたんだよ。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさひろ（男性）",
+      "text": "あれはかっこよすぎるよな。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ねんじ（男性）",
+      "text": "それまでは全く関心なかったけど、まじでかっこいい。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まさひろ（男性）",
+      "text": "そうそう。いつかでかい池を作って飼いたいわ。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ねんじ（男性）",
+      "text": "それは夢だなー。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まさひろ（男性）",
+      "text": "エサ代もいるけどさ。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ねんじ（男性）",
+      "text": "現実的には難しいよな。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "まさひろ（男性）",
+      "text": "だからせいぜいエサやり動画見る程度。",
+      "subtopic": "水の生物",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ねんじ（男性）",
+      "text": "同じく。でもそれだけでも楽しい。",
+      "subtopic": "水の生物",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まさひろは、なつえに小学３年生の息子がいると思っているか。",
+      "correct_answer": "まさひろは、なつえに小学３年生の息子がいることを知らない。",
+      "wrong_answer": "なつえには、小学３年生の息子がいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろこは、なつえに小学３年生の息子がいると思っているか。",
+      "correct_answer": "ひろこは、なつえに小学３年生の息子がいると思っている。",
+      "wrong_answer": "ひろこは、なつえに小学３年生の息子がいることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まさひろは、ねんじが昆虫系のYouTubeをよく見ると思っているか。",
+      "correct_answer": "まさひろは、ねんじが昆虫系のYouTubeをよく見ることを知らない。",
+      "wrong_answer": "ねんじは、昆虫系のYouTubeをよく見る。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ねんじは、ねんじが昆虫系のYouTubeをよく見ると思っているか。",
+      "correct_answer": "ねんじは、ねんじが昆虫系のYouTubeをよく見ると思っている。",
+      "wrong_answer": "ねんじは、ねんじが昆虫系のYouTubeをよく見ることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひろこは、まさひろが犬の他に飼ってたのが、金魚ぐらいだと思っているか。",
+      "correct_answer": "ひろこは、まさひろが犬の他に飼ってたのが、金魚ぐらいであることを知らない。",
+      "wrong_answer": "まさひろが犬の他に飼ってたのは、金魚ぐらいだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まさひろは、まさひろが犬の他に飼ってたのが、金魚ぐらいだと思っているか。",
+      "correct_answer": "まさひろは、まさひろが犬の他に飼ってたのが、金魚ぐらいであると思っている。",
+      "wrong_answer": "まさひろは、まさひろが犬の他に飼ってたのが、金魚ぐらいであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひろこは、まさひろがサルバトールモニターを待ち受けにしていると思っているか。",
+      "correct_answer": "ひろこは、まさひろがサルバトールモニターを待ち受けにしていることを知らない。",
+      "wrong_answer": "まさひろは、サルバトールモニターを待ち受けにしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まさひろは、まさひろがサルバトールモニターを待ち受けにしていると思っているか。",
+      "correct_answer": "まさひろは、まさひろがサルバトールモニターを待ち受けにしていると思っている。",
+      "wrong_answer": "まさひろは、まさひろがサルバトールモニターを待ち受けにしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひろこは、ねんじがメラニスティックを見て、モニター系の爬虫類が好きになったと思っているか。",
+      "correct_answer": "ひろこは、ねんじがメラニスティックを見て、モニター系の爬虫類が好きになったことを知らない。",
+      "wrong_answer": "ねんじはメラニスティックを見て、モニター系の爬虫類が好きになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なつえは、ねんじがメラニスティックを見て、モニター系の爬虫類が好きになったと思っているか。",
+      "correct_answer": "なつえは、ねんじがメラニスティックを見て、モニター系の爬虫類が好きになったことを知らない。",
+      "wrong_answer": "なつえは、ねんじがメラニスティックを見て、モニター系の爬虫類が好きになったと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なつえには、小学何年生の息子がいるか。",
+        "answer": "なつえには、小学３年生の息子がいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ねんじは、何系のYouTubeをよく見るか。",
+        "answer": "ねんじは、昆虫系のYouTubeをよく見る。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まさひろが犬の他に飼ってたのは、何ぐらいか。",
+        "answer": "まさひろが犬の他に飼ってたのは、金魚ぐらいだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "まさひろは、何を待ち受けにしているか。",
+        "answer": "まさひろは、サルバトールモニターを待ち受けにしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ねんじは何を見て、モニター系の爬虫類が好きになったか。",
+        "answer": "ねんじはメラニスティックを見て、モニター系の爬虫類が好きになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なつえには、小学何年生の息子がいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ねんじは、何系のYouTubeをよく見るか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なつえ",
+        "ねんじ",
+        "ひろこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まさひろが犬の他に飼ってたのは、何ぐらいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "まさひろは、何を待ち受けにしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ねんじは何を見て、モニター系の爬虫類が好きになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ねんじ",
+        "まさひろ"
+      ]
+    }
+  ]
+}

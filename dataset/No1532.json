@@ -1,0 +1,656 @@
+{
+  "id": 1532,
+  "pattern": "2->4->2",
+  "topic": "災害",
+  "subtopics": [
+    "仮設住宅",
+    "原子力災害",
+    "台風",
+    "地震",
+    "火山",
+    "災害ボランティア",
+    "避難所",
+    "防災"
+  ],
+  "character_count": 4,
+  "characters": [
+    "なみ（女性）",
+    "さくらこ（女性）",
+    "さちえ（女性）",
+    "きよと（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "さくらこ",
+        "なみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きよと",
+          "さちえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きよと",
+        "さくらこ",
+        "さちえ",
+        "なみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "さくらこ",
+          "なみ"
+        ]
+      },
+      "members": [
+        "きよと",
+        "さちえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "さくらこ（女性）",
+      "text": "桜島がまた噴火したってニュース見た？",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なみ（女性）",
+      "text": "見た見た！すごい煙だったよね。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "さくらこ（女性）",
+      "text": "実は鹿児島に出張したとき、本物見たんだよね。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "なみ（女性）",
+      "text": "え、本物？どんな感じだった？",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さくらこ（女性）",
+      "text": "もくもく煙が上がってて、普通に街に溶け込んでるの。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "なみ（女性）",
+      "text": "地元の人は平気そうだった？",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さくらこ（女性）",
+      "text": "そうそう！車に灰が積もってるのに誰も騒がないの。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "なみ（女性）",
+      "text": "灰って実際どのくらい降るの？",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "さくらこ（女性）",
+      "text": "一日いただけで、傘の上にうっすら積もってたよ。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "なみ（女性）",
+      "text": "それはちょっと怖いな。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "さくらこ（女性）",
+      "text": "喉もなんかイガイガした気がしたよ。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "なみ（女性）",
+      "text": "マスクしてなかったの？",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さくらこ（女性）",
+      "text": "してたんだけど、なんか気になっちゃって。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なみ（女性）",
+      "text": "地元の人はもう慣れてるんだろうね。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さくらこ（女性）",
+      "text": "避難の指示とかも定期的に出てるらしいし、すごい環境だよね。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なみ（女性）",
+      "text": "日常に火山あるってすごいよね。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さくらこ（女性）",
+      "text": "私も出張行くまでは全然ピンとこなかったよ。",
+      "subtopic": "火山",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きよと（男性）",
+      "text": "お疲れ！混ざっていい？",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さちえ（女性）",
+      "text": "私も来ちゃった！",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なみ（女性）",
+      "text": "いいよいいよ、どうぞ！",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さくらこ（女性）",
+      "text": "さっきまで桜島の話してたんだよね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きよと（男性）",
+      "text": "火山か、日本は本当に災害多いよな。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "さちえ（女性）",
+      "text": "地震もほんとに多いよね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なみ（女性）",
+      "text": "最近また揺れたよね、夜中に。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きよと（男性）",
+      "text": "俺もあれで目が覚めたよ、久しぶりに焦った。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さくらこ（女性）",
+      "text": "私は爆睡してて気づかなかった。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さちえ（女性）",
+      "text": "えーうらやましい、私は全然眠れなくて次の日ずっと眠かった。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なみ（女性）",
+      "text": "そうなんだ、それはきつかったね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きよと（男性）",
+      "text": "日本って世界の地震の何割かが集中してるんだって。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "さちえ（女性）",
+      "text": "そんなに多いんだ、確かに体感でも多い気がする。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さくらこ（女性）",
+      "text": "小さい頃から揺れに慣れすぎて震度2くらいじゃ動じなくなってるよね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さちえ（女性）",
+      "text": "慣れちゃうのが怖いよね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さくらこ（女性）",
+      "text": "実際大きいのが来たらちゃんと動ける自信ないわ。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なみ（女性）",
+      "text": "私も体より先に頭が固まりそう。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きよと（男性）",
+      "text": "訓練とかちゃんとやってないとそうなるよな。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さくらこ（女性）",
+      "text": "そういえばもうすぐ時間じゃない？",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なみ（女性）",
+      "text": "あ、ほんとだ、そろそろ私たち行くね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さくらこ（女性）",
+      "text": "お先に失礼するね、またね！",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さちえ（女性）",
+      "text": "うん、また話そうね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きよと（男性）",
+      "text": "さくらことなみって結構仲いいよね。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さちえ（女性）",
+      "text": "うん、昔からの友達みたいだよね。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きよと（男性）",
+      "text": "さっきの話聞いてて、俺防災グッズ全然揃えてないなって思ったわ。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さちえ（女性）",
+      "text": "私も！水くらいしか用意してないかも。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きよと（男性）",
+      "text": "水はあるの偉いじゃん、俺それもあやしい。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さちえ（女性）",
+      "text": "一応置いてはいるけど賞味期限切れてそう。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "きよと（男性）",
+      "text": "あるあるすぎる、盲点だよな。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さちえ（女性）",
+      "text": "ローリングストックって聞いてからやってみようと思ったんだけどね。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "きよと（男性）",
+      "text": "なんだそれ？",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さちえ（女性）",
+      "text": "普段使いながら消費して補充し続ける方法だよ。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きよと（男性）",
+      "text": "へー、それなら無駄にならないし続けやすそうだな。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さちえ（女性）",
+      "text": "でも結局面倒になってあんまりできてないんだよね。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "きよと（男性）",
+      "text": "正直すぎるな。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "さちえ（女性）",
+      "text": "スマホの充電器とかも持ち出せるようにしてる？",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "きよと（男性）",
+      "text": "モバイルバッテリーは一個あるけど充電してるか怪しいな。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "さちえ（女性）",
+      "text": "あー、それあるよね。私も確認してないな。",
+      "subtopic": "防災",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "きよと（男性）",
+      "text": "よし、今日帰ったら確認してみるか。",
+      "subtopic": "防災",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さちえは、さくらこが出張で鹿児島に行った時に本物の火山を見たと思っているか。",
+      "correct_answer": "さちえは、さくらこが出張で鹿児島に行った時に本物の火山を見たことを知らない。",
+      "wrong_answer": "さくらこは、出張で鹿児島に行った時に本物の火山を見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さくらこは、さくらこが出張で鹿児島に行った時に本物の火山を見たと思っているか。",
+      "correct_answer": "さくらこは、さくらこが出張で鹿児島に行った時に本物の火山を見たと思っている。",
+      "wrong_answer": "さくらこは、さくらこが出張で鹿児島に行った時に本物の火山を見たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "なみは、さちえが防災のために水くらいしか用意していないと言ったと思っているか。",
+      "correct_answer": "なみは、さちえが防災のために水くらいしか用意していないと言ったことを知らない。",
+      "wrong_answer": "さちえは、防災のために水くらいしか用意していないと言った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さちえは、さちえが防災のために水くらいしか用意していないと言ったと思っているか。",
+      "correct_answer": "さちえは、さちえが防災のために水くらいしか用意していないと言ったと思っている。",
+      "wrong_answer": "さちえは、さちえが防災のために水くらいしか用意していないと言ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さくらこは、きよとが今日帰ったらモバイルバッテリーを確認すると言ったと思っているか。",
+      "correct_answer": "さくらこは、きよとが今日帰ったらモバイルバッテリーを確認すると言ったことを知らない。",
+      "wrong_answer": "きよとは、今日帰ったらモバイルバッテリーを確認すると言った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さちえは、きよとが今日帰ったらモバイルバッテリーを確認すると言ったと思っているか。",
+      "correct_answer": "さちえは、きよとが今日帰ったらモバイルバッテリーを確認すると言ったと思っている。",
+      "wrong_answer": "さちえは、きよとが今日帰ったらモバイルバッテリーを確認すると言ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きよとは、さくらこが火山のそばで過ごして喉がイガイガしたと思っているか。",
+      "correct_answer": "きよとは、さくらこが火山のそばで過ごして喉がイガイガしたことを知らない。",
+      "wrong_answer": "さくらこは、火山のそばで過ごして喉がイガイガした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "なみは、さくらこが火山のそばで過ごして喉がイガイガしたと思っているか。",
+      "correct_answer": "なみは、さくらこが火山のそばで過ごして喉がイガイガしたと思っている。",
+      "wrong_answer": "なみは、さくらこが火山のそばで過ごして喉がイガイガしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なみは、さちえがローリングストックをやってみたいと考えていると思っているか。",
+      "correct_answer": "なみは、さちえがローリングストックをやってみたいと思っていることを知らない。",
+      "wrong_answer": "さちえは、ローリングストックをやってみたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さくらこは、さちえがローリングストックをやってみたいと考えていると思っているか。",
+      "correct_answer": "さくらこは、さちえがローリングストックをやってみたいと思っていることを知らない。",
+      "wrong_answer": "さくらこは、さちえがローリングストックをやってみたいと思っていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "さくらこは、出張でどこに行った時に本物の火山を見たか。",
+        "answer": "さくらこは、出張で鹿児島に行った時に本物の火山を見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "なみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "さちえは、防災のために何くらいしか用意していないと言ったか。",
+        "answer": "さちえは、防災のために水くらいしか用意していないと言った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "きよとが今日帰ったら確認すると言った防災グッズは何か。",
+        "answer": "きよとは、今日帰ったらモバイルバッテリーを確認すると言った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さくらこは、火山のそばで過ごしてどのような体の異常を感じたか。",
+        "answer": "さくらこは、火山のそばで過ごして喉がイガイガした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "なみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さちえは、どのような防災方法をやってみたいと思っているか。",
+        "answer": "さちえは、ローリングストックをやってみたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "さくらこは、出張でどこに行った時に本物の火山を見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "なみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "さちえは、防災のために何くらいしか用意していないと言ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "きよとが今日帰ったら確認すると言った防災グッズは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さくらこは、火山のそばで過ごしてどのような体の異常を感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "なみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さちえは、どのような防災方法をやってみたいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きよと",
+        "さちえ"
+      ]
+    }
+  ]
+}

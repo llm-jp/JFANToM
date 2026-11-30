@@ -1,0 +1,645 @@
+{
+  "id": 1431,
+  "pattern": "3->2->3->4",
+  "topic": "アウトドア",
+  "subtopics": [
+    "キャンプ、バーベキュー",
+    "ヨット、ボート",
+    "登山",
+    "釣り"
+  ],
+  "character_count": 4,
+  "characters": [
+    "さとみ（女性）",
+    "つぐみ（女性）",
+    "きみこ（女性）",
+    "まさゆき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "きみこ"
+        ]
+      },
+      "members": [
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "きみこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "まさゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみこ",
+        "さとみ",
+        "つぐみ",
+        "まさゆき"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きみこ（女性）",
+      "text": "最近、ソロキャンプにハマってるんだ！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さとみ（女性）",
+      "text": "ソロって。一人でキャンプするの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "つぐみ（女性）",
+      "text": "えっ、女子一人って危なくない？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きみこ（女性）",
+      "text": "一応、女性専用エリアがあるキャンプ場を選んでるよ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "つぐみ（女性）",
+      "text": "でも、テントはどうするの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "きみこ（女性）",
+      "text": "最近のテントは、ワンタッチで設営できちゃうんだよ！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "さとみ（女性）",
+      "text": "すごっ！寂しくはない？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "きみこ（女性）",
+      "text": "全然！誰にも気を使わなくていいもん！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "つぐみ（女性）",
+      "text": "そっか。一人はハードル高いから、誰かとキャンプ行ってみたいかな。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さとみ（女性）",
+      "text": "だね！実は私もキャンプ飯は気になってたんだ！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きみこ（女性）",
+      "text": "自然の中で食べると、なんでもおいしいよね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "つぐみ（女性）",
+      "text": "焚き火もリラックス効果高そう！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きみこ（女性）",
+      "text": "そう、キャンプっていいよ！あっ、ごめん、電話きた！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "さとみ（女性）",
+      "text": "ゆっくりで大丈夫だよ！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "つぐみ（女性）",
+      "text": "きみこ、行ってら！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さとみ（女性）",
+      "text": "なんかさ、バナナボートに乗りに行こ！って誘われてるんだ。",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "つぐみ（女性）",
+      "text": "そうなんだ！あれ、めっちゃ楽しいよね！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さとみ（女性）",
+      "text": "楽しいの？けっこうなスピードだって聞いたんだけど。",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "つぐみ（女性）",
+      "text": "うん。でも、風が気持ちいいし、スリル満点で最高だよ！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さとみ（女性）",
+      "text": "ちょっとこわそう。",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "つぐみ（女性）",
+      "text": "最初はドキドキだけど、慣れたらハマっちゃった！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さとみ（女性）",
+      "text": "私泳げないんだけど、大丈夫かな？",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "つぐみ（女性）",
+      "text": "ライフジャケット着けるから、泳げなくても全然平気だよ！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さとみ（女性）",
+      "text": "体力もないんだけど。",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "つぐみ（女性）",
+      "text": "それも心配ないけど、しっかりつかまる力は必要かも。",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "さとみ（女性）",
+      "text": "そっか。不安はあるけど、楽しそうだから行ってみようかな！",
+      "subtopic": "ヨット、ボート",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きみこ（女性）",
+      "text": "ごめんね！やっと電話終わった。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "つぐみ（女性）",
+      "text": "きみこ、おかえり！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さとみ（女性）",
+      "text": "おかえりー！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "きみこ（女性）",
+      "text": "なんか、来週末釣りに行くことになっちゃった！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さとみ（女性）",
+      "text": "釣りかー。私、あのミミズみたいなエサ、触れないんだよね。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "つぐみ（女性）",
+      "text": "えっ、釣りってミミズをエサにするの？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きみこ（女性）",
+      "text": "多分ミミズではないけど。似てるよね。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "つぐみ（女性）",
+      "text": "私絶対ムリ！ミミズ苦手。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きみこ（女性）",
+      "text": "ま、今回はサビキ釣りだけどね！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さとみ（女性）",
+      "text": "カゴのやつかな？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみこ（女性）",
+      "text": "そう！場所も堤防だしね。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "つぐみ（女性）",
+      "text": "今思ったけど、そもそも私魚に触れないんだった！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみこ（女性）",
+      "text": "つぐみ。魚に触れないと、魚料理できないよ。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まさゆき（男性）",
+      "text": "よっ！久しぶり！",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さとみ（女性）",
+      "text": "えー、まさゆきにこんなとこで会うと思わなかった！",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "つぐみ（女性）",
+      "text": "だね。なにしてんの？",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まさゆき（男性）",
+      "text": "今度、初めて登山するから、装備買いに行くんだ！",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きみこ（女性）",
+      "text": "登山、興味あるけど不安が大きいんだよね。",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まさゆき（男性）",
+      "text": "俺はベテランに連れて行ってもらうから、不安はないよ。",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "つぐみ（女性）",
+      "text": "どんなものを用意するの？",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さとみ（女性）",
+      "text": "靴は専用のが安心なんじゃない？",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさゆき（男性）",
+      "text": "うん。靴はもちろんだけど、俺の場合、インナーもアウターも必要みたいなんだ。",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きみこ（女性）",
+      "text": "できる限りの装備はしたいよね。",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さとみ（女性）",
+      "text": "準備だけでお金かかりそうだね。",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きみこ（女性）",
+      "text": "命を守る装備だからね！",
+      "subtopic": "登山",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まさゆき（男性）",
+      "text": "だよね。装備はしっかり準備しないとだね。",
+      "subtopic": "登山",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まさゆきは、きみこが女性専用エリアがあるキャンプ場を選んでいると思っているか。",
+      "correct_answer": "まさゆきは、きみこが女性専用エリアがあるキャンプ場を選んでいることを知らない。",
+      "wrong_answer": "きみこは女性専用エリアがあるキャンプ場を選んでいる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "さとみは、きみこが女性専用エリアがあるキャンプ場を選んでいると思っているか。",
+      "correct_answer": "さとみは、きみこが女性専用エリアがあるキャンプ場を選んでいると思っている。",
+      "wrong_answer": "さとみは、きみこが女性専用エリアがあるキャンプ場を選んでいることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まさゆきは、さとみがキャンプ飯が気になっていたと思っているか。",
+      "correct_answer": "まさゆきは、さとみがキャンプ飯が気になっていたことを知らない。",
+      "wrong_answer": "さとみはキャンプ飯が気になっていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "さとみは、さとみがキャンプ飯が気になっていたと思っているか。",
+      "correct_answer": "さとみは、さとみがキャンプ飯が気になっていたと思っている。",
+      "wrong_answer": "さとみは、さとみがキャンプ飯が気になっていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まさゆきは、さとみがバナナボートに乗りに行こうと誘われていると思っているか。",
+      "correct_answer": "まさゆきは、さとみがバナナボートに乗りに行こうと誘われていることを知らない。",
+      "wrong_answer": "さとみはバナナボートに乗りに行こうと誘われている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さとみは、さとみがバナナボートに乗りに行こうと誘われていると思っているか。",
+      "correct_answer": "さとみは、さとみがバナナボートに乗りに行こうと誘われていると思っている。",
+      "wrong_answer": "さとみは、さとみがバナナボートに乗りに行こうと誘われていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まさゆきは、つぐみがミミズが苦手であると思っているか。",
+      "correct_answer": "まさゆきは、つぐみがミミズが苦手であることを知らない。",
+      "wrong_answer": "つぐみはミミズが苦手である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "つぐみは、つぐみがミミズが苦手であると思っているか。",
+      "correct_answer": "つぐみは、つぐみがミミズが苦手であると思っている。",
+      "wrong_answer": "つぐみは、つぐみがミミズが苦手であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まさゆきは、きみこが来週末堤防に釣りに行くことになったと思っているか。",
+      "correct_answer": "まさゆきは、きみこが来週末堤防に釣りに行くことになったことを知らない。",
+      "wrong_answer": "きみこは来週末堤防に釣りに行くことになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "つぐみは、きみこが来週末堤防に釣りに行くことになったと思っているか。",
+      "correct_answer": "つぐみは、きみこが来週末堤防に釣りに行くことになったと思っている。",
+      "wrong_answer": "つぐみは、きみこが来週末堤防に釣りに行くことになったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きみこはどんな専用エリアがあるキャンプ場を選んでいるか。",
+        "answer": "きみこは女性専用エリアがあるキャンプ場を選んでいる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "さとみはどんなご飯が気になっていたか。",
+        "answer": "さとみはキャンプ飯が気になっていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さとみは何に乗りに行こうと誘われているか。",
+        "answer": "さとみはバナナボートに乗りに行こうと誘われている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "つぐみは何の生き物が苦手か。",
+        "answer": "つぐみはミミズが苦手である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きみこは来週末どこに釣りに行くことになったか。",
+        "answer": "きみこは来週末堤防に釣りに行くことになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きみこはどんな専用エリアがあるキャンプ場を選んでいるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "さとみはどんなご飯が気になっていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さとみは何に乗りに行こうと誘われているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "つぐみは何の生き物が苦手か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きみこは来週末どこに釣りに行くことになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみこ",
+        "さとみ",
+        "つぐみ"
+      ]
+    }
+  ]
+}

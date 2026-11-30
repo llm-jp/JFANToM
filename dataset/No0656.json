@@ -1,0 +1,665 @@
+{
+  "id": 656,
+  "pattern": "2->3->5",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "かずあき（男性）",
+    "たけろう（男性）",
+    "なつひこ（男性）",
+    "まきこ（女性）",
+    "くりす（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なつひこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずあき",
+        "なつひこ",
+        "まきこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "くりす",
+          "たけろう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずあき",
+        "くりす",
+        "たけろう",
+        "なつひこ",
+        "まきこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずあき（男性）",
+      "text": "iPhoneでネット見るときって何使ってる？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "まきこ（女性）",
+      "text": "私はSafariそのまま使ってるよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずあき（男性）",
+      "text": "やっぱり最初から入ってるやつだよね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "まきこ（女性）",
+      "text": "そうそう、特に設定しなくてもすぐ使えるし。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かずあき（男性）",
+      "text": "使い心地どう？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "まきこ（女性）",
+      "text": "ページの読み込みも速いし不便ないよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずあき（男性）",
+      "text": "広告とか気にならない？",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まきこ（女性）",
+      "text": "多少はあるけど、設定で軽減できるよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずあき（男性）",
+      "text": "へえ、そんなことできるんだ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "まきこ（女性）",
+      "text": "あとiCloudで履歴とか同期されるのも便利。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずあき（男性）",
+      "text": "あー、iPadとかとも共有できるやつか。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まきこ（女性）",
+      "text": "そうそう、同じApple IDなら連動する。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずあき（男性）",
+      "text": "それいいね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まきこ（女性）",
+      "text": "パスワードも自動入力されるから楽だよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "かずあき（男性）",
+      "text": "それは助かるな。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "まきこ（女性）",
+      "text": "セキュリティ面も安心って聞いたことある。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずあき（男性）",
+      "text": "Appleが管理してるからね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まきこ（女性）",
+      "text": "なるほどね。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かずあき（男性）",
+      "text": "今度ちょっとちゃんと使ってみようかな。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まきこ（女性）",
+      "text": "慣れるとそのままずっと使う人多いよ。",
+      "subtopic": "Safari",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なつひこ（男性）",
+      "text": "お疲れ、何の話してたの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "かずあき（男性）",
+      "text": "スマホで使うブラウザの話。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "なつひこ（男性）",
+      "text": "俺はパソコンだとChrome使ってるよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まきこ（女性）",
+      "text": "Chromeってやっぱり多いよね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "なつひこ（男性）",
+      "text": "拡張機能が多いのがいいんだよ。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まきこ（女性）",
+      "text": "拡張機能って何ができるの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "なつひこ（男性）",
+      "text": "広告ブロックしたり翻訳したりできる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かずあき（男性）",
+      "text": "それ便利だね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "なつひこ（男性）",
+      "text": "あとGoogleアカウントでログインすると同期できる。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "まきこ（女性）",
+      "text": "ブックマークとかも？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "なつひこ（男性）",
+      "text": "そうそう、履歴もパスワードも全部。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずあき（男性）",
+      "text": "それいいね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "なつひこ（男性）",
+      "text": "仕事とプライベートで分けたりもできるし。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずあき（男性）",
+      "text": "アカウント切り替えできるやつ？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "なつひこ（男性）",
+      "text": "そう、それが地味に便利。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まきこ（女性）",
+      "text": "動作は重くないの？",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "なつひこ（男性）",
+      "text": "タブ増やすと多少は重くなるかな。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まきこ（女性）",
+      "text": "便利すぎて、慣れると手放せなくなりそうだね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "かずあき（男性）",
+      "text": "一回使うと戻れない系だね。",
+      "subtopic": "Google Chrome",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くりす（女性）",
+      "text": "あれ、集まって何の話してるの？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なつひこ（男性）",
+      "text": "ブラウザの話してたんだよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "たけろう（男性）",
+      "text": "それなら、懐かしいのでいうとInternet Explorerかな。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まきこ（女性）",
+      "text": "あー使ってた使ってた。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くりす（女性）",
+      "text": "昔はそれ一択だったよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずあき（男性）",
+      "text": "パソコン買ったら最初から入ってたし。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まきこ（女性）",
+      "text": "でも今はもう使えないんだよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "くりす（女性）",
+      "text": "サポート終了したって聞いた。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かずあき（男性）",
+      "text": "動作も結構重かったイメージある。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "なつひこ（男性）",
+      "text": "ページ表示遅いときあったよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まきこ（女性）",
+      "text": "でもあれでネット始めた人多そう。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たけろう（男性）",
+      "text": "思い出補正あるよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "かずあき（男性）",
+      "text": "今はChromeとかに移行してる人多いよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たけろう（男性）",
+      "text": "時代変わったなって感じする。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まきこ（女性）",
+      "text": "ブラウザも進化してるよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "たけろう（男性）",
+      "text": "昔と比べるとかなり快適だよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "なつひこ（男性）",
+      "text": "たまに話題に出ると懐かしくなる。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "くりす（女性）",
+      "text": "分かる、それだけで盛り上がれるよね。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たけろうは、まきこがiPhoneでSafariを使っていると思っているか。",
+      "correct_answer": "たけろうは、まきこがiPhoneでSafariを使っていることを知らない。",
+      "wrong_answer": "まきこはiPhoneでSafariを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なつひこは、まきこがiPhoneでSafariを使っていると思っているか。",
+      "correct_answer": "なつひこは、まきこがiPhoneでSafariを使っていることを知らない。",
+      "wrong_answer": "なつひこは、まきこがiPhoneでSafariを使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たけろうは、まきこがSafariの広告を設定で軽減していると思っているか。",
+      "correct_answer": "たけろうは、まきこがSafariの広告を設定で軽減していることを知らない。",
+      "wrong_answer": "まきこはSafariの広告を設定で軽減している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なつひこは、まきこがSafariの広告を設定で軽減していると思っているか。",
+      "correct_answer": "なつひこは、まきこがSafariの広告を設定で軽減していることを知らない。",
+      "wrong_answer": "なつひこは、まきこがSafariの広告を設定で軽減していると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たけろうは、かずあきがiCloudはiPadとも共有できると知っていると思っているか。",
+      "correct_answer": "たけろうは、かずあきがiCloudはiPadとも共有できると知っていることを知らない。",
+      "wrong_answer": "かずあきは、iCloudはiPadとも共有できると知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずあきは、かずあきがiCloudはiPadとも共有できると知っていると思っているか。",
+      "correct_answer": "かずあきは、かずあきがiCloudはiPadとも共有できると知っていると思っている。",
+      "wrong_answer": "かずあきは、かずあきがiCloudはiPadとも共有できると知っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たけろうは、なつひこがChromeは拡張機能が多いのがいいと感じていると思っているか。",
+      "correct_answer": "たけろうは、なつひこがChromeは拡張機能が多いのがいいと感じていることを知らない。",
+      "wrong_answer": "なつひこは、Chromeは拡張機能が多いのがいいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "なつひこは、なつひこがChromeは拡張機能が多いのがいいと感じていると思っているか。",
+      "correct_answer": "なつひこは、なつひこがChromeは拡張機能が多いのがいいと感じていると思っている。",
+      "wrong_answer": "なつひこは、なつひこがChromeは拡張機能が多いのがいいと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たけろうは、まきこがChromeは便利すぎて、慣れると手放せなくなりそうだと感じたと思っているか。",
+      "correct_answer": "たけろうは、まきこがChromeは便利すぎて、慣れると手放せなくなりそうだと感じたことを知らない。",
+      "wrong_answer": "まきこは、Chromeは便利すぎて、慣れると手放せなくなりそうだと感じた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なつひこは、まきこがChromeは便利すぎて、慣れると手放せなくなりそうだと感じたと思っているか。",
+      "correct_answer": "なつひこは、まきこがChromeは便利すぎて、慣れると手放せなくなりそうだと感じたと思っている。",
+      "wrong_answer": "なつひこは、まきこがChromeは便利すぎて、慣れると手放せなくなりそうだと感じたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "まきこはiPhoneでどのブラウザを使っているか。",
+        "answer": "まきこはiPhoneでSafariを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "まきこはSafariの何を設定で軽減しているか。",
+        "answer": "まきこはSafariの広告を設定で軽減している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずあきは、iCloudはどのデバイスとも共有できると知っているか。",
+        "answer": "かずあきは、iCloudはiPadとも共有できると知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "なつひこは、Chromeはどの機能が多いのがいいと感じているか。",
+        "answer": "なつひこは、Chromeは拡張機能が多いのがいいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "なつひこ",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "まきこは、どのブラウザは便利すぎて、慣れると手放せなくなりそうだと感じたか。",
+        "answer": "まきこは、Chromeは便利すぎて、慣れると手放せなくなりそうだと感じた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "なつひこ",
+        "まきこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "まきこはiPhoneでどのブラウザを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "まきこはSafariの何を設定で軽減しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずあきは、iCloudはどのデバイスとも共有できると知っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "なつひこは、Chromeはどの機能が多いのがいいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "なつひこ",
+        "まきこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "まきこは、どのブラウザは便利すぎて、慣れると手放せなくなりそうだと感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "なつひこ",
+        "まきこ"
+      ]
+    }
+  ]
+}

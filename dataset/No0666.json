@@ -1,0 +1,614 @@
+{
+  "id": 666,
+  "pattern": "3->5",
+  "topic": "スマートデバイス、ガラケー",
+  "subtopics": [
+    "Android",
+    "SIMフリー端末",
+    "iPhone",
+    "ウェアラブル端末",
+    "ガラケー",
+    "スマートフォン",
+    "スマートフォンアクセサリー",
+    "タブレット端末",
+    "格安スマホ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あき（女性）",
+    "さくらこ（女性）",
+    "ちえ（女性）",
+    "たかのり（男性）",
+    "さだあき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだあき",
+          "たかのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あき",
+        "さくらこ",
+        "さだあき",
+        "たかのり",
+        "ちえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あき（女性）",
+      "text": "私はドコモなんだけど、スマホ代が高くて格安スマホが気になってるんだよね。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "さくらこ（女性）",
+      "text": "私、楽天モバイルだよ！",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちえ（女性）",
+      "text": "私はラインモ！",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あき（女性）",
+      "text": "えー、二人ともドコモじゃなかったっけ？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "さくらこ（女性）",
+      "text": "昔はドコモだったけど五年前には変えてる。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ちえ（女性）",
+      "text": "私も、去年乗り換えたよ。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あき（女性）",
+      "text": "じゃあ、もうdocomoのアドレスにメール送っても届かないの？？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ちえ（女性）",
+      "text": "届かないよー！",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あき（女性）",
+      "text": "1人乗り遅れた気分。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "さくらこ（女性）",
+      "text": "じゃあ、変えちゃえばいいよ！格安スマホ、安くて快適だよー！",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちえ（女性）",
+      "text": "私、楽天モバイル気になってるんだけど、どうなの？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "さくらこ（女性）",
+      "text": "電波の悪さはね、田舎だと感じる。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あき（女性）",
+      "text": "やっぱ、電波悪いのあるんだ？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "さくらこ（女性）",
+      "text": "うん。山の方行くと電波立たないし、田舎のコンビニだとペイペイ使えなくて焦ったことある。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ちえ（女性）",
+      "text": "やばっ。不便じゃないの？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "さくらこ（女性）",
+      "text": "田舎行くこともないからそんなじゃないよ。むしろメリットの方がある。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あき（女性）",
+      "text": "例えば？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さくらこ（女性）",
+      "text": "楽天だと通話料が0円なのよ。それが本当に良いんだよね。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ちえ（女性）",
+      "text": "それも電波悪くないの？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "さくらこ（女性）",
+      "text": "途切れることもあるけど、まぁ聞こえるから大丈夫。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あき（女性）",
+      "text": "でも今ってそんなに通話機会なくない？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さくらこ（女性）",
+      "text": "病院とか市役所への問い合わせとかでなんだかんだ使うんだよね。ちりつもで通話料高くなるの嫌だから0円は私にとってはありがたいよ。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あき（女性）",
+      "text": "なるほどねー。ラインモはなにか特徴あるの？",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちえ（女性）",
+      "text": "大してない！逆に電波が悪いとか感じたことないよ。デメリットがないのがメリットかも。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "あき（女性）",
+      "text": "へー！二人の話聞いてたらすぐにでも格安スマホにしたくなってきたよ。",
+      "subtopic": "格安スマホ",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかのり（男性）",
+      "text": "おー、何やってんの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "さだあき（男性）",
+      "text": "俺たちも、入っていい？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さくらこ（女性）",
+      "text": "どーぞ、どーぞ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たかのり（男性）",
+      "text": "なんの話してたの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あき（女性）",
+      "text": "格安スマホの話。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "さだあき（男性）",
+      "text": "あ、俺この間IIJmioに乗り換えしたとき、スマホの端末をiphoneからAndroidにしたんだよ。使いにくくね？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちえ（女性）",
+      "text": "iPhoneから乗り換えると確かに使いにくいかも。私もはじめ使いにくかった。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "さだあき（男性）",
+      "text": "これ慣れんのかなぁ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちえ（女性）",
+      "text": "慣れるよー！",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あき（女性）",
+      "text": "私ははじめからandroidだからなんの不便も感じたことない。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "たかのり（男性）",
+      "text": "俺も。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "さくらこ（女性）",
+      "text": "私、iPhoneだから、さだあきの気持ち分かるー。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あき（女性）",
+      "text": "そんな違うの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さだあき（男性）",
+      "text": "違う！写真撮るのでさえ混乱する。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さくらこ（女性）",
+      "text": "私も。友達に撮って―って差し出されても、え、どこカメラ？ってとこから混乱する。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちえ（女性）",
+      "text": "え、じゃあさだあきはなんでandroidに変えたの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さだあき（男性）",
+      "text": "本体にマイクロsd入れて写真とか保存したかったんだよ。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あき（女性）",
+      "text": "iPhoneってマイクロsd入んないの？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さくらこ（女性）",
+      "text": "入んないんだよ。不便だよねー。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかのり（男性）",
+      "text": "じゃあ、すぐ容量いっぱいにならない？",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さだあき（男性）",
+      "text": "なるんだよ。だからandroidに変えたんだよね。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さくらこ（女性）",
+      "text": "私もそこはiPhoneのデメリットだと思う。",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "あき（女性）",
+      "text": "今は不便かもしれないけど、絶対にあのときandroidに変えておいて良かったって思える日が来るよ！マイクロsdカード便利だから！",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ちえ（女性）",
+      "text": "私もそう思う！本当にマイクロsd便利だよ！",
+      "subtopic": "Android",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さくらこ（女性）",
+      "text": "なんか話聞いてたら私もandroidにしたくなってきちゃったよー！",
+      "subtopic": "Android",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかのりは、あきが、ドコモのスマホ代が高いので、格安スマホが気になっていると思っているか。",
+      "correct_answer": "たかのりは、あきが、ドコモのスマホ代が高いので、格安スマホが気になっていることを知らない。",
+      "wrong_answer": "あきは、ドコモのスマホ代が高いので、格安スマホが気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちえは、あきが、ドコモのスマホ代が高いので、格安スマホが気になっていると思っているか。",
+      "correct_answer": "ちえは、あきが、ドコモのスマホ代が高いので、格安スマホが気になっていると思っている。",
+      "wrong_answer": "ちえは、あきが、ドコモのスマホ代が高いので、格安スマホが気になっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかのりは、ちえが、去年、ドコモからラインモに乗り換えたと思っているか。",
+      "correct_answer": "たかのりは、ちえが、去年、ドコモからラインモに乗り換えたことを知らない。",
+      "wrong_answer": "ちえは、去年、ドコモからラインモに乗り換えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "あきは、ちえが、去年、ドコモからラインモに乗り換えたと思っているか。",
+      "correct_answer": "あきは、ちえが、去年、ドコモからラインモに乗り換えたと思っている。",
+      "wrong_answer": "あきは、ちえが、去年、ドコモからラインモに乗り換えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかのりは、さくらこが、楽天モバイルの通話料が0円なのをメリットだと考えていると思っているか。",
+      "correct_answer": "たかのりは、さくらこが、楽天モバイルの通話料が0円なのをメリットだと思っていることを知らない。",
+      "wrong_answer": "さくらこは、楽天モバイルの通話料が0円なのをメリットだと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さくらこは、さくらこが、楽天モバイルの通話料が0円なのをメリットだと考えていると思っているか。",
+      "correct_answer": "さくらこは、さくらこが、楽天モバイルの通話料が0円なのをメリットだと思っていると思っている。",
+      "wrong_answer": "さくらこは、さくらこが、楽天モバイルの通話料が0円なのをメリットだと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかのりは、さくらこが、病院や市役所への問い合わせで通話を使うと思っているか。",
+      "correct_answer": "たかのりは、さくらこが、病院や市役所への問い合わせで通話を使うことを知らない。",
+      "wrong_answer": "さくらこは、病院や市役所への問い合わせで通話を使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちえは、さくらこが、病院や市役所への問い合わせで通話を使うと思っているか。",
+      "correct_answer": "ちえは、さくらこが、病院や市役所への問い合わせで通話を使うと思っている。",
+      "wrong_answer": "ちえは、さくらこが、病院や市役所への問い合わせで通話を使うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかのりは、ちえが、ラインモは、デメリットがないのがメリットだと考えていると思っているか。",
+      "correct_answer": "たかのりは、ちえが、ラインモは、デメリットがないのがメリットだと思っていることを知らない。",
+      "wrong_answer": "ちえは、ラインモは、デメリットがないのがメリットだと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "あきは、ちえが、ラインモは、デメリットがないのがメリットだと考えていると思っているか。",
+      "correct_answer": "あきは、ちえが、ラインモは、デメリットがないのがメリットだと思っていると思っている。",
+      "wrong_answer": "あきは、ちえが、ラインモは、デメリットがないのがメリットだと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきは、ドコモの何が高いから、格安スマホが気になっているか。",
+        "answer": "あきは、ドコモのスマホ代が高いので、格安スマホが気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ちえは、去年、ドコモから何に乗り換えたか。",
+        "answer": "ちえは、去年、ドコモからラインモに乗り換えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さくらこは、楽天モバイルの通話料がいくらなのをメリットだと思っているか。",
+        "answer": "さくらこは、楽天モバイルの通話料が0円なのをメリットだと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さくらこが通話を使うのは、病院や市役所へ何をする時か。",
+        "answer": "さくらこは、病院や市役所への問い合わせで通話を使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ちえは、ラインモは、何がないのがメリットだと思っているか。",
+        "answer": "ちえは、ラインモは、デメリットがないのがメリットだと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきは、ドコモの何が高いから、格安スマホが気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ちえは、去年、ドコモから何に乗り換えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さくらこは、楽天モバイルの通話料がいくらなのをメリットだと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さくらこが通話を使うのは、病院や市役所へ何をする時か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ちえは、ラインモは、何がないのがメリットだと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "さくらこ",
+        "ちえ"
+      ]
+    }
+  ]
+}

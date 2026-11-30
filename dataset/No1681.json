@@ -1,0 +1,641 @@
+{
+  "id": 1681,
+  "pattern": "3->2->4->5",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たくま（男性）",
+    "りょうた（男性）",
+    "えま（女性）",
+    "かつまさ（男性）",
+    "ますひろ（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "えま",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "りょうた"
+        ]
+      },
+      "members": [
+        "えま",
+        "たくま"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "かつまさ",
+          "りょうた"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ますひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "ますひろ",
+        "りょうた"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "りょうた（男性）",
+      "text": "最近Huluでアニメみるのにハマっててさ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "えま（女性）",
+      "text": "そうなんだ、何みてるの。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "りょうた（男性）",
+      "text": "ブリーチをよくみてるんだよね。大好きなアニメでさ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たくま（男性）",
+      "text": "懐かしいね。俺もHulu使ってるけど、ナルト最近みてるよ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "えま（女性）",
+      "text": "懐かしいアニメばかりだね！私も何かみたいな。おすすめある？",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りょうた（男性）",
+      "text": "ハンターハンターとかおすすめだよ。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たくま（男性）",
+      "text": "あれ面白いよね。僕も好きだな。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "えま（女性）",
+      "text": "面白いんだ！見てみようかな。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たくま（男性）",
+      "text": "Huluなら見れるから、見てみて。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "えま（女性）",
+      "text": "わかった！",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りょうた（男性）",
+      "text": "ちょっと薬買ってくるね。",
+      "subtopic": "Hulu",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たくま（男性）",
+      "text": "いってらっしゃい！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "えま（女性）",
+      "text": "私、最近ニコニコ動画もよくみてるんだよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たくま（男性）",
+      "text": "何みてるの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "えま（女性）",
+      "text": "音楽のPVよくみてるよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たくま（男性）",
+      "text": "誰が好きなの！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "えま（女性）",
+      "text": "バックナンバー好きなんだ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たくま（男性）",
+      "text": "投稿されてたねそういえば。何かほかにニコニコ動画でおすすめある？",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "えま（女性）",
+      "text": "ゲーム実況とか面白いよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たくま（男性）",
+      "text": "そうなんだ！僕牛沢って人のゲーム実況好きだから見てみようかな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "えま（女性）",
+      "text": "面白いらしいね。見て感想聞かせてよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たくま（男性）",
+      "text": "また見たらすぐ教えるわ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "かつまさ（男性）",
+      "text": "ごめんご飯行ってて遅れたわ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りょうた（男性）",
+      "text": "買い物してきたよ！",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たくま（男性）",
+      "text": "今動画サイトの話してたんだ！",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かつまさ（男性）",
+      "text": "動画サイトなら、YoutubeでVtuberの動画をみるのにハマってるよ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "えま（女性）",
+      "text": "誰が好きなの？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かつまさ（男性）",
+      "text": "るんちょまってVtuberの人が面白くて好きなんだ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りょうた（男性）",
+      "text": "あの人面白いよね。僕、バーチャルおばあちゃんて人の動画大好きだよ。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たくま（男性）",
+      "text": "知ってる！めっちゃ面白いよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りょうた（男性）",
+      "text": "だいぶ破天荒だよね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "えま（女性）",
+      "text": "私、Vtuber全然知らないんだけど、Youtubeでおすすめの人いる？",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たくま（男性）",
+      "text": "しぐれういって人大好きなんだけど、おすすめだよ！",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "えま（女性）",
+      "text": "そうなんだ！また見てみるね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たくま（男性）",
+      "text": "是非！感想聞かせてね。",
+      "subtopic": "YouTube",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ますひろ（男性）",
+      "text": "ごめん、バイトで遅れちゃったわ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たくま（男性）",
+      "text": "おつかれ、今動画サイトの話してたよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ますひろ（男性）",
+      "text": "動画サイトなら、ツイキャスハマってるわ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "えま（女性）",
+      "text": "面白いよね！どんなのみるの好き？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ますひろ（男性）",
+      "text": "ゲーム配信が多いかな。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "りょうた（男性）",
+      "text": "どんなゲームみてるの！",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ますひろ（男性）",
+      "text": "ダークソウルっていうゲームの実況みてるよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かつまさ（男性）",
+      "text": "あれ難しいけど面白いらしいね。やったことあるの？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ますひろ（男性）",
+      "text": "まだやったことないけど、やろうと思ってる。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りょうた（男性）",
+      "text": "やってみてよ！多分すごい難しいけど。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ますひろ（男性）",
+      "text": "心折れそうだよね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かつまさ（男性）",
+      "text": "ああいうの配信し続けてる人すごいよね。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ますひろ（男性）",
+      "text": "ほんとだよね。しかも何時間もしてるし。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "えま（女性）",
+      "text": "目とか痛くならないのかな？",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ますひろ（男性）",
+      "text": "すごくしんどいと思うよ。",
+      "subtopic": "ツイキャス",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "かつまさは、りょうたが、最近Huluでブリーチというアニメみていると思っているか。",
+      "correct_answer": "かつまさは、りょうたが、最近Huluでブリーチというアニメみていることを知らない。",
+      "wrong_answer": "りょうたは、最近Huluでブリーチというアニメみている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ますひろは、りょうたが、最近Huluでブリーチというアニメみていると思っているか。",
+      "correct_answer": "ますひろは、りょうたが、最近Huluでブリーチというアニメみていることを知らない。",
+      "wrong_answer": "ますひろは、りょうたが、最近Huluでブリーチというアニメみていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "かつまさは、たくまが、Huluでナルトというアニメをみていると思っているか。",
+      "correct_answer": "かつまさは、たくまが、Huluでナルトというアニメをみていることを知らない。",
+      "wrong_answer": "たくまは、Huluでナルトというアニメをみている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "えまは、たくまが、Huluでナルトというアニメをみていると思っているか。",
+      "correct_answer": "えまは、たくまが、Huluでナルトというアニメをみていると思っている。",
+      "wrong_answer": "えまは、たくまが、Huluでナルトというアニメをみていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "りょうたは、えまが、ニコニコ動画で音楽のPVよくみていると思っているか。",
+      "correct_answer": "りょうたは、えまが、ニコニコ動画で音楽のPVよくみていることを知らない。",
+      "wrong_answer": "えまは、ニコニコ動画で音楽のPVよくみている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "たくまは、えまが、ニコニコ動画で音楽のPVよくみていると思っているか。",
+      "correct_answer": "たくまは、えまが、ニコニコ動画で音楽のPVよくみていると思っている。",
+      "wrong_answer": "たくまは、えまが、ニコニコ動画で音楽のPVよくみていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ますひろは、かつまさが、YoutubeでるんちょまというVtuberの動画をみていると思っているか。",
+      "correct_answer": "ますひろは、かつまさが、YoutubeでるんちょまというVtuberの動画をみていることを知らない。",
+      "wrong_answer": "かつまさは、YoutubeでるんちょまというVtuberの動画をみている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かつまさは、かつまさが、YoutubeでるんちょまというVtuberの動画をみていると思っているか。",
+      "correct_answer": "かつまさは、かつまさが、YoutubeでるんちょまというVtuberの動画をみていると思っている。",
+      "wrong_answer": "かつまさは、かつまさが、YoutubeでるんちょまというVtuberの動画をみていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ますひろは、りょうたが、バーチャルおばあちゃんという人の動画が大好きであると思っているか。",
+      "correct_answer": "ますひろは、りょうたが、バーチャルおばあちゃんという人の動画が大好きであることを知らない。",
+      "wrong_answer": "りょうたは、バーチャルおばあちゃんという人の動画が大好きである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えまは、りょうたが、バーチャルおばあちゃんという人の動画が大好きであると思っているか。",
+      "correct_answer": "えまは、りょうたが、バーチャルおばあちゃんという人の動画が大好きであると思っている。",
+      "wrong_answer": "えまは、りょうたが、バーチャルおばあちゃんという人の動画が大好きであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りょうたは、最近Huluで何というタイトルのアニメみているか。",
+        "answer": "りょうたは、最近Huluでブリーチというアニメみている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たくまは、Huluで何というタイトルのアニメをみているか。",
+        "answer": "たくまは、Huluでナルトというアニメをみている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "えまは、何の動画サイトで音楽のPVよくみているか。",
+        "answer": "えまは、ニコニコ動画で音楽のPVよくみている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かつまさは、Youtubeで何という名前のVtuberの動画をみているか。",
+        "answer": "かつまさは、YoutubeでるんちょまというVtuberの動画をみている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りょうたが大好きなのは、何という名前の人の動画か。",
+        "answer": "りょうたは、バーチャルおばあちゃんという人の動画が大好きである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "りょうた"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りょうたは、最近Huluで何というタイトルのアニメみているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たくまは、Huluで何というタイトルのアニメをみているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "えまは、何の動画サイトで音楽のPVよくみているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "たくま"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かつまさは、Youtubeで何という名前のVtuberの動画をみているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "りょうた"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りょうたが大好きなのは、何という名前の人の動画か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "えま",
+        "かつまさ",
+        "たくま",
+        "りょうた"
+      ]
+    }
+  ]
+}

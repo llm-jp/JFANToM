@@ -1,0 +1,646 @@
+{
+  "id": 1616,
+  "pattern": "3->5->4->5",
+  "topic": "数学",
+  "subtopics": [
+    "中学数学",
+    "大学数学",
+    "算数",
+    "高校数学"
+  ],
+  "character_count": 5,
+  "characters": [
+    "きょうた（男性）",
+    "ひさこ（女性）",
+    "のぶえ（女性）",
+    "ことは（女性）",
+    "きみあき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きょうた",
+        "ことは",
+        "のぶえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "きみあき",
+          "ひさこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみあき",
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "きみあき"
+        ]
+      },
+      "members": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "きみあき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きみあき",
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きょうた（男性）",
+      "text": "子供の頃、算数って得意だった？",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ことは（女性）",
+      "text": "いや、苦手だったよ。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "のぶえ（女性）",
+      "text": "算数って子供の頃は難しく感じてたよね。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きょうた（男性）",
+      "text": "今見ると簡単なのにな。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ことは（女性）",
+      "text": "そうそう。私、分数で止まっちゃったな。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "のぶえ（女性）",
+      "text": "あー、私も苦手だった。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きょうた（男性）",
+      "text": "俺は文章問題が嫌いだった。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ことは（女性）",
+      "text": "わかる。問題の意味がわからないんだよね。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きょうた（男性）",
+      "text": "そうそう。何を求めればいいの？ってなる。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶえ（女性）",
+      "text": "でも今思うと小学校の算数が一番わかりやすかったかも。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ことは（女性）",
+      "text": "そうだね。",
+      "subtopic": "算数",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きみあき（男性）",
+      "text": "悪い、遅くなった。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひさこ（女性）",
+      "text": "何の話ししてたの？",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きょうた（男性）",
+      "text": "算数のことなんだけど。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶえ（女性）",
+      "text": "中学に入ってから、急に難しくなった感じがする。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ことは（女性）",
+      "text": "方程式とか苦手だったな。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きみあき（男性）",
+      "text": "俺は関数がダメだった。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひさこ（女性）",
+      "text": "私は結構中学の数学は得意だったよ。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きょうた（男性）",
+      "text": "えっ、そうなの？",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ひさこ（女性）",
+      "text": "数学の先生の教え方が上手かったんだよね。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "のぶえ（女性）",
+      "text": "いいな～。教え方が上手いと数学も楽しいよね。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ことは（女性）",
+      "text": "問題解けると嬉しいしね。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "きょうた（男性）",
+      "text": "中学でつまずく人多いと思うけど、いい先生に出会えてラッキーだったね。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "きみあき（男性）",
+      "text": "ごめん、ちょっと電話きたから外出てくる。",
+      "subtopic": "中学数学",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "のぶえ（女性）",
+      "text": "いってらっしゃい。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ことは（女性）",
+      "text": "中学より高校の方がさらに難しくなったよね。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きょうた（男性）",
+      "text": "高校数学は完全に別の教科って感じだった。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "のぶえ（女性）",
+      "text": "三角関数が一番わからなかったな。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ことは（女性）",
+      "text": "ひさこは高校数学はどうだった？",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひさこ（女性）",
+      "text": "難しくなったけど、なんとかついていけたかな。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きょうた（男性）",
+      "text": "さすがだね。俺は途中であきらめたよ。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ことは（女性）",
+      "text": "でも得意な人はすごく得意だったよね。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "のぶえ（女性）",
+      "text": "クラスに一人は天才みたいな人いた。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きょうた（男性）",
+      "text": "なんであんなにできるのか不思議だった。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひさこ（女性）",
+      "text": "同じ授業受けてるのにね。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ことは（女性）",
+      "text": "ほんとそう。数学って差が出る教科だよ。",
+      "subtopic": "高校数学",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみあき（男性）",
+      "text": "戻った。電話長くてごめん。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ことは（女性）",
+      "text": "おかえり。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のぶえ（女性）",
+      "text": "きみあきは大学行ってたけど、大学数学ってどうだった？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "きみあき（男性）",
+      "text": "俺は文系だったから、数学は必修ではなかったな。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひさこ（女性）",
+      "text": "じゃあ、数学は取らなかったってこと？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "きみあき（男性）",
+      "text": "うん。数学は高校で終わりって感じ。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ことは（女性）",
+      "text": "そうか。数学苦手な人は文系の大学行けばいいのか。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "きょうた（男性）",
+      "text": "みんな大学行ったら、もっと難しい数学やるのかと思ってた。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きみあき（男性）",
+      "text": "でも、理系の人は数学やってたみたいだけどね。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "のぶえ（女性）",
+      "text": "やっぱり理系は別世界って感じかな？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きみあき（男性）",
+      "text": "友達が理系だったけど、ノート見ても全然わからなかった。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひさこ（女性）",
+      "text": "どんな感じだったの？",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きみあき（男性）",
+      "text": "数字より記号ばっかりだったな。",
+      "subtopic": "大学数学",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きょうた（男性）",
+      "text": "うわ、それ聞いただけで無理そう。",
+      "subtopic": "大学数学",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひさこは、ことはが、算数が苦手で、分数で止まったと思っているか。",
+      "correct_answer": "ひさこは、ことはが、算数が苦手で、分数で止まったことを知らない。",
+      "wrong_answer": "ことはは、算数が苦手で、分数で止まった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きょうたは、ことはが、算数が苦手で、分数で止まったと思っているか。",
+      "correct_answer": "きょうたは、ことはが、算数が苦手で、分数で止まったと思っている。",
+      "wrong_answer": "きょうたは、ことはが、算数が苦手で、分数で止まったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひさこは、きょうたが、算数の文章問題が嫌いだったと思っているか。",
+      "correct_answer": "ひさこは、きょうたが、算数の文章問題が嫌いだったことを知らない。",
+      "wrong_answer": "きょうたは、算数の文章問題が嫌いだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぶえは、きょうたが、算数の文章問題が嫌いだったと思っているか。",
+      "correct_answer": "のぶえは、きょうたが、算数の文章問題が嫌いだったと思っている。",
+      "wrong_answer": "のぶえは、きょうたが、算数の文章問題が嫌いだったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "きみあきは、のぶえが、高校数学で三角関数が一番わからなかったと思っているか。",
+      "correct_answer": "きみあきは、のぶえが、高校数学で三角関数が一番わからなかったことを知らない。",
+      "wrong_answer": "のぶえは、高校数学で三角関数が一番わからなかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ことはは、のぶえが、高校数学で三角関数が一番わからなかったと思っているか。",
+      "correct_answer": "ことはは、のぶえが、高校数学で三角関数が一番わからなかったと思っている。",
+      "wrong_answer": "ことはは、のぶえが、高校数学で三角関数が一番わからなかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "きみあきは、きょうたが、高校数学を途中であきらめたと思っているか。",
+      "correct_answer": "きみあきは、きょうたが、高校数学を途中であきらめたことを知らない。",
+      "wrong_answer": "きょうたは、高校数学を途中であきらめた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひさこは、きょうたが、高校数学を途中であきらめたと思っているか。",
+      "correct_answer": "ひさこは、きょうたが、高校数学を途中であきらめたと思っている。",
+      "wrong_answer": "ひさこは、きょうたが、高校数学を途中であきらめたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "きみあきは、ことはが、数学は差が出る教科だと考えていると思っているか。",
+      "correct_answer": "きみあきは、ことはが、数学は差が出る教科だと思っていることを知らない。",
+      "wrong_answer": "ことはは、数学は差が出る教科だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ことはは、ことはが、数学は差が出る教科だと考えていると思っているか。",
+      "correct_answer": "ことはは、ことはが、数学は差が出る教科だと思っていると思っている。",
+      "wrong_answer": "ことはは、ことはが、数学は差が出る教科だと思っていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ことはは、算数が苦手で、何で止まったか。",
+        "answer": "ことはは、算数が苦手で、分数で止まった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "きょうたは、算数の何が嫌いだったか。",
+        "answer": "きょうたは、算数の文章問題が嫌いだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "のぶえは、高校数学で何が一番わからなかったか。",
+        "answer": "のぶえは、高校数学で三角関数が一番わからなかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きょうたは、高校数学を途中でどうしたか。",
+        "answer": "きょうたは、高校数学を途中であきらめた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ことはは、数学はどんな教科だと思っているか。",
+        "answer": "ことはは、数学は差が出る教科だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ことはは、算数が苦手で、何で止まったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "きょうたは、算数の何が嫌いだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "のぶえは、高校数学で何が一番わからなかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きょうたは、高校数学を途中でどうしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ことはは、数学はどんな教科だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きょうた",
+        "ことは",
+        "のぶえ",
+        "ひさこ"
+      ]
+    }
+  ]
+}

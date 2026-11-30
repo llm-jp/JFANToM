@@ -1,0 +1,662 @@
+{
+  "id": 1646,
+  "pattern": "2->4->3->2",
+  "topic": "株と経済",
+  "subtopics": [
+    "外国為替、FX",
+    "株式",
+    "経済、景気",
+    "資産運用、投資信託、NISA"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たいじ（男性）",
+    "じゅんじ（男性）",
+    "こうめ（女性）",
+    "みつはる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "こうめ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たいじ",
+          "みつはる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こうめ",
+        "じゅんじ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "じゅんじ"
+        ]
+      },
+      "members": [
+        "こうめ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "たいじ"
+        ]
+      },
+      "members": [
+        "こうめ",
+        "みつはる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅんじ（男性）",
+      "text": "最近の個別株、値動きが激しくて面白いよな。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "こうめ（女性）",
+      "text": "私は怖くて見てられないよ。損したくないもん。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "じゅんじ（男性）",
+      "text": "俺、先週話題の半導体株を50万円分買ったんだ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "こうめ（女性）",
+      "text": "50万！すごいね。私ならスーパーの特売の方が大事。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅんじ（男性）",
+      "text": "テーマ株に乗るのが、一番手っ取り早く稼げる気がする。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "こうめ（女性）",
+      "text": "でも、急に下がった時のこと考えると足がすくむよ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅんじ（男性）",
+      "text": "そこは直感だよ！波が来てる時に乗らないと。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "こうめ（女性）",
+      "text": "私はやっぱり、数字より生活の実感で判断したいな。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "じゅんじ（男性）",
+      "text": "短期でサッと取る楽しさ、こうめにも教えたいわ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "こうめ（女性）",
+      "text": "うーん、私は様子見でいいや。性格的に無理そう。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅんじ（男性）",
+      "text": "慎重すぎるのもチャンス逃してる気がするけどな。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "こうめ（女性）",
+      "text": "大損して落ち込むよりは、今のままで十分だよ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "じゅんじ（男性）",
+      "text": "人それぞれスタンスが違うから、話してて飽きないわ。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "こうめ（女性）",
+      "text": "ほんと、そうだね。",
+      "subtopic": "株式",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たいじ（男性）",
+      "text": "お疲れ！やっと仕事終わったわ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "みつはる（男性）",
+      "text": "途中でたいじと合流したよ。何の話してたの？",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "こうめ（女性）",
+      "text": "お疲れさま！さっきまで株の話してたの。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "じゅんじ（男性）",
+      "text": "株の動きって、結局景気に左右されるよな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たいじ（男性）",
+      "text": "俺は朝5時に起きたらまずニュース見るようにしてるよ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "みつはる（男性）",
+      "text": "朝5時！それはすごいね。俺には絶対無理だ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たいじ（男性）",
+      "text": "日本と海外で、景気の感じ方が全然違うのが面白いよ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "こうめ（女性）",
+      "text": "ニュースだと景気がいいって言うけど、実感ないなぁ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんじ（男性）",
+      "text": "確かに、身近なものの値上がりばっかり目立つよな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "みつはる（男性）",
+      "text": "仕事の現場でも、景気がいい話はあんまり聞かないし。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たいじ（男性）",
+      "text": "マクロな視点で見ると、少しずつ動いてはいるんだけどね。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "こうめ（女性）",
+      "text": "理屈は分かっても、お財布事情は厳しいまま。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "じゅんじ（男性）",
+      "text": "俺、次の予定があるからもう行くわ。またな。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "みつはる（男性）",
+      "text": "了解。じゅんじ、また話そうぜ。",
+      "subtopic": "経済、景気",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "たいじ（男性）",
+      "text": "景気の話になると、企業だけじゃなくて為替の影響もデカいよね。。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "みつはる（男性）",
+      "text": "為替か。俺はFXで一晩で結構負けたことあってさ。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "こうめ（女性）",
+      "text": "それはへこむね。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たいじ（男性）",
+      "text": "FXは株よりメンタルきつそうだよね。動きも速いし。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "みつはる（男性）",
+      "text": "そうなんだよ。一瞬で景色が変わるから怖いんだ。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "こうめ（女性）",
+      "text": "円安とか円高で、すぐ変わるもんね。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たいじ（男性）",
+      "text": "俺は指標の数字を追うのが好きだけど、実践は怖いな。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みつはる（男性）",
+      "text": "リスクの怖さを知ると、簡単には手が出せなくなるよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "こうめ（女性）",
+      "text": "夜中でも市場が動いてるって、休まる暇なさそう。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たいじ（男性）",
+      "text": "確かに、生活リズムが狂っちゃう人もいるみたいだね。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みつはる（男性）",
+      "text": "俺も昔はチャートに張り付いてたけど、今は冷静だよ。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "こうめ（女性）",
+      "text": "勉強にはなるけど、私には刺激が強すぎるかな。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たいじ（男性）",
+      "text": "俺、ちょっと行くとこあるから抜けるわ。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "こうめ（女性）",
+      "text": "うん、また連絡するね。",
+      "subtopic": "外国為替、FX",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "みつはる（男性）",
+      "text": "結局、俺たちにはコツコツ系の方がいいのかもな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "こうめ（女性）",
+      "text": "私もそう思う。ここ2、3年くらいかな。毎月3万ずつ積立してるんだ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みつはる（男性）",
+      "text": "それは、すごい。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "こうめ（女性）",
+      "text": "今は積立が一番って思うよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みつはる（男性）",
+      "text": "俺、投資の成績を専用のノートに記録し始めたんだよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "こうめ（女性）",
+      "text": "専用ノート！みつはる、意外ときっちりしてるね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みつはる（男性）",
+      "text": "自分に合うスタイルを見つけるのが、一番大事だよね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "こうめ（女性）",
+      "text": "短期で稼ぐのもいいけど、私は長く続けたいな。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "みつはる（男性）",
+      "text": "NISAとか使って、リスクを抑えるのが結局は近道かも。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "こうめ（女性）",
+      "text": "うん。自分のペースでやるのが、私には合ってる。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "みつはる（男性）",
+      "text": "大負けを避けるのが、長く続けるコツなんだろうね。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "こうめ（女性）",
+      "text": "今日はいろいろ聞けてよかったよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "みつはる（男性）",
+      "text": "俺も楽しかったよ。",
+      "subtopic": "資産運用、投資信託、NISA",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "みつはるは、じゅんじが最近の個別株は値動きが激しくて面白いと考えていると思っているか。",
+      "correct_answer": "みつはるは、じゅんじが最近の個別株は値動きが激しくて面白いと考えていることを知らない。",
+      "wrong_answer": "じゅんじは最近の個別株は値動きが激しくて面白いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "こうめは、じゅんじが最近の個別株は値動きが激しくて面白いと考えていると思っているか。",
+      "correct_answer": "こうめは、じゅんじが最近の個別株は値動きが激しくて面白いと考えていると思っている。",
+      "wrong_answer": "こうめは、じゅんじが最近の個別株は値動きが激しくて面白いと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "みつはるは、じゅんじが先週話題の半導体株を50万円分買ったと思っているか。",
+      "correct_answer": "みつはるは、じゅんじが先週話題の半導体株を50万円分買ったことを知らない。",
+      "wrong_answer": "じゅんじは先週話題の半導体株を50万円分買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たいじは、じゅんじが先週話題の半導体株を50万円分買ったと思っているか。",
+      "correct_answer": "たいじは、じゅんじが先週話題の半導体株を50万円分買ったことを知らない。",
+      "wrong_answer": "たいじは、じゅんじが先週話題の半導体株を50万円分買ったと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "じゅんじは、みつはるがFXで一晩で結構負けたことがあると思っているか。",
+      "correct_answer": "じゅんじは、みつはるがFXで一晩で結構負けたことがあることを知らない。",
+      "wrong_answer": "みつはるはFXで一晩で結構負けたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "みつはるは、みつはるがFXで一晩で結構負けたことがあると思っているか。",
+      "correct_answer": "みつはるは、みつはるがFXで一晩で結構負けたことがあると思っている。",
+      "wrong_answer": "みつはるは、みつはるがFXで一晩で結構負けたことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "じゅんじは、みつはるが昔はチャートに張り付いていたと思っているか。",
+      "correct_answer": "じゅんじは、みつはるが昔はチャートに張り付いていたことを知らない。",
+      "wrong_answer": "みつはるは昔はチャートに張り付いていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "こうめは、みつはるが昔はチャートに張り付いていたと思っているか。",
+      "correct_answer": "こうめは、みつはるが昔はチャートに張り付いていたと思っている。",
+      "wrong_answer": "こうめは、みつはるが昔はチャートに張り付いていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "じゅんじは、こうめが毎月3万ずつ積立をしていると思っているか。",
+      "correct_answer": "じゅんじは、こうめが毎月3万ずつ積立をしていることを知らない。",
+      "wrong_answer": "こうめは毎月3万ずつ積立をしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "たいじは、こうめが毎月3万ずつ積立をしていると思っているか。",
+      "correct_answer": "たいじは、こうめが毎月3万ずつ積立をしていることを知らない。",
+      "wrong_answer": "たいじは、こうめが毎月3万ずつ積立をしていると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅんじは最近の個別株は何が激しくて面白いと考えているか。",
+        "answer": "じゅんじは最近の個別株は値動きが激しくて面白いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "じゅんじはいつ話題の半導体株を50万円分買ったか。",
+        "answer": "じゅんじは先週話題の半導体株を50万円分買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "みつはるは何の投資で一晩で結構負けたことがあるか。",
+        "answer": "みつはるはFXで一晩で結構負けたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "みつはるは昔は何に張り付いていたか。",
+        "answer": "みつはるは昔はチャートに張り付いていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "こうめは毎月何万ずつ積立をしているか。",
+        "answer": "こうめは毎月3万ずつ積立をしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "みつはる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅんじは最近の個別株は何が激しくて面白いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "じゅんじはいつ話題の半導体株を50万円分買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "みつはるは何の投資で一晩で結構負けたことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "みつはるは昔は何に張り付いていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "たいじ",
+        "みつはる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "こうめは毎月何万ずつ積立をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こうめ",
+        "みつはる"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "id": 147,
+  "pattern": "2->3->4->5",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たくま（男性）",
+    "なみこ（女性）",
+    "ななほ（女性）",
+    "りえ（女性）",
+    "なおみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なおみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "たくま"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たくま",
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ななほ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たくま",
+        "なおみ",
+        "ななほ",
+        "なみこ",
+        "りえ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なみこ（女性）",
+      "text": "ところで、りえはLINEみたいなコミュニケーションサービスって使ってるの？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りえ（女性）",
+      "text": "使ってるけど、LINEには10人しか友だち登録してないよ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "なみこ（女性）",
+      "text": "LINE以外はどう？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りえ（女性）",
+      "text": "えーと、LINEみたいなサービスが他にもあるってこと？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なみこ（女性）",
+      "text": "そうそう、昔はいろいろあったんだけど、みんなサービス終了したり縮小したりしちゃった。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りえ（女性）",
+      "text": "そうなんだ、私はこういうアプリってLINEしかないと思ってた。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なみこ（女性）",
+      "text": "今のLINEってコミュニケーションだけじゃなくて総合アプリだよね。私はLINE自体よりLINEマンガのほうが利用時間が多いよ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りえ（女性）",
+      "text": "LINEでマンガも読めるの？",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なみこ（女性）",
+      "text": "そうだよ、私は使ってないけど音楽とかバイトのアプリもLINEにあるよね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りえ（女性）",
+      "text": "本当に、ただ連絡するだけのアプリじゃなくて大きな会社なんだね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "なみこ（女性）",
+      "text": "私は2013年にLINEを使い始めたんだけど、その頃はこんなに大きくなるなんて思ってなかったよ。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りえ（女性）",
+      "text": "今の日本だとLINE使ってない人なんてほとんどいないもんね。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なみこ（女性）",
+      "text": "うん、LINE以外のサービスの利用者がもっと多ければそっちを使いたいんだけど。",
+      "subtopic": "LINE",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なおみ（女性）",
+      "text": "あっ、りえとなみこ、もう来てたんだ。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "りえ（女性）",
+      "text": "なおみ、LINEみたいなアプリが他にもあるって知ってる？",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なおみ（女性）",
+      "text": "コムとかカカオトークみたいなやつ？",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なみこ（女性）",
+      "text": "カカオトークもあったね、私となおみはカカオでも友だちだったじゃん。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "なおみ（女性）",
+      "text": "そういえばそうだったね。私はコムが気に入ってたけど。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "りえ（女性）",
+      "text": "コムとカカオトークっていうのは、LINEと何が違うの？",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "なみこ（女性）",
+      "text": "どっちも複数人でグループ通話できたりして便利だったけど、どうして流行らなかったんだろうね。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なおみ（女性）",
+      "text": "LINEみたいなアプリってスケールメリットが重要だから、利用者が多くないと続かないんだよ。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "なみこ（女性）",
+      "text": "LINEもカカオトークも韓国の会社が関わってるけど、韓国だと日本とは逆にカカオトークのほうがシェアが高いしね。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "なおみ（女性）",
+      "text": "先行者利益ってやつだよね。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りえ（女性）",
+      "text": "どうして二人ともそんなに詳しいの？",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "なみこ（女性）",
+      "text": "私は新しいアプリとかに興味があるだけだよ。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なおみ（女性）",
+      "text": "私は、IT情報サイトの記者だから自然に詳しくなっちゃうのかな。",
+      "subtopic": "カカオトーク",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たくま（男性）",
+      "text": "みんな、久しぶりだね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なおみ（女性）",
+      "text": "もしかしてたくま？本当に久しぶりだね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りえ（女性）",
+      "text": "あれ、二人ともたくまとFacebookで友達になってないの？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なみこ（女性）",
+      "text": "りえ、LINEしかやってないって言ってたじゃん。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "りえ（女性）",
+      "text": "LINEとFacebookって関係ないでしょ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なおみ（女性）",
+      "text": "SNSっていうか、コミュニケーションツールっていう点では同じものだけどね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "たくま（男性）",
+      "text": "Facebookといえば、最近ちょっと困っていることがあるんだ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りえ（女性）",
+      "text": "どんなことに困ってるの？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たくま（男性）",
+      "text": "実はFacebookで政治家を応援するグループの管理者をやってるんだけど、メンバーから要求が多くてね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "なみこ（女性）",
+      "text": "献金しろとか投票依頼しろとかそういうこと？",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たくま（男性）",
+      "text": "いや、そういう後援会的なことじゃなくて本当に知名度が低い議員を応援するだけなんだけど、その議員がこんなことを言ったから事務所に抗議電話をかけろとか、政治と全然関係ない勧誘がグループで増えてきたりして困ってるんだよ。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "りえ（女性）",
+      "text": "グループの管理者になるって大変なんだね。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たくま（男性）",
+      "text": "うん、20人しかメンバーいないから、もうグループ閉鎖しようかと思ってる。",
+      "subtopic": "Facebook",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ななほ（女性）",
+      "text": "こんな時間になっちゃった、みんなもう話してたよね？",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なおみ（女性）",
+      "text": "うん、今日はLINEとかFacebookについて話してたんだ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ななほ（女性）",
+      "text": "SNSのこと？私はmixiをよく使ってるよ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たくま（男性）",
+      "text": "えっ、mixiってまだあったの？",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なみこ（女性）",
+      "text": "私は学生時代にちょっと使ってたくらいかなあ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りえ（女性）",
+      "text": "私は全然知らない。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ななほ（女性）",
+      "text": "利用者は少ないかもしれないけど、mixi2っていう新しいサービスも始まったりして、ちゃんと続いてるんだよ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たくま（男性）",
+      "text": "mixiって、言ってみれば日本版のFacebookだよね。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なみこ（女性）",
+      "text": "サービス開始は2005年頃だから、Facebookと同じくらいじゃないかな。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ななほ（女性）",
+      "text": "変な言い方かもしれないけれど、お客さんは少ないけど細々と続いてる隠れ家的なお店みたいで、居心地がいいよ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "りえ（女性）",
+      "text": "そういうサービスなら、私もちょっと使ってみたいかな。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "なみこ（女性）",
+      "text": "ななほが来たばかりで申し訳ないけど、そろそろ帰らないといけないみたいだよ。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ななほ（女性）",
+      "text": "ごめんね、私が遅くなったせいであまり話せなかったよね。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たくま（男性）",
+      "text": "ななほのせいじゃないよ、近いうちにまたみんなで集まろう。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "りえ（女性）",
+      "text": "LINEで連絡しようね。",
+      "subtopic": "mixi",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "なおみ（女性）",
+      "text": "そうだね、次回はみんながもっと時間を取れる時に遊ぼうね。",
+      "subtopic": "mixi",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ななほは、りえのLINEの友達が10人であると思っているか。",
+      "correct_answer": "ななほは、りえのLINEの友達が10人であることを知らない。",
+      "wrong_answer": "りえのLINEの友達は10人である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "なみこは、りえのLINEの友達が10人であると思っているか。",
+      "correct_answer": "なみこは、りえのLINEの友達が10人であると思っている。",
+      "wrong_answer": "なみこは、りえのLINEの友達が10人であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ななほは、なみこが2013年にLINEを使い始めたと思っているか。",
+      "correct_answer": "ななほは、なみこが2013年にLINEを使い始めたことを知らない。",
+      "wrong_answer": "なみこは2013年にLINEを使い始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りえは、なみこが2013年にLINEを使い始めたと思っているか。",
+      "correct_answer": "りえは、なみこが2013年にLINEを使い始めたと思っている。",
+      "wrong_answer": "りえは、なみこが2013年にLINEを使い始めたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ななほは、なみこが、なおみとカカオトークで友達だったと思っているか。",
+      "correct_answer": "ななほは、なみこが、なおみとカカオトークで友達だったことを知らない。",
+      "wrong_answer": "なみこは、なおみとカカオトークで友達だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "なおみは、なみこが、なおみとカカオトークで友達だったと思っているか。",
+      "correct_answer": "なおみは、なみこが、なおみとカカオトークで友達だったと思っている。",
+      "wrong_answer": "なおみは、なみこが、なおみとカカオトークで友達だったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ななほは、なおみがIT情報サイトの記者であると思っているか。",
+      "correct_answer": "ななほは、なおみがIT情報サイトの記者であることを知らない。",
+      "wrong_answer": "なおみはIT情報サイトの記者である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たくまは、なおみがIT情報サイトの記者であると思っているか。",
+      "correct_answer": "たくまは、なおみがIT情報サイトの記者であることを知らない。",
+      "wrong_answer": "たくまは、なおみがIT情報サイトの記者であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ななほは、たくまがFacebookで政治家を応援するグループの管理者をやっていると思っているか。",
+      "correct_answer": "ななほは、たくまがFacebookで政治家を応援するグループの管理者をやっていることを知らない。",
+      "wrong_answer": "たくまはFacebookで政治家を応援するグループの管理者をやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なおみは、たくまがFacebookで政治家を応援するグループの管理者をやっていると思っているか。",
+      "correct_answer": "なおみは、たくまがFacebookで政治家を応援するグループの管理者をやっていると思っている。",
+      "wrong_answer": "なおみは、たくまがFacebookで政治家を応援するグループの管理者をやっていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "りえのLINEの友達は何人か。",
+        "answer": "りえのLINEの友達は10人である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なみこはいつLINEを使い始めたか。",
+        "answer": "なみこは2013年にLINEを使い始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "なみこは、なおみと何のサービスで友達だったか。",
+        "answer": "なみこは、なおみとカカオトークで友達だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "なおみは何の記者か。",
+        "answer": "なおみはIT情報サイトの記者である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "たくまはFacebookで何のグループの管理者をやっているか。",
+        "answer": "たくまはFacebookで政治家を応援するグループの管理者をやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "りえのLINEの友達は何人か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なみこはいつLINEを使い始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "なみこは、なおみと何のサービスで友達だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "なおみは何の記者か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "たくまはFacebookで何のグループの管理者をやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たくま",
+        "なおみ",
+        "なみこ",
+        "りえ"
+      ]
+    }
+  ]
+}

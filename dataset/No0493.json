@@ -1,0 +1,673 @@
+{
+  "id": 493,
+  "pattern": "2->4->3->2",
+  "topic": "災害",
+  "subtopics": [
+    "仮設住宅",
+    "原子力災害",
+    "台風",
+    "地震",
+    "火山",
+    "災害ボランティア",
+    "避難所",
+    "防災"
+  ],
+  "character_count": 4,
+  "characters": [
+    "よしひろ（男性）",
+    "よしかつ（男性）",
+    "うらら（女性）",
+    "こなつ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "うらら",
+          "よしひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "うらら",
+        "こなつ",
+        "よしかつ",
+        "よしひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "よしひろ"
+        ]
+      },
+      "members": [
+        "うらら",
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "こなつ"
+        ]
+      },
+      "members": [
+        "うらら",
+        "よしかつ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "こなつ（女性）",
+      "text": "今日、学校休みになると思ったのに。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしかつ（男性）",
+      "text": "台風な。俺、昨日の夜テレビ見てちょっと期待してた。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "こなつ（女性）",
+      "text": "でも結局ふつうに登校って残念すぎる。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしかつ（男性）",
+      "text": "しかも風だけ強くて来るとき大変だった。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "こなつ（女性）",
+      "text": "傘さしても意味なかったよ。ローファーも靴下もぐじゅぐじゅになった。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしかつ（男性）",
+      "text": "俺、途中であきらめて閉じたよ。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "こなつ（女性）",
+      "text": "それ正解。一緒に来た友達は壊れちゃってたよ。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしかつ（男性）",
+      "text": "あと俺見たけど、自転車通学のやつがめっちゃ大変そうだった。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "こなつ（女性）",
+      "text": "横から風きてたもんね。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしかつ（男性）",
+      "text": "カッパ膨らんで、身体のサイズが2倍くらいになってた。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "こなつ（女性）",
+      "text": "笑える。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしかつ（男性）",
+      "text": "本人達は必死だよ。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "こなつ（女性）",
+      "text": "この感じだと、今から帰って家につく頃には晴れそうだよね。朝のはなんだったんだって感じ。",
+      "subtopic": "台風",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしひろ（男性）",
+      "text": "まだ部活行かないの？",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "よしかつ（男性）",
+      "text": "うん、もうちょっと。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "うらら（女性）",
+      "text": "二人で何の話してたか教えてよ。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "こなつ（女性）",
+      "text": "今朝は大変だったなって。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "うらら（女性）",
+      "text": "あー。特に風がね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "よしひろ（男性）",
+      "text": "そういえば一昨日だっけ？夜ちょっと揺れたよね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "よしかつ（男性）",
+      "text": "地震ね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "うらら（女性）",
+      "text": "あったあった。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "こなつ（女性）",
+      "text": "私、ベッドでスマホ見てたら揺れた。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "よしひろ（男性）",
+      "text": "俺ゲームしてた。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "よしかつ（男性）",
+      "text": "最初トラック通ったのかと思ったよ。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "うらら（女性）",
+      "text": "スマホの速報来た？。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "こなつ（女性）",
+      "text": "来なかった。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "よしひろ（男性）",
+      "text": "あんまり大きい地震じゃないからかな。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしかつ（男性）",
+      "text": "あの速報の音って心臓に悪いけど、鳴らないとそれはそれで怖い。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "よしひろ（男性）",
+      "text": "わりぃ、俺ちょっともう部活行くわ。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "うらら（女性）",
+      "text": "うん、またね。",
+      "subtopic": "地震",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "こなつ（女性）",
+      "text": "そういえばさ、隣のクラス、社会の授業で火山の動画見たんだって。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "よしかつ（男性）",
+      "text": "へー、いいな。俺らのクラスいつやるんだろう？",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "こなつ（女性）",
+      "text": "よしかつ、そういうの好き？私、災害の映像って怖くて見れない。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "うらら（女性）",
+      "text": "うちのお母さんと一緒だ。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "よしかつ（男性）",
+      "text": "うららのお母さん？",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "うらら（女性）",
+      "text": "うん。子どもの頃、桜島の近くに住んでたらしくて、いつもビクビクしてたって言ってた。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "よしかつ（男性）",
+      "text": "桜島かぁ。富士山も噴火するとかいうよね？",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "こなつ（女性）",
+      "text": "言う言う。あれってほんとなの？",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "うらら（女性）",
+      "text": "ほんとらしいよ。日本って火山多いんだって。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "よしかつ（男性）",
+      "text": "温泉大国だからな！",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "こなつ（女性）",
+      "text": "なに偉そうに言っちゃって。じゃ、もう塾の時間だから行くね。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "うらら（女性）",
+      "text": "うん、また明日。",
+      "subtopic": "火山",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "うらら（女性）",
+      "text": "災害の話で思ったけど、よしかつは小学校のとき、避難訓練あった？",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "よしかつ（男性）",
+      "text": "あった、あった。頭巾かぶるやつね。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "うらら（女性）",
+      "text": "ああ。あの頭巾って、すごい昭和感あるよね。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "よしかつ（男性）",
+      "text": "ある。あの映画みたいな。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "うらら（女性）",
+      "text": "火垂るの墓！",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よしかつ（男性）",
+      "text": "それ！あとさ、机の下入る練習もしなかった？",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "うらら（女性）",
+      "text": "した！",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "よしかつ（男性）",
+      "text": "先生が、まず頭を守れって何回も言ってた。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "うらら（女性）",
+      "text": "大事だもんね。高校だと頭巾ないけどどうするんだろう。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "よしかつ（男性）",
+      "text": "後ろに、ヘルメットあるじゃん。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "うらら（女性）",
+      "text": "あーあれ！毎日見てたら目に入らなくなってた。",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "よしかつ（男性）",
+      "text": "防災の意味！",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "うらら（女性）",
+      "text": "ほんとだ。でもあれって人数分あるのかな？",
+      "subtopic": "防災",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "よしかつ（男性）",
+      "text": "さすがにあるでしょ。椅子取りゲームみたいになるなんて嫌だよ。",
+      "subtopic": "防災",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "よしひろは、こなつが今日、学校が休みになると考えていたと思っているか。",
+      "correct_answer": "よしひろは、こなつが今日、学校が休みになると考えていたことを知らない。",
+      "wrong_answer": "こなつは今日、学校が休みになると考えていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "よしかつは、こなつが今日、学校が休みになると考えていたと思っているか。",
+      "correct_answer": "よしかつは、こなつが今日、学校が休みになると考えていたと思っている。",
+      "wrong_answer": "よしかつは、こなつが今日、学校が休みになると考えていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "よしひろは、こなつがローファーと靴下がぐじゅぐじゅになったと思っているか。",
+      "correct_answer": "よしひろは、こなつがローファーと靴下がぐじゅぐじゅになったことを知らない。",
+      "wrong_answer": "こなつはローファーと靴下がぐじゅぐじゅになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "こなつは、こなつがローファーと靴下がぐじゅぐじゅになったと思っているか。",
+      "correct_answer": "こなつは、こなつがローファーと靴下がぐじゅぐじゅになったと思っている。",
+      "wrong_answer": "こなつは、こなつがローファーと靴下がぐじゅぐじゅになったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "よしひろは、こなつの隣のクラスが、社会の授業で火山の動画を見たと思っているか。",
+      "correct_answer": "よしひろは、こなつの隣のクラスが、社会の授業で火山の動画を見たことを知らない。",
+      "wrong_answer": "こなつの隣のクラスは、社会の授業で火山の動画を見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "うららは、こなつの隣のクラスが、社会の授業で火山の動画を見たと思っているか。",
+      "correct_answer": "うららは、こなつの隣のクラスが、社会の授業で火山の動画を見たと思っている。",
+      "wrong_answer": "うららは、こなつの隣のクラスが、社会の授業で火山の動画を見たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "よしひろは、うららの母が子どもの頃、桜島の近くに住んでいたと思っているか。",
+      "correct_answer": "よしひろは、うららの母が子どもの頃、桜島の近くに住んでいたことを知らない。",
+      "wrong_answer": "うららの母は子どもの頃、桜島の近くに住んでいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "うららは、うららの母が子どもの頃、桜島の近くに住んでいたと思っているか。",
+      "correct_answer": "うららは、うららの母が子どもの頃、桜島の近くに住んでいたと思っている。",
+      "wrong_answer": "うららは、うららの母が子どもの頃、桜島の近くに住んでいたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "よしひろは、よしかつが小学校のとき、避難訓練で頭巾をかぶったと思っているか。",
+      "correct_answer": "よしひろは、よしかつが小学校のとき、避難訓練で頭巾をかぶったことを知らない。",
+      "wrong_answer": "よしかつは小学校のとき、避難訓練で頭巾をかぶった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "こなつは、よしかつが小学校のとき、避難訓練で頭巾をかぶったと思っているか。",
+      "correct_answer": "こなつは、よしかつが小学校のとき、避難訓練で頭巾をかぶったことを知らない。",
+      "wrong_answer": "こなつは、よしかつが小学校のとき、避難訓練で頭巾をかぶったと思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "こなつはいつ、学校が休みになると考えていたか。",
+        "answer": "こなつは今日、学校が休みになると考えていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "こなつはローファーと何がぐじゅぐじゅになったか。",
+        "answer": "こなつはローファーと靴下がぐじゅぐじゅになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "こなつの隣のクラスは、何の授業で火山の動画を見たか。",
+        "answer": "こなつの隣のクラスは、社会の授業で火山の動画を見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "うららの母はいつ、桜島の近くに住んでいたか。",
+        "answer": "うららの母は子どもの頃、桜島の近くに住んでいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしかつは小学校のとき、避難訓練で何をかぶったか。",
+        "answer": "よしかつは小学校のとき、避難訓練で頭巾をかぶった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "よしかつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "こなつはいつ、学校が休みになると考えていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "こなつはローファーと何がぐじゅぐじゅになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "こなつの隣のクラスは、何の授業で火山の動画を見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "うららの母はいつ、桜島の近くに住んでいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "こなつ",
+        "よしかつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしかつは小学校のとき、避難訓練で何をかぶったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "うらら",
+        "よしかつ"
+      ]
+    }
+  ]
+}

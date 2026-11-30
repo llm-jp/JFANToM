@@ -1,0 +1,640 @@
+{
+  "id": 1082,
+  "pattern": "3->4->3->2",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "かずあき（男性）",
+    "まお（女性）",
+    "やすとも（男性）",
+    "のぶたか（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まお"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずあき",
+        "のぶたか",
+        "まお",
+        "やすとも"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "まお"
+        ]
+      },
+      "members": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "のぶたか"
+        ]
+      },
+      "members": [
+        "かずあき",
+        "やすとも"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずあき（男性）",
+      "text": "昔はよくFacebookを利用してたけど、最近全然使わなくなったんだよね。使ってる？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のぶたか（男性）",
+      "text": "俺は仕事関係の繋がりがあるから、一応頻繁にチェックはしてるよ。投稿はほとんどしないけどね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "やすとも（男性）",
+      "text": "そうなんだ。サラリーマンや事業をやってるとか、ビジネスに活用してる人が多いイメージがあるよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずあき（男性）",
+      "text": "アメリカでは今でも一番使われてるSNSなんだよね。日本だと、会社勤めの人が同僚や顧客なんかと繋がって、プライベートのことや事業のこととかを投稿している感じだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "のぶたか（男性）",
+      "text": "そうかも。俺もほとんど同じ業界の人をフォローしてて、知ってる方たちが投稿した近況報告を見てるよ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "やすとも（男性）",
+      "text": "へえ、俺は仕事っていうより、学生時代の同級生や幼馴染とかを見つけて、連絡取り合ったりしてたな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かずあき（男性）",
+      "text": "知り合いかもに本当に知ってる懐かしい人が出てくることあるよね。そういう時は連絡する時もあるし、連絡せずに近況をチェックするだけの時もあるな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "のぶたか（男性）",
+      "text": "なるほどね。一時はいろんな人の投稿を見て、リアクションしたりするのに時間かけてたこともあるけど、最近はさらっと確認する程度になったんだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "やすとも（男性）",
+      "text": "それはどういう心境の変化なの？単にFacebookのブームが過ぎたからって感じかな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "のぶたか（男性）",
+      "text": "それもあるね。一時期は会社員なら誰もがFacebookやってて、乗り遅れないようにせっせと投稿したり、いいね押したりしてたけど、いつの日からかそこまで力入れなくなったんだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かずあき（男性）",
+      "text": "猫も杓子もFacebookをやってた時期あるよね。実名登録しなくちゃないから、日本人にはあまり向かなかったSNSのような気もする。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "やすとも（男性）",
+      "text": "そうだね。俺は新しい仕事の機会を得ようと思ったら、Facebookより、LinkedInを使ってるんだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "のぶたか（男性）",
+      "text": "LinkedInは転職するのにはすごく良いって聞くね。世界が広がりそうなSNSだから、登録してみようかな。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まお（女性）",
+      "text": "ごめん、遅くなりました。どんな話をしてたの？",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のぶたか（男性）",
+      "text": "コミニュケーションサービスについて話してたんだ。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やすとも（男性）",
+      "text": "そうそう。Skypeってこの前までオンライン英会話とか面談で使ってたけど、もうサービス終了しちゃったんだよね。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずあき（男性）",
+      "text": "そうなんだよな。去年終了しちゃって、Microsoft Teamsに統合されたんだよね。使いやすかったら残念だったよな。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まお（女性）",
+      "text": "そうだね。私は携帯電話に電話かけるのにチャージして使ってたことあったんだけど、クレジットの残高ってどうなったのか覚えてない。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のぶたか（男性）",
+      "text": "全部使わずに終わっちゃったってこと？もったいなかったね。戻ってこないのかな。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "やすとも（男性）",
+      "text": "昔の動画配信者が、リスナーと電話するのに、その当時はSkypeをよく利用してたよね。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずあき（男性）",
+      "text": "そうだったっけ？今はいろんなビデオ通話のサービスが出てきたけど、Skypeってそういうサービスの先駆けだよね。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まお（女性）",
+      "text": "そうだと思う。Skypeで電話かける時の呼び出し音が独特の音で、なんか結構好きだったな。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "やすとも（男性）",
+      "text": "ニコ動とかの生配信見てる時に、その呼び出し音よく聞いてたな。なんか懐かしいなあ。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "のぶたか（男性）",
+      "text": "そうなんだ。Skypeはあんまり使ったことなかったけど、結構日本では使われてたんだな。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かずあき（男性）",
+      "text": "そうだよね。今ではLINEやZOOMとか、Google Meetをみんな使ってるんだろうね。ちょっとなくなるのは残念だったサービスだな。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まお（女性）",
+      "text": "来たばっかりでごめん。ちょっと電話かけるところあるから、かけてくるね。",
+      "subtopic": "Skype",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "やすとも（男性）",
+      "text": "そっか、忙しいのに来てくれてありがとうね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かずあき（男性）",
+      "text": "了解です。またお話ししようね。ありがとう。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "のぶたか（男性）",
+      "text": "ところで最近東北地方はまた地震が頻発してるよね。毎回ほんの少しの揺れでも、気づくんだけど、Twiter見ると、地震速報が数秒で出てくるから助かってるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "やすとも（男性）",
+      "text": "そんな早く震度って分かるんだ。地震速報は知らなかったな。俺は電車遅延が起きた時に、その路線関連のつぶやきをチェックして、今の状況を把握してる。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かずあき（男性）",
+      "text": "ああ、確かに一般の人がつぶやいてるのもあるけど、鉄道遅延速報のアカウントもあるから、検索すればズラッとほしい情報が出てくるもんね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "のぶたか（男性）",
+      "text": "そういうリアルタイムでの情報を知りたい時にTwitterって助かるよね。全国の交通情報とか最新ニュースとか、テレビより早いかも。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やすとも（男性）",
+      "text": "確かに。テレビって結構Twitterでバスった内容をよく使ってるよね。SNSを見てない人にとっては初めての情報なんだろうけど。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずあき（男性）",
+      "text": "そうだよね。昔は一般人が中心にTwitterしてたけど、いつの頃からか芸能人や有名人もアカウント作って、つぶやくようになったよね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "のぶたか（男性）",
+      "text": "うん、それなのに、素人はSNSをやるなとか、一般人からSNSを取り上げろとか言ってる芸人がいるよね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やすとも（男性）",
+      "text": "なんか炎上してたね。先に一般人がやってて人気になったSNSに後から芸能人は入ってきたのにさ。商業利用だけしろってことになるよね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずあき（男性）",
+      "text": "そうだな。だいたいバズってるつぶやきは一般の人が何気なくつぶやいた内容の方が多いよな。俺もなんとなくつぶやいたことがバズったことあってビビったことある。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "やすとも（男性）",
+      "text": "そうなんだ、すごいね。バズったつぶやきっていっぱい返信くるけど、全部に返事を返すのも大変そうだなっていつも見てる。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "のぶたか（男性）",
+      "text": "俺も思ってた。あ、家から電話来たみたいだから、ちょっと出るね。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かずあき（男性）",
+      "text": "オッケー、また時間できたら話そうね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "やすとも（男性）",
+      "text": "分かったよ、またいろいろはなそう。カカオトークって使ってる？俺は昔一度ダウンロードしたことあるけど、すぐ削除したんだよな。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かずあき（男性）",
+      "text": "そうなんだ、俺は使ったことないよ。韓国の人は、日本のLINEみたいに一番使ってるSNSなんだよね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすとも（男性）",
+      "text": "そうみたいだね。日本だと、使っている人に良いイメージを持たれない感じだけど、韓国に友達がいる人とかは普通に使ってるよね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずあき（男性）",
+      "text": "へえ。日本在住の韓国系YouTuberの人が、動画内でカカオトークのキャラクターグッズが売ってるショップに行ってるとこ見たけど、人気あるみたいだね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やすとも（男性）",
+      "text": "LINEのキャラクターグッズが売ってる店舗も渋谷にあるよね。でも誰が買ってるのかな。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずあき（男性）",
+      "text": "LINEのキャラクターは人気ないよね。それにしても、LINEもカカオトークも韓国のアプリだけど、日本ではこういうアプリ作れないのかね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすとも（男性）",
+      "text": "そうだよな。できたら国産のアプリの方が安心だよね。韓国はコミュニケーションツールでは先を行ってる感じだよね。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "かずあき（男性）",
+      "text": "確かに。俺の友達がK-POP好きなんだけど、カカオトークだと、関連のスタンプがいっぱいあるらしくて、羨ましがってたな。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "やすとも（男性）",
+      "text": "芸能人もスタンプを結構出してるよな。K-POPだと、LINEでよりカカオトークで出すことのほうが多そう。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "かずあき（男性）",
+      "text": "そうだね。カカオトークってグループ参加の人数が無制限とかで、団体で使う時には便利って聞いたな。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "やすとも（男性）",
+      "text": "そうなんだ。仕事や学校で団体で使うことが多いのかもね。日本だと、別のビデオ通話を使うことが多いけどさ。",
+      "subtopic": "カカオトーク",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まおは、のぶたかが同じ業界の人をFacebookでフォローしていると思っているか。",
+      "correct_answer": "まおは、のぶたかが同じ業界の人をFacebookでフォローしていることを知らない。",
+      "wrong_answer": "のぶたかは同じ業界の人をFacebookでフォローしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "やすともは、のぶたかが同じ業界の人をFacebookでフォローしていると思っているか。",
+      "correct_answer": "やすともは、のぶたかが同じ業界の人をFacebookでフォローしていると思っている。",
+      "wrong_answer": "やすともは、のぶたかが同じ業界の人をFacebookでフォローしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まおは、やすともがFacebookよりLinkedInを使っていると思っているか。",
+      "correct_answer": "まおは、やすともがFacebookよりLinkedInを使っていることを知らない。",
+      "wrong_answer": "やすともはFacebookよりLinkedInを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "のぶたかは、やすともがFacebookよりLinkedInを使っていると思っているか。",
+      "correct_answer": "のぶたかは、やすともがFacebookよりLinkedInを使っていると思っている。",
+      "wrong_answer": "のぶたかは、やすともがFacebookよりLinkedInを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まおは、かずあきがTwitterでバズったことがあると思っているか。",
+      "correct_answer": "まおは、かずあきがTwitterでバズったことがあることを知らない。",
+      "wrong_answer": "かずあきはTwitterでバズったことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずあきは、かずあきがTwitterでバズったことがあると思っているか。",
+      "correct_answer": "かずあきは、かずあきがTwitterでバズったことがあると思っている。",
+      "wrong_answer": "かずあきは、かずあきがTwitterでバズったことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のぶたかは、やすともがカカオトークをダウンロードをしてすぐに削除したと思っているか。",
+      "correct_answer": "のぶたかは、やすともがカカオトークをダウンロードをしてすぐに削除したことを知らない。",
+      "wrong_answer": "やすともはカカオトークをダウンロードをしてすぐに削除した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "やすともは、やすともがカカオトークをダウンロードをしてすぐに削除したと思っているか。",
+      "correct_answer": "やすともは、やすともがカカオトークをダウンロードをしてすぐに削除したと思っている。",
+      "wrong_answer": "やすともは、やすともがカカオトークをダウンロードをしてすぐに削除したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のぶたかは、かずあきがカカオトークを使ったことがないと思っているか。",
+      "correct_answer": "のぶたかは、かずあきがカカオトークを使ったことがないことを知らない。",
+      "wrong_answer": "かずあきはカカオトークを使ったことがない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "かずあきは、かずあきがカカオトークを使ったことがないと思っているか。",
+      "correct_answer": "かずあきは、かずあきがカカオトークを使ったことがないと思っている。",
+      "wrong_answer": "かずあきは、かずあきがカカオトークを使ったことがないことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "のぶたかがFacebookでフォローしているのはどんな人か。",
+        "answer": "のぶたかは同じ業界の人をFacebookでフォローしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "やすともがFacebookよりも使っているものは何か。",
+        "answer": "やすともはFacebookよりLinkedInを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずあきは何でバズったことがあるのか。",
+        "answer": "かずあきはTwitterでバズったことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "やすともがダウンロードをしてすぐに削除したものは何か。",
+        "answer": "やすともはカカオトークをダウンロードをしてすぐに削除した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずあきが使ったことがないのは何か。",
+        "answer": "かずあきはカカオトークを使ったことがない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "やすとも"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "のぶたかがFacebookでフォローしているのはどんな人か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "やすともがFacebookよりも使っているものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずあきは何でバズったことがあるのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "のぶたか",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "やすともがダウンロードをしてすぐに削除したものは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "やすとも"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずあきが使ったことがないのは何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずあき",
+        "やすとも"
+      ]
+    }
+  ]
+}

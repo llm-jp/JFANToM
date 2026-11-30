@@ -1,0 +1,602 @@
+{
+  "id": 808,
+  "pattern": "2->3",
+  "topic": "動画サービス",
+  "subtopics": [
+    "GYAO!",
+    "Hulu",
+    "Ustream",
+    "YouTube",
+    "ツイキャス",
+    "ニコニコ動画"
+  ],
+  "character_count": 3,
+  "characters": [
+    "はやと（男性）",
+    "しゅんや（男性）",
+    "きりこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しゅんや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "きりこ",
+        "しゅんや",
+        "はやと"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "きりこ（女性）",
+      "text": "このあいだ、ニコニコ動画で面白い動画見つけたんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "はやと（男性）",
+      "text": "どんなやつ？俺もチェックしたい。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きりこ（女性）",
+      "text": "料理系の動画なんだけれど、普通なら組み合わせない材料で飲み物作ってて。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "はやと（男性）",
+      "text": "唐辛子とか、にんにくとか？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きりこ（女性）",
+      "text": "栄養ドリンクとか、スパイスとか組み合わせてたよ。ゲームの回復アイテムを、イメージして作ったらしい。ゲーム飯ってタグがついてた。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はやと（男性）",
+      "text": "発想がすごすぎるだろ。でもゲームって美味しそうなものでてくるよな。俺はマーボーカレー食べてみたいな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "きりこ（女性）",
+      "text": "ゲームに出てくるカレーとか、参考になったんだ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "はやと（男性）",
+      "text": "きりこは、料理が得意だもんな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "きりこ（女性）",
+      "text": "はやともよく、ニコニコ動画見てるよね。おすすめはある？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "はやと（男性）",
+      "text": "俺のおすすめは、ボーカロイドの動画だな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "きりこ（女性）",
+      "text": "ニコニコ超会議のタグがついた動画なら、見たことあるかも。機械とは思えない美声だった。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はやと（男性）",
+      "text": "元は同じ声のはずなのに、個性が無限なんだよ！",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "きりこ（女性）",
+      "text": "特にどのジャンルの歌が好きなの？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はやと（男性）",
+      "text": "和風かな。しっとりしているBGMと、ボーカロイドの声が意外とマッチするんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "きりこ（女性）",
+      "text": "不思議な組み合わせなのに、耳に馴染むのってすごいね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "はやと（男性）",
+      "text": "最近は、ゲーム実況もよく見てる。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きりこ（女性）",
+      "text": "私も見てる！怖いゲームは苦手なんだけれど、実況があれば見れるんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はやと（男性）",
+      "text": "ひとりだと難しいゲームは、ちょっとだけヒントとして見てる。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "きりこ（女性）",
+      "text": "気になってたゲームの雰囲気を、知るのにもいいよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はやと（男性）",
+      "text": "歴史系の実況動画とか、寝る前に見るといいよ。頭がすっきりするんだ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "きりこ（女性）",
+      "text": "ライブ配信されてる、焚き火の動画とかよくない？リラックス系の動画、大好きなんだよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "はやと（男性）",
+      "text": "川の流れとかもあるよな。無心でぼーっとできる。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "きりこ（女性）",
+      "text": "そうそう。ニコニコ動画は、コメントも真剣に見ちゃう。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "はやと（男性）",
+      "text": "たまにさ、芸術的なコメントがない？",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きりこ（女性）",
+      "text": "うん、動画にでてくるキャラクターの形とかね。どうやって投稿してるのか謎すぎるやつ。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "はやと（男性）",
+      "text": "みんなと一緒に見てる感じがあって好きなんだよな。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きりこ（女性）",
+      "text": "一体感があるよね。",
+      "subtopic": "ニコニコ動画",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しゅんや（男性）",
+      "text": "盛り上がってるね、何の話？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きりこ（女性）",
+      "text": "動画サイトの話をしてたの。しゅんやのお気に入りサイトは？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しゅんや（男性）",
+      "text": "お気に入りの動画サイトは、YouTubeだね。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "はやと（男性）",
+      "text": "あそこのサイトも、ジャンルがすごく多いよな！",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "きりこ（女性）",
+      "text": "よく見ている動画は、どんなやつなの？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しゅんや（男性）",
+      "text": "俺のお気に入りは、旅行動画なんだ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "きりこ（女性）",
+      "text": "すごい、そういう動画もあるんだ！",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しゅんや（男性）",
+      "text": "フェリーに乗っている映像だったり、車でドライブしているのもある。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "はやと（男性）",
+      "text": "自分じゃ、旅行ってすぐに行けないもんな。見れるのはいいな。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しゅんや（男性）",
+      "text": "そうなんだよ。忙しくて予定が組めないときにちょうどいい。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "きりこ（女性）",
+      "text": "今はカメラも性能がいいから、画質よさそう。臨場感たっぷりだったり？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しゅんや（男性）",
+      "text": "8Kの旅行動画は、見ごたえがあるぞ。水しぶきがリアルなんだ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はやと（男性）",
+      "text": "今度旅行動画も見てみよう。徒歩で散歩している動画は、雨の日に見たことある。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きりこ（女性）",
+      "text": "天気がいまいちだと、気分が落ち込むもんね。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しゅんや（男性）",
+      "text": "素朴な田舎道なんか、本当にそこにいる気分になれるよな。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きりこ（女性）",
+      "text": "YouTubeなら、私はペットのライブカメラをよく見るよ。猫の多い島とか。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "はやと（男性）",
+      "text": "リアルタイムに、その場所が映ってるやつ？",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きりこ（女性）",
+      "text": "そうそう！自由気ままに過ごしている様子がみれて、おすすめ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しゅんや（男性）",
+      "text": "最近だと、水族館のライブカメラを見てたな。作業のお供に。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きりこ（女性）",
+      "text": "たまに画面からは、映らないところに移動してるところも面白いよね。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はやと（男性）",
+      "text": "それはそれで、風景が見れるから癒やされるな。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しゅんや（男性）",
+      "text": "はやとなら、交差点のライブカメラとか賑やかなのもいいんじゃないか。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "きりこ（女性）",
+      "text": "常に動いているから、見てて飽きないし楽しそうだね。",
+      "subtopic": "YouTube",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はやと（男性）",
+      "text": "そんな動画まであるのか、知らなかったよ。",
+      "subtopic": "YouTube",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しゅんやは、きりこがこのあいだ見た動画にゲーム飯というタグがついていたと思っているか。",
+      "correct_answer": "しゅんやは、きりこがこのあいだ見た動画にゲーム飯というタグがついていたことを知らない。",
+      "wrong_answer": "きりこがこのあいだ見た動画には、ゲーム飯というタグがついていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きりこは、きりこがこのあいだ見た動画にゲーム飯というタグがついていたと思っているか。",
+      "correct_answer": "きりこは、きりこがこのあいだ見た動画にゲーム飯というタグがついていたと思っている。",
+      "wrong_answer": "きりこは、きりこがこのあいだ見た動画にゲーム飯というタグがついていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しゅんやは、はやとがゲーム飯ならマーボーカレーを食べてみたいと考えていると思っているか。",
+      "correct_answer": "しゅんやは、はやとがゲーム飯ならマーボーカレーを食べてみたいと思っていることを知らない。",
+      "wrong_answer": "はやとは、ゲーム飯ならマーボーカレーを食べてみたいと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きりこは、はやとがゲーム飯ならマーボーカレーを食べてみたいと考えていると思っているか。",
+      "correct_answer": "きりこは、はやとがゲーム飯ならマーボーカレーを食べてみたいと思っていると思っている。",
+      "wrong_answer": "きりこは、はやとがゲーム飯ならマーボーカレーを食べてみたいと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しゅんやは、はやとがニコニコ動画で最近はゲーム実況をよく見ていると思っているか。",
+      "correct_answer": "しゅんやは、はやとがニコニコ動画で最近はゲーム実況をよく見ていることを知らない。",
+      "wrong_answer": "はやとは、ニコニコ動画で最近はゲーム実況をよく見ている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きりこは、はやとがニコニコ動画で最近はゲーム実況をよく見ていると思っているか。",
+      "correct_answer": "きりこは、はやとがニコニコ動画で最近はゲーム実況をよく見ていると思っている。",
+      "wrong_answer": "きりこは、はやとがニコニコ動画で最近はゲーム実況をよく見ていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しゅんやは、きりこが実況があれば怖いゲームを見れると思っているか。",
+      "correct_answer": "しゅんやは、きりこが実況があれば怖いゲームを見れることを知らない。",
+      "wrong_answer": "きりこは、実況があれば怖いゲームを見れる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "はやとは、きりこが実況があれば怖いゲームを見れると思っているか。",
+      "correct_answer": "はやとは、きりこが実況があれば怖いゲームを見れると思っている。",
+      "wrong_answer": "はやとは、きりこが実況があれば怖いゲームを見れることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しゅんやは、はやとがみんなと一緒に見てる感じがあるから動画のコメントを見るのも好きだと思っているか。",
+      "correct_answer": "しゅんやは、はやとがみんなと一緒に見てる感じがあるから動画のコメントを見るのも好きなことを知らない。",
+      "wrong_answer": "はやとは、みんなと一緒に見てる感じがあるから動画のコメントを見るのも好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はやとは、はやとがみんなと一緒に見てる感じがあるから動画のコメントを見るのも好きだと思っているか。",
+      "correct_answer": "はやとは、はやとがみんなと一緒に見てる感じがあるから動画のコメントを見るのも好きなと思っている。",
+      "wrong_answer": "はやとは、はやとがみんなと一緒に見てる感じがあるから動画のコメントを見るのも好きなことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "きりこがこのあいだ見た動画には、何というタグがついていたか。",
+        "answer": "きりこがこのあいだ見た動画には、ゲーム飯というタグがついていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "はやとが食べてみたいゲーム飯は、何か。",
+        "answer": "はやとは、ゲーム飯ならマーボーカレーを食べてみたいと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はやとは、ニコニコ動画で最近は何のジャンルをよく見ているか。",
+        "answer": "はやとは、ニコニコ動画で最近はゲーム実況をよく見ている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きりこは、何があれば怖いゲームを見れるか。",
+        "answer": "きりこは、実況があれば怖いゲームを見れる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はやとは、なぜ動画のコメントを見るのも好きなのか。",
+        "answer": "はやとは、みんなと一緒に見てる感じがあるから動画のコメントを見るのも好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "きりこがこのあいだ見た動画には、何というタグがついていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "はやとが食べてみたいゲーム飯は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はやとは、ニコニコ動画で最近は何のジャンルをよく見ているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きりこは、何があれば怖いゲームを見れるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はやとは、なぜ動画のコメントを見るのも好きなのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きりこ",
+        "はやと"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "id": 1638,
+  "pattern": "2->3->5->4",
+  "topic": "ニュース、政治、国際情勢",
+  "subtopics": [
+    "エネルギー、資源",
+    "ニュース、事件",
+    "国際情勢",
+    "政治、社会問題",
+    "災害"
+  ],
+  "character_count": 5,
+  "characters": [
+    "あきよ（女性）",
+    "かずひさ（男性）",
+    "ひさし（男性）",
+    "ちさと（女性）",
+    "ゆうぞう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきよ",
+        "かずひさ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ちさと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきよ",
+        "かずひさ",
+        "ちさと"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひさし",
+          "ゆうぞう"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきよ",
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきよ"
+        ]
+      },
+      "members": [
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あきよ（女性）",
+      "text": "最近電気代がすごく上がってるよね。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "かずひさ（男性）",
+      "text": "ああ、俺も驚いたよ。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "あきよ（女性）",
+      "text": "火力発電の燃料費が上がってるからかな？",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずひさ（男性）",
+      "text": "そうらしいね。輸入に頼ってるから。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "あきよ（女性）",
+      "text": "私、去年から節電してるんだけどね。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずひさ（男性）",
+      "text": "どんなことしてる？",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あきよ（女性）",
+      "text": "エアコンの設定温度を変えたり。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かずひさ（男性）",
+      "text": "俺は古い冷蔵庫を買い替えた。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "あきよ（女性）",
+      "text": "効果あった？",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かずひさ（男性）",
+      "text": "思ったより、ちょっとだけだったかな。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あきよ（女性）",
+      "text": "そうなんだ。難しいね。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずひさ（男性）",
+      "text": "でも続けることが大事だよね。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきよ（女性）",
+      "text": "うん、そう思う。",
+      "subtopic": "エネルギー、資源",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ちさと（女性）",
+      "text": "お待たせー。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あきよ（女性）",
+      "text": "ちさと、お疲れさま。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ちさと（女性）",
+      "text": "ねえ、今朝のニュース見た？",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずひさ（男性）",
+      "text": "何かあったの？",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ちさと（女性）",
+      "text": "駅前で事故があったって。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきよ（女性）",
+      "text": "えっ、大丈夫だった？",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ちさと（女性）",
+      "text": "軽いけがの人が何人か出たみたい。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずひさ（男性）",
+      "text": "それは心配だな。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちさと（女性）",
+      "text": "私、毎朝あそこ通るのよ。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あきよ（女性）",
+      "text": "危なかったね。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちさと（女性）",
+      "text": "本当に。時間が違ってよかった。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "かずひさ（男性）",
+      "text": "気をつけないといけないね。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ちさと（女性）",
+      "text": "いつどこであるか、わからないもんね。",
+      "subtopic": "ニュース、事件",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひさし（男性）",
+      "text": "もうみんな揃ってたんだ。ゆうぞうも一緒だよ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ゆうぞう（男性）",
+      "text": "お疲れ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "あきよ（女性）",
+      "text": "お疲れさま。今朝の事故のニュースの話してたんだ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひさし（男性）",
+      "text": "そうなんだ。俺は海外のニュースが気になってさ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ちさと（女性）",
+      "text": "どこのニュース？",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ひさし（男性）",
+      "text": "アジアの経済状況のニュース。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ゆうぞう（男性）",
+      "text": "俺も最近チェックしてる。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずひさ（男性）",
+      "text": "なんか、影響があるの？",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ゆうぞう（男性）",
+      "text": "うん、物価にも影響してくるかもしれない。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきよ（女性）",
+      "text": "えー、また値上げかな。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひさし（男性）",
+      "text": "可能性はあるね。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ちさと（女性）",
+      "text": "また家計が心配になる。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ゆうぞう（男性）",
+      "text": "みんな同じ気持ちだよ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひさし（男性）",
+      "text": "しばらく様子を見るしかないね。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "あきよ（女性）",
+      "text": "私はそろそろ時間だから、帰るわ。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "かずひさ（男性）",
+      "text": "また連絡するな。",
+      "subtopic": "国際情勢",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ちさと（女性）",
+      "text": "みんな経済とかも詳しいね。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ひさし（男性）",
+      "text": "一応、関心は持ってる。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ゆうぞう（男性）",
+      "text": "政治のニュースも見といたほうがいいよな。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かずひさ（男性）",
+      "text": "俺は疎くてだめだわ。選挙は行くけどね。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ちさと（女性）",
+      "text": "私も選挙だけかも。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ひさし（男性）",
+      "text": "社会保障がどうなるのか、すごく気になる。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ゆうぞう（男性）",
+      "text": "年金とか医療費とか？",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ひさし（男性）",
+      "text": "そう。将来が不安だから。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずひさ（男性）",
+      "text": "それはそうだな。めっちゃ不安だわ。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ちさと（女性）",
+      "text": "私ももう少し勉強しないとね。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ゆうぞう（男性）",
+      "text": "また一緒に話そう。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "ひさし（男性）",
+      "text": "いいね。",
+      "subtopic": "政治、社会問題",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひさしは、あきよがエアコンの設定温度を変えたりしていると思っているか。",
+      "correct_answer": "ひさしは、あきよがエアコンの設定温度を変えたりしていることを知らない。",
+      "wrong_answer": "あきよはエアコンの設定温度を変えたりしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちさとは、あきよがエアコンの設定温度を変えたりしていると思っているか。",
+      "correct_answer": "ちさとは、あきよがエアコンの設定温度を変えたりしていることを知らない。",
+      "wrong_answer": "ちさとは、あきよがエアコンの設定温度を変えたりしていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひさしは、かずひさが古い冷蔵庫を買い替えたと思っているか。",
+      "correct_answer": "ひさしは、かずひさが古い冷蔵庫を買い替えたことを知らない。",
+      "wrong_answer": "かずひさは古い冷蔵庫を買い替えた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずひさは、かずひさが古い冷蔵庫を買い替えたと思っているか。",
+      "correct_answer": "かずひさは、かずひさが古い冷蔵庫を買い替えたと思っている。",
+      "wrong_answer": "かずひさは、かずひさが古い冷蔵庫を買い替えたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひさしは、ちさとが今朝のニュースで駅前で事故があったのを見たと思っているか。",
+      "correct_answer": "ひさしは、ちさとが今朝のニュースで駅前で事故があったのを見たことを知らない。",
+      "wrong_answer": "ちさとは今朝のニュースで駅前で事故があったのを見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずひさは、ちさとが今朝のニュースで駅前で事故があったのを見たと思っているか。",
+      "correct_answer": "かずひさは、ちさとが今朝のニュースで駅前で事故があったのを見たと思っている。",
+      "wrong_answer": "かずひさは、ちさとが今朝のニュースで駅前で事故があったのを見たことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきよは、ゆうぞうが政治のニュースも見ておいたほうがいいと考えていると思っているか。",
+      "correct_answer": "あきよは、ゆうぞうが政治のニュースも見ておいたほうがいいと考えていることを知らない。",
+      "wrong_answer": "ゆうぞうは政治のニュースも見ておいたほうがいいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちさとは、ゆうぞうが政治のニュースも見ておいたほうがいいと考えていると思っているか。",
+      "correct_answer": "ちさとは、ゆうぞうが政治のニュースも見ておいたほうがいいと考えていると思っている。",
+      "wrong_answer": "ちさとは、ゆうぞうが政治のニュースも見ておいたほうがいいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきよは、ひさしが社会保障がどうなるのかすごく気になっていると思っているか。",
+      "correct_answer": "あきよは、ひさしが社会保障がどうなるのかすごく気になっていることを知らない。",
+      "wrong_answer": "ひさしは社会保障がどうなるのかすごく気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひさしは、ひさしが社会保障がどうなるのかすごく気になっていると思っているか。",
+      "correct_answer": "ひさしは、ひさしが社会保障がどうなるのかすごく気になっていると思っている。",
+      "wrong_answer": "ひさしは、ひさしが社会保障がどうなるのかすごく気になっていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきよはエアコンの何を変えたりしているか。",
+        "answer": "あきよはエアコンの設定温度を変えたりしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かずひさはどんな冷蔵庫を買い替えたか。",
+        "answer": "かずひさは古い冷蔵庫を買い替えた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちさとは今朝のニュースでどこで事故があったのを見たか。",
+        "answer": "ちさとは今朝のニュースで駅前で事故があったのを見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ゆうぞうは何のニュースも見ておいたほうがいいと考えているか。",
+        "answer": "ゆうぞうは政治のニュースも見ておいたほうがいいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひさしは何の保障がどうなるのかすごく気になっているか。",
+        "answer": "ひさしは社会保障がどうなるのかすごく気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきよはエアコンの何を変えたりしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かずひさはどんな冷蔵庫を買い替えたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちさとは今朝のニュースでどこで事故があったのを見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきよ",
+        "かずひさ",
+        "ちさと"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ゆうぞうは何のニュースも見ておいたほうがいいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひさしは何の保障がどうなるのかすごく気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずひさ",
+        "ちさと",
+        "ひさし",
+        "ゆうぞう"
+      ]
+    }
+  ]
+}

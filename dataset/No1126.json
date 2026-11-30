@@ -1,0 +1,653 @@
+{
+  "id": 1126,
+  "pattern": "3->4->3->2",
+  "topic": "本、雑誌",
+  "subtopics": [
+    "ビジネス書",
+    "ライトノベル",
+    "小説",
+    "話題の本",
+    "読書",
+    "雑誌",
+    "電子書籍"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ひなつ（女性）",
+    "くみこ（女性）",
+    "かずえ（女性）",
+    "ともよ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ひなつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずえ",
+        "くみこ",
+        "ともよ",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ひなつ"
+        ]
+      },
+      "members": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "くみこ"
+        ]
+      },
+      "members": [
+        "かずえ",
+        "ともよ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずえ（女性）",
+      "text": "最近、久しぶりに小説読んでるんだ。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "くみこ（女性）",
+      "text": "いいね。どんな本？",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かずえ（女性）",
+      "text": "東野圭吾の本なんだけど。先が気になって一気に読んじゃった",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ともよ（女性）",
+      "text": "東野圭吾の作品って読みやすくて面白いよね。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "くみこ（女性）",
+      "text": "私は途中で犯人考えながら読むのが好きだな。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずえ（女性）",
+      "text": "あー、それ楽しいよね。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ともよ（女性）",
+      "text": "でも、全然当たらない。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "くみこ（女性）",
+      "text": "私もミステリー系が好きでさ。湊かなえの本をよく読むよ。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かずえ（女性）",
+      "text": "イヤミスの女王って言われてるよね。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "くみこ（女性）",
+      "text": "読んだ後モヤモヤするけど、そこがまたいいんだよ。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ともよ（女性）",
+      "text": "たしかに面白いんだけど、私は読んだ後すっきりする作品がいいな。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "かずえ（女性）",
+      "text": "ともよはどんな作品が好きなの？",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ともよ（女性）",
+      "text": "スカッとするような作品かな。池井戸潤とかよく読むよ。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "くみこ（女性）",
+      "text": "彼の作品もいいよね。読みだしたら時間忘れちゃう。",
+      "subtopic": "小説",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひなつ（女性）",
+      "text": "ごめん、遅れた。本屋寄ってたら時間かかっちゃって。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ともよ（女性）",
+      "text": "今ちょうど本の話してたところ。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひなつ（女性）",
+      "text": "ほんと？私、最近ビジネス書よく読むんだ。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "くみこ（女性）",
+      "text": "へえ、どんな本？",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひなつ（女性）",
+      "text": "仕事の効率上げる方法とか、考え方の本が多いかな。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "かずえ（女性）",
+      "text": "役に立ちそうだね。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ともよ（女性）",
+      "text": "実際に変わったこととかある？",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひなつ（女性）",
+      "text": "うん、時間の使い方は少し意識するようになった。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "くみこ（女性）",
+      "text": "そういうのすぐ実践できるのいいね。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かずえ（女性）",
+      "text": "でも、ビジネス書って難しそうなイメージあるな。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひなつ（女性）",
+      "text": "私も最初はそう思ったけど、意外と読みやすいよ。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ともよ（女性）",
+      "text": "それならちょっと興味出てきたかも。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひなつ（女性）",
+      "text": "ごめん、このあと用事あるから先に行くね。またおすすめの本教えるよ。",
+      "subtopic": "ビジネス書",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "くみこ（女性）",
+      "text": "うん、ありがとう。またね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ともよ（女性）",
+      "text": "じゃあまた。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずえ（女性）",
+      "text": "私最近、電子書籍で読むこと多いんだよね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "くみこ（女性）",
+      "text": "あー、スマホで読めるやつ？",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "かずえ（女性）",
+      "text": "そうそう。スマホですぐ読めるから便利で。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ともよ（女性）",
+      "text": "確かに荷物増えないのいいよね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くみこ（女性）",
+      "text": "でも私は、紙の本のほうが好きなんだよなあ。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずえ（女性）",
+      "text": "それもわかるな。ページめくる感じとかいいよね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ともよ（女性）",
+      "text": "私は使い分けてるかな。家では紙、外では電子書籍。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "くみこ（女性）",
+      "text": "それいいね。状況で変えるのが一番かも。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずえ（女性）",
+      "text": "あと、電子書籍だと試し読みできるのも便利だよ。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ともよ（女性）",
+      "text": "あー、それ助かるね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くみこ（女性）",
+      "text": "ごめん、この後買い物行かないといけないから帰るね。",
+      "subtopic": "電子書籍",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "かずえ（女性）",
+      "text": "うん、気をつけて。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ともよ（女性）",
+      "text": "雑誌って最近読む？",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かずえ（女性）",
+      "text": "たまに読むよ。特集が気になるときだけ買うかな。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともよ（女性）",
+      "text": "私も、ファッション特集あるとつい見ちゃう。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "かずえ（女性）",
+      "text": "パラパラ見るだけでも楽しいよね。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ともよ（女性）",
+      "text": "雑誌に載ってる服は高いから、コーディネートだけ参考にさせてもらってる。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "かずえ（女性）",
+      "text": "わかる。たまにプチプラ特集やってるとありがたいよね。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ともよ（女性）",
+      "text": "うん。そういえば雑誌って高くなったと思わない？",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずえ（女性）",
+      "text": "高くなったよね。私前はよく買ってたけど、最近はあまり買わなくなったな。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ともよ（女性）",
+      "text": "付録ついてる雑誌が増えたから、それで高くなったのかな？",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずえ（女性）",
+      "text": "私は付録いらないな。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ともよ（女性）",
+      "text": "私は付録目当てで買っちゃうことある。でも付録なし版もあるよ。",
+      "subtopic": "雑誌",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "かずえ（女性）",
+      "text": "それなら買いやすいかも。",
+      "subtopic": "雑誌",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひなつは、かずえが東野圭吾の小説を一気に読んだと思っているか。",
+      "correct_answer": "ひなつは、かずえが東野圭吾の小説を一気に読んだことを知らない。",
+      "wrong_answer": "かずえは東野圭吾の小説を一気に読んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずえは、かずえが東野圭吾の小説を一気に読んだと思っているか。",
+      "correct_answer": "かずえは、かずえが東野圭吾の小説を一気に読んだと思っている。",
+      "wrong_answer": "かずえは、かずえが東野圭吾の小説を一気に読んだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひなつは、くみこがミステリー系が好きで、湊かなえの本をよく読むと思っているか。",
+      "correct_answer": "ひなつは、くみこがミステリー系が好きで、湊かなえの本をよく読むことを知らない。",
+      "wrong_answer": "くみこはミステリー系が好きで、湊かなえの本をよく読む。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "かずえは、くみこがミステリー系が好きで、湊かなえの本をよく読むと思っているか。",
+      "correct_answer": "かずえは、くみこがミステリー系が好きで、湊かなえの本をよく読むと思っている。",
+      "wrong_answer": "かずえは、くみこがミステリー系が好きで、湊かなえの本をよく読むことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひなつは、かずえが最近電子書籍で本を読むことが多いと思っているか。",
+      "correct_answer": "ひなつは、かずえが最近電子書籍で本を読むことが多いことを知らない。",
+      "wrong_answer": "かずえは最近、電子書籍で本を読むことが多い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ともよは、かずえが最近電子書籍で本を読むことが多いと思っているか。",
+      "correct_answer": "ともよは、かずえが最近電子書籍で本を読むことが多いと思っている。",
+      "wrong_answer": "ともよは、かずえが最近電子書籍で本を読むことが多いことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひなつは、ともよが雑誌に載っているコーディネートを参考にしていると思っているか。",
+      "correct_answer": "ひなつは、ともよが雑誌に載っているコーディネートを参考にしていることを知らない。",
+      "wrong_answer": "ともよは、雑誌に載っているコーディネートを参考にしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ともよは、ともよが雑誌に載っているコーディネートを参考にしていると思っているか。",
+      "correct_answer": "ともよは、ともよが雑誌に載っているコーディネートを参考にしていると思っている。",
+      "wrong_answer": "ともよは、ともよが雑誌に載っているコーディネートを参考にしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひなつは、かずえが最近、雑誌をあまり買わなくなったと思っているか。",
+      "correct_answer": "ひなつは、かずえが最近、雑誌をあまり買わなくなったことを知らない。",
+      "wrong_answer": "かずえは最近、雑誌をあまり買わなくなった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ともよは、かずえが最近、雑誌をあまり買わなくなったと思っているか。",
+      "correct_answer": "ともよは、かずえが最近、雑誌をあまり買わなくなったと思っている。",
+      "wrong_answer": "ともよは、かずえが最近、雑誌をあまり買わなくなったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずえは誰の小説を一気に読んだか。",
+        "answer": "かずえは東野圭吾の小説を一気に読んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くみこは何系が好きで、湊かなえの本をよく読むか。",
+        "answer": "くみこはミステリー系が好きで、湊かなえの本をよく読む。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずえは最近、何で本を読むことが多いか。",
+        "answer": "かずえは最近、電子書籍で本を読むことが多い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ともよは、雑誌に載っている何を参考にしているか。",
+        "answer": "ともよは、雑誌に載っているコーディネートを参考にしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずえは最近、何をあまり買わなくなったか。",
+        "answer": "かずえは最近、雑誌をあまり買わなくなった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "ともよ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずえは誰の小説を一気に読んだか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くみこは何系が好きで、湊かなえの本をよく読むか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずえは最近、何で本を読むことが多いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "くみこ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ともよは、雑誌に載っている何を参考にしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "ともよ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずえは最近、何をあまり買わなくなったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずえ",
+        "ともよ"
+      ]
+    }
+  ]
+}

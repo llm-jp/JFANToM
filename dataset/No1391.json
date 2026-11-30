@@ -1,0 +1,663 @@
+{
+  "id": 1391,
+  "pattern": "3->2->3->5",
+  "topic": "バイク",
+  "subtopics": [
+    "カスタマイズ",
+    "中古車",
+    "新車",
+    "車検、メンテナンス",
+    "運転免許"
+  ],
+  "character_count": 5,
+  "characters": [
+    "まさゆき（男性）",
+    "わかな（女性）",
+    "たかとも（男性）",
+    "なみ（女性）",
+    "しんぺい（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しんぺい",
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "しんぺい"
+        ]
+      },
+      "members": [
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "まさゆき"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たかとも",
+        "まさゆき",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "しんぺい",
+          "なみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しんぺい",
+        "たかとも",
+        "なみ",
+        "まさゆき",
+        "わかな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しんぺい（男性）",
+      "text": "この前、バイクの免許更新してきたよ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "たかとも（男性）",
+      "text": "更新ってどこ行ったの？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しんぺい（男性）",
+      "text": "幕張の千葉運転免許センター。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "わかな（女性）",
+      "text": "あそこ行ったんだ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "たかとも（男性）",
+      "text": "講習どのくらいだった？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しんぺい（男性）",
+      "text": "1時間くらい。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかとも（男性）",
+      "text": "俺は普通二輪あるけど大型取りに行こうか迷ってる。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "わかな（女性）",
+      "text": "大型って教習所どこ考えてるの？",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかとも（男性）",
+      "text": "船橋中央自動車学校。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しんぺい（男性）",
+      "text": "あそこ大型教習やってるよね。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "わかな（女性）",
+      "text": "私もそこで大型の免許取ったよ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかとも（男性）",
+      "text": "大型あればツーリングの幅広がりそうなんだよね。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しんぺい（男性）",
+      "text": "あ、財布忘れたみたいだからちょっと家戻るわ。",
+      "subtopic": "運転免許",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "たかとも（男性）",
+      "text": "おっけー。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "わかな（女性）",
+      "text": "たかともは大型の免許取ったら何乗りたい？",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかとも（男性）",
+      "text": "カワサキのNinja1000SXの新車がちょっと気になってる。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "わかな（女性）",
+      "text": "どこが一番好き？",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "たかとも（男性）",
+      "text": "やっぱり見た目だよね。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わかな（女性）",
+      "text": "私は大型取ったときホンダのCB1300SF考えてた。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかとも（男性）",
+      "text": "あのネイキッドかっこいいよね。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "わかな（女性）",
+      "text": "今はヤマハのMT-09乗ってる。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "たかとも（男性）",
+      "text": "それもいいよね。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わかな（女性）",
+      "text": "加速いいから走っててめっちゃ楽しいよ。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "たかとも（男性）",
+      "text": "Ninja1000SXの新車価格ちょっと高いから迷ってるんだけどね。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "わかな（女性）",
+      "text": "大型は長く乗るなら新車もいいと思うよ。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "たかとも（男性）",
+      "text": "やっぱりそうだよね。",
+      "subtopic": "新車",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まさゆき（男性）",
+      "text": "ごめん、車検行ってたら遅くなったわ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "たかとも（男性）",
+      "text": "バイクだよね。どこでやったの？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "まさゆき（男性）",
+      "text": "うん。レッドバロン千葉。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "わかな（女性）",
+      "text": "どれくらいかかった？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさゆき（男性）",
+      "text": "思ったより長かった。多分5時間くらい。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかとも（男性）",
+      "text": "メンテナンスもした？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まさゆき（男性）",
+      "text": "オイル交換してブレーキパッド見てもらった。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "わかな（女性）",
+      "text": "車検と一緒にメンテナンスやると安心だよね。私いっつも車検ついでにメンテナンスしてもらうよ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たかとも（男性）",
+      "text": "俺、来週オイル交換行く予定だよ。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "まさゆき（男性）",
+      "text": "どこでやるの？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "たかとも（男性）",
+      "text": "2りんかん市原店。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "わかな（女性）",
+      "text": "そういえば私もう半年くらい交換してないや。たかともはオイルっていつも何入れてる？",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかとも（男性）",
+      "text": "ワコーズのプロステージS入れることが多いかな。",
+      "subtopic": "車検、メンテナンス",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しんぺい（男性）",
+      "text": "お待たせ。途中でなみに会ったから連れてきた。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "なみ（女性）",
+      "text": "久しぶり。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "わかな（女性）",
+      "text": "しんぺいお帰り！あれ？なみのバイクなんか変わった？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "なみ（女性）",
+      "text": "わかる？先週ちょっとカスタムしてきたの。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "たかとも（男性）",
+      "text": "どこ変えたの？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "なみ（女性）",
+      "text": "マフラー。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "わかな（女性）",
+      "text": "どのメーカーにした？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "なみ（女性）",
+      "text": "ヨシムラ。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさゆき（男性）",
+      "text": "ヨシムラいいよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "しんぺい（男性）",
+      "text": "音変わる？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "なみ（女性）",
+      "text": "前より低い音になった。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "たかとも（男性）",
+      "text": "俺もハンドル変えようか迷ってる。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "わかな（女性）",
+      "text": "どんなハンドル考えてるの？",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "たかとも（男性）",
+      "text": "デイトナのアップハンドル。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "まさゆき（男性）",
+      "text": "ポジション変わると乗りやすくなるよね。",
+      "subtopic": "カスタマイズ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まさゆきは、しんぺいが、幕張の千葉運転免許センターでバイクの免許更新をしたと思っているか。",
+      "correct_answer": "まさゆきは、しんぺいが、幕張の千葉運転免許センターでバイクの免許更新をしたことを知らない。",
+      "wrong_answer": "しんぺいは、幕張の千葉運転免許センターでバイクの免許更新をした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "わかなは、しんぺいが、幕張の千葉運転免許センターでバイクの免許更新をしたと思っているか。",
+      "correct_answer": "わかなは、しんぺいが、幕張の千葉運転免許センターでバイクの免許更新をしたと思っている。",
+      "wrong_answer": "わかなは、しんぺいが、幕張の千葉運転免許センターでバイクの免許更新をしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まさゆきは、たかともが、大型免許を取りに行こうか迷っていると思っているか。",
+      "correct_answer": "まさゆきは、たかともが、大型免許を取りに行こうか迷っていることを知らない。",
+      "wrong_answer": "たかともは、大型免許を取りに行こうか迷っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しんぺいは、たかともが、大型免許を取りに行こうか迷っていると思っているか。",
+      "correct_answer": "しんぺいは、たかともが、大型免許を取りに行こうか迷っていると思っている。",
+      "wrong_answer": "しんぺいは、たかともが、大型免許を取りに行こうか迷っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "なみは、たかともが、カワサキのNinja1000SXが気になっていると思っているか。",
+      "correct_answer": "なみは、たかともが、カワサキのNinja1000SXが気になっていることを知らない。",
+      "wrong_answer": "たかともは、カワサキのNinja1000SXが気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まさゆきは、たかともが、カワサキのNinja1000SXが気になっていると思っているか。",
+      "correct_answer": "まさゆきは、たかともが、カワサキのNinja1000SXが気になっていることを知らない。",
+      "wrong_answer": "まさゆきは、たかともが、カワサキのNinja1000SXが気になっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しんぺいは、まさゆきが、5時間くらいかかった車検が思ったより長いと感じたと思っているか。",
+      "correct_answer": "しんぺいは、まさゆきが、5時間くらいかかった車検が思ったより長いと感じたことを知らない。",
+      "wrong_answer": "まさゆきは、5時間くらいかかった車検が思ったより長いと感じた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "たかともは、まさゆきが、5時間くらいかかった車検が思ったより長いと感じたと思っているか。",
+      "correct_answer": "たかともは、まさゆきが、5時間くらいかかった車検が思ったより長いと感じたと思っている。",
+      "wrong_answer": "たかともは、まさゆきが、5時間くらいかかった車検が思ったより長いと感じたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しんぺいは、わかなが、車検と一緒にメンテナンスをしていると思っているか。",
+      "correct_answer": "しんぺいは、わかなが、車検と一緒にメンテナンスをしていることを知らない。",
+      "wrong_answer": "わかなは、車検と一緒にメンテナンスをしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まさゆきは、わかなが、車検と一緒にメンテナンスをしていると思っているか。",
+      "correct_answer": "まさゆきは、わかなが、車検と一緒にメンテナンスをしていると思っている。",
+      "wrong_answer": "まさゆきは、わかなが、車検と一緒にメンテナンスをしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しんぺいは、どこでバイクの免許更新をしたか。",
+        "answer": "しんぺいは、幕張の千葉運転免許センターでバイクの免許更新をした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんぺい",
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかともは、どんな免許を取りに行こうか迷っているのか。",
+        "answer": "たかともは、大型免許を取りに行こうか迷っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんぺい",
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "たかともは、どのメーカーのNinja1000SXが気になっているか。",
+        "answer": "たかともは、カワサキのNinja1000SXが気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "まさゆきは、5時間くらいかかった何が思ったより長いと感じたか。",
+        "answer": "まさゆきは、5時間くらいかかった車検が思ったより長いと感じた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "まさゆき",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "わかなは、車検と一緒に何をしているか。",
+        "answer": "わかなは、車検と一緒にメンテナンスをしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "まさゆき",
+        "わかな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しんぺいは、どこでバイクの免許更新をしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんぺい",
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかともは、どんな免許を取りに行こうか迷っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しんぺい",
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "たかともは、どのメーカーのNinja1000SXが気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "まさゆきは、5時間くらいかかった何が思ったより長いと感じたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "まさゆき",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "わかなは、車検と一緒に何をしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかとも",
+        "まさゆき",
+        "わかな"
+      ]
+    }
+  ]
+}

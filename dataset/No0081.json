@@ -1,0 +1,720 @@
+{
+  "id": 81,
+  "pattern": "3->4->3->4",
+  "topic": "アニメ、コミック",
+  "subtopics": [
+    "アニメ",
+    "コスプレ",
+    "コミック",
+    "同人誌、コミケ",
+    "声優"
+  ],
+  "character_count": 5,
+  "characters": [
+    "たかひと（男性）",
+    "ちえ（女性）",
+    "りか（女性）",
+    "しげただ（男性）",
+    "やよい（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しげただ",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "たかひと"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しげただ",
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "しげただ"
+        ]
+      },
+      "members": [
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "やよい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "たかひと",
+        "ちえ",
+        "やよい",
+        "りか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ちえ（女性）",
+      "text": "ね、ね、昨日さ、行ったところがとにかくすごかった！",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りか（女性）",
+      "text": "どこ行ってきたの？",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちえ（女性）",
+      "text": "東京ビッグサイト！",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しげただ（男性）",
+      "text": "あー、ピラミッドひっくり返したような建物のとこ。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ちえ（女性）",
+      "text": "そうそうそうそう。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りか（女性）",
+      "text": "誰かのコンサートだったとか？",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ちえ（女性）",
+      "text": "ううん、コミケ！",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りか（女性）",
+      "text": "おー。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しげただ（男性）",
+      "text": "好きな作家さんとか来たの？",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ちえ（女性）",
+      "text": "うん！",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りか（女性）",
+      "text": "だれ？だれ？",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ちえ（女性）",
+      "text": "んー、同人誌だから言ってもわかんないかも。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しげただ（男性）",
+      "text": "同人誌かあ。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りか（女性）",
+      "text": "ごめん、確かに私も言われてもわかんないかも。",
+      "subtopic": "同人誌、コミケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "たかひと（男性）",
+      "text": "おつかれちゃーん！久しぶりに学食きちゃった。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ちえ（女性）",
+      "text": "あ、たかひとだー！久しぶりー。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "りか（女性）",
+      "text": "ウェルカムだよー。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しげただ（男性）",
+      "text": "そうだ、たかひと、貸してた漫画そろそろ返して。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかひと（男性）",
+      "text": "げっ、俺借りてたっけ？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しげただ（男性）",
+      "text": "おいおい、忘れんなよ！俺の大事な進撃の巨人！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たかひと（男性）",
+      "text": "すまん！今度探して持ってくる！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りか（女性）",
+      "text": "しげただ、あれの紙媒体持ってるんだ？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちえ（女性）",
+      "text": "私、LINEまんがで読んでた！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "りか（女性）",
+      "text": "あれって何巻まであるの？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しげただ（男性）",
+      "text": "34巻！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りか（女性）",
+      "text": "全部もってるの？",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しげただ（男性）",
+      "text": "もちろんよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちえ（女性）",
+      "text": "いいなー、たかひとが返したら、次私に貸して！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "りか（女性）",
+      "text": "え、じゃあ、その次私！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しげただ（男性）",
+      "text": "OKOK！とりあえず、俺、教室行かなきゃだわ。たかひと、絶対次忘れんなよ！",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "たかひと（男性）",
+      "text": "おうよ。",
+      "subtopic": "コミック",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りか（女性）",
+      "text": "ねー私さー、進撃の巨人ってアニメでしか見たことないんだ。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ちえ（女性）",
+      "text": "そうなんだ？アニメだとどんな感じ？",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りか（女性）",
+      "text": "正直、途中泣きすぎて記憶が怪しい。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "たかひと（男性）",
+      "text": "わかる！特にミカサの愛の深さに俺は感動したね。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちえ（女性）",
+      "text": "私はリヴァイ兵長に恋してる！",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "りか（女性）",
+      "text": "わかるー！かっこいいよね。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "たかひと（男性）",
+      "text": "エルヴィンとの関係性が良かったな。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちえ（女性）",
+      "text": "そだねー。でも私はハンジとのほうが好きかな。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "りか（女性）",
+      "text": "うわっやばい、ハンジが死に向かっていくあのシーン、思い出しただけで涙出ちゃうんだけど。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たかひと（男性）",
+      "text": "おいおい、ティッシュティッシュ。",
+      "subtopic": "アニメ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "やよい（女性）",
+      "text": "あ、みんなー！もうご飯すんじゃった？て、なに、りか泣かせてんのよ、たかひと！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たかひと（男性）",
+      "text": "ぬおっ違うし！俺じゃないし！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ちえ（女性）",
+      "text": "やよい、誤解誤解！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "りか（女性）",
+      "text": "ごめーん、違うのー。大好きなアニメの話してたらつい。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "やよい（女性）",
+      "text": "泣くほどのアニメって何？",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ちえ（女性）",
+      "text": "進撃の巨人。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "やよい（女性）",
+      "text": "おー、私も好きなやつだー。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "たかひと（男性）",
+      "text": "てか俺ら世代で、進撃の巨人にハマらなかった人はいないだろ。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ちえ（女性）",
+      "text": "言い過ぎ、言い過ぎ。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "りか（女性）",
+      "text": "でもそう言いたくなるくらいの大作だよ。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "やよい（女性）",
+      "text": "私さ、あの小さい人の声優さんが好きで。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ちえ（女性）",
+      "text": "出た、リヴァイ兵長！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "やよい（女性）",
+      "text": "そうそう、その人、その人。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "りか（女性）",
+      "text": "私もリヴァイ兵長好きだけど、声優さんまでは気にしてなかったな。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "たかひと（男性）",
+      "text": "名前は？",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "やよい（女性）",
+      "text": "神谷さん！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "たかひと（男性）",
+      "text": "知り合いみたいに呼んでるし。",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 59,
+      "speaker": "ちえ（女性）",
+      "text": "え？あ、あの神谷浩史さん？",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 60,
+      "speaker": "やよい（女性）",
+      "text": "そう！夏目友人帳の！",
+      "subtopic": "声優",
+      "scene": 4
+    },
+    {
+      "utt_id": 61,
+      "speaker": "たかひと（男性）",
+      "text": "いやいやいや！あので通じるの、すげーな。",
+      "subtopic": "声優",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかひとは、ちえが昨日東京ビッグサイトに行ったと思っているか。",
+      "correct_answer": "たかひとは、ちえが昨日東京ビッグサイトに行ったことを知らない。",
+      "wrong_answer": "ちえは、昨日東京ビッグサイトに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちえは、ちえが昨日東京ビッグサイトに行ったと思っているか。",
+      "correct_answer": "ちえは、ちえが昨日東京ビッグサイトに行ったと思っている。",
+      "wrong_answer": "ちえは、ちえが昨日東京ビッグサイトに行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "やよいは、たかひとがしげただから進撃の巨人の漫画を借りていると思っているか。",
+      "correct_answer": "やよいは、たかひとがしげただから進撃の巨人の漫画を借りていることを知らない。",
+      "wrong_answer": "たかひとは、しげただから進撃の巨人の漫画を借りている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りかは、たかひとがしげただから進撃の巨人の漫画を借りていると思っているか。",
+      "correct_answer": "りかは、たかひとがしげただから進撃の巨人の漫画を借りていると思っている。",
+      "wrong_answer": "りかは、たかひとがしげただから進撃の巨人の漫画を借りていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "やよいは、ちえがLINEまんがで進撃の巨人を読んでいたと思っているか。",
+      "correct_answer": "やよいは、ちえがLINEまんがで進撃の巨人を読んでいたことを知らない。",
+      "wrong_answer": "ちえはLINEまんがで進撃の巨人を読んでいた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちえは、ちえがLINEまんがで進撃の巨人を読んでいたと思っているか。",
+      "correct_answer": "ちえは、ちえがLINEまんがで進撃の巨人を読んでいたと思っている。",
+      "wrong_answer": "ちえは、ちえがLINEまんがで進撃の巨人を読んでいたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しげただは、たかひとが、進撃の巨人のミカサの愛の深さに感動したと思っているか。",
+      "correct_answer": "しげただは、たかひとが進撃の巨人のミカサの愛の深さに感動したことを知らない。",
+      "wrong_answer": "たかひとは、進撃の巨人のミカサの愛の深さに感動した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りかは、たかひとが、進撃の巨人のミカサの愛の深さに感動したと思っているか。",
+      "correct_answer": "りかは、たかひとが進撃の巨人のミカサの愛の深さに感動したと思っている。",
+      "wrong_answer": "りかは、たかひとが進撃の巨人のミカサの愛の深さに感動したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しげただは、やよいがリヴァイ兵長の声優である神谷浩史が好きだと思っているか。",
+      "correct_answer": "しげただは、やよいがリヴァイ兵長の声優である神谷浩史が好きなことを知らない。",
+      "wrong_answer": "やよいはリヴァイ兵長の声優である神谷浩史が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ちえは、やよいがリヴァイ兵長の声優である神谷浩史が好きだと思っているか。",
+      "correct_answer": "ちえは、やよいがリヴァイ兵長の声優である神谷浩史が好きなと思っている。",
+      "wrong_answer": "ちえは、やよいがリヴァイ兵長の声優である神谷浩史が好きなことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちえは、いつ東京ビッグサイトに行ったか。",
+        "answer": "ちえは、昨日東京ビッグサイトに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかひとは、誰から進撃の巨人の漫画を借りているか。",
+        "answer": "たかひとは、しげただから進撃の巨人の漫画を借りている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちえは何で進撃の巨人を読んでいたか。",
+        "answer": "ちえはLINEまんがで進撃の巨人を読んでいた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "たかひとは、進撃の巨人の誰の愛の深さに感動したか。",
+        "answer": "たかひとは、進撃の巨人のミカサの愛の深さに感動した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "やよいはリヴァイ兵長の声優である誰が好きか。",
+        "answer": "やよいはリヴァイ兵長の声優である神谷浩史が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかひと",
+        "ちえ",
+        "やよい",
+        "りか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちえは、いつ東京ビッグサイトに行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかひとは、誰から進撃の巨人の漫画を借りているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちえは何で進撃の巨人を読んでいたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しげただ",
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "たかひとは、進撃の巨人の誰の愛の深さに感動したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかひと",
+        "ちえ",
+        "りか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "やよいはリヴァイ兵長の声優である誰が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "たかひと",
+        "ちえ",
+        "やよい",
+        "りか"
+      ]
+    }
+  ]
+}

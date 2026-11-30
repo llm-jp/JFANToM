@@ -1,0 +1,632 @@
+{
+  "id": 303,
+  "pattern": "2->3->2->3",
+  "topic": "オークション、フリマサービス",
+  "subtopics": [
+    "Fril",
+    "メルカリ",
+    "モバオク",
+    "楽天オークション"
+  ],
+  "character_count": 4,
+  "characters": [
+    "れいこ（女性）",
+    "ちひろ（女性）",
+    "しほこ（女性）",
+    "くりす（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "くりす",
+        "しほこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ちひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "くりす",
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "くりす"
+        ]
+      },
+      "members": [
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "れいこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しほこ",
+        "ちひろ",
+        "れいこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しほこ（女性）",
+      "text": "ねえ、くりす、その箱なに？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "くりす（女性）",
+      "text": "あ、これ？メルカリで売れたの！",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しほこ（女性）",
+      "text": "なにが売れたの？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "くりす（女性）",
+      "text": "何だと思う？当ててみてよ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しほこ（女性）",
+      "text": "えー、ネックレスとか？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "くりす（女性）",
+      "text": "んー惜しい！時計でした。思ったよりも高く売れてラッキーよ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しほこ（女性）",
+      "text": "メルカリ結構使ってるんだ？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "くりす（女性）",
+      "text": "うん、絶賛断捨離中。もうすぐ引っ越すから、捨てるのは勿体なくてね。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しほこ（女性）",
+      "text": "いつ引っ越すの？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "くりす（女性）",
+      "text": "今年の夏頃の予定。メルカリ頑張って、引越し代くらいになったらいいなと思ってる。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しほこ（女性）",
+      "text": "メルカリでそんなに稼げるもん？",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "くりす（女性）",
+      "text": "一番高い月で10万稼いだこともあるよ。",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しほこ（女性）",
+      "text": "え、マジ！",
+      "subtopic": "メルカリ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ちひろ（女性）",
+      "text": "そんな大きい声出してどうしたの、しほこ？",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しほこ（女性）",
+      "text": "あ、ちひろ！今ねメルカリの話してたの。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "くりす（女性）",
+      "text": "ちひろはメルカリ使ってる？",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ちひろ（女性）",
+      "text": "メルカリは使ってないけど、モバオクは使うよ。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "しほこ（女性）",
+      "text": "モバオク！？使ったことないなー。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くりす（女性）",
+      "text": "昔モバオクでプラダのバッグを売ったことがあるよ。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ちひろ（女性）",
+      "text": "私は普段あんまり売り買いはしないんだけど、モバオクってチャリティーオークションがあって、それはたまにチェックしてるんだ。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くりす（女性）",
+      "text": "チャリティーオークション！？気になる！どんなものが出品されてるの？",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ちひろ（女性）",
+      "text": "スポーツ選手のＴシャツとかが結構多いけど、たまに宿泊ツアーとか、映画で使われた小物とかも売られてて、見てるだけでも面白いよ。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しほこ（女性）",
+      "text": "えー掘り出し物がありそう！",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ちひろ（女性）",
+      "text": "チャリティーだから、何か少しでも協力できたらと思ってね。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "しほこ（女性）",
+      "text": "素敵だね。私も今度チェックしてみる。",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くりす（女性）",
+      "text": "あ、郵便局閉まる前にメルカリ出さないと！またね！",
+      "subtopic": "モバオク",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しほこ（女性）",
+      "text": "でもさ、昔はオークションが主流だったよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ちひろ（女性）",
+      "text": "楽天オークションもよく使ってたなー。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "しほこ（女性）",
+      "text": "楽天もオークションからフリマに変わったもんね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ちひろ（女性）",
+      "text": "ねー。でも何か何百円とかから始まって、ライバルが現れて、またちょっとだけ値段上げてみてっていう、あの駆け引きが楽しかったよね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しほこ（女性）",
+      "text": "そうそう！あーこれ以上は高すぎるって渋々諦めたりしてね。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ちひろ（女性）",
+      "text": "分かる！好きだったアイドルの非売品のポスターで苦い思い出があるよ。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "しほこ（女性）",
+      "text": "非売品のポスターって何かいいよね。私も楽天オークションで落札したもので、一番覚えているのはポスターかも。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちひろ（女性）",
+      "text": "私はね、コンビニで飾られてた、小さめのサイズのお菓子の宣伝のポスターが一番好きだった。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しほこ（女性）",
+      "text": "懐かしいなー。楽天オークションって手数料とかあったっけ？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちひろ（女性）",
+      "text": "手数料？えーなかったイメージだけど、あんまり覚えてないな。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しほこ（女性）",
+      "text": "今オークションで欲しいものって何かある？",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ちひろ（女性）",
+      "text": "えー今はないかも。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しほこ（女性）",
+      "text": "私はコナンの漫画全巻が欲しい。",
+      "subtopic": "楽天オークション",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "れいこ（女性）",
+      "text": "なになに？コナンの漫画欲しいの？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "しほこ（女性）",
+      "text": "れいこ！私の誕生日に買ってくれてもいいよ！",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れいこ（女性）",
+      "text": "コナン全巻は厳しくない？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "しほこ（女性）",
+      "text": "安く中古でないかな？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ちひろ（女性）",
+      "text": "フリマアプリで見てみようか。",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "れいこ（女性）",
+      "text": "フリマアプリっていえばさ、日本初のフリマアプリって何だか知ってる？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しほこ（女性）",
+      "text": "え、なんだろう？楽天？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "れいこ（女性）",
+      "text": "まあ正解っちゃ正解かな。Frilが日本初だったんだって。私Frilのヘビーユーザーだったんだ。",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ちひろ（女性）",
+      "text": "確か楽天と合併してラクマになったんだよね？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "れいこ（女性）",
+      "text": "そうそう！Frilはリリースしてすぐの時は、女性限定のアプリで、洋服とかファッション系のものが中心だったんだよ。",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しほこ（女性）",
+      "text": "へーじゃあ、れいこは色々買ってたんだ？",
+      "subtopic": "Fril",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "れいこ（女性）",
+      "text": "うん、でも買い過ぎないように、毎月服は3着までって決めてたよ。",
+      "subtopic": "Fril",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "れいこは、くりすの時計がメルカリで高く売れたと思っているか。",
+      "correct_answer": "れいこは、くりすの時計がメルカリで高く売れたことを知らない。",
+      "wrong_answer": "くりすの時計は、メルカリで高く売れた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しほこは、くりすの時計がメルカリで高く売れたと思っているか。",
+      "correct_answer": "しほこは、くりすの時計がメルカリで高く売れたと思っている。",
+      "wrong_answer": "しほこは、くりすの時計がメルカリで高く売れたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "れいこは、くりすが今年の夏に引っ越す予定だと思っているか。",
+      "correct_answer": "れいこは、くりすが今年の夏に引っ越す予定であることを知らない。",
+      "wrong_answer": "くりすは今年の夏に引っ越す予定だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しほこは、くりすが今年の夏に引っ越す予定だと思っているか。",
+      "correct_answer": "しほこは、くりすが今年の夏に引っ越す予定であると思っている。",
+      "wrong_answer": "しほこは、くりすが今年の夏に引っ越す予定であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "れいこは、ちひろがモバオクのチャリティーオークションをチェックしていると思っているか。",
+      "correct_answer": "れいこは、ちひろがモバオクのチャリティーオークションをチェックしていることを知らない。",
+      "wrong_answer": "ちひろは、モバオクのチャリティーオークションをチェックしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ちひろは、ちひろがモバオクのチャリティーオークションをチェックしていると思っているか。",
+      "correct_answer": "ちひろは、ちひろがモバオクのチャリティーオークションをチェックしていると思っている。",
+      "wrong_answer": "ちひろは、ちひろがモバオクのチャリティーオークションをチェックしていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "れいこは、しほこが一番落札した商品で覚えているのが、ポスターであると思っているか。",
+      "correct_answer": "れいこは、しほこが一番落札した商品で覚えているのが、ポスターであることを知らない。",
+      "wrong_answer": "しほこが一番落札した商品で覚えているのは、ポスターである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しほこは、しほこが一番落札した商品で覚えているのが、ポスターであると思っているか。",
+      "correct_answer": "しほこは、しほこが一番落札した商品で覚えているのが、ポスターであると思っている。",
+      "wrong_answer": "しほこは、しほこが一番落札した商品で覚えているのが、ポスターであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "くりすは、れいこがFrilのヘビーユーザーだったと思っているか。",
+      "correct_answer": "くりすは、れいこがFrilのヘビーユーザーだったことを知らない。",
+      "wrong_answer": "れいこはFrilのヘビーユーザーだった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "れいこは、れいこがFrilのヘビーユーザーだったと思っているか。",
+      "correct_answer": "れいこは、れいこがFrilのヘビーユーザーだったと思っている。",
+      "wrong_answer": "れいこは、れいこがFrilのヘビーユーザーだったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "くりすの時計は、どこで高く売れたか。",
+        "answer": "くりすの時計は、メルカリで高く売れた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くりすは今年のどの季節に引っ越す予定か。",
+        "answer": "くりすは今年の夏に引っ越す予定だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちひろは、モバオクのどのオークションをチェックしているか。",
+        "answer": "ちひろは、モバオクのチャリティーオークションをチェックしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "しほこが一番落札した商品で覚えているのは、何であるか。",
+        "answer": "しほこが一番落札した商品で覚えているのは、ポスターである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "れいこはどのフリマのヘビーユーザーだったか。",
+        "answer": "れいこはFrilのヘビーユーザーだった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "ちひろ",
+        "れいこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "くりすの時計は、どこで高く売れたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くりすは今年のどの季節に引っ越す予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちひろは、モバオクのどのオークションをチェックしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くりす",
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "しほこが一番落札した商品で覚えているのは、何であるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "ちひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "れいこはどのフリマのヘビーユーザーだったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しほこ",
+        "ちひろ",
+        "れいこ"
+      ]
+    }
+  ]
+}

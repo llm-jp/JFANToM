@@ -1,0 +1,663 @@
+{
+  "id": 1458,
+  "pattern": "3->2->4->5",
+  "topic": "ショッピング",
+  "subtopics": [
+    "100円ショップ",
+    "IKEA",
+    "これ、探してます",
+    "コストコ",
+    "コンビニ",
+    "ショッピングモール",
+    "スーパーマーケット",
+    "ドン・キホーテ",
+    "ニッセン",
+    "ニトリ",
+    "無印良品"
+  ],
+  "character_count": 5,
+  "characters": [
+    "にいな（女性）",
+    "ともみつ（男性）",
+    "かずえ（女性）",
+    "れいご（男性）",
+    "いぶき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "いぶき",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "いぶき"
+        ]
+      },
+      "members": [
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "いぶき",
+          "かずえ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いぶき",
+        "かずえ",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "ともみつ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いぶき",
+        "かずえ",
+        "ともみつ",
+        "にいな",
+        "れいご"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "にいな（女性）",
+      "text": "今度コストコオープンするね！",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "いぶき（男性）",
+      "text": "ほんとだよねー！めっちゃ楽しみ。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "れいご（男性）",
+      "text": "会員になる予定？",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "にいな（女性）",
+      "text": "うん！なる予定！",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "いぶき（男性）",
+      "text": "俺もなる予定だよ。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れいご（男性）",
+      "text": "元取れるのかな？",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "にいな（女性）",
+      "text": "よく利用すればとれるんじゃないかな？",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "いぶき（男性）",
+      "text": "うん、ガソリンも安いって聞くしね。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "れいご（男性）",
+      "text": "何買うのがおすすめ？",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "にいな（女性）",
+      "text": "私はパン！たくさん、入ってるから朝ごはんにいいよー！",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "いぶき（男性）",
+      "text": "俺は肉だなー！大量に買って冷凍しておく。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れいご（男性）",
+      "text": "なるほどねー。使い方だね。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "いぶき（男性）",
+      "text": "わり、俺ちょっと席外す。",
+      "subtopic": "コストコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "にいな（女性）",
+      "text": "うん。でさ、最近、スーパーで食材高くなってない？",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "れいご（男性）",
+      "text": "高い！マジで高い。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "にいな（女性）",
+      "text": "節約食材でひき肉とか油揚げとかあったけど、全部値上がりしてるから全然節約にならないよね。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "れいご（男性）",
+      "text": "ならない。お菓子も高くなってない？",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "にいな（女性）",
+      "text": "なってる！子供がポッキー買いたいっていうけどダメって言っちゃった。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "れいご（男性）",
+      "text": "ポッキー今200円ぐらいじゃない？",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "にいな（女性）",
+      "text": "そうそう。昔はセールのときは100円だったじゃん。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "れいご（男性）",
+      "text": "だよね。卵も特売で100円だったけど、今200円弱だもんねー。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "にいな（女性）",
+      "text": "本当に高すぎだよね。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "れいご（男性）",
+      "text": "高すぎ。しばらく牛肉も買えてないなー。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "にいな（女性）",
+      "text": "同じ。1年に一回すき焼き食べるか食べないかだよ。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "れいご（男性）",
+      "text": "だよね。ステーキとか食べたいな。",
+      "subtopic": "スーパーマーケット",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "いぶき（男性）",
+      "text": "ただいまー。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずえ（女性）",
+      "text": "お待たせ―。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "いぶき（男性）",
+      "text": "かずえ、何持ってんの？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "れいご（男性）",
+      "text": "無印？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずえ（女性）",
+      "text": "そうそう。カレー買ってきた。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "にいな（女性）",
+      "text": "無印のカレー美味しいよね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "れいご（男性）",
+      "text": "美味しい！カレーだけじゃなくて無印全般の食べ物系好き！",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "いぶき（男性）",
+      "text": "分かる。お菓子も美味しいよね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずえ（女性）",
+      "text": "最近化粧品も流行ってるけどどうなのかな？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "にいな（女性）",
+      "text": "化粧水とか美容液話題だよね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "れいご（男性）",
+      "text": "俺、化粧水なら使ってるよ！さっぱりして使いやすい！",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "いぶき（男性）",
+      "text": "へー、俺も買ってみようかな。手頃な値段で買いやすいみたいだよね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かずえ（女性）",
+      "text": "それ聞くと私も買ってみたくなる。洋服は？",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "にいな（女性）",
+      "text": "マネキンみてると可愛いけど、仕事だとちょっとカジュアル過ぎて買えないんだよね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "れいご（男性）",
+      "text": "確かにそれはあるかもね。",
+      "subtopic": "無印良品",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ともみつ（男性）",
+      "text": "遅くなったー！",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れいご（男性）",
+      "text": "いいよー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "いぶき（男性）",
+      "text": "ドンキ行ってきたの？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともみつ（男性）",
+      "text": "そう。姪っ子が今度誕生日だからおもちゃ買ってきた。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "にいな（女性）",
+      "text": "へー、ドンキっておもちゃも売ってるんだ？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ともみつ（男性）",
+      "text": "売ってる、売ってる！割引きいてて安いよ。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "れいご（男性）",
+      "text": "へー。あんまドンキ行かないなー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "いぶき（男性）",
+      "text": "俺もあんまり行かないなー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ともみつ（男性）",
+      "text": "俺は安いから好きだけどね。洋服とか食料品とかいっぺんにいろいろ揃うし。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "にいな（女性）",
+      "text": "確かにそう考えると便利なんだけど、ごちゃごちゃして見にくいんだよね。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "かずえ（女性）",
+      "text": "私はあんまそう思わないけどなー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "れいご（男性）",
+      "text": "目が慣れてくると分かるようになるんじゃない？",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "いぶき（男性）",
+      "text": "それあるかもねー。",
+      "subtopic": "ドン・キホーテ",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ともみつは、にいながコストコの会員になる予定だと思っているか。",
+      "correct_answer": "ともみつは、にいながコストコの会員になる予定だということを知らない。",
+      "wrong_answer": "にいなは、コストコの会員になる予定だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れいごは、にいながコストコの会員になる予定だと思っているか。",
+      "correct_answer": "れいごは、にいながコストコの会員になる予定だというと思っている。",
+      "wrong_answer": "れいごは、にいながコストコの会員になる予定だということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ともみつは、にいながコストコでパンを買うつもりだと思っているか。",
+      "correct_answer": "ともみつは、にいながコストコでパンを買うつもりだということを知らない。",
+      "wrong_answer": "にいなは、コストコでパンを買うつもりだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "にいなは、にいながコストコでパンを買うつもりだと思っているか。",
+      "correct_answer": "にいなは、にいながコストコでパンを買うつもりだというと思っている。",
+      "wrong_answer": "にいなは、にいながコストコでパンを買うつもりだということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ともみつは、れいごがしばらく牛肉を買えていないと思っているか。",
+      "correct_answer": "ともみつは、れいごがしばらく牛肉を買えていないことを知らない。",
+      "wrong_answer": "れいごは、しばらく牛肉を買えていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずえは、れいごがしばらく牛肉を買えていないと思っているか。",
+      "correct_answer": "かずえは、れいごがしばらく牛肉を買えていないことを知らない。",
+      "wrong_answer": "かずえは、れいごがしばらく牛肉を買えていないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ともみつは、にいながすき焼きを1年に1回食べるか食べないかだと思っているか。",
+      "correct_answer": "ともみつは、にいながすき焼きを1年に1回食べるか食べないかだということを知らない。",
+      "wrong_answer": "にいなは、すき焼きを1年に1回食べるか食べないかだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずえは、にいながすき焼きを1年に1回食べるか食べないかだと思っているか。",
+      "correct_answer": "かずえは、にいながすき焼きを1年に1回食べるか食べないかだということを知らない。",
+      "wrong_answer": "かずえは、にいながすき焼きを1年に1回食べるか食べないかだというと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ともみつは、かずえが無印良品でカレーを買ってきたと思っているか。",
+      "correct_answer": "ともみつは、かずえが無印良品でカレーを買ってきたことを知らない。",
+      "wrong_answer": "かずえは、無印良品でカレーを買ってきた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "にいなは、かずえが無印良品でカレーを買ってきたと思っているか。",
+      "correct_answer": "にいなは、かずえが無印良品でカレーを買ってきたと思っている。",
+      "wrong_answer": "にいなは、かずえが無印良品でカレーを買ってきたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "にいなは、何の会員になる予定か。",
+        "answer": "にいなは、コストコの会員になる予定だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "にいなは、コストコで何を買うつもりか。",
+        "answer": "にいなは、コストコでパンを買うつもりだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れいごがしばらく買えていない食品は、何か。",
+        "answer": "れいごは、しばらく牛肉を買えていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "にいながすき焼きを食べる頻度は、1年でどれくらいか。",
+        "answer": "にいなは、すき焼きを1年に1回食べるか食べないかだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずえは、無印良品で何を買ってきたか。",
+        "answer": "かずえは、無印良品でカレーを買ってきた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "かずえ",
+        "にいな",
+        "れいご"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "にいなは、何の会員になる予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "にいなは、コストコで何を買うつもりか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れいごがしばらく買えていない食品は、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "にいながすき焼きを食べる頻度は、1年でどれくらいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "にいな",
+        "れいご"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずえは、無印良品で何を買ってきたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いぶき",
+        "かずえ",
+        "にいな",
+        "れいご"
+      ]
+    }
+  ]
+}

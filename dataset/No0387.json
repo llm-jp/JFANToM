@@ -1,0 +1,662 @@
+{
+  "id": 387,
+  "pattern": "2->3->4->3",
+  "topic": "プログラミング",
+  "subtopics": [
+    "C言語関連",
+    "HTML、CSS",
+    "Java",
+    "JavaScript",
+    "PHP",
+    "Ruby",
+    "Visual Basic"
+  ],
+  "character_count": 4,
+  "characters": [
+    "てるき（男性）",
+    "はるの（女性）",
+    "いすず（女性）",
+    "けいし（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "いすず",
+        "てるき"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "けいし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いすず",
+        "けいし",
+        "てるき"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "はるの"
+        ],
+        "exit": []
+      },
+      "members": [
+        "いすず",
+        "けいし",
+        "てるき",
+        "はるの"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいし"
+        ]
+      },
+      "members": [
+        "いすず",
+        "てるき",
+        "はるの"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "いすず（女性）",
+      "text": "そういえば、ここ数年はプログラミング教育が話題になってるよね。てるきは何かプログラミングってできるの？",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "てるき（男性）",
+      "text": "うーん、僕もあまり詳しくはないけどHTMLくらいなら書けるよ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "いすず（女性）",
+      "text": "HTMLっていうのは、何をするものなの？",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "てるき（男性）",
+      "text": "ほら、ウェブサイトとかホームページとかってあるじゃない。あれの枠組みみたいなものだよ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "いすず（女性）",
+      "text": "ホームページの見た目をどうするかってこと？",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "てるき（男性）",
+      "text": "いや、見た目はCSSっていう別の言語で記述するんだ。HTMLはこの部分は見出しでこの部分は本文とか、そういう文章の構造を指定するものだよ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "いすず（女性）",
+      "text": "そうなんだね。文章の構造と見た目を別の言語にするのはどういう意味があるの？",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "てるき（男性）",
+      "text": "僕もよく知らないけれど、たとえば本だったら表紙があって見出しがあって本文があるっていう構造は一貫しているけれど、文字の大きさとか表紙や見出しのデザインとかはみんな違うじゃない。そういうふうに分けておく必要があるんだと思うよ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "いすず（女性）",
+      "text": "そうなんだ。てるきは、HTMLとCSSはどれくらい使っているの？",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "てるき（男性）",
+      "text": "僕は小学校6年生の頃にHTMLの勉強を始めたよ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "いすず（女性）",
+      "text": "てるきはすごいね。私なんていまだにプログラミングのことはわからないもん。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "てるき（男性）",
+      "text": "でも、今はHTMLもCSSもあまり使わないよ。正確には使われなくなったわけじゃないんだけど、WordPressっていうウェブサイトを作ってくれるプログラムがあるから、HTMLやCSSを自分で書く必要はなくなったんだ。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "いすず（女性）",
+      "text": "プログラミングも、昔より簡単になっているんだね。",
+      "subtopic": "HTML、CSS",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "けいし（男性）",
+      "text": "やあ、てるきといすず、元気だった？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "いすず（女性）",
+      "text": "いらっしゃい、けいし。今日はてるきにプログラミングの話を聞いているんだ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "てるき（男性）",
+      "text": "プログラミングっていうか、HTMLとCSSのことだけどね。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "けいし（男性）",
+      "text": "ああ、ウェブサイト用の言語だよね？僕も最近JavaScriptを使ったよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "てるき（男性）",
+      "text": "僕は去年からWordPressで電子書籍情報サイトを運営しているんだけど、けいしもサイト運営しているの？",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "けいし（男性）",
+      "text": "いや、僕が働いている工場の社長にホームページをもっとインタラクティブにしろって言われて、リンクをクリックしたらメニューが出たりとかそういうことができるようにしたんだよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "いすず（女性）",
+      "text": "けいしもプログラミングできるんだ。すごい。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "けいし（男性）",
+      "text": "いやいや、JavaScriptなんてプログラミングに入らないと思うよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "てるき（男性）",
+      "text": "HTMLとCSSだって簡単なほうだよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "いすず（女性）",
+      "text": "そうかなあ。私は大学生の時にC言語の入門書を買ったんだけど、難しくて途中でやめちゃった。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "けいし（男性）",
+      "text": "えっ、C言語なら僕も難しくて諦めたから、いすずと同じだよ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "てるき（男性）",
+      "text": "僕もC言語はちょっとダメだったなあ。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "いすず（女性）",
+      "text": "そうなんだね。二人にとってもC言語が難しいんだったら、私が悪いわけじゃないってわかってちょっと安心しちゃった。",
+      "subtopic": "JavaScript",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はるの（女性）",
+      "text": "あれ、3人とももう来てたの？私が最後かな。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "いすず（女性）",
+      "text": "はるの、会いたかったよー。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けいし（男性）",
+      "text": "今日は、プログラミングについての話をしているらしいよ。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "はるの（女性）",
+      "text": "プログラミングといえば、私はRubyでコードを書いているよ。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "てるき（男性）",
+      "text": "Rubyって、日本人が開発した言語なんだよね。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はるの（女性）",
+      "text": "そうだよ。ウェブサイト上で動作するシステムを作るのに向いているんだけど、構文がわかりやすいから世界中で使われているんだ。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "いすず（女性）",
+      "text": "すごいね。はるのはRubyでどういうものを作っているの？",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "はるの（女性）",
+      "text": "Rubyではショッピングサイトのシステムも作れるんだけど、私の場合は中小企業の社員管理システムとか、会員制サイトのシステムを作ったりすることが多いかな。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "けいし（男性）",
+      "text": "すごいなあ。僕の職場のシステムも作ってほしいくらいだよ。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "はるの（女性）",
+      "text": "いいよ、特別に1割引きで作ってあげる。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "けいし（男性）",
+      "text": "えっ、タダじゃないんだ。じゃあ自分で作ったほうがいいかな。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "てるき（男性）",
+      "text": "自分で作れるかな。Rubyって簡単に覚えられるの？",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "はるの（女性）",
+      "text": "わりと簡単だと思うよ。JavaScriptと同じか少し難しいくらいだから、本で独学できるんじゃないかな。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "けいし（男性）",
+      "text": "じゃあ、本を買って勉強してみるよ。それから、僕はそろそろ時間だから先に帰るね。",
+      "subtopic": "Ruby",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "てるき（男性）",
+      "text": "うん、僕たちはもうちょっと話していくよ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "いすず（女性）",
+      "text": "ところで、スマホ用のアプリってどうやって作ればいいの？",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "はるの（女性）",
+      "text": "OSがAndroidかiOSかでちょっと変わるけれど、いすずはスマホのアプリを作りたいと思っているの？",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "いすず（女性）",
+      "text": "うん、毎日の献立を自動的に提案してくれるアプリを作りたいんだ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はるの（女性）",
+      "text": "そうなんだね。AndroidならKotlin、iOSはSwiftっていう言語でアプリを開発するんだけど、どちらも先にC言語を覚えておいたほうが理解しやすいよ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "てるき（男性）",
+      "text": "さっきいすずと話していたけれど、僕たち2人ともC言語を覚えようとして諦めた経験があるんだ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "はるの（女性）",
+      "text": "なんとなく難しそうなイメージがあるからね。でも、基本から覚えていけば難しくないと思うよ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "いすず（女性）",
+      "text": "どうやってC言語を覚えればいいのかな？",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "はるの（女性）",
+      "text": "いきなり難しいアプリケーションを作ろうとしても挫折するから、最初は、ただ文字を表示するだけのアプリを作ればいいんじゃないかな。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "てるき（男性）",
+      "text": "でも、できればちゃんとしたアプリを作りたいよね。どれくらい勉強すればいいのかな。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はるの（女性）",
+      "text": "期間っていう意味だったら、私はC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったよ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "いすず（女性）",
+      "text": "はるのってすごいんだね。もっと詳しい話を聞きたいんだけど、もう予定の時間みたいだから帰るね。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "てるき（男性）",
+      "text": "あっ、僕ももう帰らなくちゃいけないからこれで最後にするよ。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "はるの（女性）",
+      "text": "えっ、2人とも待ってよ。私も一緒に帰る。",
+      "subtopic": "C言語関連",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "はるのは、てるきが小学校6年生の頃にHTMLの勉強を始めたと思っているか。",
+      "correct_answer": "はるのは、てるきが小学校6年生の頃にHTMLの勉強を始めたことを知らない。",
+      "wrong_answer": "てるきは小学校6年生の頃にHTMLの勉強を始めた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいしは、てるきが小学校6年生の頃にHTMLの勉強を始めたと思っているか。",
+      "correct_answer": "けいしは、てるきが小学校6年生の頃にHTMLの勉強を始めたことを知らない。",
+      "wrong_answer": "けいしは、てるきが小学校6年生の頃にHTMLの勉強を始めたと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "はるのは、けいしが最近JavaScriptを使ったと思っているか。",
+      "correct_answer": "はるのは、けいしが最近JavaScriptを使ったことを知らない。",
+      "wrong_answer": "けいしは最近JavaScriptを使った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "てるきは、けいしが最近JavaScriptを使ったと思っているか。",
+      "correct_answer": "てるきは、けいしが最近JavaScriptを使ったと思っている。",
+      "wrong_answer": "てるきは、けいしが最近JavaScriptを使ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "はるのは、てるきが去年からWordPressで電子書籍情報サイトを運営していると思っているか。",
+      "correct_answer": "はるのは、てるきが去年からWordPressで電子書籍情報サイトを運営していることを知らない。",
+      "wrong_answer": "てるきは去年からWordPressで電子書籍情報サイトを運営している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "いすずは、てるきが去年からWordPressで電子書籍情報サイトを運営していると思っているか。",
+      "correct_answer": "いすずは、てるきが去年からWordPressで電子書籍情報サイトを運営していると思っている。",
+      "wrong_answer": "いすずは、てるきが去年からWordPressで電子書籍情報サイトを運営していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "けいしは、いすずが毎日の献立を自動的に提案してくれるスマホのアプリを作りたいと思っているか。",
+      "correct_answer": "けいしは、いすずが毎日の献立を自動的に提案してくれるスマホのアプリを作りたいことを知らない。",
+      "wrong_answer": "いすずは毎日の献立を自動的に提案してくれるスマホのアプリを作りたい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "てるきは、いすずが毎日の献立を自動的に提案してくれるスマホのアプリを作りたいと思っているか。",
+      "correct_answer": "てるきは、いすずが毎日の献立を自動的に提案してくれるスマホのアプリを作りたいと思っている。",
+      "wrong_answer": "てるきは、いすずが毎日の献立を自動的に提案してくれるスマホのアプリを作りたいことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "けいしは、はるのがC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったと思っているか。",
+      "correct_answer": "けいしは、はるのがC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったことを知らない。",
+      "wrong_answer": "はるのはC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はるのは、はるのがC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったと思っているか。",
+      "correct_answer": "はるのは、はるのがC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったと思っている。",
+      "wrong_answer": "はるのは、はるのがC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "てるきは小学校何年生の頃にHTMLの勉強を始めたか。",
+        "answer": "てるきは小学校6年生の頃にHTMLの勉強を始めた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "けいしは最近何の言語を使ったか。",
+        "answer": "けいしは最近JavaScriptを使った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "けいし",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "てるきは去年からWordPressでどんなサイトを運営しているか。",
+        "answer": "てるきは去年からWordPressで電子書籍情報サイトを運営している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "けいし",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "いすずは何を自動的に提案してくれるスマホのアプリを作りたいか。",
+        "answer": "いすずは毎日の献立を自動的に提案してくれるスマホのアプリを作りたい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はるのはC言語の勉強を始めてから何か月くらいでカレンダーのアプリを作れるようになったか。",
+        "answer": "はるのはC言語の勉強を始めてから3か月くらいでカレンダーのアプリを作れるようになった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき",
+        "はるの"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "てるきは小学校何年生の頃にHTMLの勉強を始めたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "けいしは最近何の言語を使ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "けいし",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "てるきは去年からWordPressでどんなサイトを運営しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "けいし",
+        "てるき"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "いすずは何を自動的に提案してくれるスマホのアプリを作りたいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はるのはC言語の勉強を始めてから何か月くらいでカレンダーのアプリを作れるようになったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "いすず",
+        "てるき",
+        "はるの"
+      ]
+    }
+  ]
+}

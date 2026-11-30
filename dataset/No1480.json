@@ -1,0 +1,624 @@
+{
+  "id": 1480,
+  "pattern": "3->5->3",
+  "topic": "携帯電話キャリア",
+  "subtopics": [
+    "Y!mobile",
+    "au",
+    "ソフトバンク",
+    "ドコモ"
+  ],
+  "character_count": 5,
+  "characters": [
+    "ここあ（女性）",
+    "かな（女性）",
+    "しの（女性）",
+    "むねひろ（男性）",
+    "ちか（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "ここあ",
+          "むねひろ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かな",
+        "ここあ",
+        "しの",
+        "ちか",
+        "むねひろ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "かな",
+          "しの"
+        ]
+      },
+      "members": [
+        "ここあ",
+        "ちか",
+        "むねひろ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かな（女性）",
+      "text": "どこの携帯キャリア使ってる？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "しの（女性）",
+      "text": "私はY!mobile使ってるよ！",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちか（女性）",
+      "text": "私と一緒じゃん！",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しの（女性）",
+      "text": "ちかも使ってるの？奇遇だね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かな（女性）",
+      "text": "私docomoだわ！仲間はずれじゃん！なんでそれにしたの？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しの（女性）",
+      "text": "家族が使ってるから！",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かな（女性）",
+      "text": "なるほど！そういうことか。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しの（女性）",
+      "text": "ポイントいっぱい付いたりするんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちか（女性）",
+      "text": "わかる。私も同じ理由だわ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かな（女性）",
+      "text": "安くなったりもする？",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しの（女性）",
+      "text": "確か家族割があったんじゃないかな。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ちか（女性）",
+      "text": "だいぶお得になったはずだよ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かな（女性）",
+      "text": "そうなんだ！知らなかった。めっちゃいいね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "しの（女性）",
+      "text": "私、割引って言葉が好きなんだよね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ちか（女性）",
+      "text": "その気持ちわかるわ。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "しの（女性）",
+      "text": "安くなったら嬉しいよね。",
+      "subtopic": "Y!mobile",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ここあ（女性）",
+      "text": "なんの話してたの！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "むねひろ（男性）",
+      "text": "すごい盛り上がってたね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "かな（女性）",
+      "text": "携帯キャリアの話してたよ！二人はどこの使ってる？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "ここあ（女性）",
+      "text": "私はau使ってるよ！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "むねひろ（男性）",
+      "text": "僕も同じだ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "しの（女性）",
+      "text": "そうなんだ！同じっていいね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちか（女性）",
+      "text": "うんうん、わかるー。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ここあ（女性）",
+      "text": "電波が安定してるから、au好きなんだよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "むねひろ（男性）",
+      "text": "あんまり遅くならないよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かな（女性）",
+      "text": "そうなんだ、安定してるっていいね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "むねひろ（男性）",
+      "text": "格安SIMもいいと思うけどね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かな（女性）",
+      "text": "でも結構値段高くない？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ここあ（女性）",
+      "text": "高いけど、安定を取りたいかな。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しの（女性）",
+      "text": "たしかに！遅いの嫌だよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ちか（女性）",
+      "text": "動画スムーズに見たいよね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "むねひろ（男性）",
+      "text": "そうそう。動画見るの好きだからね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かな（女性）",
+      "text": "みんな好きだよね、どんなの見てる？",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "むねひろ（男性）",
+      "text": "動物の動画とかよく見てるよ。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ちか（女性）",
+      "text": "え、そのイメージなかった！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かな（女性）",
+      "text": "私も同じこと思った！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "むねひろ（男性）",
+      "text": "そう？動物大好きだからよく見るよ！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "かな（女性）",
+      "text": "そうなんだ、私たちそろそろいくね。",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しの（女性）",
+      "text": "またねみんな！",
+      "subtopic": "au",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "むねひろ（男性）",
+      "text": "またね！",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ここあ（女性）",
+      "text": "ほかのキャリアに変えたいなとか思ったことないの？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ちか（女性）",
+      "text": "今のところないかなー。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "むねひろ（男性）",
+      "text": "ドコモもいいかなって思ったことあるよ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ここあ（女性）",
+      "text": "なんで？",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "むねひろ（男性）",
+      "text": "ポイント還元率が高いらしいんだよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ここあ（女性）",
+      "text": "そうなんだ！知らなかった。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "むねひろ（男性）",
+      "text": "ポイ活趣味なんだよね。今節約中だから、お金欲しいしさ。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "ちか（女性）",
+      "text": "ポイント結構ありがたいよね。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "むねひろ（男性）",
+      "text": "割と大事だと思うな。",
+      "subtopic": "ドコモ",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "ここあ（女性）",
+      "text": "塵も積もれば、っていうし！",
+      "subtopic": "ドコモ",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ここあは、しのが使っている携帯のキャリアが、Y!mobileであると思っているか。",
+      "correct_answer": "ここあは、しのが使っている携帯のキャリアが、Y!mobileであることを知らない。",
+      "wrong_answer": "しのが使っている携帯のキャリアは、Y!mobileである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ちかは、しのが使っている携帯のキャリアが、Y!mobileであると思っているか。",
+      "correct_answer": "ちかは、しのが使っている携帯のキャリアが、Y!mobileであると思っている。",
+      "wrong_answer": "ちかは、しのが使っている携帯のキャリアが、Y!mobileであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ここあは、かなが使っている携帯のキャリアが、docomoであると思っているか。",
+      "correct_answer": "ここあは、かなが使っている携帯のキャリアが、docomoであることを知らない。",
+      "wrong_answer": "かなが使っている携帯のキャリアは、docomoである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちかは、かなが使っている携帯のキャリアが、docomoであると思っているか。",
+      "correct_answer": "ちかは、かなが使っている携帯のキャリアが、docomoであると思っている。",
+      "wrong_answer": "ちかは、かなが使っている携帯のキャリアが、docomoであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "むねひろは、しのがY!mobileを使っている理由が、家族が使っているからであると思っているか。",
+      "correct_answer": "むねひろは、しのがY!mobileを使っている理由が、家族が使っているからであることを知らない。",
+      "wrong_answer": "しのがY!mobileを使っている理由は、家族が使っているからである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ここあは、しのがY!mobileを使っている理由が、家族が使っているからであると思っているか。",
+      "correct_answer": "ここあは、しのがY!mobileを使っている理由が、家族が使っているからであることを知らない。",
+      "wrong_answer": "ここあは、しのがY!mobileを使っている理由が、家族が使っているからであると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "かなは、むねひろがドコモもいいかなと考えていると思っているか。",
+      "correct_answer": "かなは、むねひろがドコモもいいかなと思っていることを知らない。",
+      "wrong_answer": "むねひろはドコモの携帯もいいかなと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ちかは、むねひろがドコモもいいちかと考えていると思っているか。",
+      "correct_answer": "ちかは、むねひろがドコモもいいちかと思っていると思っている。",
+      "wrong_answer": "ちかは、むねひろがドコモもいいちかと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しのは、むねひろの趣味が、ポイ活であると思っているか。",
+      "correct_answer": "しのは、むねひろの趣味が、ポイ活であることを知らない。",
+      "wrong_answer": "むねひろの趣味は、ポイ活である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "むねひろは、むねひろの趣味が、ポイ活であると思っているか。",
+      "correct_answer": "むねひろは、むねひろの趣味が、ポイ活であると思っている。",
+      "wrong_answer": "むねひろは、むねひろの趣味が、ポイ活であることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しのが使っている携帯のキャリアはどこか？",
+        "answer": "しのが使っている携帯のキャリアは、Y!mobileである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かなが使っている携帯のキャリアは、どこか？",
+        "answer": "かなが使っている携帯のキャリアは、docomoである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "しのがY!mobileを使っている理由は何か。",
+        "answer": "しのがY!mobileを使っている理由は、家族が使っているからである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "むねひろはどこのキャリアの携帯もいいと思っているか。",
+        "answer": "むねひろはドコモの携帯もいいかなと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ここあ",
+        "ちか",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "むねひろの趣味は何か。",
+        "answer": "むねひろの趣味は、ポイ活である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ここあ",
+        "ちか",
+        "むねひろ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しのが使っている携帯のキャリアはどこか？",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かなが使っている携帯のキャリアは、どこか？",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "しのがY!mobileを使っている理由は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かな",
+        "しの",
+        "ちか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "むねひろはどこのキャリアの携帯もいいと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ここあ",
+        "ちか",
+        "むねひろ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "むねひろの趣味は何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ここあ",
+        "ちか",
+        "むねひろ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "id": 1262,
+  "pattern": "3->2->3->4",
+  "topic": "スマートデバイス、PC、家電",
+  "subtopics": [
+    "OS",
+    "Office系ソフトウェア",
+    "スマートデバイス、ガラケー",
+    "ソフトウェア",
+    "デジタルカメラ",
+    "パソコン",
+    "固定電話",
+    "家電、AV機器"
+  ],
+  "character_count": 4,
+  "characters": [
+    "あき（女性）",
+    "えり（女性）",
+    "しほこ（女性）",
+    "りこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "りこ"
+        ]
+      },
+      "members": [
+        "あき",
+        "えり"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "りこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "しほこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あき",
+        "えり",
+        "しほこ",
+        "りこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あき（女性）",
+      "text": "最近のパソコンのOSって更新が多すぎない？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "えり（女性）",
+      "text": "わかる！私のパソコンも毎週何か更新してる。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "りこ（女性）",
+      "text": "私なんて更新中に電源切っちゃって大変だった！",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あき（女性）",
+      "text": "えー、それ怖い！データ消えなかった？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "りこ（女性）",
+      "text": "幸い大丈夫だったけど起動に時間かかるようになった。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "えり（女性）",
+      "text": "OSの種類によっても更新の頻度違うよね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "あき（女性）",
+      "text": "うちの会社のパソコンは古いから更新少なくて楽。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りこ（女性）",
+      "text": "でも古いと逆にセキュリティが心配じゃない？",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "えり（女性）",
+      "text": "それもそうね、バランスが難しいところよね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りこ（女性）",
+      "text": "そろそろ、私買い物行ってくるね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "あき（女性）",
+      "text": "ごめんね、買い物お願いして。またあとでね。",
+      "subtopic": "OS",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "えり（女性）",
+      "text": "そういえばExcelの新機能使ってる？",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あき（女性）",
+      "text": "どんな機能？私基本的な使い方しかできない。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "えり（女性）",
+      "text": "AIが自動でグラフ作ってくれる機能があるの。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "あき（女性）",
+      "text": "へー！それは便利そうね。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "えり（女性）",
+      "text": "PowerPointも音声入力できるようになったし。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あき（女性）",
+      "text": "私まだWordの基本機能も使いこなせてないよ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "えり（女性）",
+      "text": "それはもったいないね。WordにもAI機能ついてるよ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あき（女性）",
+      "text": "え、そうなの？私なかなか使いこなせてなくて。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "えり（女性）",
+      "text": "私も最初はそうだったけど慣れよ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あき（女性）",
+      "text": "今度教えてもらおうかな。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "えり（女性）",
+      "text": "いつでも大丈夫よ。",
+      "subtopic": "Office系ソフトウェア",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りこ（女性）",
+      "text": "ただいま！買い物してきたよ。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あき（女性）",
+      "text": "お疲れ、ありがとう。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 25,
+      "speaker": "りこ（女性）",
+      "text": "何話してたの？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "えり（女性）",
+      "text": "OfficeソフトにAIがついたって話。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "りこ（女性）",
+      "text": "AIか。うちなんてね、母がまだガラケー使ってるの。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あき（女性）",
+      "text": "え、今どき珍しいね！不便じゃない？",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "えり（女性）",
+      "text": "私の祖母もスマホに変えたけど使いこなせてない。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "りこ（女性）",
+      "text": "母はメールと電話だけだから十分みたい。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あき（女性）",
+      "text": "操作が複雑すぎるのかもね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "りこ（女性）",
+      "text": "でもね、写真撮る時は私のスマホ借りるの。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "えり（女性）",
+      "text": "きっと画質の違いがわかるんだね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "りこ（女性）",
+      "text": "そうみたい。画面も大きいしね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あき（女性）",
+      "text": "ガラケーも長く使えて環境には良いかも。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "りこ（女性）",
+      "text": "確かにバッテリーの持ちも全然違うしね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "えり（女性）",
+      "text": "選択肢があるのはいいことね。",
+      "subtopic": "スマートデバイス、ガラケー",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しほこ（女性）",
+      "text": "みんないる？お邪魔するね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "あき（女性）",
+      "text": "しほこ！久しぶり、上がって上がって。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しほこ（女性）",
+      "text": "実は新しいテレビ買ったから相談があるの。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "えり（女性）",
+      "text": "え、どんなテレビ？",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しほこ（女性）",
+      "text": "有機ELの大画面なんだけど、設定が難しくて。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "りこ（女性）",
+      "text": "私も去年テレビ買い替えた時苦労したわ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "あき（女性）",
+      "text": "最近のテレビってネット繋がるし複雑よね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "しほこ（女性）",
+      "text": "そうそう、まだYouTubeもTVで見れてなくて。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あき（女性）",
+      "text": "じゃあまだネットもつながってなさそうね。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "りこ（女性）",
+      "text": "慣れると映画とかも見れて便利よ。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しほこ（女性）",
+      "text": "早く使いこなせるようになりたいんだけど。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "あき（女性）",
+      "text": "じゃあ、次みんなでしほこの家にテレビ見に行こう。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しほこ（女性）",
+      "text": "それ嬉しい。じゃあみんな、お待ちしてます。",
+      "subtopic": "家電、AV機器",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "しほこは、あきが最近のパソコンのOSが更新が多すぎると考えていると思っているか。",
+      "correct_answer": "しほこは、あきが最近のパソコンのOSが更新が多すぎると考えていることを知らない。",
+      "wrong_answer": "あきは最近のパソコンのOSが更新が多すぎると考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "えりは、あきが最近のパソコンのOSが更新が多すぎると考えていると思っているか。",
+      "correct_answer": "えりは、あきが最近のパソコンのOSが更新が多すぎると考えていると思っている。",
+      "wrong_answer": "えりは、あきが最近のパソコンのOSが更新が多すぎると考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "しほこは、あきがExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えていると思っているか。",
+      "correct_answer": "しほこは、あきがExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えていることを知らない。",
+      "wrong_answer": "あきはExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "りこは、あきがExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えていると思っているか。",
+      "correct_answer": "りこは、あきがExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えていることを知らない。",
+      "wrong_answer": "りこは、あきがExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "しほこは、あきがまだWordの基本機能も使いこなせていないと思っているか。",
+      "correct_answer": "しほこは、あきがまだWordの基本機能も使いこなせていないことを知らない。",
+      "wrong_answer": "あきはまだWordの基本機能も使いこなせていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "りこは、あきがまだWordの基本機能も使いこなせていないと思っているか。",
+      "correct_answer": "りこは、あきがまだWordの基本機能も使いこなせていないことを知らない。",
+      "wrong_answer": "りこは、あきがまだWordの基本機能も使いこなせていないと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "しほこは、りこの家は母がまだガラケーを使っていると思っているか。",
+      "correct_answer": "しほこは、りこの家は母がまだガラケーを使っていることを知らない。",
+      "wrong_answer": "りこの家は母がまだガラケーを使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "りこは、りこの家は母がまだガラケーを使っていると思っているか。",
+      "correct_answer": "りこは、りこの家は母がまだガラケーを使っていると思っている。",
+      "wrong_answer": "りこは、りこの家は母がまだガラケーを使っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "しほこは、りこの母が写真を撮る時にりこのスマホを借りると思っているか。",
+      "correct_answer": "しほこは、りこの母が写真を撮る時にりこのスマホを借りることを知らない。",
+      "wrong_answer": "りこの母は写真を撮る時にりこのスマホを借りる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "えりは、りこの母が写真を撮る時にりこのスマホを借りると思っているか。",
+      "correct_answer": "えりは、りこの母が写真を撮る時にりこのスマホを借りると思っている。",
+      "wrong_answer": "えりは、りこの母が写真を撮る時にりこのスマホを借りることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あきは最近のパソコンのOSが何が多すぎると考えているか。",
+        "answer": "あきは最近のパソコンのOSが更新が多すぎると考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきはExcelのAIが自動で何を作ってくれる機能を便利そうだと考えているか。",
+        "answer": "あきはExcelのAIが自動でグラフを作ってくれる機能を便利そうだと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "あきはまだ何のソフトの基本機能も使いこなせていないか。",
+        "answer": "あきはまだWordの基本機能も使いこなせていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "りこの家は誰がまだガラケーを使っているか。",
+        "answer": "りこの家は母がまだガラケーを使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "りこの母は何を撮る時にりこのスマホを借りるか。",
+        "answer": "りこの母は写真を撮る時にりこのスマホを借りる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あきは最近のパソコンのOSが何が多すぎると考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきはExcelのAIが自動で何を作ってくれる機能を便利そうだと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "あきはまだ何のソフトの基本機能も使いこなせていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "りこの家は誰がまだガラケーを使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "りこの母は何を撮る時にりこのスマホを借りるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あき",
+        "えり",
+        "りこ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "id": 1516,
+  "pattern": "3->4->3->4",
+  "topic": "就職、転職",
+  "subtopics": [
+    "公務員試験",
+    "就職活動",
+    "転職",
+    "退職"
+  ],
+  "character_count": 4,
+  "characters": [
+    "たかなり（男性）",
+    "かずとも（男性）",
+    "わこ（女性）",
+    "まあや（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずとも",
+        "たかなり",
+        "まあや"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "わこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずとも",
+        "たかなり",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかなり"
+        ]
+      },
+      "members": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "たかなり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずとも",
+        "たかなり",
+        "まあや",
+        "わこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "たかなり（男性）",
+      "text": "おつかれー。みんな就活どう？",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "かずとも（男性）",
+      "text": "俺は、金融メインだけど、何社かES出して、面接も少し始まった感じ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "まあや（女性）",
+      "text": "早いね。私はインターン経由で選考進んでる感じかな。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "たかなり（男性）",
+      "text": "まあやは製薬だっけ？なかなか順調じゃん。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "まあや（女性）",
+      "text": "でも研究内容聞かれること多くて結構大変。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "かずとも（男性）",
+      "text": "あー、理系はそこ深掘りされるよな。たかなりはどうなの？",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "たかなり（男性）",
+      "text": "俺は商社志望で、やっと面接入り始めたくらい。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "まあや（女性）",
+      "text": "商社は倍率えぐそうだよね。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "たかなり（男性）",
+      "text": "それな。選考進んでる人、みんな優秀でさ。結構ビビってる。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かずとも（男性）",
+      "text": "わかる。特に大手は、みんなすごい奴に見えるよな。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "まあや（女性）",
+      "text": "ぼちぼち内定もらう子が出てきそうだよね。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "たかなり（男性）",
+      "text": "一社でいいから、早く内定取って安心したいよな。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かずとも（男性）",
+      "text": "本当だね。またみんなで進捗報告しよ。",
+      "subtopic": "就職活動",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "わこ（女性）",
+      "text": "やっほー。みんなで何の話？",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "まあや（女性）",
+      "text": "この時期に話す内容といったら、就活しかないよー！",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "たかなり（男性）",
+      "text": "わこは進路どうするの？",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "わこ（女性）",
+      "text": "私は公務員試験受ける予定なんだよね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かずとも（男性）",
+      "text": "まじか。もう勉強始めてるの？",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "わこ（女性）",
+      "text": "もちろん！でも範囲が広すぎてやばいなって感じ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "たかなり（男性）",
+      "text": "民間とはまた全然違うもんね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずとも（男性）",
+      "text": "数的処理だっけ？あれ、難しそうだよね。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "わこ（女性）",
+      "text": "まじで苦手。毎日ヒーヒー言いながら勉強してるよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "まあや（女性）",
+      "text": "算数とか数学的な問題なら理系の私に聞いてよ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "わこ（女性）",
+      "text": "え！それめっちゃ助かるんだけど。まじで今度教えてほしい！",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかなり（男性）",
+      "text": "いい家庭教師が見つかったじゃん。ごめん、俺、ちょっとゼミの先生のとこ行ってくるわ。",
+      "subtopic": "公務員試験",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "まあや（女性）",
+      "text": "いってらっしゃーい。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "かずとも（男性）",
+      "text": "あのさ、あの人憶えてるかな？うちらが1年の時の4年生で、めっちゃ頭良かった先輩。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "わこ（女性）",
+      "text": "わかるわかる。たしか、大手の金融系に行ったんじゃなかった？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "かずとも（男性）",
+      "text": "そうそう。あの先輩さ、転職したらしいよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "まあや（女性）",
+      "text": "まじ？早くない？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "かずとも（男性）",
+      "text": "外資金融に引き抜かれたって。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "わこ（女性）",
+      "text": "うわ！すごいじゃん。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "かずとも（男性）",
+      "text": "しかも20代で年収1000万近くもらってるってさ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まあや（女性）",
+      "text": "さすが外資。夢あるね。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "かずとも（男性）",
+      "text": "俺も外資行きたいって、ちょっと思っちゃったよ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "わこ（女性）",
+      "text": "いいんじゃない？選択肢に入れてみたら？",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずとも（男性）",
+      "text": "いや、俺、語学さっぱりダメだから、たぶんすぐ落ちるわ。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まあや（女性）",
+      "text": "そっか。外資だと語学も求められるか。",
+      "subtopic": "転職",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "たかなり（男性）",
+      "text": "おつかれ。ゼミの先生いなかったわ。学会行ったって。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "かずとも（男性）",
+      "text": "あらら、無駄足だったな。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "たかなり（男性）",
+      "text": "そういえばさ、うちの親父、この前会社辞めたんだよね。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まあや（女性）",
+      "text": "定年退職？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "たかなり（男性）",
+      "text": "いや、早期退職。30年くらい勤めてたのかな？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "かずとも（男性）",
+      "text": "へー。お父さん、早期退職して、なんかやりたいことあったのかな？",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "たかなり（男性）",
+      "text": "退職金で不動産投資するらしいよ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "わこ（女性）",
+      "text": "すごい！お父さん攻めてるね！",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "たかなり（男性）",
+      "text": "しかも起業も考えてるとか言っててさ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まあや（女性）",
+      "text": "え、かっこいい！",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "かずとも（男性）",
+      "text": "その年齢で新しいこと始めるのかなり尊敬するわ。",
+      "subtopic": "退職",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "たかなり（男性）",
+      "text": "ね。周りは心配してるけど、本人がめっちゃ楽しそうだから、好きにやってもらおうって結論になったよ。",
+      "subtopic": "退職",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "わこは、かずともが就活は金融メインであると思っているか。",
+      "correct_answer": "わこは、かずともが就活は金融メインであることを知らない。",
+      "wrong_answer": "かずともは就活は金融メインである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずともは、かずともが就活は金融メインであると思っているか。",
+      "correct_answer": "かずともは、かずともが就活は金融メインであると思っている。",
+      "wrong_answer": "かずともは、かずともが就活は金融メインであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "わこは、たかなりが商社志望であると思っているか。",
+      "correct_answer": "わこは、たかなりが商社志望であることを知らない。",
+      "wrong_answer": "たかなりは商社志望である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "たかなりは、たかなりが商社志望であると思っているか。",
+      "correct_answer": "たかなりは、たかなりが商社志望であると思っている。",
+      "wrong_answer": "たかなりは、たかなりが商社志望であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかなりは、わこが頭の良かった先輩がたしか大手の金融系に行ったと考えていると思っているか。",
+      "correct_answer": "たかなりは、わこが頭の良かった先輩がたしか大手の金融系に行ったと考えていることを知らない。",
+      "wrong_answer": "わこは頭の良かった先輩がたしか大手の金融系に行ったと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まあやは、わこが頭の良かった先輩がたしか大手の金融系に行ったと考えていると思っているか。",
+      "correct_answer": "まあやは、わこが頭の良かった先輩がたしか大手の金融系に行ったと考えていると思っている。",
+      "wrong_answer": "まあやは、わこが頭の良かった先輩がたしか大手の金融系に行ったと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかなりは、かずともの先輩が20代で年収1000万近くもらっていると思っているか。",
+      "correct_answer": "たかなりは、かずともの先輩が20代で年収1000万近くもらっていることを知らない。",
+      "wrong_answer": "かずともの先輩は20代で年収1000万近くもらっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まあやは、かずともの先輩が20代で年収1000万近くもらっていると思っているか。",
+      "correct_answer": "まあやは、かずともの先輩が20代で年収1000万近くもらっていると思っている。",
+      "wrong_answer": "まあやは、かずともの先輩が20代で年収1000万近くもらっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかなりは、かずともが語学がさっぱりダメであると思っているか。",
+      "correct_answer": "たかなりは、かずともが語学がさっぱりダメであることを知らない。",
+      "wrong_answer": "かずともは語学がさっぱりダメである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "まあやは、かずともが語学がさっぱりダメであると思っているか。",
+      "correct_answer": "まあやは、かずともが語学がさっぱりダメであると思っている。",
+      "wrong_answer": "まあやは、かずともが語学がさっぱりダメであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かずともは就活は何がメインか。",
+        "answer": "かずともは就活は金融メインである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "たかなり",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "たかなりはどんな会社志望か。",
+        "answer": "たかなりは商社志望である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "たかなり",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "わこは頭の良かった先輩がたしか大手の何系に行ったと考えているか。",
+        "answer": "わこは頭の良かった先輩がたしか大手の金融系に行ったと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "かずともの先輩は20代で年収いくらもらっているか。",
+        "answer": "かずともの先輩は20代で年収1000万近くもらっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "かずともは何がさっぱりダメか。",
+        "answer": "かずともは語学がさっぱりダメである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かずともは就活は何がメインか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "たかなり",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "たかなりはどんな会社志望か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "たかなり",
+        "まあや"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "わこは頭の良かった先輩がたしか大手の何系に行ったと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "かずともの先輩は20代で年収いくらもらっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "かずともは何がさっぱりダメか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずとも",
+        "まあや",
+        "わこ"
+      ]
+    }
+  ]
+}

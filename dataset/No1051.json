@@ -1,0 +1,659 @@
+{
+  "id": 1051,
+  "pattern": "3->2->4->3",
+  "topic": "決済、ポイントサービス",
+  "subtopics": [
+    "Edy",
+    "ICOCA",
+    "PASMO",
+    "Suica",
+    "Tカード",
+    "WAON",
+    "nanaco",
+    "クレジットカード",
+    "デビットカード",
+    "電子マネー、電子決済"
+  ],
+  "character_count": 4,
+  "characters": [
+    "はるの（女性）",
+    "ちえこ（女性）",
+    "はるみ（女性）",
+    "ようへい（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ちえこ",
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちえこ"
+        ]
+      },
+      "members": [
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ちえこ",
+          "ようへい"
+        ],
+        "exit": []
+      },
+      "members": [
+        "ちえこ",
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちえこ"
+        ]
+      },
+      "members": [
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ちえこ（女性）",
+      "text": "あっ、一昨日の飲み会のお金、まだ渡してなかったね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "はるの（女性）",
+      "text": "全然いつでも良いよ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ちえこ（女性）",
+      "text": "いや、また忘れたら申し訳ないし！でも今あんまり現金ないなあ。paypayで送ってもいい？",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "はるの（女性）",
+      "text": "もちろん。ありがとう！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "はるみ（女性）",
+      "text": "こういう時、電子マネーさまさまだよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ちえこ（女性）",
+      "text": "ほんとそうだよねー。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "はるの（女性）",
+      "text": "割り勘がしやすくてとっても助かる！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "はるみ（女性）",
+      "text": "現金しかなかった時、小銭の用意がめんどくさくて嫌だったよね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ちえこ（女性）",
+      "text": "わかる。私さ、前めちゃくちゃ長いネイルつけてたから、普通のお会計の時も時間かかっちゃうことがよくあって、その時は申し訳なかった。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "はるの（女性）",
+      "text": "へー、意外。ちえこそんなネイルしてたんだ！",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ちえこ（女性）",
+      "text": "昔ね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はるみ（女性）",
+      "text": "今でも現金派の人はいっぱいいるけど、私は断然電子マネー派だなあ。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ちえこ（女性）",
+      "text": "だね。あっ、ごめん、電話かかってきたからちょっと話してくるね。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はるみ（女性）",
+      "text": "おっけー。",
+      "subtopic": "電子マネー、電子決済",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "はるの（女性）",
+      "text": "でも、私は現金派の人の気持ちもわかるな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "はるみ（女性）",
+      "text": "そうなの？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "はるの（女性）",
+      "text": "使いすぎが怖くない？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はるみ（女性）",
+      "text": "なるほどね。私、買い物はけっこう考えてちゃんと納得したものしか買わないようにしてるから、その心配はしたことなかったな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "はるの（女性）",
+      "text": "はるみは倹約家だね。私はつい衝動買いしちゃうことがあるから、電子マネーだと余計お金の感覚がなくなっちゃう気がして。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はるみ（女性）",
+      "text": "そうなの？はるのにそんなイメージないけどな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "はるの（女性）",
+      "text": "最近は意識して抑えてるんだよ。前はすごかったんだから！化粧品無駄に買ったり、変なガチャガチャ回しまくったり。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "はるみ（女性）",
+      "text": "うわー、確かにすごそう。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "はるの（女性）",
+      "text": "だからデビットカードだけで生活してる時もあった。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "はるみ（女性）",
+      "text": "なるほど、制限がかけられるからね。自分でちゃんと対処して偉いじゃん！",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "はるの（女性）",
+      "text": "偉くないよ、当たり前のことだよ。でも、ちゃんとお金の消費量も減らせたし、ガチャガチャには使えないから良かったな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "はるみ（女性）",
+      "text": "その変なガチャガチャってなんなの？",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "はるの（女性）",
+      "text": "色々あるけど、お気に入りは6種類コンプリートしたちくわのきゅうり詰のストラップかな。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "はるみ（女性）",
+      "text": "ほんとに変だね。",
+      "subtopic": "デビットカード",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ちえこ（女性）",
+      "text": "ごめん、お待たせー。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "はるみ（女性）",
+      "text": "全然いいよ。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ようへい（男性）",
+      "text": "お、3人で何話してたんだ？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "はるの（女性）",
+      "text": "ようへいも来た。お疲れ！",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ちえこ（女性）",
+      "text": "普通に雑談してたよ。電子マネー便利ーって話とか。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ようへい（男性）",
+      "text": "そうだなー。でも便利で言ったら、俺は電車の定期券suicaで払うことも多いよ。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "はるみ（女性）",
+      "text": "珍しくない？",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ちえこ（女性）",
+      "text": "そうかな？私もけっこう便利だと思う。すぐ出せるし。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ようへい（男性）",
+      "text": "そうそう、suicaが一番早く、パッと出せるから。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "はるの（女性）",
+      "text": "電子マネーって、電波が悪くてなかなか使えない時あるもんね。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "はるみ（女性）",
+      "text": "そっか。そういうこともあるね。クレジットカードもちょっとめんどくさい時あるし。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "はるの（女性）",
+      "text": "suicaってペンギン？可愛いね！",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ちえこ（女性）",
+      "text": "わ、ごめん、また電話かかってきちゃった。ちょっと出るね！",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はるみ（女性）",
+      "text": "いいよ！行ってきなー。",
+      "subtopic": "Suica",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "はるの（女性）",
+      "text": "私もたまに交通系ICで払うんだけどさ、見てこれ。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ようへい（男性）",
+      "text": "わ、ICOCAだ。なんで？",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "はるみ（女性）",
+      "text": "カモノハシかわいい！はるのって関西出身だったっけ？",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はるの（女性）",
+      "text": "全然。ICOCAに憧れがあって、去年ようやく手に入れたんだ。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ようへい（男性）",
+      "text": "なんの憧れ？",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はるの（女性）",
+      "text": "カモノハシかわいい。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ようへい（男性）",
+      "text": "あんま分かんないけど、2人が言うならそうなのか。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "はるみ（女性）",
+      "text": "まさか、わざわざこのために関西まで？",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "はるの（女性）",
+      "text": "流石にそれはないって！去年大阪万博に行った時買ったの！",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ようへい（男性）",
+      "text": "あーなるほど！ミャクミャク様とのツーショットをインスタで見たの覚えてるわ。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "はるみ（女性）",
+      "text": "色々ゲットできていい旅行だったんだね。",
+      "subtopic": "ICOCA",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ようへいは、ちえこが一昨日の飲み会代を、はるのにPayPayで送ったと思っているか。",
+      "correct_answer": "ようへいは、ちえこが一昨日の飲み会代を、はるのにPayPayで送ったことを知らない。",
+      "wrong_answer": "ちえこは一昨日の飲み会代を、はるのにPayPayで送った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "はるみは、ちえこが一昨日の飲み会代を、はるのにPayPayで送ったと思っているか。",
+      "correct_answer": "はるみは、ちえこが一昨日の飲み会代を、はるのにPayPayで送ったと思っている。",
+      "wrong_answer": "はるみは、ちえこが一昨日の飲み会代を、はるのにPayPayで送ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ようへいは、ちえこが昔、とても長いネイルをつけていたと思っているか。",
+      "correct_answer": "ようへいは、ちえこが昔、とても長いネイルをつけていたことを知らない。",
+      "wrong_answer": "ちえこは昔、とても長いネイルをつけていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "はるのは、ちえこが昔、とても長いネイルをつけていたと思っているか。",
+      "correct_answer": "はるのは、ちえこが昔、とても長いネイルをつけていたと思っている。",
+      "wrong_answer": "はるのは、ちえこが昔、とても長いネイルをつけていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ようへいは、はるのが化粧品を無駄に買ったり、ガチャガチャをたくさん回したりしていたと思っているか。",
+      "correct_answer": "ようへいは、はるのが化粧品を無駄に買ったりガチャガチャをたくさん回したりしていたことを知らない。",
+      "wrong_answer": "はるのは、化粧品を無駄に買ったり、ガチャガチャをたくさん回したりしていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はるのは、はるのが化粧品を無駄に買ったり、ガチャガチャをたくさん回したりしていたと思っているか。",
+      "correct_answer": "はるのは、はるのが化粧品を無駄に買ったりガチャガチャをたくさん回したりしていたと思っている。",
+      "wrong_answer": "はるのは、はるのが化粧品を無駄に買ったりガチャガチャをたくさん回したりしていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ちえこは、はるのが去年、憧れのICOCAを手に入れたと思っているか。",
+      "correct_answer": "ちえこは、はるのが去年、憧れのICOCAを手に入れたことを知らない。",
+      "wrong_answer": "はるのは去年、憧れのICOCAを手に入れた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "はるのは、はるのが去年、憧れのICOCAを手に入れたと思っているか。",
+      "correct_answer": "はるのは、はるのが去年、憧れのICOCAを手に入れたと思っている。",
+      "wrong_answer": "はるのは、はるのが去年、憧れのICOCAを手に入れたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちえこは、はるのとミャクミャクのツーショットを、ようへいがインスタグラムで見たと思っているか。",
+      "correct_answer": "ちえこは、はるのとミャクミャクのツーショットを、ようへいがインスタグラムで見たことを知らない。",
+      "wrong_answer": "ようへいは、はるのとミャクミャクのツーショットをインスタグラムで見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "はるみは、はるのとミャクミャクのツーショットを、ようへいがインスタグラムで見たと思っているか。",
+      "correct_answer": "はるみは、はるのとミャクミャクのツーショットを、ようへいがインスタグラムで見たと思っている。",
+      "wrong_answer": "はるみは、はるのとミャクミャクのツーショットを、ようへいがインスタグラムで見たことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ちえこはいつの飲み会代を、はるのにPayPayで送ったか。",
+        "answer": "ちえこは一昨日の飲み会代を、はるのにPayPayで送った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ちえこは昔、とても長い何をつけていたか。",
+        "answer": "ちえこは昔、とても長いネイルをつけていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "はるのは、何を無駄に買ったり、ガチャガチャをたくさん回したりしていたか。",
+        "answer": "はるのは、化粧品を無駄に買ったり、ガチャガチャをたくさん回したりしていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "はるのは去年、憧れの何を手に入れたか。",
+        "answer": "はるのは去年、憧れのICOCAを手に入れた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ようへいは、はるのと誰のツーショットをインスタグラムで見たか。",
+        "answer": "ようへいは、はるのとミャクミャクのツーショットをインスタグラムで見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ちえこはいつの飲み会代を、はるのにPayPayで送ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ちえこは昔、とても長い何をつけていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえこ",
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "はるのは、何を無駄に買ったり、ガチャガチャをたくさん回したりしていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "はるのは去年、憧れの何を手に入れたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ようへいは、はるのと誰のツーショットをインスタグラムで見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "はるの",
+        "はるみ",
+        "ようへい"
+      ]
+    }
+  ]
+}

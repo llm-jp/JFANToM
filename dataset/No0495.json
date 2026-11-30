@@ -1,0 +1,618 @@
+{
+  "id": 495,
+  "pattern": "2->4->2",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 4,
+  "characters": [
+    "りょう（男性）",
+    "さくらこ（女性）",
+    "たかのり（男性）",
+    "そうま（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "そうま",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さくらこ",
+          "たかのり"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さくらこ",
+        "そうま",
+        "たかのり",
+        "りょう"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "たかのり",
+          "りょう"
+        ]
+      },
+      "members": [
+        "さくらこ",
+        "そうま"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "そうま（男性）",
+      "text": "最近さ、ヤフーショッピング結構使ってるんだよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "りょう（男性）",
+      "text": "へー、珍しいな。楽天とかAmazonじゃなくて？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "そうま（男性）",
+      "text": "うん、俺PayPayユーザーだし、ソフトバンクだから還元が結構でかくてさ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りょう（男性）",
+      "text": "あー、その組み合わせ強いって聞くわ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "そうま（男性）",
+      "text": "キャンペーンの日だと、めっちゃポイントつくんだよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りょう（男性）",
+      "text": "ポイント込みで考えると一番安いってパターンあるよな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "そうま（男性）",
+      "text": "そうそう。最初ちょっと高く見えても、結果的に一番得だったりする。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "りょう（男性）",
+      "text": "でもさ、ヤフーショッピングってなんとなく商品数って少ないイメージあるんだけど。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "そうま（男性）",
+      "text": "それよく言われるけど、俺あんまり感じたことないんだよな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "りょう（男性）",
+      "text": "あ、そうなんだ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "そうま（男性）",
+      "text": "むしろ楽天とかAmazonで見つからなかったやつが、ヤフーショッピングで見つかったことあるし。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "りょう（男性）",
+      "text": "へー、意外だな。俺もヤフーショッピング使ってみようかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "そうま（男性）",
+      "text": "使うなら、キャンペーンの日ちゃんと狙った方がいいよ。還元率全然違うから。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りょう（男性）",
+      "text": "そんなに変わるの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "そうま（男性）",
+      "text": "うん、5のつく日とかだとポイントかなり乗るし、条件揃えば20％近くいく時もある。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りょう（男性）",
+      "text": "それはデカいな。普通に買うのもったいなくなりそう。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "そうま（男性）",
+      "text": "そう。だから俺、急ぎじゃないやつは、タイミング待ってから買うようにしてるよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "さくらこ（女性）",
+      "text": "あー、やっとみつけた！",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "たかのり（男性）",
+      "text": "2人とも探したぞ！なにしてんだよ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "そうま（男性）",
+      "text": "りょうとヤフーショッピングの話してたわ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "たかのり（男性）",
+      "text": "ふーん。ヤフーっていうと俺使ってるのメールくらいかな。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "りょう（男性）",
+      "text": "へー。メールは全部ヤフーで済ませてる感じ？",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "たかのり（男性）",
+      "text": "いや、どっちかというとサブ的な使い方というか。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さくらこ（女性）",
+      "text": "サブ的ってどんな感じ？",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "たかのり（男性）",
+      "text": "メルマガとか会員登録用。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "りょう（男性）",
+      "text": "あー、なるほどな。その使い分けいいね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "たかのり（男性）",
+      "text": "ごちゃごちゃしたり、迷惑メールきたりするの嫌で本アドレスと分けてるんだよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "そうま（男性）",
+      "text": "最近はスマホでも普通に確認できるから便利だよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さくらこ（女性）",
+      "text": "でもさ、気づいたらメールめっちゃ溜まってるって時ない？",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "たかのり（男性）",
+      "text": "俺、常に未読何百件とかいってるわ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "そうま（男性）",
+      "text": "気づいた時に一気に消す作業がだるいんだよな。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "たかのり（男性）",
+      "text": "それね。俺もう途中から見ずに全部削除してるわ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "りょう（男性）",
+      "text": "それで大事なメールまで消して焦ることあるよね。あ、ごめん、ちょっと電話でてくる！",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "たかのり（男性）",
+      "text": "俺はちょっとタバコ吸ってくる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "そうま（男性）",
+      "text": "いってらっしゃーい。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さくらこ（女性）",
+      "text": "ヤフーのサービスだとさ、私あれが好きなんだけど。ヤフー知恵袋。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "そうま（男性）",
+      "text": "あー、わかるわかる。検索で出てきたりすると気になって見ちゃう。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さくらこ（女性）",
+      "text": "役に立つ質問もあるんだけど、変な質問も多くない？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "そうま（男性）",
+      "text": "あるある。それ、本気で聞いてるの？みたいなやつね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "さくらこ（女性）",
+      "text": "前さ、上司に怒られない方法ありますか？みたいな質問があってさ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "そうま（男性）",
+      "text": "まじ？それ聞いてどうにかなるもんでもないだろ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "さくらこ（女性）",
+      "text": "回答も、ちゃんと仕事してください、で終わってて笑ったわ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "そうま（男性）",
+      "text": "シンプルだけど、的確だな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さくらこ（女性）",
+      "text": "あとさ、回答する側にめっちゃ詳しい人がいることもあるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "そうま（男性）",
+      "text": "いるね。専門家かな？って思う時あるもん。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "さくらこ（女性）",
+      "text": "あれ無料でみられるのすごいよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "そうま（男性）",
+      "text": "さくらこはなにか質問したことないの？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さくらこ（女性）",
+      "text": "まだないんだよね。叩かれてる人とかみると勇気がでない。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "そうま（男性）",
+      "text": "たしかに。見る専門くらいがちょうどいいのかな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さくらこ（女性）",
+      "text": "うん。暇つぶしにもなるしね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "たかのりは、そうまがソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使うと思っているか。",
+      "correct_answer": "たかのりは、そうまがソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使うことを知らない。",
+      "wrong_answer": "そうまは、ソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使う。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "そうまは、そうまがソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使うと思っているか。",
+      "correct_answer": "そうまは、そうまがソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使うと思っている。",
+      "wrong_answer": "そうまは、そうまがソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使うことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "たかのりは、りょうがヤフーショッピングに商品数が少ないイメージがあると思っているか。",
+      "correct_answer": "たかのりは、りょうがヤフーショッピングに商品数が少ないイメージがあることを知らない。",
+      "wrong_answer": "りょうは、ヤフーショッピングには商品数が少ないイメージがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "そうまは、りょうがヤフーショッピングに商品数が少ないイメージがあると思っているか。",
+      "correct_answer": "そうまは、りょうがヤフーショッピングに商品数が少ないイメージがあると思っている。",
+      "wrong_answer": "そうまは、りょうがヤフーショッピングに商品数が少ないイメージがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "たかのりは、さくらこがヤフーサービスの中でヤフー知恵袋が好きだと思っているか。",
+      "correct_answer": "たかのりは、さくらこがヤフーサービスの中でヤフー知恵袋が好きなことを知らない。",
+      "wrong_answer": "さくらこは、ヤフーサービスの中でヤフー知恵袋が好きだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さくらこは、さくらこがヤフーサービスの中でヤフー知恵袋が好きだと思っているか。",
+      "correct_answer": "さくらこは、さくらこがヤフーサービスの中でヤフー知恵袋が好きなと思っている。",
+      "wrong_answer": "さくらこは、さくらこがヤフーサービスの中でヤフー知恵袋が好きなことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "たかのりは、さくらこがヤフー知恵袋には役に立つ質問もあるが、変な質問も多いと感じていると思っているか。",
+      "correct_answer": "たかのりは、さくらこがヤフー知恵袋には役に立つ質問もあるが、変な質問も多いと感じていることを知らない。",
+      "wrong_answer": "さくらこは、ヤフー知恵袋には役に立つ質問もあるが変な質問も多いと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "そうまは、さくらこがヤフー知恵袋には役に立つ質問もあるが、変な質問も多いと感じていると思っているか。",
+      "correct_answer": "そうまは、さくらこがヤフー知恵袋には役に立つ質問もあるが、変な質問も多いと感じていると思っている。",
+      "wrong_answer": "そうまは、さくらこがヤフー知恵袋には役に立つ質問もあるが、変な質問も多いと感じていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "たかのりは、そうまがヤフー知恵袋は見る専門くらいがちょうどよいと感じていると思っているか。",
+      "correct_answer": "たかのりは、そうまがヤフー知恵袋は見る専門くらいがちょうどよいと感じていることを知らない。",
+      "wrong_answer": "そうまは、ヤフー知恵袋は見る専門くらいがちょうどよいと感じている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "そうまは、そうまがヤフー知恵袋は見る専門くらいがちょうどよいと感じていると思っているか。",
+      "correct_answer": "そうまは、そうまがヤフー知恵袋は見る専門くらいがちょうどよいと感じていると思っている。",
+      "wrong_answer": "そうまは、そうまがヤフー知恵袋は見る専門くらいがちょうどよいと感じていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "そうまは、どのキャリアとPayPayユーザーなので、ヤフーショッピングをよく使うか。",
+        "answer": "そうまは、ソフトバンクとPayPayユーザーなので、ヤフーショッピングをよく使う。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "りょうは、ヤフーショッピングにはどの数が少ないイメージがあるか。",
+        "answer": "りょうは、ヤフーショッピングには商品数が少ないイメージがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さくらこは、ヤフーサービスの中で何が好きか。",
+        "answer": "さくらこは、ヤフーサービスの中でヤフー知恵袋が好きだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さくらこは、ヤフー知恵袋には役に立つ質問もあるが、どんな質問も多いと感じているか。",
+        "answer": "さくらこは、ヤフー知恵袋には役に立つ質問もあるが変な質問も多いと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "そうまは、何は見る専門くらいがちょうどよいと感じているか。",
+        "answer": "そうまは、ヤフー知恵袋は見る専門くらいがちょうどよいと感じている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "そうまは、どのキャリアとPayPayユーザーなので、ヤフーショッピングをよく使うか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "りょうは、ヤフーショッピングにはどの数が少ないイメージがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "そうま",
+        "りょう"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さくらこは、ヤフーサービスの中で何が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さくらこは、ヤフー知恵袋には役に立つ質問もあるが、どんな質問も多いと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "そうまは、何は見る専門くらいがちょうどよいと感じているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さくらこ",
+        "そうま"
+      ]
+    }
+  ]
+}

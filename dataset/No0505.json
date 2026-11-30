@@ -1,0 +1,658 @@
+{
+  "id": 505,
+  "pattern": "3->2",
+  "topic": "ペット",
+  "subtopics": [
+    "げっ歯類、ウサギ",
+    "アクアリウム",
+    "イヌ",
+    "ネコ",
+    "爬虫類、両生類",
+    "鳥類"
+  ],
+  "character_count": 3,
+  "characters": [
+    "にいな（女性）",
+    "あきのぶ（男性）",
+    "すずえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきのぶ",
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきのぶ"
+        ]
+      },
+      "members": [
+        "すずえ",
+        "にいな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "にいな（女性）",
+      "text": "私、明日めっちゃ楽しみなんだよねー。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "すずえ（女性）",
+      "text": "何があるの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "にいな（女性）",
+      "text": "実は、我が家ににゃんこが来るんだ！",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あきのぶ（男性）",
+      "text": "おっ、猫飼うの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "にいな（女性）",
+      "text": "そう！",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "すずえ（女性）",
+      "text": "いいなー。何匹？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "にいな（女性）",
+      "text": "兄弟猫で2匹お迎えする。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "すずえ（女性）",
+      "text": "きゃー、猫団子が見れるじゃん。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "にいな（女性）",
+      "text": "そうそう、楽しみー。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきのぶ（男性）",
+      "text": "にいなは実家でも猫飼ってたの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "にいな（女性）",
+      "text": "うん。歴代のにゃんこたちの写真見る？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "すずえ（女性）",
+      "text": "え、持ち歩いてるの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "にいな（女性）",
+      "text": "もちろんだよ。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "あきのぶ（男性）",
+      "text": "歴代ってことは何匹飼ってたの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "にいな（女性）",
+      "text": "んーとね、5匹かな。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あきのぶ（男性）",
+      "text": "多いな。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "すずえ（女性）",
+      "text": "どんな種類の猫だったの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "にいな（女性）",
+      "text": "うんとね、三毛猫と、キジ猫と、茶白、サバ白、あと真っ白の子。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "あきのぶ（男性）",
+      "text": "そりゃ最高の猫団子が形成されるな。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "すずえ（女性）",
+      "text": "うわ、確かに！",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "にいな（女性）",
+      "text": "全員仲良しってわけじゃなかったよ。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "すずえ（女性）",
+      "text": "そうなの？",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "にいな（女性）",
+      "text": "うん、特に真っ白の子は、自分を人間だと思ってた節がある。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "あきのぶ（男性）",
+      "text": "まじか。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "すずえ（女性）",
+      "text": "やーん、そんなとこも可愛いんだけど。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "あきのぶ（男性）",
+      "text": "おっと、終電の時間だ！すまん、先帰る！",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "にいな（女性）",
+      "text": "ほーい！じゃねー。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "すずえ（女性）",
+      "text": "また明日ー。",
+      "subtopic": "ネコ",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "にいな（女性）",
+      "text": "あ、あきのぶに写真見せるの忘れた。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "すずえ（女性）",
+      "text": "いいじゃん、いいじゃん、うちの子の写真と見せあいっこしよ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "にいな（女性）",
+      "text": "すずえも写真持ってるんだ？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "すずえ（女性）",
+      "text": "当然！",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "にいな（女性）",
+      "text": "どんな子どんな子？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "すずえ（女性）",
+      "text": "うちはオカメインコのオカメちゃん。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "にいな（女性）",
+      "text": "インコか！その名前だと、女の子？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "すずえ（女性）",
+      "text": "そう！3歳の女の子だよーん。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "にいな（女性）",
+      "text": "しゃべるの？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "すずえ（女性）",
+      "text": "ていうか、歌う。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "にいな（女性）",
+      "text": "かーわいーい。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "すずえ（女性）",
+      "text": "1歳になるくらいから、急に歌い始めたよ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "にいな（女性）",
+      "text": "教えたんじゃなくて？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "すずえ（女性）",
+      "text": "私が歌ってる鼻歌覚えちゃった。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "にいな（女性）",
+      "text": "賢い！",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "すずえ（女性）",
+      "text": "ほんとだよね。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "にいな（女性）",
+      "text": "いま3歳ってことは、すずえがいくつのときにお迎えしたの？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "すずえ（女性）",
+      "text": "18歳、高校3年のときだよ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "にいな（女性）",
+      "text": "へー、親が買ってきたの？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "すずえ（女性）",
+      "text": "うん、お父さんが私の誕生日にプレゼントしてくれたんだ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "にいな（女性）",
+      "text": "最高のパパじゃん。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "すずえ（女性）",
+      "text": "いや、それがさ、聞いてよ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "にいな（女性）",
+      "text": "なになに？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "すずえ（女性）",
+      "text": "お父さん、鳥の種類、間違えて買ってきたの！",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 53,
+      "speaker": "にいな（女性）",
+      "text": "えー！もともと別のが良かったってこと？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 54,
+      "speaker": "すずえ（女性）",
+      "text": "そう。本当はね手乗り文鳥を飼いたかったんだ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 55,
+      "speaker": "にいな（女性）",
+      "text": "あー、文鳥も可愛い！",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 56,
+      "speaker": "すずえ（女性）",
+      "text": "でしょ？文鳥、実際に触ったことある？",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 57,
+      "speaker": "にいな（女性）",
+      "text": "うん。小学校3年のとき、クラスで飼ってた。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 58,
+      "speaker": "すずえ（女性）",
+      "text": "なにそれ、超羨ましいんだけど。",
+      "subtopic": "鳥類",
+      "scene": 2
+    },
+    {
+      "utt_id": 59,
+      "speaker": "にいな（女性）",
+      "text": "うちの学校さ、いろんな動物飼育してて。だから私、小学校6年間ずっといきものがかりやってたんだ。",
+      "subtopic": "鳥類",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "あきのぶは、すずえがオカメインコを飼っていると思っているか。",
+      "correct_answer": "あきのぶは、すずえがオカメインコを飼っていることを知らない。",
+      "wrong_answer": "すずえはオカメインコを飼っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "にいなは、すずえがオカメインコを飼っていると思っているか。",
+      "correct_answer": "にいなは、すずえがオカメインコを飼っていると思っている。",
+      "wrong_answer": "にいなは、すずえがオカメインコを飼っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "あきのぶは、すずえの飼っているオカメインコが3歳の女の子であると思っているか。",
+      "correct_answer": "あきのぶは、すずえの飼っているオカメインコが3歳の女の子であることを知らない。",
+      "wrong_answer": "すずえの飼っているオカメインコは3歳の女の子である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "すずえは、すずえの飼っているオカメインコが3歳の女の子であると思っているか。",
+      "correct_answer": "すずえは、すずえの飼っているオカメインコが3歳の女の子であると思っている。",
+      "wrong_answer": "すずえは、すずえの飼っているオカメインコが3歳の女の子であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "あきのぶは、すずえが18歳のときにオカメインコをプレゼントしてもらったと思っているか。",
+      "correct_answer": "あきのぶは、すずえが18歳のときにオカメインコをプレゼントしてもらったことを知らない。",
+      "wrong_answer": "すずえは18歳のときにオカメインコをプレゼントしてもらった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "にいなは、すずえが18歳のときにオカメインコをプレゼントしてもらったと思っているか。",
+      "correct_answer": "にいなは、すずえが18歳のときにオカメインコをプレゼントしてもらったと思っている。",
+      "wrong_answer": "にいなは、すずえが18歳のときにオカメインコをプレゼントしてもらったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきのぶは、すずえが本当は手乗り文鳥を飼いたかったと思っているか。",
+      "correct_answer": "あきのぶは、すずえが本当は手乗り文鳥を飼いたかったことを知らない。",
+      "wrong_answer": "すずえは本当は手乗り文鳥を飼いたかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "すずえは、すずえが本当は手乗り文鳥を飼いたかったと思っているか。",
+      "correct_answer": "すずえは、すずえが本当は手乗り文鳥を飼いたかったと思っている。",
+      "wrong_answer": "すずえは、すずえが本当は手乗り文鳥を飼いたかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "あきのぶは、にいなが小学校3年のときにクラスで文鳥を飼ってたと思っているか。",
+      "correct_answer": "あきのぶは、にいなが小学校3年のときにクラスで文鳥を飼ってたことを知らない。",
+      "wrong_answer": "にいなは小学校3年のときにクラスで文鳥を飼ってた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "にいなは、にいなが小学校3年のときにクラスで文鳥を飼ってたと思っているか。",
+      "correct_answer": "にいなは、にいなが小学校3年のときにクラスで文鳥を飼ってたと思っている。",
+      "wrong_answer": "にいなは、にいなが小学校3年のときにクラスで文鳥を飼ってたことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "すずえは何の鳥を飼っているか。",
+        "answer": "すずえはオカメインコを飼っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "すずえの飼っているオカメインコは何歳の女の子か。",
+        "answer": "すずえの飼っているオカメインコは3歳の女の子である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "すずえは何歳のときにオカメインコをプレゼントしてもらったか。",
+        "answer": "すずえは18歳のときにオカメインコをプレゼントしてもらった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "すずえは本当は何の鳥を飼いたかったか。",
+        "answer": "すずえは本当は手乗り文鳥を飼いたかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "にいなはいつクラスで文鳥を飼ってたか。",
+        "answer": "にいなは小学校3年のときにクラスで文鳥を飼ってた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "すずえは何の鳥を飼っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "すずえの飼っているオカメインコは何歳の女の子か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "すずえは何歳のときにオカメインコをプレゼントしてもらったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "すずえは本当は何の鳥を飼いたかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "にいなはいつクラスで文鳥を飼ってたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "すずえ",
+        "にいな"
+      ]
+    }
+  ]
+}

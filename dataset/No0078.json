@@ -1,0 +1,649 @@
+{
+  "id": 78,
+  "pattern": "3->4->5->3",
+  "topic": "アウトドア",
+  "subtopics": [
+    "キャンプ、バーベキュー",
+    "ヨット、ボート",
+    "登山",
+    "釣り"
+  ],
+  "character_count": 5,
+  "characters": [
+    "つばき（女性）",
+    "ひでよし（男性）",
+    "まさみ（女性）",
+    "てるき（男性）",
+    "のりこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "つばき",
+        "てるき",
+        "のりこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "まさみ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ひでよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "ひでよし",
+        "まさみ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "のりこ",
+          "ひでよし"
+        ]
+      },
+      "members": [
+        "つばき",
+        "てるき",
+        "まさみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "つばき（女性）",
+      "text": "この前大学の友人たちとバーベキューしたんだ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "てるき（男性）",
+      "text": "いいね、楽しそう。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "のりこ（女性）",
+      "text": "どれくらい人が来たの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "つばき（女性）",
+      "text": "５、６人くらいかな。たくさんお肉焼かなきゃいけなくて大変だったよ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "てるき（男性）",
+      "text": "河川敷とかのどこか外でやったの？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "つばき（女性）",
+      "text": "うん、ちょうど河川敷でやったんだよ。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "のりこ（女性）",
+      "text": "屋外で友人たちとご飯を食べるのはとても気持ちいいよね。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "てるき（男性）",
+      "text": "よかったら来週末みんなでバーベキューしない？",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のりこ（女性）",
+      "text": "いいよ！来週の日曜日なら空いてる。",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "つばき（女性）",
+      "text": "えー、この前やったばかりなのに！でも楽しいからいいよ！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "のりこ（女性）",
+      "text": "みんなに連絡してみる！",
+      "subtopic": "キャンプ、バーベキュー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "まさみ（女性）",
+      "text": "お疲れ様！身体中が筋肉痛で辛いよー。",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 13,
+      "speaker": "てるき（男性）",
+      "text": "まさみ遅かったね！どうしたの？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まさみ（女性）",
+      "text": "昨日家族で登山に行ったんだけどなかなか過酷でさ。",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "のりこ（女性）",
+      "text": "登山とかしたことないや、つばきは好きだったよね？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "つばき（女性）",
+      "text": "うん、自然を満喫するには一番だよ！",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "てるき（男性）",
+      "text": "この辺で初心者におすすめな山はある？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "つばき（女性）",
+      "text": "車で２時間くらいのところにあるけど、みんなで行く？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "のりこ（女性）",
+      "text": "私はパス！運動苦手だし。",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさみ（女性）",
+      "text": "私も行ったばかりだからいいかな。",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "つばき（女性）",
+      "text": "みんなつれないなー。てるきはいくよね？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "てるき（男性）",
+      "text": "もちろん！何か必要な準備とかある？",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "つばき（女性）",
+      "text": "うーん、歩きやすい靴とかかな。",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "てるき（男性）",
+      "text": "オッケー、自分でも調べてみる！",
+      "subtopic": "登山",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひでよし（男性）",
+      "text": "お待たせ！道混んでてさ、なんの話してた？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 26,
+      "speaker": "のりこ（女性）",
+      "text": "アウトドアとか最近何したかの話してた！ひでよしはアウトドアとか好き？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひでよし（男性）",
+      "text": "アウトドアって言えるかわかんないけど最近は釣りにハマってるよ。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "まさみ（女性）",
+      "text": "すごいじゃん、どれくらい釣れるの？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひでよし（男性）",
+      "text": "まだ始めたばかりだからなんともいえないけど、静かに心を無にしてゆっくりできるのもいいんだよね。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "てるき（男性）",
+      "text": "釣れた魚自分で捌いたりできるの？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひでよし（男性）",
+      "text": "いやー料理はさっぱりだね。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "つばき（女性）",
+      "text": "私捌けるけど今度手伝おうか？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "てるき（男性）",
+      "text": "いいね！俺は食べる係で！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "まさみ（女性）",
+      "text": "てるきは美味しいところだけ持ってくなあ。",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひでよし（男性）",
+      "text": "でも朝早いけどみんな大丈夫？",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "つばき（女性）",
+      "text": "頑張って早起きしよう！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "のりこ（女性）",
+      "text": "ごめん、今から親と出かける約束してたの忘れてた！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひでよし（男性）",
+      "text": "まじか！俺送ってくよ！",
+      "subtopic": "釣り",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "てるき（男性）",
+      "text": "そういえば、川下りのボートのアクティビティの広告見たんだけど楽しそうじゃない？",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "つばき（女性）",
+      "text": "そうなの？楽しそう。",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "まさみ（女性）",
+      "text": "私もそれ見たかも。埼玉のやつ？",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "てるき（男性）",
+      "text": "そうそう、夏とか気持ちよさそう！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まさみ（女性）",
+      "text": "次の夏は川下り行っちゃう？",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "つばき（女性）",
+      "text": "でも、私泳げないんだよね。",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "てるき（男性）",
+      "text": "多分浮き輪みたいなベストきたりするから大丈夫じゃないかな。",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "つばき（女性）",
+      "text": "それならいけるかも！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まさみ（女性）",
+      "text": "他のみんなも誘おうか！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "てるき（男性）",
+      "text": "賛成！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "つばき（女性）",
+      "text": "私時間とか料金についてしらべてみるね。",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさみ（女性）",
+      "text": "じゃあ私はみんなに声掛けて予定合わせてみる！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "てるき（男性）",
+      "text": "よし！夏の予定が増えたね！楽しみ！",
+      "subtopic": "ヨット、ボート",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ひでよしは、つばきが、大学の友人たちとバーベキューをしたと思っているか。",
+      "correct_answer": "ひでよしは、つばきが、大学の友人たちとバーベキューをしたことを知らない。",
+      "wrong_answer": "つばきは、大学の友人たちとバーベキューをした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "つばきは、つばきが、大学の友人たちとバーベキューをしたと思っているか。",
+      "correct_answer": "つばきは、つばきが、大学の友人たちとバーベキューをしたと思っている。",
+      "wrong_answer": "つばきは、つばきが、大学の友人たちとバーベキューをしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ひでよしは、つばきが、河川敷でバーベキューをしたと思っているか。",
+      "correct_answer": "ひでよしは、つばきが、河川敷でバーベキューをしたことを知らない。",
+      "wrong_answer": "つばきは、河川敷でバーベキューをした。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "つばきは、つばきが、河川敷でバーベキューをしたと思っているか。",
+      "correct_answer": "つばきは、つばきが、河川敷でバーベキューをしたと思っている。",
+      "wrong_answer": "つばきは、つばきが、河川敷でバーベキューをしたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ひでよしは、まさみが身体中筋肉痛で辛いと思っているか。",
+      "correct_answer": "ひでよしは、まさみが身体中筋肉痛で辛いことを知らない。",
+      "wrong_answer": "まさみは、身体中が筋肉痛で辛い。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "まさみは、まさみが身体中筋肉痛で辛いと思っているか。",
+      "correct_answer": "まさみは、まさみが身体中筋肉痛で辛いと思っている。",
+      "wrong_answer": "まさみは、まさみが身体中筋肉痛で辛いことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ひでよしは、のりこは運動が苦手だと思っているか。",
+      "correct_answer": "ひでよしは、のりこが運動が苦手なことを知らない。",
+      "wrong_answer": "のりこは、運動が苦手だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "まさみは、のりこは運動が苦手だと思っているか。",
+      "correct_answer": "まさみは、のりこが運動が苦手なと思っている。",
+      "wrong_answer": "まさみは、のりこが運動が苦手なことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ひでよしは、てるきが川下りのボートアクティビティ広告を見たと思っているか。",
+      "correct_answer": "ひでよしは、てるきが川下りのボートアクティビティ広告を見たことを知らない。",
+      "wrong_answer": "てるきは、川下りのボートアクティビティ広告を見た。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "つばきは、てるきが川下りのボートアクティビティ広告を見たと思っているか。",
+      "correct_answer": "つばきは、てるきが川下りのボートアクティビティ広告を見たと思っている。",
+      "wrong_answer": "つばきは、てるきが川下りのボートアクティビティ広告を見たことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "つばきは、大学の誰とバーベキューをしたか。",
+        "answer": "つばきは、大学の友人たちとバーベキューをした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "つばきは、どこでバーベキューをしたか。",
+        "answer": "つばきは、河川敷でバーベキューをした。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "まさみは、身体中がなぜ辛いか。",
+        "answer": "まさみは、身体中が筋肉痛で辛い。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "まさみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "のりこは、何が苦手か。",
+        "answer": "のりこは、運動が苦手だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "まさみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "てるきは、何のボートアクティビティ広告を見たか。",
+        "answer": "てるきは、川下りのボートアクティビティ広告を見た。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "まさみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "つばきは、大学の誰とバーベキューをしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "つばきは、どこでバーベキューをしたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "まさみは、身体中がなぜ辛いか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "まさみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "のりこは、何が苦手か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "のりこ",
+        "まさみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "てるきは、何のボートアクティビティ広告を見たか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "つばき",
+        "てるき",
+        "まさみ"
+      ]
+    }
+  ]
+}

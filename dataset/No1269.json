@@ -1,0 +1,600 @@
+{
+  "id": 1269,
+  "pattern": "3->2",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 3,
+  "characters": [
+    "りあん（女性）",
+    "なおみ（女性）",
+    "きみあき（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "きみあき",
+        "なおみ",
+        "りあん"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "りあん"
+        ]
+      },
+      "members": [
+        "きみあき",
+        "なおみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "りあん（女性）",
+      "text": "ねーねー、グーグルクロームって使ってる？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "なおみ（女性）",
+      "text": "うん、使ってるよー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "きみあき（男性）",
+      "text": "俺も使ってる。パソコンもスマホもブラウザは基本、クロームだね！もう20年以上使ってるなぁ。で、どうした？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "りあん（女性）",
+      "text": "私、最近パソコン替えたのね。で、クローム入れたんだけど、どうしたら前のデータ使えるかな？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "きみあき（男性）",
+      "text": "前のデータって、たとえばお気に入りとかパスワードってこと？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "りあん（女性）",
+      "text": "そーそー、それ！前のパソコン、壊れちゃったから買い替えたんだけど、どうやってそれ出したらいいかわかんなくて。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "なおみ（女性）",
+      "text": "グーグルにログインしたら使えるんじゃない？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "きみあき（男性）",
+      "text": "そうだな。クローム開いて、右上のアイコンにログインする場所あるよー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "りあん（女性）",
+      "text": "なるほどね！わかった、家帰ったらやってみる！",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "なおみ（女性）",
+      "text": "よかったね、りあん。それにしてもさ、クロームって便利だよねー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "りあん（女性）",
+      "text": "だよねー。私みたいにやり方わからないと意味ないけど、お気に入りとか共有できるもんね！",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きみあき（男性）",
+      "text": "そうそう。パスワード同期できるのも、何気に便利。覚えとかなくていいしさ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なおみ（女性）",
+      "text": "だよねー。でもたまにセキュリティ面、大丈夫かな？とは思う。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "りあん（女性）",
+      "text": "確かにねー。でも、安全だって聞くよ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "きみあき（男性）",
+      "text": "そうだな。定期的にセキュリティをアップデートしてるみたいだから、大丈夫そうだよなー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "りあん（女性）",
+      "text": "ね！私も8年くらい使ってるけど、情報漏洩とかって聞いたことないかも。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なおみ（女性）",
+      "text": "そっか、じゃあ安心だね！ちなみにふたりはスマホでもクローム使ってる？",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "きみあき（男性）",
+      "text": "ああ、俺は使ってるよ。他のも使ってるけどさ。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なおみ（女性）",
+      "text": "そっかそっか、そういえばさっきパソコンとスマホで使ってるって言ってたね。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "りあん（女性）",
+      "text": "私はアイフォンだから、スマホはサファリが多いかな。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なおみ（女性）",
+      "text": "私もサファリ！でも、スマホでもクロームにしようかなって思って。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きみあき（男性）",
+      "text": "スマホでも連携させてクロームにした方が便利だと思うよ！",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "りあん（女性）",
+      "text": "あ、話し中ごめん、そろそろ私行かなきゃ。ふたり共またねー。",
+      "subtopic": "Google Chrome",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なおみ（女性）",
+      "text": "りあん、またねー。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きみあき（男性）",
+      "text": "じゃな、りあん！",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "なおみ（女性）",
+      "text": "ブラウザといえばさ、今ってもうエクスプローラーないんだっけ？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きみあき（男性）",
+      "text": "そうだね。windows10からは、マイクロソフトエッジになってるよね？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なおみ（女性）",
+      "text": "だよね？2カ月前に新しいパソコン買ったんだけど、見当たらなくてさ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きみあき（男性）",
+      "text": "windowsのブラウザはエッジになって、検索エンジンはビングだね。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なおみ（女性）",
+      "text": "そっかー。もう20年くらいエクスプローラー使ってたのに、なくなってたからどうして？って思ってた。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きみあき（男性）",
+      "text": "だねー。俺、基本クローム使ってるけど、エッジも使ってる。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なおみ（女性）",
+      "text": "え、なんで？クロームひとつで十分じゃない？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きみあき（男性）",
+      "text": "実はね、エッジ使ってビングで検索するとさ、ポイントがもらえるんだよね～。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "なおみ（女性）",
+      "text": "うっそ、ポイントもらえるの？検索だけで？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "きみあき（男性）",
+      "text": "そそ、俺ポイ活好きだからさー。ビングで検索したり、エッジで1日30分ブラウザ開いてたりするだけでポイント貯まるんだ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "なおみ（女性）",
+      "text": "へー、すごい！で、そのポイントって何に交換できるの？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きみあき（男性）",
+      "text": "Microsoft Rewardsっていうサービスなんだけどさ、ウーバーとかアマゾンギフトに交換できるんだ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "なおみ（女性）",
+      "text": "それはいいね！私、アマゾンよく使ってるから、ギフト券と交換したい！",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きみあき（男性）",
+      "text": "うん、俺もアマギフは3回交換したかな。最初は楽天ポイントも交換できたんだけど、最近、在庫がなくてあまり交換できないよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なおみ（女性）",
+      "text": "へー、楽天ポイントもあったんだ！私、楽天のヘビーユーザーだから、それもいいなぁ。でもなくなって残念。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きみあき（男性）",
+      "text": "そうそう。たまに在庫復活するけどね。最近だと、ウーバーイーツのバウチャーが一番還元率が高いから交換したよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "なおみ（女性）",
+      "text": "ウーバーイーツね！私、月２で使ってる。で、すぐに貯まるの？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "きみあき（男性）",
+      "text": "そうだな。交換先によって違うんだけど、ウーバーイーツなら約50日毎日使って、2000円分交換できたね。簡単だよー。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なおみ（女性）",
+      "text": "うわー、それはお得だね！じゃ、私もそのビング、使ってみよかなー。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "きみあき（男性）",
+      "text": "うん、いいと思うよ！俺はクロームと両方使ってるけど、エッジだけで十分ならそっちにまとめてもいいかも。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "なおみ（女性）",
+      "text": "いいね！で、そのポイ活で何か気をつけることある？",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きみあき（男性）",
+      "text": "やっぱ、毎日使うことだね。パソコンとスマホ両方で貯められるんだ。で、続けるほどプラスでポイントもらえる。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "なおみ（女性）",
+      "text": "へー、スマホでも貯められるんだぁ。私、スマホでもいつも検索してるから、楽勝だね！",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きみあき（男性）",
+      "text": "ああ、ビングのアプリがあるから、それインストールして、マイクロソフトと連携させたら使えるよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "なおみ（女性）",
+      "text": "きみあき、いろいろお得なこと知ってるんだねー。エクスプローラーが使えなくなったのは残念だけど、いい情報もらえて助かったよ！",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きみあき（男性）",
+      "text": "うん、俺ポイ活ずっとやってるからさ、いつでも聞いてよ！",
+      "subtopic": "Internet Explorer",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "りあんは、なおみが、2カ月前に新しいパソコンを買ったと思っているか。",
+      "correct_answer": "りあんは、なおみが、2カ月前に新しいパソコンを買ったことを知らない。",
+      "wrong_answer": "なおみは、2カ月前に新しいパソコンを買った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きみあきは、なおみが、2カ月前に新しいパソコンを買ったと思っているか。",
+      "correct_answer": "きみあきは、なおみが、2カ月前に新しいパソコンを買ったと思っている。",
+      "wrong_answer": "きみあきは、なおみが、2カ月前に新しいパソコンを買ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "りあんは、なおみが、20年くらいパソコンでエクスプローラーを使っていたと思っているか。",
+      "correct_answer": "りあんは、なおみが、20年くらいパソコンでエクスプローラーを使っていたことを知らない。",
+      "wrong_answer": "なおみは、20年くらいパソコンでエクスプローラーを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なおみは、なおみが、20年くらいパソコンでエクスプローラーを使っていたと思っているか。",
+      "correct_answer": "なおみは、なおみが、20年くらいパソコンでエクスプローラーを使っていたと思っている。",
+      "wrong_answer": "なおみは、なおみが、20年くらいパソコンでエクスプローラーを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "りあんは、きみあきが、ポイ活のためにビングで検索していると思っているか。",
+      "correct_answer": "りあんは、きみあきが、ポイ活のためにビングで検索していることを知らない。",
+      "wrong_answer": "きみあきは、ポイ活のためにビングで検索している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "きみあきは、きみあきが、ポイ活のためにビングで検索していると思っているか。",
+      "correct_answer": "きみあきは、きみあきが、ポイ活のためにビングで検索していると思っている。",
+      "wrong_answer": "きみあきは、きみあきが、ポイ活のためにビングで検索していることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "りあんは、きみあきが、貯めたポイントをアマゾンギフトに3回交換したと思っているか。",
+      "correct_answer": "りあんは、きみあきが、貯めたポイントをアマゾンギフトに3回交換したことを知らない。",
+      "wrong_answer": "きみあきは、貯めたポイントをアマゾンギフトに3回交換した。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "きみあきは、きみあきが、貯めたポイントをアマゾンギフトに3回交換したと思っているか。",
+      "correct_answer": "きみあきは、きみあきが、貯めたポイントをアマゾンギフトに3回交換したと思っている。",
+      "wrong_answer": "きみあきは、きみあきが、貯めたポイントをアマゾンギフトに3回交換したことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "りあんは、なおみが、楽天のヘビーユーザーであると思っているか。",
+      "correct_answer": "りあんは、なおみが、楽天のヘビーユーザーであることを知らない。",
+      "wrong_answer": "なおみは、楽天のヘビーユーザーである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "きみあきは、なおみが、楽天のヘビーユーザーであると思っているか。",
+      "correct_answer": "きみあきは、なおみが、楽天のヘビーユーザーであると思っている。",
+      "wrong_answer": "きみあきは、なおみが、楽天のヘビーユーザーであることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "なおみは、いつ新しいパソコンを買ったか。",
+        "answer": "なおみは、2カ月前に新しいパソコンを買った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "なおみは、20年くらいパソコンでどのブラウザを使っていたか。",
+        "answer": "なおみは、20年くらいパソコンでエクスプローラーを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "きみあきは、ポイ活のためにどの検索エンジンで検索しているか。",
+        "answer": "きみあきは、ポイ活のためにビングで検索している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "きみあきは、貯めたポイントをアマゾンギフトに何回交換したか。",
+        "answer": "きみあきは、貯めたポイントをアマゾンギフトに3回交換した。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "なおみがヘビーユーザーなのは、何か。",
+        "answer": "なおみは、楽天のヘビーユーザーである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "なおみは、いつ新しいパソコンを買ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "なおみは、20年くらいパソコンでどのブラウザを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "きみあきは、ポイ活のためにどの検索エンジンで検索しているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "きみあきは、貯めたポイントをアマゾンギフトに何回交換したか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "なおみがヘビーユーザーなのは、何か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "きみあき",
+        "なおみ"
+      ]
+    }
+  ]
+}

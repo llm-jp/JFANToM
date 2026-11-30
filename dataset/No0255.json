@@ -1,0 +1,618 @@
+{
+  "id": 255,
+  "pattern": "3->4",
+  "topic": "大学、短大、大学院",
+  "subtopics": [
+    "大学",
+    "大学院"
+  ],
+  "character_count": 4,
+  "characters": [
+    "まあや（女性）",
+    "ゆずる（男性）",
+    "れいら（女性）",
+    "なほこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まあや"
+        ],
+        "exit": []
+      },
+      "members": [
+        "なほこ",
+        "まあや",
+        "ゆずる",
+        "れいら"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "なほこ（女性）",
+      "text": "２人はさ、大学選ぶ時って、どうやって選んだ？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ゆずる（男性）",
+      "text": "俺は、自分の成績でいける範囲で、知ってる大学って感じかな。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "れいら（女性）",
+      "text": "私は推薦だから、高校の先生のお勧めの中から選んだよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ゆずる（男性）",
+      "text": "なほこは？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "なほこ（女性）",
+      "text": "私もゆずると同じで自分の成績とか塾の先生の勧めとかだったかな。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れいら（女性）",
+      "text": "２人ともちゃんと受験してるから偉いよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ゆずる（男性）",
+      "text": "指定校推薦だろ？真面目な高校生活送らないと取れないやつじゃん。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "れいら（女性）",
+      "text": "まっ、真面目は確かに頑張った。生徒会も部活もね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "なほこ（女性）",
+      "text": "生徒会もやってたんだ。まさかの生徒会長？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れいら（女性）",
+      "text": "いやいや、人前に立つの苦手だから、書記。立候補じゃなくて、友達の推薦で。それでも体育館で選挙演説したから、緊張したけどね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ゆずる（男性）",
+      "text": "大学はそういうのないから、楽だよね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れいら（女性）",
+      "text": "うん、授業も発表とかないし。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "なほこ（女性）",
+      "text": "えっ、でもゼミとかになったらあるっしょ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "れいら（女性）",
+      "text": "まっ、体育館で全校生徒相手じゃないなら、なんとかなるよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ゆずる（男性）",
+      "text": "確かに。あれはハズイ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れいら（女性）",
+      "text": "でも、そのおかげで推薦取れたから、プラマイゼロかな。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "なほこ（女性）",
+      "text": "部長は何部？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "れいら（女性）",
+      "text": "バドミントン部。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ゆずる（男性）",
+      "text": "かっこよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れいら（女性）",
+      "text": "いや、うちの高校のバドは甘々だったから、のんびりやってたよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なほこ（女性）",
+      "text": "分かる！うちの卓球部がそうだった。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ゆずる（男性）",
+      "text": "うち、そんなに強くないけど、どの部も熱かったな。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "れいら（女性）",
+      "text": "大学の部活って全然見えてこないよね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "なほこ（女性）",
+      "text": "最初の勧誘は凄かったけどね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ゆずる（男性）",
+      "text": "俺なんて、入学式前から先輩に無理やり映画サークルに入れられたし。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "れいら（女性）",
+      "text": "映画撮ってるの？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ゆずる（男性）",
+      "text": "いや、それは大学公認の方ね。うちは、みんなで鑑賞会やったり、会報でお勧め映画の記事書いたり、ゆる～いやつ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 28,
+      "speaker": "なほこ（女性）",
+      "text": "ちょっと楽しそうじゃん。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ゆずる（男性）",
+      "text": "入る？いつでも歓迎するよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 30,
+      "speaker": "なほこ（女性）",
+      "text": "いや、私はダンスで忙しいからいいや。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 31,
+      "speaker": "れいら（女性）",
+      "text": "そういえば、なほこはダンスで大学の推薦とかなかったの？",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 32,
+      "speaker": "なほこ（女性）",
+      "text": "声かかった所は、行きたい大学じゃなかったし、将来的には海外行きたいから、しっかり英語の勉強したかったんだ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ゆずる（男性）",
+      "text": "ちゃんとしてる～！俺、受験終わったら、もう勉強したいと思わなくなった。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 34,
+      "speaker": "れいら（女性）",
+      "text": "ダメじゃん！",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ゆずる（男性）",
+      "text": "えーでもーだってー。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 36,
+      "speaker": "なほこ（女性）",
+      "text": "まっ、周りがゆるいと流されるよね。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 37,
+      "speaker": "れいら（女性）",
+      "text": "私はなほこみたいに、しっかり勉強する！",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 38,
+      "speaker": "なほこ（女性）",
+      "text": "いや、私も遊んだり、飲みに行ったりが増えたよ。",
+      "subtopic": "大学",
+      "scene": 1
+    },
+    {
+      "utt_id": 39,
+      "speaker": "まあや（女性）",
+      "text": "なほこ！来週の金曜、空いてる？",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "なほこ（女性）",
+      "text": "はい、大丈夫です。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ゆずる（男性）",
+      "text": "お疲れ様です。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "れいら（女性）",
+      "text": "先輩、こんにちは。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "まあや（女性）",
+      "text": "あとそこの２人も空いてたら、ちょっと手伝いに来ない？",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "なほこ（女性）",
+      "text": "何があるんですか？",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "まあや（女性）",
+      "text": "うちの大学院、希望者が年々少なくなってるから、イベントやるんだって。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ゆずる（男性）",
+      "text": "イベントですか？",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "まあや（女性）",
+      "text": "そっ、大学院がどんなところか体験会みたいな？",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "れいら（女性）",
+      "text": "私行きたいです！",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ゆずる（男性）",
+      "text": "あっ、俺はバイトがあるから無理だ…。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "れいら（女性）",
+      "text": "どうせ、興味ないでしょ？私、予定空けときます！",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ゆずる（男性）",
+      "text": "興味はあるけど、ついていける学力が無い。",
+      "subtopic": "大学院",
+      "scene": 2
+    },
+    {
+      "utt_id": 52,
+      "speaker": "まあや（女性）",
+      "text": "学力なんて、やる気があれば何とかなるもんよ。また誘うから、よろしく！",
+      "subtopic": "大学院",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まあやは、れいらが進学する大学を高校の先生のお勧めの中から選んだと思っているか。",
+      "correct_answer": "まあやは、れいらが進学する大学を高校の先生のお勧めの中から選んだことを知らない。",
+      "wrong_answer": "れいらは、進学する大学を高校の先生のお勧めの中から選んだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れいらは、れいらが進学する大学を高校の先生のお勧めの中から選んだと思っているか。",
+      "correct_answer": "れいらは、れいらが進学する大学を高校の先生のお勧めの中から選んだと思っている。",
+      "wrong_answer": "れいらは、れいらが進学する大学を高校の先生のお勧めの中から選んだことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まあやは、れいらが高校の生徒会で書記だったと思っているか。",
+      "correct_answer": "まあやは、れいらが高校の生徒会で書記だったことを知らない。",
+      "wrong_answer": "れいらは、高校の生徒会で書記だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "れいらは、れいらが高校の生徒会で書記だったと思っているか。",
+      "correct_answer": "れいらは、れいらが高校の生徒会で書記だったと思っている。",
+      "wrong_answer": "れいらは、れいらが高校の生徒会で書記だったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "まあやは、れいらが高校でバドミントン部に所属していたと思っているか。",
+      "correct_answer": "まあやは、れいらが高校でバドミントン部に所属していたことを知らない。",
+      "wrong_answer": "れいらは、高校でバドミントン部に所属していた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "ゆずるは、れいらが高校でバドミントン部に所属していたと思っているか。",
+      "correct_answer": "ゆずるは、れいらが高校でバドミントン部に所属していたと思っている。",
+      "wrong_answer": "ゆずるは、れいらが高校でバドミントン部に所属していたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "まあやは、ゆずるが大学で入学式前から映画サークルに入ったと思っているか。",
+      "correct_answer": "まあやは、ゆずるが大学で入学式前から映画サークルに入ったことを知らない。",
+      "wrong_answer": "ゆずるは、大学で入学式前から映画サークルに入った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "れいらは、ゆずるが大学で入学式前から映画サークルに入ったと思っているか。",
+      "correct_answer": "れいらは、ゆずるが大学で入学式前から映画サークルに入ったと思っている。",
+      "wrong_answer": "れいらは、ゆずるが大学で入学式前から映画サークルに入ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "まあやは、なほこがダンスで忙しいため映画サークルの誘いを断ったと思っているか。",
+      "correct_answer": "まあやは、なほこがダンスで忙しいため映画サークルの誘いを断ったことを知らない。",
+      "wrong_answer": "なほこは、ダンスで忙しいため映画サークルの誘いを断った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "なほこは、なほこがダンスで忙しいため映画サークルの誘いを断ったと思っているか。",
+      "correct_answer": "なほこは、なほこがダンスで忙しいため映画サークルの誘いを断ったと思っている。",
+      "wrong_answer": "なほこは、なほこがダンスで忙しいため映画サークルの誘いを断ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "れいらは、進学する大学を誰のお勧めの中から選んだか。",
+        "answer": "れいらは、進学する大学を高校の先生のお勧めの中から選んだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "れいらは、高校の生徒会で何の役だったか。",
+        "answer": "れいらは、高校の生徒会で書記だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れいらは、高校で何部に所属していたか。",
+        "answer": "れいらは、高校でバドミントン部に所属していた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ゆずるは、大学でいつから映画サークルに入ったのか。",
+        "answer": "ゆずるは、大学で入学式前から映画サークルに入った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "なほこは、何で忙しいため映画サークルの誘いを断ったのか。",
+        "answer": "なほこは、ダンスで忙しいため映画サークルの誘いを断った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "れいらは、進学する大学を誰のお勧めの中から選んだか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "れいらは、高校の生徒会で何の役だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れいらは、高校で何部に所属していたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ゆずるは、大学でいつから映画サークルに入ったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "なほこは、何で忙しいため映画サークルの誘いを断ったのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "なほこ",
+        "ゆずる",
+        "れいら"
+      ]
+    }
+  ]
+}

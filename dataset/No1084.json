@@ -1,0 +1,606 @@
+{
+  "id": 1084,
+  "pattern": "3->2",
+  "topic": "音楽",
+  "subtopics": [
+    "DTM",
+    "K-POP、アジア",
+    "カラオケ",
+    "ギター、ベース",
+    "クラシック",
+    "ジャズ",
+    "ドラム、打楽器",
+    "バンド",
+    "ピアノ、キーボード",
+    "ライブ、コンサート",
+    "作詞、作曲",
+    "合唱、声楽",
+    "吹奏楽",
+    "楽器全般",
+    "洋楽",
+    "管弦楽、オーケストラ",
+    "邦楽"
+  ],
+  "character_count": 3,
+  "characters": [
+    "くにお（男性）",
+    "おとは（女性）",
+    "やすてる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "おとは",
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "おとは"
+        ]
+      },
+      "members": [
+        "くにお",
+        "やすてる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "くにお（男性）",
+      "text": "この前行ったカラオケ楽しかったな！",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "おとは（女性）",
+      "text": "楽しかったねー！また行こうね。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "やすてる（男性）",
+      "text": "今度はオールでカラオケしない？",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "くにお（男性）",
+      "text": "お！良いねぇ。歌いまくるぞ。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "おとは（女性）",
+      "text": "じゃぁ、来週の週末、駅前集合ってことで。時間は、あとで伝えるよ。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "やすてる（男性）",
+      "text": "オッケー！了解！",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "くにお（男性）",
+      "text": "俺、歌ってみたい曲があるんだよね。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "やすてる（男性）",
+      "text": "何て曲？",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "くにお（男性）",
+      "text": "Official髭男dismのPretender。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "おとは（女性）",
+      "text": "良いじゃん！歌ってよ！どうして今まで歌わなかったの？",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "くにお（男性）",
+      "text": "いや、あんな高音、上手く出せる自信ないし。でも、歌ってみたいとは思ってた。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "やすてる（男性）",
+      "text": "確かに。あれ、高いよな。でも、歌えたらかっこいいよな。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "くにお（男性）",
+      "text": "だからさ、声出なかったとしても、あたたかく見守ってくれよ。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "おとは（女性）",
+      "text": "うん。笑い堪えて見守るから大丈夫。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "くにお（男性）",
+      "text": "笑い堪えるのかよ！",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "やすてる（男性）",
+      "text": "ははは！まぁ、練習あるのみだな！",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "くにお（男性）",
+      "text": "おとはは歌ってみたい歌とかないの？",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "おとは（女性）",
+      "text": "アイナ・ジ・エンドの革命道中は歌えたら良いなと思ってる。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "やすてる（男性）",
+      "text": "あー、アニメの主題歌だっけ。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "おとは（女性）",
+      "text": "そう。ダンダダンの主題歌。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くにお（男性）",
+      "text": "あれも難しそうだな。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "おとは（女性）",
+      "text": "うん。歌うことはできるかもしれないけどさ、アイナ・ジ・エンドの声を再現するのは無理があるよね。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "くにお（男性）",
+      "text": "かなり癖のある声だもんな。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 24,
+      "speaker": "やすてる（男性）",
+      "text": "まぁモノマネじゃなくても良いんじゃない？自分の歌声で。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 25,
+      "speaker": "おとは（女性）",
+      "text": "うーん。でもそれじゃ、意味ないんだよね。あ！店に忘れ物してきた！ごめん！先行ってて。",
+      "subtopic": "カラオケ",
+      "scene": 1
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くにお（男性）",
+      "text": "了解。ゆっくりめに先行ってるわー。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "やすてる（男性）",
+      "text": "何忘れたんだろうな。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "くにお（男性）",
+      "text": "スマホとかじゃヤバいよな。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "やすてる（男性）",
+      "text": "そういえば、スマホで思い出したけど、俺、この前スマホでやらかしたんだよね。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くにお（男性）",
+      "text": "え？何があったの？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "やすてる（男性）",
+      "text": "俺、電車乗ってる時って、いつも音楽聴いてるんだけどさ、どうやらブルートゥースイヤホンの設定が外れてたみたいで。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くにお（男性）",
+      "text": "うわ。もしかして、そのまま音流れちゃったとか？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "やすてる（男性）",
+      "text": "まさにそれ。しかも、その前に家で動画観た後だったから、音も高めの音量になってて。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くにお（男性）",
+      "text": "まじで？ちなみに何が流れたの？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "やすてる（男性）",
+      "text": "岡崎体育の失恋ソング。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "くにお（男性）",
+      "text": "ははは！まじで？それ、やばくない！？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "やすてる（男性）",
+      "text": "電車の中が笑いに包まれた。せめて違う曲だったら良かったのに。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "くにお（男性）",
+      "text": "いや、どの曲でも恥ずかしいとは思うけどね。でもそれは最悪だね。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "やすてる（男性）",
+      "text": "めっちゃ恥ずかしかったわー。ところで、くにおは最近、どんな曲聴いてるの？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにお（男性）",
+      "text": "最近はVaundyを聴いてるよ。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "やすてる（男性）",
+      "text": "あー、怪獣の花唄とか！",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くにお（男性）",
+      "text": "そうそう。でも、この前ライブに行ったのは、Mr.Children。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "やすてる（男性）",
+      "text": "Mr.Children好きなんだ？",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くにお（男性）",
+      "text": "いや、うち、5人兄弟なんだけど、一番上の兄ちゃんがMr.Children好きで、無理矢理連れてかれた。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "やすてる（男性）",
+      "text": "ははは！無理矢理って。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "くにお（男性）",
+      "text": "休日、寝てたかったのにさー。まぁライブは普通に良かったんだけどね。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "やすてる（男性）",
+      "text": "Mr.Childrenってファンの幅広いもんなー。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "くにお（男性）",
+      "text": "うん。兄ちゃんとは12歳も歳離れてるけど、周りも年齢層色々だった。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "やすてる（男性）",
+      "text": "12歳も離れてるんだ？一回りか。",
+      "subtopic": "邦楽",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "くにお（男性）",
+      "text": "うん。父親みたいに叱られる時もあるけど、優しい兄ちゃんだよ。",
+      "subtopic": "邦楽",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "おとはは、やすてるがこの前、電車で流してしまった曲が岡崎体育の失恋ソングだと思っているか。",
+      "correct_answer": "おとはは、やすてるがこの前、電車で流してしまった曲が岡崎体育の失恋ソングだということを知らない。",
+      "wrong_answer": "やすてるがこの前、電車で流してしまった曲は、岡崎体育の失恋ソングだ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "くにおは、やすてるがこの前、電車で流してしまった曲が岡崎体育の失恋ソングだと思っているか。",
+      "correct_answer": "くにおは、やすてるがこの前、電車で流してしまった曲が岡崎体育の失恋ソングだというと思っている。",
+      "wrong_answer": "くにおは、やすてるがこの前、電車で流してしまった曲が岡崎体育の失恋ソングだということを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "おとはは、くにおが最近Vaundyの曲を聴いていると思っているか。",
+      "correct_answer": "おとはは、くにおが最近Vaundyの曲を聴いていることを知らない。",
+      "wrong_answer": "くにおは最近、Vaundyの曲を聴いている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "くにおは、くにおが最近Vaundyの曲を聴いていると思っているか。",
+      "correct_answer": "くにおは、くにおが最近Vaundyの曲を聴いていると思っている。",
+      "wrong_answer": "くにおは、くにおが最近Vaundyの曲を聴いていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "おとはは、やすてるがVaundyの怪獣の花唄という曲を知っていると思っているか。",
+      "correct_answer": "おとはは、やすてるがVaundyの怪獣の花唄という曲を知っていることを知らない。",
+      "wrong_answer": "やすてるは、Vaundyの怪獣の花唄という曲を知っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "くにおは、やすてるがVaundyの怪獣の花唄という曲を知っていると思っているか。",
+      "correct_answer": "くにおは、やすてるがVaundyの怪獣の花唄という曲を知っていると思っている。",
+      "wrong_answer": "くにおは、やすてるがVaundyの怪獣の花唄という曲を知っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "おとはは、くにおがこの前、Mr.Childrenのライブに無理矢理連れていかれたと思っているか。",
+      "correct_answer": "おとはは、くにおがこの前、Mr.Childrenのライブに無理矢理連れていかれたことを知らない。",
+      "wrong_answer": "くにおはこの前、Mr.Childrenのライブに無理矢理連れていかれた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "やすてるは、くにおがこの前、Mr.Childrenのライブに無理矢理連れていかれたと思っているか。",
+      "correct_answer": "やすてるは、くにおがこの前、Mr.Childrenのライブに無理矢理連れていかれたと思っている。",
+      "wrong_answer": "やすてるは、くにおがこの前、Mr.Childrenのライブに無理矢理連れていかれたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "おとはは、くにおが一番上の兄と歳が12歳離れていると思っているか。",
+      "correct_answer": "おとはは、くにおが一番上の兄と歳が12歳離れていることを知らない。",
+      "wrong_answer": "くにおは、一番上の兄と歳が12歳離れている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "くにおは、くにおが一番上の兄と歳が12歳離れていると思っているか。",
+      "correct_answer": "くにおは、くにおが一番上の兄と歳が12歳離れていると思っている。",
+      "wrong_answer": "くにおは、くにおが一番上の兄と歳が12歳離れていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "やすてるがこの前、電車で流してしまった曲は、どのアーティストの失恋ソングか。",
+        "answer": "やすてるがこの前、電車で流してしまった曲は、岡崎体育の失恋ソングだ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "くにおが最近聴いている曲は、どのアーティストの曲か。",
+        "answer": "くにおは最近、Vaundyの曲を聴いている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "やすてるは、何というアーティストの怪獣の花唄という曲を知っているのか。",
+        "answer": "やすてるは、Vaundyの怪獣の花唄という曲を知っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "くにおはこの前、誰のライブに無理矢理連れていかれたのか。",
+        "answer": "くにおはこの前、Mr.Childrenのライブに無理矢理連れていかれた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "くにおは、何番目の兄と歳が12歳離れているのか。",
+        "answer": "くにおは、一番上の兄と歳が12歳離れている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "やすてるがこの前、電車で流してしまった曲は、どのアーティストの失恋ソングか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "くにおが最近聴いている曲は、どのアーティストの曲か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "やすてるは、何というアーティストの怪獣の花唄という曲を知っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "くにおはこの前、誰のライブに無理矢理連れていかれたのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "くにおは、何番目の兄と歳が12歳離れているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにお",
+        "やすてる"
+      ]
+    }
+  ]
+}

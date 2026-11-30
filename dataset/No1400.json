@@ -1,0 +1,666 @@
+{
+  "id": 1400,
+  "pattern": "2->3->5",
+  "topic": "園芸、ガーデニング",
+  "subtopics": [
+    "バラ",
+    "家庭菜園",
+    "観葉植物"
+  ],
+  "character_count": 5,
+  "characters": [
+    "しおん（男性）",
+    "れんじ（男性）",
+    "こころ（女性）",
+    "よしやす（男性）",
+    "ゆうへい（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "こころ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "ゆうへい",
+          "れんじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こころ",
+        "しおん",
+        "ゆうへい",
+        "よしやす",
+        "れんじ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しおん（男性）",
+      "text": "俺さ、最近バラ育ててるんだ。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "よしやす（男性）",
+      "text": "お、いいね。庭で育ててるの？",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "しおん（男性）",
+      "text": "うん、小さい花壇だけどね。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "よしやす（男性）",
+      "text": "へぇ、何色のバラ？",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "しおん（男性）",
+      "text": "真っ赤なバラ。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "よしやす（男性）",
+      "text": "バラって手入れ難しそう。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "しおん（男性）",
+      "text": "俺も最初そう思ってたけど、なんとかなったわ。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "よしやす（男性）",
+      "text": "虫とか付きやすいんじゃないの？",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "しおん（男性）",
+      "text": "うん、アブラムシが来るね。でも咲くと嬉しいよ。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "よしやす（男性）",
+      "text": "それわかる気がする。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "しおん（男性）",
+      "text": "朝仕事行く前に、見ると元気出るし。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "よしやす（男性）",
+      "text": "バラと言えば、この前の母の日、母親にバラを買わされた。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "しおん（男性）",
+      "text": "え、カーネーションじゃなくて？",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "よしやす（男性）",
+      "text": "そうだよ、バラがほしいとか言い出して。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しおん（男性）",
+      "text": "何色のバラを買ったの？",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "よしやす（男性）",
+      "text": "ピンク色のバラ。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しおん（男性）",
+      "text": "買ったら結構高いよね。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "よしやす（男性）",
+      "text": "そうなんだよね。",
+      "subtopic": "バラ",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "こころ（女性）",
+      "text": "遅れてごめん、何の話？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "しおん（男性）",
+      "text": "バラの話してた。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "よしやす（男性）",
+      "text": "こころは、なんか植物育ててる？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "こころ（女性）",
+      "text": "花は育ててないけど、ベランダで野菜作ってる。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "しおん（男性）",
+      "text": "ほんと？何の野菜？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "こころ（女性）",
+      "text": "ミニトマトとバジル。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "よしやす（男性）",
+      "text": "家庭菜園じゃん。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "こころ（女性）",
+      "text": "そう、小さいプランターだけどね。採りたてはおいしいよ。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "しおん（男性）",
+      "text": "自分で育てた野菜いいな。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "よしやす（男性）",
+      "text": "育てるの難しくないの？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "こころ（女性）",
+      "text": "ミニトマトは、結構簡単だよ。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "よしやす（男性）",
+      "text": "バジルは、どうなの？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "こころ（女性）",
+      "text": "バジルは、一回枯らしたことあるんだけど、再チャレンジで今は元気。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しおん（男性）",
+      "text": "枯れた原因はわかったの？",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "こころ（女性）",
+      "text": "たぶん、水はけが悪かったみたい。今は土の種類変えて育ててる。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "よしやす（男性）",
+      "text": "へーそうなんだ。ハーブ系は俺も育てたいな。最近、料理を始めたからさ。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しおん（男性）",
+      "text": "お、料理男子いいじゃん。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "こころ（女性）",
+      "text": "ほんとに自分で育てたら、料理も楽しいよ。",
+      "subtopic": "家庭菜園",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ゆうへい（男性）",
+      "text": "お待たせ、れんじも一緒だよ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "れんじ（男性）",
+      "text": "遅れた、ごめん。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "しおん（男性）",
+      "text": "今さ、家庭菜園の話してたんだよね。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "こころ（女性）",
+      "text": "ゆうへいは何か育ててる？",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ゆうへい（男性）",
+      "text": "俺は部屋に観葉植物置いてる。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "よしやす（男性）",
+      "text": "どんなやつ？",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ゆうへい（男性）",
+      "text": "モンステラ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "れんじ（男性）",
+      "text": "あれ葉っぱ大きいやつ？",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ゆうへい（男性）",
+      "text": "そうそう、それ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "こころ（女性）",
+      "text": "めっちゃ、オシャレなやつじゃん。水やり頻繁？",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ゆうへい（男性）",
+      "text": "週一くらいだよ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "よしやす（男性）",
+      "text": "それなら楽だな。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "れんじ（男性）",
+      "text": "俺ん家はサボテンあるよ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "こころ（女性）",
+      "text": "サボテンもかわいいよね。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "しおん（男性）",
+      "text": "部屋に緑あったら落ち着くだろうな。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "ゆうへい（男性）",
+      "text": "空気がきれいになる気がする。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "よしやす（男性）",
+      "text": "俺も何か置こうかな。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "こころ（女性）",
+      "text": "小さい鉢から始めるといいよ。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "れんじ（男性）",
+      "text": "園芸仲間増えそうだな。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "しおん（男性）",
+      "text": "みんなで育てるの楽しそう。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ゆうへい（男性）",
+      "text": "また成長見せ合おう。",
+      "subtopic": "観葉植物",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ゆうへいは、しおんが小さな花壇でバラを育てていると思っているか。",
+      "correct_answer": "ゆうへいは、しおんが小さな花壇でバラを育てていることを知らない。",
+      "wrong_answer": "しおんは小さな花壇でバラを育てている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "れんじは、しおんが小さな花壇でバラを育てていると思っているか。",
+      "correct_answer": "れんじは、しおんが小さな花壇でバラを育てていることを知らない。",
+      "wrong_answer": "れんじは、しおんが小さな花壇でバラを育てていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ゆうへいは、よしやすが母の日に、ピンク色のバラを母親に買わされたと思っているか。",
+      "correct_answer": "ゆうへいは、よしやすが母の日に、ピンク色のバラを母親に買わされたことを知らない。",
+      "wrong_answer": "よしやすは母の日に、ピンク色のバラを母親に買わされた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "しおんは、よしやすが母の日に、ピンク色のバラを母親に買わされたと思っているか。",
+      "correct_answer": "しおんは、よしやすが母の日に、ピンク色のバラを母親に買わされたと思っている。",
+      "wrong_answer": "しおんは、よしやすが母の日に、ピンク色のバラを母親に買わされたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ゆうへいは、こころがミニトマトとバジルをベランダで育てていると思っているか。",
+      "correct_answer": "ゆうへいは、こころがミニトマトとバジルをベランダで育てていることを知らない。",
+      "wrong_answer": "こころはミニトマトとバジルをベランダで育てている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "れんじは、こころがミニトマトとバジルをベランダで育てていると思っているか。",
+      "correct_answer": "れんじは、こころがミニトマトとバジルをベランダで育てていることを知らない。",
+      "wrong_answer": "れんじは、こころがミニトマトとバジルをベランダで育てていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ゆうへいは、こころがバジルを一回枯らしたことがあると思っているか。",
+      "correct_answer": "ゆうへいは、こころがバジルを一回枯らしたことがあることを知らない。",
+      "wrong_answer": "こころはバジルを一回枯らしたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しおんは、こころがバジルを一回枯らしたことがあると思っているか。",
+      "correct_answer": "しおんは、こころがバジルを一回枯らしたことがあると思っている。",
+      "wrong_answer": "しおんは、こころがバジルを一回枯らしたことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ゆうへいは、よしやすが料理を始めたのでハーブ系を育てたいと考えていると思っているか。",
+      "correct_answer": "ゆうへいは、よしやすが料理を始めたのでハーブ系を育てたいことを知らない。",
+      "wrong_answer": "よしやすは料理を始めたので、ハーブ系を育てたい。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "よしやすは、よしやすが料理を始めたのでハーブ系を育てたいと考えていると思っているか。",
+      "correct_answer": "よしやすは、よしやすが料理を始めたのでハーブ系を育てたいと思っている。",
+      "wrong_answer": "よしやすは、よしやすが料理を始めたのでハーブ系を育てたいことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "しおんは小さなどこでバラを育てているか。",
+        "answer": "しおんは小さな花壇でバラを育てている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "よしやすは母の日に、何色のバラを母親に買わされたか。",
+        "answer": "よしやすは母の日に、ピンク色のバラを母親に買わされた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "こころはミニトマトと何をベランダで育てているか。",
+        "answer": "こころはミニトマトとバジルをベランダで育てている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "こころはバジルを一回どうしたことがあるか。",
+        "answer": "こころはバジルを一回枯らしたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "よしやすは何を始めたので、ハーブ系を育てたいか。",
+        "answer": "よしやすは料理を始めたので、ハーブ系を育てたい。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "しおんは小さなどこでバラを育てているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "よしやすは母の日に、何色のバラを母親に買わされたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "こころはミニトマトと何をベランダで育てているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "こころはバジルを一回どうしたことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "よしやすは何を始めたので、ハーブ系を育てたいか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こころ",
+        "しおん",
+        "よしやす"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "id": 82,
+  "pattern": "3->4->2",
+  "topic": "Office系ソフトウェア",
+  "subtopics": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+  ],
+  "character_count": 4,
+  "characters": [
+    "じゅら（女性）",
+    "くにひこ（男性）",
+    "けいし（男性）",
+    "あきお（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あきお",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "くにひこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あきお",
+        "くにひこ",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "あきお",
+          "じゅら"
+        ]
+      },
+      "members": [
+        "くにひこ",
+        "けいし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "じゅら（女性）",
+      "text": "あきお、けいし、どうしよう！",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "あきお（男性）",
+      "text": "うん、どうかした？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "じゅら（女性）",
+      "text": "Excelが固まった。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "けいし（男性）",
+      "text": "あーやばいやつだ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "じゅら（女性）",
+      "text": "今日1日かけて作ったデータが！",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "あきお（男性）",
+      "text": "え、保存は？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "じゅら（女性）",
+      "text": "してたらこんなに焦ってないって。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "けいし（男性）",
+      "text": "自動保存の設定してなかったの？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "じゅら（女性）",
+      "text": "くーっ、そこを突かれると！",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あきお（男性）",
+      "text": "落ち着け落ち着け。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "じゅら（女性）",
+      "text": "だって自動保存設定すると、めちゃ重くなるんだもん。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "けいし（男性）",
+      "text": "確かにねー。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "あきお（男性）",
+      "text": "で、今日作ってたデータって？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "じゅら（女性）",
+      "text": "先輩から先週頼まれた、実験用のやつ。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "けいし（男性）",
+      "text": "うわっ。先輩って研究室のあの人？",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "じゅら（女性）",
+      "text": "そうそうそうそう。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "あきお（男性）",
+      "text": "それはまずいな。あの人怒ると怖いって超有名じゃん。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "けいし（男性）",
+      "text": "だよな。",
+      "subtopic": "Excel",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "くにひこ（男性）",
+      "text": "おっと、良いところにいた！",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "じゅら（女性）",
+      "text": "あ、くにひこ！",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "くにひこ（男性）",
+      "text": "みんな明日のゼミの発表資料ってパワポで作った？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "けいし（男性）",
+      "text": "うん。確か教授が指定してなかったっけ？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "あきお（男性）",
+      "text": "そうそう。俺、パワポよりキャンバのほうが慣れてるんだけど。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "じゅら（女性）",
+      "text": "わかるー、私もだ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "けいし（男性）",
+      "text": "だったらキャンバで作ってパワポに変換すれば？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "くにひこ（男性）",
+      "text": "え？変換できるの？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "けいし（男性）",
+      "text": "いや普通にできるはず。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "あきお（男性）",
+      "text": "知らなかった！どうやるの？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "けいし（男性）",
+      "text": "どう？どうって、ダウンロードのとこで形式変えられた気がする。たぶんだけど。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "くにひこ（男性）",
+      "text": "超天才！",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "あきお（男性）",
+      "text": "先に聞いときゃ良かったよ、俺昨日もう作っちゃった。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "くにひこ（男性）",
+      "text": "俺は助かる！実は、パソコンにパワポ入ってなくて困ってたんだ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "じゅら（女性）",
+      "text": "待って待って。くにひこ、パワポってオンラインでも使えるよ？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "くにひこ（男性）",
+      "text": "嘘！？",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "じゅら（女性）",
+      "text": "ほんとほんと。キャンバと同じでブラウザでできるよ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "あきお（男性）",
+      "text": "あっやば！例の先輩来たぞ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "じゅら（女性）",
+      "text": "うわ、まずい、隠れなきゃ！あきお、そこの荷物持って一緒に来て！",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "あきお（男性）",
+      "text": "おう。じゃ、けいし、くにひこ、また明日な。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "けいし（男性）",
+      "text": "はいよ。",
+      "subtopic": "PowerPoint",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "くにひこ（男性）",
+      "text": "ね、あの二人、なんで逃げてんの？",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "けいし（男性）",
+      "text": "あー、なんか色々あるらしいよ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "くにひこ（男性）",
+      "text": "ふーん。あっ、二人に渡すものがあったのに忘れちゃった。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "けいし（男性）",
+      "text": "何？",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "くにひこ（男性）",
+      "text": "来週のサークルイベントの案内。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "けいし（男性）",
+      "text": "へー、見せて見せて。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "くにひこ（男性）",
+      "text": "良いよ、これ。昨日ワードで書いたんだ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "けいし（男性）",
+      "text": "ワードかー。ワードってさ、こういっちゃなんだけど、ちょっと使い勝手に癖があるよな。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "くにひこ（男性）",
+      "text": "あ、それわかるかも。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "けいし（男性）",
+      "text": "でも便利だなーって思うのもある。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "くにひこ（男性）",
+      "text": "例えば？",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "けいし（男性）",
+      "text": "タブの設定。あの設定するところの、あれ、何ていうんだっけ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "くにひこ（男性）",
+      "text": "ルーラーかな、上のメモリみたいなとこ。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "けいし（男性）",
+      "text": "そうそうそうそう。あれの存在意義がようやく分かったというか。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "くにひこ（男性）",
+      "text": "確かに。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "けいし（男性）",
+      "text": "ここだけの話、あそこで設定できるの知ったの、実は1ヶ月前。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "くにひこ（男性）",
+      "text": "おっと、結構最近だね。",
+      "subtopic": "Word",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "けいし（男性）",
+      "text": "ねー。俺普段、文章書くときもスプシ使ってるからさ、ワードは疎くって。",
+      "subtopic": "Word",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "くにひこは、じゅらが1日かけて作ったExcelのデータが固まったと思っているか。",
+      "correct_answer": "くにひこは、じゅらが1日かけて作ったExcelのデータが固まったことを知らない。",
+      "wrong_answer": "じゅらが1日かけて作ったExcelのデータが固まった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいしは、じゅらが1日かけて作ったExcelのデータが固まったと思っているか。",
+      "correct_answer": "けいしは、じゅらが1日かけて作ったExcelのデータが固まったと思っている。",
+      "wrong_answer": "けいしは、じゅらが1日かけて作ったExcelのデータが固まったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "くにひこは、あきおが研究室の先輩が怒ると怖いと聞いたことがあると思っているか。",
+      "correct_answer": "くにひこは、あきおが研究室の先輩が怒ると怖いと聞いたことがあることを知らない。",
+      "wrong_answer": "あきおは、研究室の先輩が怒ると怖いと聞いたことがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "じゅらは、あきおが研究室の先輩が怒ると怖いと聞いたことがあると思っているか。",
+      "correct_answer": "じゅらは、あきおが研究室の先輩が怒ると怖いと聞いたことがあると思っている。",
+      "wrong_answer": "じゅらは、あきおが研究室の先輩が怒ると怖いと聞いたことがあることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "じゅらは、くにひこがあきおとじゅらに渡すものがあったと思っているか。",
+      "correct_answer": "じゅらは、くにひこがあきおとじゅらに渡すものがあったことを知らない。",
+      "wrong_answer": "くにひこは、あきおとじゅらに渡すものがあった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "けいしは、くにひこがあきおとけいしに渡すものがあったと思っているか。",
+      "correct_answer": "けいしは、くにひこがあきおとけいしに渡すものがあったと思っている。",
+      "wrong_answer": "けいしは、くにひこがあきおとけいしに渡すものがあったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "あきおは、くにひこが来週サークルのイベントがあると思っているか。",
+      "correct_answer": "あきおは、くにひこが来週サークルのイベントがあることを知らない。",
+      "wrong_answer": "くにひこは来週サークルのイベントがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "じゅらは、くにひこが来週サークルのイベントがあると思っているか。",
+      "correct_answer": "じゅらは、くにひこが来週サークルのイベントがあることを知らない。",
+      "wrong_answer": "じゅらは、くにひこが来週サークルのイベントがあると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "じゅらは、けいしがワードでルーラーの設定ができることを1ヶ月前に知ったと思っているか。",
+      "correct_answer": "じゅらは、けいしがワードでルーラーの設定ができることを1ヶ月前に知ったことを知らない。",
+      "wrong_answer": "けいしは、ワードでルーラーの設定ができることを1ヶ月前に知った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "くにひこは、けいしがワードでルーラーの設定ができることを1ヶ月前に知ったと思っているか。",
+      "correct_answer": "くにひこは、けいしがワードでルーラーの設定ができることを1ヶ月前に知ったと思っている。",
+      "wrong_answer": "くにひこは、けいしがワードでルーラーの設定ができることを1ヶ月前に知ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "じゅらが1日かけて作った何のデータが固まったか。",
+        "answer": "じゅらが1日かけて作ったExcelのデータが固まった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あきおは、研究室の誰が怒ると怖いと聞いたことがあるか。",
+        "answer": "あきおは、研究室の先輩が怒ると怖いと聞いたことがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "くにひこは、あきおと誰に渡すものがあったか。",
+        "answer": "くにひこは、あきおとじゅらに渡すものがあった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "くにひこはいつサークルのイベントがあるか。",
+        "answer": "くにひこは来週サークルのイベントがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "けいしは、ワードで何の設定ができることを1ヶ月前に知ったか。",
+        "answer": "けいしは、ワードでルーラーの設定ができることを1ヶ月前に知った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "じゅらが1日かけて作った何のデータが固まったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あきおは、研究室の誰が怒ると怖いと聞いたことがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あきお",
+        "けいし",
+        "じゅら"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "くにひこは、あきおと誰に渡すものがあったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "くにひこはいつサークルのイベントがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "けいしは、ワードで何の設定ができることを1ヶ月前に知ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "くにひこ",
+        "けいし"
+      ]
+    }
+  ]
+}

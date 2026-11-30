@@ -1,0 +1,598 @@
+{
+  "id": 489,
+  "pattern": "3->2",
+  "topic": "演劇、ミュージカル",
+  "subtopics": [
+    "劇団四季",
+    "宝塚"
+  ],
+  "character_count": 3,
+  "characters": [
+    "しずこ（女性）",
+    "ひなつ（女性）",
+    "のりこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "しずこ",
+        "のりこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [],
+        "exit": [
+          "のりこ"
+        ]
+      },
+      "members": [
+        "しずこ",
+        "ひなつ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "しずこ（女性）",
+      "text": "のりことひなつって、お芝居見たりする？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "のりこ（女性）",
+      "text": "私はあんまりかなー。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひなつ（女性）",
+      "text": "私、結構好き！しずこは？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "しずこ（女性）",
+      "text": "実は私、高校演劇やってた人。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "のりこ（女性）",
+      "text": "まじで？演技してた人？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "しずこ（女性）",
+      "text": "そうそう。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひなつ（女性）",
+      "text": "かっこいい！演劇部だったってこと？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "しずこ（女性）",
+      "text": "うんとね、部活は合唱部だった。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "のりこ（女性）",
+      "text": "なのに演劇？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "しずこ（女性）",
+      "text": "あーのね、文化祭で劇団四季のミュージカルをコピーしてやってたんだ。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひなつ（女性）",
+      "text": "本格的！",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "しずこ（女性）",
+      "text": "コピーって言っていいレベルかは微妙だけどねー。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "のりこ（女性）",
+      "text": "それでも十分すごいよ。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "ひなつ（女性）",
+      "text": "ちなみにどんな演目？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "しずこ（女性）",
+      "text": "んとねー、コーラスラインって知ってる？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "のりこ（女性）",
+      "text": "知ってるかも。ラインダンスみたいなやつするよね？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "しずこ（女性）",
+      "text": "するー。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ひなつ（女性）",
+      "text": "ちなみに何年生のときにやったの？",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "しずこ（女性）",
+      "text": "高2。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "のりこ（女性）",
+      "text": "うわー。もっと聞きたかったのに、バイト行く時間になっちゃった。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "ひなつ（女性）",
+      "text": "お、頑張ってねー。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 22,
+      "speaker": "のりこ（女性）",
+      "text": "じゃまたねー。",
+      "subtopic": "劇団四季",
+      "scene": 1
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ひなつ（女性）",
+      "text": "いやーそれにしても、コーラスラインはすごいわー。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "しずこ（女性）",
+      "text": "でもまー歌メインだよ？てかさ、ひなつはどんなの観るの？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひなつ（女性）",
+      "text": "実はねー、宝塚。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "しずこ（女性）",
+      "text": "あー、間違いないやつだね。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ひなつ（女性）",
+      "text": "わかる？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しずこ（女性）",
+      "text": "もちろん！かっこいい女性が盛り沢山。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "ひなつ（女性）",
+      "text": "だよね。私が高校の時はタカラジェンヌ、あこがれたなー。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "しずこ（女性）",
+      "text": "え？観る方じゃなくてなる方に？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "ひなつ（女性）",
+      "text": "バレた？実はそう。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "しずこ（女性）",
+      "text": "まさかの演劇つながり！",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひなつ（女性）",
+      "text": "だね。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "しずこ（女性）",
+      "text": "じゃ演劇部だったとか？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひなつ（女性）",
+      "text": "ううん、私はダンス部だった。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "しずこ（女性）",
+      "text": "あっそういうこと？宝塚ってダンス、キレッキレだもんね。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "ひなつ（女性）",
+      "text": "でさ、ここだけの話、うちの部のOGで3人もタカラジェンヌになった人がいるんだよね。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "しずこ（女性）",
+      "text": "すごくない？それ。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ひなつ（女性）",
+      "text": "ねー！これ聞いたとき、正直私もって希望湧いちゃった。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "しずこ（女性）",
+      "text": "なるよね、そりゃ。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひなつ（女性）",
+      "text": "今思うとおこがましすぎて、はずい！",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "しずこ（女性）",
+      "text": "それでそのOGさんに会ったことは？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "ひなつ（女性）",
+      "text": "まさか！ないない！雲の上の人だよー。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "しずこ（女性）",
+      "text": "いやー、それは残念！",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひなつ（女性）",
+      "text": "しかも相当昔の話らしいし。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しずこ（女性）",
+      "text": "そっかー。それにしたってすごいよ。で、今も宝塚ファンなの？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひなつ（女性）",
+      "text": "だね。この前の12月も公演観に行ったんだー。",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しずこ（女性）",
+      "text": "何組の？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひなつ（女性）",
+      "text": "星組！",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しずこ（女性）",
+      "text": "推しはいるの？",
+      "subtopic": "宝塚",
+      "scene": 2
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひなつ（女性）",
+      "text": "いるいる。スマホ見せるね。",
+      "subtopic": "宝塚",
+      "scene": 2
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のりこは、ひなつが高校の時、タカラジェンヌにあこがれていたと思っているか。",
+      "correct_answer": "のりこは、ひなつが高校の時、タカラジェンヌにあこがれていたことを知らない。",
+      "wrong_answer": "ひなつは高校の時、タカラジェンヌにあこがれていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しずこは、ひなつが高校の時、タカラジェンヌにあこがれていたと思っているか。",
+      "correct_answer": "しずこは、ひなつが高校の時、タカラジェンヌにあこがれていたと思っている。",
+      "wrong_answer": "しずこは、ひなつが高校の時、タカラジェンヌにあこがれていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のりこは、ひなつが昔、ダンス部だったと思っているか。",
+      "correct_answer": "のりこは、ひなつが昔、ダンス部だったことを知らない。",
+      "wrong_answer": "ひなつは昔、ダンス部だった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ひなつは、ひなつが昔、ダンス部だったと思っているか。",
+      "correct_answer": "ひなつは、ひなつが昔、ダンス部だったと思っている。",
+      "wrong_answer": "ひなつは、ひなつが昔、ダンス部だったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のりこは、ひなつのダンス部のOGで、タカラジェンヌになった人が3人いると思っているか。",
+      "correct_answer": "のりこは、ひなつのダンス部のOGで、タカラジェンヌになった人が3人いることを知らない。",
+      "wrong_answer": "ひなつのダンス部のOGでは、タカラジェンヌになった人が3人いる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "しずこは、ひなつのダンス部のOGで、タカラジェンヌになった人が3人いると思っているか。",
+      "correct_answer": "しずこは、ひなつのダンス部のOGで、タカラジェンヌになった人が3人いると思っている。",
+      "wrong_answer": "しずこは、ひなつのダンス部のOGで、タカラジェンヌになった人が3人いることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のりこは、ひなつが宝塚ファンであると思っているか。",
+      "correct_answer": "のりこは、ひなつが宝塚ファンであることを知らない。",
+      "wrong_answer": "ひなつは宝塚ファンである。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "しずこは、ひなつが宝塚ファンであると思っているか。",
+      "correct_answer": "しずこは、ひなつが宝塚ファンであると思っている。",
+      "wrong_answer": "しずこは、ひなつが宝塚ファンであることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のりこは、ひなつがこの前の12月に宝塚の星組の公演を観に行ったと思っているか。",
+      "correct_answer": "のりこは、ひなつがこの前の12月に宝塚の星組の公演を観に行ったことを知らない。",
+      "wrong_answer": "ひなつはこの前の12月に宝塚の星組の公演を観に行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひなつは、ひなつがこの前の12月に宝塚の星組の公演を観に行ったと思っているか。",
+      "correct_answer": "ひなつは、ひなつがこの前の12月に宝塚の星組の公演を観に行ったと思っている。",
+      "wrong_answer": "ひなつは、ひなつがこの前の12月に宝塚の星組の公演を観に行ったことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひなつは高校の時、何にあこがれていたか。",
+        "answer": "ひなつは高校の時、タカラジェンヌにあこがれていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひなつは昔、何部だったか。",
+        "answer": "ひなつは昔、ダンス部だった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ひなつのダンス部のOGでは、タカラジェンヌになった人が何人いるか。",
+        "answer": "ひなつのダンス部のOGでは、タカラジェンヌになった人が3人いる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひなつは何のファンか。",
+        "answer": "ひなつは宝塚ファンである。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひなつはこの前の12月に宝塚の何組の公演を観に行ったか。",
+        "answer": "ひなつはこの前の12月に宝塚の星組の公演を観に行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひなつは高校の時、何にあこがれていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひなつは昔、何部だったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ひなつのダンス部のOGでは、タカラジェンヌになった人が何人いるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひなつは何のファンか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひなつはこの前の12月に宝塚の何組の公演を観に行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しずこ",
+        "ひなつ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "id": 125,
+  "pattern": "3->4->3->5",
+  "topic": "ブラウザ",
+  "subtopics": [
+    "Firefox",
+    "Google Chrome",
+    "Internet Explorer",
+    "Safari"
+  ],
+  "character_count": 5,
+  "characters": [
+    "はるか（女性）",
+    "さきこ（女性）",
+    "けいこ（女性）",
+    "あいか（女性）",
+    "ともこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "あいか",
+        "けいこ",
+        "はるか"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さきこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "けいこ"
+        ]
+      },
+      "members": [
+        "あいか",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "けいこ",
+          "ともこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "ともこ",
+        "はるか"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "あいか（女性）",
+      "text": "ねぇ、Firefoxって使ったことある？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "けいこ（女性）",
+      "text": "何それ？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "はるか（女性）",
+      "text": "火のキツネ？キツネの種類？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "あいか（女性）",
+      "text": "いやいや、ブラウザだよ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "けいこ（女性）",
+      "text": "あっ、聞いた事ある。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "はるか（女性）",
+      "text": "その手の話、全然ダメ。ブラウザって何よ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "けいこ（女性）",
+      "text": "Google ChromeとかSafariとかなら、よく使うけどね。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "あいか（女性）",
+      "text": "私、子どもの頃、プログラミング教室に行ってて、そこで使ってたんだ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "けいこ（女性）",
+      "text": "すごっ！プログラミングできるの？",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "あいか（女性）",
+      "text": "全然。小学校の時だったから、Scratchとかやってただけ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "はるか（女性）",
+      "text": "だからタイピングも早いんだ。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "あいか（女性）",
+      "text": "あっ、うん。タイピングはゲーム感覚で楽しかった。教室で友達と競争してたな。",
+      "subtopic": "Firefox",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "さきこ（女性）",
+      "text": "お待たせ。疲れた～。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 14,
+      "speaker": "けいこ（女性）",
+      "text": "お疲れ！どうだった？説明会。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "さきこ（女性）",
+      "text": "なんか、手続き面倒臭い。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "あいか（女性）",
+      "text": "何々？なんの説明会？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "さきこ（女性）",
+      "text": "地元の奨学金。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "はるか（女性）",
+      "text": "あぁ、言ってたね。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "さきこ（女性）",
+      "text": "提出書類とかSafariにしか対応してなくて…。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はるか（女性）",
+      "text": "出た！私の苦手な領域の話だ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "あいか（女性）",
+      "text": "今どきSafariオンリーってないでしょ？",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "さきこ（女性）",
+      "text": "私、Chromebookだから、手続きスマホでやらなきゃ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "けいこ（女性）",
+      "text": "確かに、それはきつい。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "はるか（女性）",
+      "text": "けいこ、彼氏さん呼んでるよ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "けいこ（女性）",
+      "text": "あっ、ごめん。ちょっと抜けるわ。",
+      "subtopic": "Safari",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "はるか（女性）",
+      "text": "いいなぁ。優しい彼氏で。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "あいか（女性）",
+      "text": "はるかだって、彼氏できたでしょ！",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "さきこ（女性）",
+      "text": "結構イケメンだし。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "はるか（女性）",
+      "text": "そう、顔で選んじゃダメってことよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "あいか（女性）",
+      "text": "何がダメなの？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "はるか（女性）",
+      "text": "自分が１番って感じかな。今日だって彼がバイトじゃなかったら、みんなと遊びに行けなかったかも。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さきこ（女性）",
+      "text": "なんかのろけじゃない？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "あいか（女性）",
+      "text": "愛されてるってこと？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "はるか（女性）",
+      "text": "まだ付き合いはじめて１ヶ月だからね。いやいや、もうその話はいいから、さっきのブラウザの話、教えてよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "あいか（女性）",
+      "text": "いや、Google ChromeとInternet Explorerどっち派かなって聞きたかったんだけど、それ以外にもあったなぁ…ってFirefoxを思い出しただけ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "さきこ（女性）",
+      "text": "うん？そんな話してたの？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "あいか（女性）",
+      "text": "うん、そこにさきこのSafari問題がナイスタイミングでやってきたのよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "さきこ（女性）",
+      "text": "日本はMicrosoftばっかりだから、Internet Explorerが多いのかな？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "はるか（女性）",
+      "text": "ちょっと待って、まずはその違いを教えてくれないと話が分からない。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "あいか（女性）",
+      "text": "私も説明するほど詳しくないよ。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さきこ（女性）",
+      "text": "スマホで、水色の方位磁石みたいなのがSafari、カラフルな丸がGoogle Chrome。それは分かる？",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はるか（女性）",
+      "text": "ふふふ、やっぱその話はいいかも…。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "あいか（女性）",
+      "text": "あっ、逃げた。",
+      "subtopic": "Internet Explorer",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "ともこ（女性）",
+      "text": "お疲れ！",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "けいこ（女性）",
+      "text": "お待たせ。話終わったから行けるよ。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "あいか（女性）",
+      "text": "お腹空いた～。何食べる？",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "はるか（女性）",
+      "text": "久々にメンバー揃ったから、ゆっくりできる所がいいね。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さきこ（女性）",
+      "text": "そういう時は、Chromeに聞こう。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "はるか（女性）",
+      "text": "ふ～ん、そういう時はGoogle Chromeなんだ。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "あいか（女性）",
+      "text": "いや、さきこはGoogle Chrome派ってことだよ。私もだけど。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ともこ（女性）",
+      "text": "えっ？何の話？",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "けいこ（女性）",
+      "text": "キツネの種類に火狐っているかな？って話。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ともこ（女性）",
+      "text": "動物の話してたの？ちゃんと聞かせてよ。",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "さきこ（女性）",
+      "text": "食べるとこ決めたら移動しながら話すから、みんな探して！",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "あいか（女性）",
+      "text": "はぁ～い！",
+      "subtopic": "Google Chrome",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "ともこは、あいかが子どもの頃、プログラミング教室に行っていたと思っているか。",
+      "correct_answer": "ともこは、あいかが子どもの頃、プログラミング教室に行っていたことを知らない。",
+      "wrong_answer": "あいかは子どもの頃、プログラミング教室に行っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "けいこは、あいかが子どもの頃、プログラミング教室に行っていたと思っているか。",
+      "correct_answer": "けいこは、あいかが子どもの頃、プログラミング教室に行っていたと思っている。",
+      "wrong_answer": "けいこは、あいかが子どもの頃、プログラミング教室に行っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "ともこは、あいかがタイピングがゲーム感覚で楽しかったと考えていると思っているか。",
+      "correct_answer": "ともこは、あいかがタイピングがゲーム感覚で楽しかったと考えていることを知らない。",
+      "wrong_answer": "あいかはタイピングがゲーム感覚で楽しかったと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "けいこは、あいかがタイピングがゲーム感覚で楽しかったと考えていると思っているか。",
+      "correct_answer": "けいこは、あいかがタイピングがゲーム感覚で楽しかったと考えていると思っている。",
+      "wrong_answer": "けいこは、あいかがタイピングがゲーム感覚で楽しかったと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "ともこは、さきこが奨学金の説明会で、提出書類がSafariにしか対応していなかったと思っているか。",
+      "correct_answer": "ともこは、さきこが奨学金の説明会で、提出書類がSafariにしか対応していなかったことを知らない。",
+      "wrong_answer": "さきこは奨学金の説明会で、提出書類がSafariにしか対応していなかった。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "さきこは、さきこが奨学金の説明会で、提出書類がSafariにしか対応していなかったと思っているか。",
+      "correct_answer": "さきこは、さきこが奨学金の説明会で、提出書類がSafariにしか対応していなかったと思っている。",
+      "wrong_answer": "さきこは、さきこが奨学金の説明会で、提出書類がSafariにしか対応していなかったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ともこは、さきこがChromebookを持っていると思っているか。",
+      "correct_answer": "ともこは、さきこがChromebookを持っていることを知らない。",
+      "wrong_answer": "さきこはChromebookを持っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "はるかは、さきこがChromebookを持っていると思っているか。",
+      "correct_answer": "はるかは、さきこがChromebookを持っていると思っている。",
+      "wrong_answer": "はるかは、さきこがChromebookを持っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ともこは、はるかが彼氏と付き合い始めて1ヶ月であると思っているか。",
+      "correct_answer": "ともこは、はるかが彼氏と付き合い始めて1ヶ月であることを知らない。",
+      "wrong_answer": "はるかは彼氏と付き合い始めて1ヶ月である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "さきこは、はるかが彼氏と付き合い始めて1ヶ月であると思っているか。",
+      "correct_answer": "さきこは、はるかが彼氏と付き合い始めて1ヶ月であると思っている。",
+      "wrong_answer": "さきこは、はるかが彼氏と付き合い始めて1ヶ月であることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "あいかは子どもの頃、何の教室に行っていたか。",
+        "answer": "あいかは子どもの頃、プログラミング教室に行っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "あいかは何がゲーム感覚で楽しかったと考えているか。",
+        "answer": "あいかはタイピングがゲーム感覚で楽しかったと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "さきこは奨学金の説明会で、提出書類が何のブラウザにしか対応していなかったか。",
+        "answer": "さきこは奨学金の説明会で、提出書類がSafariにしか対応していなかった。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さきこは何のPCを持っているか。",
+        "answer": "さきこはChromebookを持っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はるかは彼氏と付き合い始めて何ヶ月か。",
+        "answer": "はるかは彼氏と付き合い始めて1ヶ月である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "さきこ",
+        "はるか"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "あいかは子どもの頃、何の教室に行っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "あいかは何がゲーム感覚で楽しかったと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "さきこは奨学金の説明会で、提出書類が何のブラウザにしか対応していなかったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さきこは何のPCを持っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "けいこ",
+        "さきこ",
+        "はるか"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はるかは彼氏と付き合い始めて何ヶ月か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "あいか",
+        "さきこ",
+        "はるか"
+      ]
+    }
+  ]
+}

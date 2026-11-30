@@ -1,0 +1,638 @@
+{
+  "id": 979,
+  "pattern": "2->3->2->3",
+  "topic": "コミュニケーションサービス",
+  "subtopics": [
+    "Facebook",
+    "Instagram",
+    "LINE",
+    "Skype",
+    "Tumblr",
+    "Twitter",
+    "mixi",
+    "カカオトーク"
+  ],
+  "character_count": 4,
+  "characters": [
+    "せいいち（男性）",
+    "さだはる（男性）",
+    "なおこ（女性）",
+    "ももこ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "なおこ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "せいいち",
+        "なおこ",
+        "ももこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "なおこ"
+        ]
+      },
+      "members": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [
+          "さだはる"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだはる",
+        "せいいち",
+        "ももこ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "せいいち（男性）",
+      "text": "なあ、フェイスブックって使ってる？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "ももこ（女性）",
+      "text": "うん、使ってるよー。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "せいいち（男性）",
+      "text": "ホント？俺、３年前まで使ってたんだけどさ、パスワードわかんなくなった。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ももこ（女性）",
+      "text": "そうなの？私、アメリカの友だちとはフェイスブックで交流してるから、毎日のように使ってるよー。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "せいいち（男性）",
+      "text": "そっか。アメリカだとまだ主流なのかな？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ももこ（女性）",
+      "text": "そうね。ネットユーザーの７割が使ってるって聞いたよー。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "せいいち（男性）",
+      "text": "なるほどね。あれさ、友達申請があちこちから来るじゃん？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ももこ（女性）",
+      "text": "確かに。友だちの友だちにも存在がわかっちゃうからねー。で、どんどん広がる。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "せいいち（男性）",
+      "text": "そうそう。それで面倒になって辞めたんだよね。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ももこ（女性）",
+      "text": "そうなんだ。でもせいいち、アカウント必要なの？",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "せいいち（男性）",
+      "text": "あ、そうだそうだ。ゲームやるのにさ、フェイスブックのアカウントが必要みたいでさ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "ももこ（女性）",
+      "text": "うーん、運営に問い合わせるか、新しいアカウント作るかかなぁ。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "せいいち（男性）",
+      "text": "だよなー。まずは問い合わせてみるか。登録したメルアドはわかるし。",
+      "subtopic": "Facebook",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "なおこ（女性）",
+      "text": "ねー、ちょっと聞いてもいい？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ももこ（女性）",
+      "text": "あ、なおこ。どうしたの？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "なおこ（女性）",
+      "text": "インスタで質問するやり方ってわかる？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ももこ（女性）",
+      "text": "ごめん、私インスタほとんど使ってないんだー。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "せいいち（男性）",
+      "text": "あ、俺わかるよ！ストーリーズで画像とか選んでさ、スタンプのとこ押すと、質問があるんだ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "なおこ（女性）",
+      "text": "あ、あったあった。ありがとう、せいいちー。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "せいいち（男性）",
+      "text": "俺、インスタ毎日使ってるからさ、わかんないことあったら聞きなよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "なおこ（女性）",
+      "text": "そうだね。ちなみに何に使ってる？",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "せいいち（男性）",
+      "text": "釣りが趣味だからさ、同じジャンルの人と連絡を取り合って、一緒に釣りに行ってるよ。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "なおこ（女性）",
+      "text": "へー、せいいちって釣りが趣味なんだー。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "せいいち（男性）",
+      "text": "そうそう。来週も、インスタ仲間と釣り行ってくる。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "なおこ（女性）",
+      "text": "いいね！じゃあ私、質問あげてくる。ありがとねー。",
+      "subtopic": "Instagram",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "ももこ（女性）",
+      "text": "なおこバイバイ！",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "せいいち（男性）",
+      "text": "またなー。で、ももこはさ、ほかに何かＳＮＳ使ってる？",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ももこ（女性）",
+      "text": "うん、私はツイッターかな。あ、今はエックスだった。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "せいいち（男性）",
+      "text": "未だにさ、ツイッターってつい言っちゃうよな。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ももこ（女性）",
+      "text": "そうそう。なんかエックスっていうとさ、日本だとエックス・ジャパンが思い浮かんじゃうよねー。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "せいいち（男性）",
+      "text": "わかるー。それで何に使ってるの？",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "ももこ（女性）",
+      "text": "私、エックスは懸賞の応募に使ってるかな。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "せいいち（男性）",
+      "text": "あ、俺もたまにやる。リポストとかで、何か当たるやつだろ？",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ももこ（女性）",
+      "text": "そうそう。クオカードやコンビニのお菓子引換券、当たったことあるよー。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "せいいち（男性）",
+      "text": "俺も！簡単にキャンペーン参加できるから、手軽だよな。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "ももこ（女性）",
+      "text": "だよねー。あとはね、好きなアーティストの情報収集かな。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "せいいち（男性）",
+      "text": "そっかー、俺、ミセスをフォローしていつも情報見てるよ。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ももこ（女性）",
+      "text": "あ、私も！ミセスの曲、いいよねー。",
+      "subtopic": "Twitter",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "さだはる（男性）",
+      "text": "ねー、せいいちなんでラインの返事くんないの？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "せいいち（男性）",
+      "text": "え？あ、ごめん今朝からライン見てなかった。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さだはる（男性）",
+      "text": "うそだろ？よく平気でいられるなー。ももこは定期的にチェックするよね？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "ももこ（女性）",
+      "text": "もちろん！私は仕事の休憩のたびに、チェックしてるよー。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "せいいち（男性）",
+      "text": "さだはる、ごめん。今ライン見た。電話もかけてくれてたんだー。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "さだはる（男性）",
+      "text": "そうそう。でももう用済んだからいいけどさ。せいいち、いつもミュートにしてんの？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "せいいち（男性）",
+      "text": "ああ、そうなんだ。いつもミュートにしてないと、仕事中ミュートし忘れるからさ。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "ももこ（女性）",
+      "text": "私はね、バイブにしてるよー。ライン使い始めの頃、ミュートにしてて夜までラインに気づかなかったことあったから。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "せいいち（男性）",
+      "text": "バイブかぁ。そのほうが、連絡に気づけるからいいかもな。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "さだはる（男性）",
+      "text": "そうだよ。急な連絡があったら困るだろ？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "せいいち（男性）",
+      "text": "だなー。さだはるはバイブなの？",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "さだはる（男性）",
+      "text": "そうそう。それに、仕事中もパソコンでラインチェックできるようにしてる。",
+      "subtopic": "LINE",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ももこ（女性）",
+      "text": "それいいよね！音鳴らさなくてもアイコン光るから、ラインに気づきやすいんだよね！",
+      "subtopic": "LINE",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さだはるは、せいいちが３年前までフェイスブックを使っていたと思っているか。",
+      "correct_answer": "さだはるは、せいいちが３年前までフェイスブックを使っていたことを知らない。",
+      "wrong_answer": "せいいちは３年前までフェイスブックを使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "せいいちは、せいいちが３年前までフェイスブックを使っていたと思っているか。",
+      "correct_answer": "せいいちは、せいいちが３年前までフェイスブックを使っていたと思っている。",
+      "wrong_answer": "せいいちは、せいいちが３年前までフェイスブックを使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さだはるは、ももこがインスタをほとんど使っていないと思っているか。",
+      "correct_answer": "さだはるは、ももこがインスタをほとんど使っていないことを知らない。",
+      "wrong_answer": "ももこはインスタをほとんど使っていない。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "なおこは、ももこがインスタをほとんど使っていないと思っているか。",
+      "correct_answer": "なおこは、ももこがインスタをほとんど使っていないと思っている。",
+      "wrong_answer": "なおこは、ももこがインスタをほとんど使っていないことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さだはるは、せいいちが釣りが趣味であると思っているか。",
+      "correct_answer": "さだはるは、せいいちが釣りが趣味であることを知らない。",
+      "wrong_answer": "せいいちは釣りが趣味である。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "せいいちは、せいいちが釣りが趣味であると思っているか。",
+      "correct_answer": "せいいちは、せいいちが釣りが趣味であると思っている。",
+      "wrong_answer": "せいいちは、せいいちが釣りが趣味であることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "さだはるは、ももこがエックスを懸賞の応募に使っていると思っているか。",
+      "correct_answer": "さだはるは、ももこがエックスを懸賞の応募に使っていることを知らない。",
+      "wrong_answer": "ももこはエックスを懸賞の応募に使っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "なおこは、ももこがエックスを懸賞の応募に使っていると思っているか。",
+      "correct_answer": "なおこは、ももこがエックスを懸賞の応募に使っていることを知らない。",
+      "wrong_answer": "なおこは、ももこがエックスを懸賞の応募に使っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "なおこは、さだはるが仕事中もパソコンでラインがチェックできるようにしていると思っているか。",
+      "correct_answer": "なおこは、さだはるが仕事中もパソコンでラインがチェックできるようにしていることを知らない。",
+      "wrong_answer": "さだはるは仕事中もパソコンでラインがチェックできるようにしている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ももこは、さだはるが仕事中もパソコンでラインがチェックできるようにしていると思っているか。",
+      "correct_answer": "ももこは、さだはるが仕事中もパソコンでラインがチェックできるようにしていると思っている。",
+      "wrong_answer": "ももこは、さだはるが仕事中もパソコンでラインがチェックできるようにしていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "せいいちはいつまでフェイスブックを使っていたか。",
+        "answer": "せいいちは３年前までフェイスブックを使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ももこはどのSNSをほとんど使っていないか。",
+        "answer": "ももこはインスタをほとんど使っていない。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "なおこ",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "せいいちは何が趣味か。",
+        "answer": "せいいちは釣りが趣味である。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "なおこ",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ももこはエックスを何の応募に使っているか。",
+        "answer": "ももこはエックスを懸賞の応募に使っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "さだはるは仕事中も何でラインがチェックできるようにしているか。",
+        "answer": "さだはるは仕事中もパソコンでラインがチェックできるようにしている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "せいいち",
+        "ももこ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "せいいちはいつまでフェイスブックを使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ももこはどのSNSをほとんど使っていないか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "なおこ",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "せいいちは何が趣味か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "なおこ",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ももこはエックスを何の応募に使っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "せいいち",
+        "ももこ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "さだはるは仕事中も何でラインがチェックできるようにしているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだはる",
+        "せいいち",
+        "ももこ"
+      ]
+    }
+  ]
+}

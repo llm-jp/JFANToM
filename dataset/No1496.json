@@ -1,0 +1,702 @@
+{
+  "id": 1496,
+  "pattern": "2->4->2",
+  "topic": "企業と経営",
+  "subtopics": [
+    "インターネットビジネス、SOHO",
+    "企業法務、知的財産",
+    "会社情報、業界市場リサーチ",
+    "会計、経理、財務",
+    "起業"
+  ],
+  "character_count": 4,
+  "characters": [
+    "れな（女性）",
+    "ひとみ（女性）",
+    "やすよし（男性）",
+    "しろう（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "しろう",
+          "やすよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "しろう",
+        "ひとみ",
+        "やすよし",
+        "れな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "やすよし",
+          "れな"
+        ]
+      },
+      "members": [
+        "しろう",
+        "ひとみ"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ひとみ（女性）",
+      "text": "将来どうするか、だいぶ決まってきた？",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "れな（女性）",
+      "text": "まだ迷ってるけど、最近ちょっと起業も気になってるんだよね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひとみ（女性）",
+      "text": "え、すごくない？どんなことやりたいの？",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "れな（女性）",
+      "text": "小さいカフェとかやってみたいなって。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "ひとみ（女性）",
+      "text": "でもお金とか大変そうじゃない？",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "れな（女性）",
+      "text": "そこなんだよね、そのへん全然分かってなくて。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "ひとみ（女性）",
+      "text": "あと場所選びとかも重要そうだよね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "れな（女性）",
+      "text": "たしかに。立地でかなり変わりそう。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "ひとみ（女性）",
+      "text": "集客も考えないとだね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "れな（女性）",
+      "text": "SNS使う感じなのかな。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひとみ（女性）",
+      "text": "たぶんそうなるよね、今どきだし。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "れな（女性）",
+      "text": "でも失敗するリスクもあるんだよね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひとみ（女性）",
+      "text": "それはちょっと怖いね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "れな（女性）",
+      "text": "いきなりじゃなくて、経験積んでからのほうがいいのかな？",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひとみ（女性）",
+      "text": "どこかで働いてからのほうが安心かもね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "れな（女性）",
+      "text": "経営のことも学べそうだしね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "ひとみ（女性）",
+      "text": "うん、それはありだなって思ってる。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "れな（女性）",
+      "text": "でも夢としてはちょっと残しておきたいな。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひとみ（女性）",
+      "text": "いいと思う、そういうの大事だよね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "れな（女性）",
+      "text": "もう少し考えてみるね。",
+      "subtopic": "起業",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "しろう（男性）",
+      "text": "おはよう、みんな何の話してるの？",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "れな（女性）",
+      "text": "卒業後はどうするかって話。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "やすよし（男性）",
+      "text": "ちょうどいいな、俺も混ざっていい？",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "ひとみ（女性）",
+      "text": "いいよ、今どんな感じ？",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "やすよし（男性）",
+      "text": "企業説明会あちこち受けてる感じ。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "れな（女性）",
+      "text": "どんな業界見てるの？",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "やすよし（男性）",
+      "text": "IT系とメーカーだね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "しろう（男性）",
+      "text": "結構幅広いね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "やすよし（男性）",
+      "text": "まだ絞りきれてなくてさ。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ひとみ（女性）",
+      "text": "企業によって雰囲気全然違うからね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "しろう（男性）",
+      "text": "分かる、説明会で印象変わることあるよね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "やすよし（男性）",
+      "text": "業界研究ってどこまでやればいいんだろう。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひとみ（女性）",
+      "text": "会社ごとの強みとか見てるの？",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "やすよし（男性）",
+      "text": "一応見てるけど、比較が難しくて。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "しろう（男性）",
+      "text": "市場の大きさとかも関係あるよね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "やすよし（男性）",
+      "text": "成長してる業界かどうかも気になる。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "しろう（男性）",
+      "text": "将来性あるかって結構大事じゃないかな。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "ひとみ（女性）",
+      "text": "安定してるかも気にするよね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "れな（女性）",
+      "text": "私は先に福利厚生チェックするよ。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "やすよし（男性）",
+      "text": "結局いろいろ見すぎて迷うんだよな。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "ひとみ（女性）",
+      "text": "分かる、決め手が難しいよね。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "やすよし（男性）",
+      "text": "もう少し情報集めてみるわ。",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "れな（女性）",
+      "text": "あ、私たち次ゼミあるから、行くね！",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "やすよし（男性）",
+      "text": "またあとで！",
+      "subtopic": "会社情報、業界市場リサーチ",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "ひとみ（女性）",
+      "text": "そういえばさ、会社ってどうやって利益出してるのかな？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "しろう（男性）",
+      "text": "あー、そこ大事だよね。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "ひとみ（女性）",
+      "text": "売上と利益って違うんだよね？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "しろう（男性）",
+      "text": "そうそう、売上からいろいろ引いたのが利益だね。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "ひとみ（女性）",
+      "text": "経費とか引くんだっけ？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "しろう（男性）",
+      "text": "うん、人件費とかいろいろ。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "ひとみ（女性）",
+      "text": "意外と残らないって聞くけど。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "しろう（男性）",
+      "text": "そうなんだよ、そこが難しいところ。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "ひとみ（女性）",
+      "text": "じゃあ売上高いだけじゃダメなんだ。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "しろう（男性）",
+      "text": "利益出てるか見ないと意味ないね。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "ひとみ（女性）",
+      "text": "決算とか見れば分かるの？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "しろう（男性）",
+      "text": "見れるけど、ちょっと難しいかな。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "ひとみ（女性）",
+      "text": "素人が見てもわからない感じ？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "しろう（男性）",
+      "text": "数字慣れてないとちょっときついかも。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "ひとみ（女性）",
+      "text": "簡単に見れるポイントとかある？",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "しろう（男性）",
+      "text": "利益率とか見ると分かりやすいよ、パーセントで出るし。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "ひとみ（女性）",
+      "text": "へぇ、それ知らなかった。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "しろう（男性）",
+      "text": "そこ見て比べるのもありだね。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "ひとみ（女性）",
+      "text": "ちょっと意識して見てみるよ。",
+      "subtopic": "会計、経理、財務",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "やすよしは、れなが最近起業も気になっていると思っているか。",
+      "correct_answer": "やすよしは、れなが最近起業も気になっていることを知らない。",
+      "wrong_answer": "れなは最近起業も気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "しろうは、れなが最近起業も気になっていると思っているか。",
+      "correct_answer": "しろうは、れなが最近起業も気になっていることを知らない。",
+      "wrong_answer": "しろうは、れなが最近起業も気になっていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "やすよしは、れなが小さいカフェとかをやってみたいと考えていると思っているか。",
+      "correct_answer": "やすよしは、れなが小さいカフェとかをやってみたいと考えていることを知らない。",
+      "wrong_answer": "れなは小さいカフェとかをやってみたいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "れなは、れなが小さいカフェとかをやってみたいと考えていると思っているか。",
+      "correct_answer": "れなは、れなが小さいカフェとかをやってみたいと考えていると思っている。",
+      "wrong_answer": "れなは、れなが小さいカフェとかをやってみたいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "やすよしは、れなが集客はSNSを使う感じなのかなと考えていると思っているか。",
+      "correct_answer": "やすよしは、れなが集客はSNSを使う感じなのかなと考えていることを知らない。",
+      "wrong_answer": "れなは集客はSNSを使う感じなのかなと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "れなは、れなが集客はSNSを使う感じなのかなと考えていると思っているか。",
+      "correct_answer": "れなは、れなが集客はSNSを使う感じなのかなと考えていると思っている。",
+      "wrong_answer": "れなは、れなが集客はSNSを使う感じなのかなと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "やすよしは、ひとみが失敗するリスクもあるのはちょっと怖いと考えていると思っているか。",
+      "correct_answer": "やすよしは、ひとみが失敗するリスクもあるのはちょっと怖いと考えていることを知らない。",
+      "wrong_answer": "ひとみは失敗するリスクもあるのはちょっと怖いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "れなは、ひとみが失敗するリスクもあるのはちょっと怖いと考えていると思っているか。",
+      "correct_answer": "れなは、ひとみが失敗するリスクもあるのはちょっと怖いと考えていると思っている。",
+      "wrong_answer": "れなは、ひとみが失敗するリスクもあるのはちょっと怖いと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "やすよしは、ひとみが会社がどうやって利益を出してるのかと考えていると思っているか。",
+      "correct_answer": "やすよしは、ひとみが会社がどうやって利益を出してるのかと考えていることを知らない。",
+      "wrong_answer": "ひとみは会社がどうやって利益を出してるのかと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひとみは、ひとみが会社がどうやって利益を出してるのかと考えていると思っているか。",
+      "correct_answer": "ひとみは、ひとみが会社がどうやって利益を出してるのかと考えていると思っている。",
+      "wrong_answer": "ひとみは、ひとみが会社がどうやって利益を出してるのかと考えていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "れなは最近どんな働き方も気になっているか。",
+        "answer": "れなは最近起業も気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "れなはどんなカフェとかをやってみたいと考えているか。",
+        "answer": "れなは小さいカフェとかをやってみたいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "れなは集客は何を使う感じなのかなと考えているか。",
+        "answer": "れなは集客はSNSを使う感じなのかなと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "ひとみはどんなリスクもあるのはちょっと怖いと考えているか。",
+        "answer": "ひとみは失敗するリスクもあるのはちょっと怖いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "ひとみは会社がどうやって何を出してるのかと考えているか。",
+        "answer": "ひとみは会社がどうやって利益を出してるのかと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しろう",
+        "ひとみ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "れなは最近どんな働き方も気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "れなはどんなカフェとかをやってみたいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "れなは集客は何を使う感じなのかなと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "ひとみはどんなリスクもあるのはちょっと怖いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ひとみ",
+        "れな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "ひとみは会社がどうやって何を出してるのかと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "しろう",
+        "ひとみ"
+      ]
+    }
+  ]
+}

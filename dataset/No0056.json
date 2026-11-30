@@ -1,0 +1,687 @@
+{
+  "id": 56,
+  "pattern": "2->3->5->4",
+  "topic": "海外",
+  "subtopics": [
+    "パスポート",
+    "ビザ",
+    "ホテル",
+    "観光"
+  ],
+  "character_count": 5,
+  "characters": [
+    "のりよし（男性）",
+    "じゅんじ（男性）",
+    "かのこ（女性）",
+    "だいさく（男性）",
+    "きえ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "じゅんじ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かのこ",
+        "きえ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [
+          "だいさく",
+          "のりよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かのこ",
+        "きえ",
+        "じゅんじ",
+        "だいさく",
+        "のりよし"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かのこ"
+        ]
+      },
+      "members": [
+        "きえ",
+        "じゅんじ",
+        "だいさく",
+        "のりよし"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かのこ（女性）",
+      "text": "どうしよう！パスポート失くしちゃった！最悪だよぉ。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "きえ（女性）",
+      "text": "え、うそ！最後に見たのはいつ？",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "かのこ（女性）",
+      "text": "1ヶ月前かな。1ヶ月前にロンドンへ旅行に行って、帰ってきた時はあったから、そのあと失くしたんだと思う。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "きえ（女性）",
+      "text": "じゃあ家の中とか、近所にあるかもね。一緒に探そうか？",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "かのこ（女性）",
+      "text": "ありがとう。でも、3週間後にまた海外旅行に行く予定だから、再発行するよ。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "きえ（女性）",
+      "text": "そっか...。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "かのこ（女性）",
+      "text": "まあ、あと1年ぐらいで更新しなきゃいけなかったから、このタイミングでよかったよ。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "きえ（女性）",
+      "text": "じゃあ、まだマシだったのかな。再発行間に合いそう？",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "かのこ（女性）",
+      "text": "多分2週間くらいで再発行できるから、間に合うと思う。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "きえ（女性）",
+      "text": "なら良かった！",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "かのこ（女性）",
+      "text": "こういう時って、再発行した後に家の中から見つかりそう...。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "きえ（女性）",
+      "text": "わかる。パスポートって、使わないとどこに保管したか分からなくなるよね。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "かのこ（女性）",
+      "text": "そうだよね。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "きえ（女性）",
+      "text": "だから、私はいつも旅行用のキャリーケースの中にパスポートを入れてるんだけど、たまに忘れて探し回るんだよね。",
+      "subtopic": "パスポート",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "じゅんじ（男性）",
+      "text": "おつかれ！",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "かのこ（女性）",
+      "text": "じゅんじ！お疲れさま。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "きえ（女性）",
+      "text": "かのこは、今度はどこに旅行に行くの？",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "かのこ（女性）",
+      "text": "ベトナムだよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "じゅんじ（男性）",
+      "text": "ベトナムか！いいね。俺も去年の秋に行ったよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "きえ（女性）",
+      "text": "ベトナムだったらビザは不要なんだっけ？",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かのこ（女性）",
+      "text": "うん、ビザなしで45日滞在できるよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "きえ（女性）",
+      "text": "そんなに滞在できるんだ！いいね。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "じゅんじ（男性）",
+      "text": "日本のパスポートを持ってると、ビザなしで入国できる国が多いからいいよね。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "かのこ（女性）",
+      "text": "ほんと、そうだよね。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "きえ（女性）",
+      "text": "私、ワーキングホリデーのためにビザ申請してるけど通るか心配だよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "かのこ（女性）",
+      "text": "どこに行くの？",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "きえ（女性）",
+      "text": "オーストラリアだよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "じゅんじ（男性）",
+      "text": "大丈夫でしょ！ほぼ承認されるでしょ。どうやって申請したの？",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "きえ（女性）",
+      "text": "オンライン申請だよ。結構不安だよ...。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かのこ（女性）",
+      "text": "きっと大丈夫だよ。早く結果分かるといいね。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "きえ（女性）",
+      "text": "うん...。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "じゅんじ（男性）",
+      "text": "俺も初めてビザ申請したときは、審査結果が分かるまですごく不安だったよ。だから、大丈夫だよ。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "きえ（女性）",
+      "text": "ありがとう。",
+      "subtopic": "ビザ",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "だいさく（男性）",
+      "text": "おつかれ！のりよし連れてきたよ。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "のりよし（男性）",
+      "text": "さっきそこで、偶然会ったんだ。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "かのこ（女性）",
+      "text": "そうなんだ！",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "きえ（女性）",
+      "text": "2人は観光行くならどこに行きたい？",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "だいさく（男性）",
+      "text": "観光？うーん、ハワイかな。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 39,
+      "speaker": "きえ（女性）",
+      "text": "いいね！定番だね。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 40,
+      "speaker": "だいさく（男性）",
+      "text": "日本語が通じるから、すごく過ごしやすいよ。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 41,
+      "speaker": "きえ（女性）",
+      "text": "なるほどね。のりよしは？",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 42,
+      "speaker": "のりよし（男性）",
+      "text": "俺は京都かな。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "かのこ（女性）",
+      "text": "どうして？",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "のりよし（男性）",
+      "text": "歴史ある建物が好きなんだ。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "じゅんじ（男性）",
+      "text": "いいね。俺も京都好きだよ。",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "かのこ（女性）",
+      "text": "あ！あっちに友達見つけたから追いかけてくる！またね！",
+      "subtopic": "観光",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "きえ（女性）",
+      "text": "かのこ、またねー！みんなは、観光行くならどんなホテル泊まりたい？",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "じゅんじ（男性）",
+      "text": "うーん、絶景が見えるホテルに泊まりたいかな。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "きえ（女性）",
+      "text": "いいね！",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "だいさく（男性）",
+      "text": "僕は朝食ビュッフェがおいしいホテルに泊まりたいよ。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 51,
+      "speaker": "きえ（女性）",
+      "text": "それもいいね！",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 52,
+      "speaker": "のりよし（男性）",
+      "text": "僕は、大浴場でのんびり過ごしたいな。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 53,
+      "speaker": "じゅんじ（男性）",
+      "text": "あー、わかる。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 54,
+      "speaker": "きえ（女性）",
+      "text": "私はスイートルームに泊まってみたいな。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 55,
+      "speaker": "だいさく（男性）",
+      "text": "お祝いで、スイートルームに泊まったことあるよ。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 56,
+      "speaker": "きえ（女性）",
+      "text": "素敵！いいなー！",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 57,
+      "speaker": "のりよし（男性）",
+      "text": "こういう話してると、旅行に行きたくなってくるね。",
+      "subtopic": "ホテル",
+      "scene": 4
+    },
+    {
+      "utt_id": 58,
+      "speaker": "じゅんじ（男性）",
+      "text": "ほんと、そうだね。",
+      "subtopic": "ホテル",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "のりよしは、かのこがパスポートを失くして、最悪だと考えていると思っているか。",
+      "correct_answer": "のりよしは、かのこがパスポートを失くして、最悪だと思っていることを知らない。",
+      "wrong_answer": "かのこはパスポートを失くして、最悪だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "きえは、かのこがパスポートを失くして、最悪だと考えていると思っているか。",
+      "correct_answer": "きえは、かのこがパスポートを失くして、最悪だと思っていると思っている。",
+      "wrong_answer": "きえは、かのこがパスポートを失くして、最悪だと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "のりよしは、かのこが1ヶ月前にロンドンへ旅行に行ったと思っているか。",
+      "correct_answer": "のりよしは、かのこが1ヶ月前にロンドンへ旅行に行ったことを知らない。",
+      "wrong_answer": "かのこは、1ヶ月前にロンドンへ旅行に行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "きえは、かのこが1ヶ月前にロンドンへ旅行に行ったと思っているか。",
+      "correct_answer": "きえは、かのこが1ヶ月前にロンドンへ旅行に行ったと思っている。",
+      "wrong_answer": "きえは、かのこが1ヶ月前にロンドンへ旅行に行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "のりよしは、かのこが3週間後にまた海外旅行に行く予定だと思っているか。",
+      "correct_answer": "のりよしは、かのこが3週間後にまた海外旅行に行く予定であることを知らない。",
+      "wrong_answer": "かのこは、3週間後にまた海外旅行に行く予定だ。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "じゅんじは、かのこが3週間後にまた海外旅行に行く予定だと思っているか。",
+      "correct_answer": "じゅんじは、かのこが3週間後にまた海外旅行に行く予定であることを知らない。",
+      "wrong_answer": "じゅんじは、かのこが3週間後にまた海外旅行に行く予定であると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "のりよしは、じゅんじが去年の秋ベトナムに行ったと思っているか。",
+      "correct_answer": "のりよしは、じゅんじが去年の秋ベトナムに行ったことを知らない。",
+      "wrong_answer": "じゅんじは、去年の秋ベトナムに行った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "じゅんじは、じゅんじが去年の秋ベトナムに行ったと思っているか。",
+      "correct_answer": "じゅんじは、じゅんじが去年の秋ベトナムに行ったと思っている。",
+      "wrong_answer": "じゅんじは、じゅんじが去年の秋ベトナムに行ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "のりよしは、きえがワーキングホリデーのためにビザを申請していると思っているか。",
+      "correct_answer": "のりよしは、きえがワーキングホリデーのためにビザを申請していることを知らない。",
+      "wrong_answer": "きえは、ワーキングホリデーのためにビザを申請している。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "だいさくは、きえがワーキングホリデーのためにビザを申請していると思っているか。",
+      "correct_answer": "だいさくは、きえがワーキングホリデーのためにビザを申請していることを知らない。",
+      "wrong_answer": "だいさくは、きえがワーキングホリデーのためにビザを申請していると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "かのこは何を失くして、最悪だと思っているか。",
+        "answer": "かのこはパスポートを失くして、最悪だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "かのこは、1ヶ月前にどこへ旅行に行ったか。",
+        "answer": "かのこは、1ヶ月前にロンドンへ旅行に行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かのこは、何週間後にまた海外旅行に行く予定か。",
+        "answer": "かのこは、3週間後にまた海外旅行に行く予定だ。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "じゅんじは、去年のいつベトナムに行ったか。",
+        "answer": "じゅんじは、去年の秋ベトナムに行った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "きえは、何のためにビザを申請しているのか。",
+        "answer": "きえは、ワーキングホリデーのためにビザを申請している。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ",
+        "じゅんじ"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "かのこは何を失くして、最悪だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "かのこは、1ヶ月前にどこへ旅行に行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かのこは、何週間後にまた海外旅行に行く予定か。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "じゅんじは、去年のいつベトナムに行ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ",
+        "じゅんじ"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "きえは、何のためにビザを申請しているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かのこ",
+        "きえ",
+        "じゅんじ"
+      ]
+    }
+  ]
+}

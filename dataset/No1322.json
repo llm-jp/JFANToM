@@ -1,0 +1,693 @@
+{
+  "id": 1322,
+  "pattern": "3->4->2",
+  "topic": "エネルギー、資源",
+  "subtopics": [
+    "エネルギー政策",
+    "原子力",
+    "石油、天然ガス",
+    "自然エネルギー"
+  ],
+  "character_count": 4,
+  "characters": [
+    "ちえみ（女性）",
+    "ひろえ（女性）",
+    "さだよし（男性）",
+    "はるの（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "さだよし"
+        ],
+        "exit": []
+      },
+      "members": [
+        "さだよし",
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "ちえみ",
+          "ひろえ"
+        ]
+      },
+      "members": [
+        "さだよし",
+        "はるの"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "ちえみ（女性）",
+      "text": "最近さ、電気代ちょっと上がってない？",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "はるの（女性）",
+      "text": "あー、なんか前より高い気がする。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "ひろえ（女性）",
+      "text": "うちの親言ってた、夏とか特にひどいって。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "ちえみ（女性）",
+      "text": "節電しようと思うけど、なかなか厳しいよね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "はるの（女性）",
+      "text": "わかる。エアコンないとムリだし。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "ひろえ（女性）",
+      "text": "最近、太陽光発電ちょっと気になってるんだよね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "はるの（女性）",
+      "text": "え、屋根に付けるやつ？",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "ひろえ（女性）",
+      "text": "そうそう、ニュースとかでもよく見るやつ。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "はるの（女性）",
+      "text": "あれってどういう仕組みになってるだろうね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "ちえみ（女性）",
+      "text": "私も日光で電気作るってことしか知らないなー。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "ひろえ（女性）",
+      "text": "電気代かからなくなるかなって思って。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "はるの（女性）",
+      "text": "天気悪い日ってどうなんだ？",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "ひろえ（女性）",
+      "text": "たしかに。雨とか雪の日ね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "はるの（女性）",
+      "text": "それに初期費用とかめちゃくちゃ高そうじゃない？",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "ひろえ（女性）",
+      "text": "元取れるのかもよく分かってないんだよね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "ちえみ（女性）",
+      "text": "長い目で見たらお得になるって聞くよ。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "はるの（女性）",
+      "text": "環境にいいって聞くしね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "ちえみ（女性）",
+      "text": "そういうのも大事だよね。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "ひろえ（女性）",
+      "text": "ちょっと調べてみようかな。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "はるの（女性）",
+      "text": "うん、意外と情報出てきそう。",
+      "subtopic": "自然エネルギー",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "さだよし（男性）",
+      "text": "おつかれ、何の話してたの？",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "ひろえ（女性）",
+      "text": "エネルギーのこととか話してた。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "ちえみ（女性）",
+      "text": "最近いろいろ高くなってるよねって。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "さだよし（男性）",
+      "text": "あー、ガソリンも上がってるよね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "ひろえ（女性）",
+      "text": "車乗る人は大変そう。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "はるの（女性）",
+      "text": "ニュースでもよくやってるしね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "ちえみ（女性）",
+      "text": "ガス代も地味に上がってる気がする。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "ひろえ（女性）",
+      "text": "生活に直結してるから気になるよね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "さだよし（男性）",
+      "text": "海外の影響とかもあるらしいよ。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "ちえみ（女性）",
+      "text": "そうなんだ、そこまで知らなかった。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "はるの（女性）",
+      "text": "仕組み複雑そうだよね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "さだよし（男性）",
+      "text": "石油とか天然ガスに頼ってる部分も多いし。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "ひろえ（女性）",
+      "text": "全部国内でまかなえたらいいのにね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "ちえみ（女性）",
+      "text": "なかなか難しそうだけど。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "ひろえ（女性）",
+      "text": "でも将来どうなるんだろうね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "はるの（女性）",
+      "text": "少しずつ変わっていくんじゃないかな。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "さだよし（男性）",
+      "text": "もっと安くなってほしいな。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "はるの（女性）",
+      "text": "ほんとそれ。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "ちえみ（女性）",
+      "text": "あ、私次の授業あるから行くね。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "ひろえ（女性）",
+      "text": "私も一緒に行く！",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "さだよし（男性）",
+      "text": "いってらっしゃい。",
+      "subtopic": "石油、天然ガス",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "はるの（女性）",
+      "text": "さっきの話の続きなんだけどさ。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 43,
+      "speaker": "さだよし（男性）",
+      "text": "うん、エネルギーのやつ？",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 44,
+      "speaker": "はるの（女性）",
+      "text": "原子力ってどう思う？",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 45,
+      "speaker": "さだよし（男性）",
+      "text": "難しいけど、必要だとは思うかな。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 46,
+      "speaker": "はるの（女性）",
+      "text": "やっぱりそうなんだ。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "さだよし（男性）",
+      "text": "安定して電気作れるのは大きいし。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "はるの（女性）",
+      "text": "でもちょっと怖いイメージあるんだよね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "さだよし（男性）",
+      "text": "安全面の話はよく出るよね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "はるの（女性）",
+      "text": "ニュースで見ると不安になる。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "さだよし（男性）",
+      "text": "そこはちゃんと対策してるとは思うけど。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "はるの（女性）",
+      "text": "完全に安心ってわけじゃないよね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "さだよし（男性）",
+      "text": "リスクゼロは難しいからね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "はるの（女性）",
+      "text": "他の方法とバランス取る感じなのかな。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "さだよし（男性）",
+      "text": "たぶんそういう考え方だと思う。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "はるの（女性）",
+      "text": "全部どれかに頼るのも危なそうだし。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "さだよし（男性）",
+      "text": "分散するのがいいのかもね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "はるの（女性）",
+      "text": "ちょっと難しいけど面白いね。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "さだよし（男性）",
+      "text": "こういうの考えるの大事だよな。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "はるの（女性）",
+      "text": "少し調べてみようかな。",
+      "subtopic": "原子力",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "さだよし（男性）",
+      "text": "気になったらまた話そう。",
+      "subtopic": "原子力",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "さだよしは、ひろえの親が夏の電気代がひどく高いと言っていたと思っているか。",
+      "correct_answer": "さだよしは、ひろえの親が夏の電気代がひどく高いと言っていたことを知らない。",
+      "wrong_answer": "ひろえの親が、夏の電気代がひどく高いと言っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "ひろえは、ひろえの親が夏の電気代がひどく高いと言っていたと思っているか。",
+      "correct_answer": "ひろえは、ひろえの親が夏の電気代がひどく高いと言っていたと思っている。",
+      "wrong_answer": "ひろえは、ひろえの親が夏の電気代がひどく高いと言っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "さだよしは、ひろえが最近太陽光発電が少し気になっていると思っているか。",
+      "correct_answer": "さだよしは、ひろえが最近太陽光発電が少し気になっていることを知らない。",
+      "wrong_answer": "ひろえは最近、太陽光発電が少し気になっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "ちえみは、ひろえが最近太陽光発電が少し気になっていると思っているか。",
+      "correct_answer": "ちえみは、ひろえが最近太陽光発電が少し気になっていると思っている。",
+      "wrong_answer": "ちえみは、ひろえが最近太陽光発電が少し気になっていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "さだよしは、太陽光発電は長い目で見たらお得になると、ちえみが聞いたと思っているか。",
+      "correct_answer": "さだよしは、太陽光発電は長い目で見たらお得になると、ちえみが聞いたことを知らない。",
+      "wrong_answer": "ちえみは、太陽光発電は長い目で見たらお得になると聞いた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "はるのは、太陽光発電は長い目で見たらお得になると、ちえみが聞いたと思っているか。",
+      "correct_answer": "はるのは、太陽光発電は長い目で見たらお得になると、ちえみが聞いたと思っている。",
+      "wrong_answer": "はるのは、太陽光発電は長い目で見たらお得になると、ちえみが聞いたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "ちえみは、答えるのは難しいが原子力発電は必要だと、さだよしが考えていると思っているか。",
+      "correct_answer": "ちえみは、答えるのは難しいが原子力発電は必要だと、さだよしが思っていることを知らない。",
+      "wrong_answer": "さだよしは、答えるのは難しいが、原子力発電は必要だと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "ひろえは、答えるのは難しいが原子力発電は必要だと、さだよしが考えていると思っているか。",
+      "correct_answer": "ひろえは、答えるのは難しいが原子力発電は必要だと、さだよしが思っていることを知らない。",
+      "wrong_answer": "ひろえは、答えるのは難しいが原子力発電は必要だと、さだよしが思っていると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "ちえみは、はるのが原子力発電に、少し怖いイメージがあると思っているか。",
+      "correct_answer": "ちえみは、はるのが原子力発電に少し怖いイメージがあることを知らない。",
+      "wrong_answer": "はるのは原子力発電に、少し怖いイメージがある。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "ひろえは、はるのが原子力発電に、少し怖いイメージがあると思っているか。",
+      "correct_answer": "ひろえは、はるのが原子力発電に少し怖いイメージがあることを知らない。",
+      "wrong_answer": "ひろえは、はるのが原子力発電に少し怖いイメージがあると思っている。",
+      "accessibility": "inaccessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "ひろえの親は、どの季節の電気代がひどく高いと言っていたか。",
+        "answer": "ひろえの親が、夏の電気代がひどく高いと言っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "ひろえは最近、どの発電が少し気になっているか。",
+        "answer": "ひろえは最近、太陽光発電が少し気になっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "ちえみは、太陽光発電は長い目で見たらどうなると聞いたか。",
+        "answer": "ちえみは、太陽光発電は長い目で見たらお得になると聞いた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "さだよしは、答えるのは難しいが、どの発電は必要だと思っているか。",
+        "answer": "さだよしは、答えるのは難しいが、原子力発電は必要だと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "はるのは原子力発電に、少しどういうイメージがあるか。",
+        "answer": "はるのは原子力発電に、少し怖いイメージがある。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "はるの"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "ひろえの親は、どの季節の電気代がひどく高いと言っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "ひろえは最近、どの発電が少し気になっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "ちえみは、太陽光発電は長い目で見たらどうなると聞いたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "ちえみ",
+        "はるの",
+        "ひろえ"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "さだよしは、答えるのは難しいが、どの発電は必要だと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "はるの"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "はるのは原子力発電に、少しどういうイメージがあるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "さだよし",
+        "はるの"
+      ]
+    }
+  ]
+}

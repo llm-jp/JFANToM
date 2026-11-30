@@ -1,0 +1,632 @@
+{
+  "id": 1098,
+  "pattern": "3->4->3->2",
+  "topic": "交通、地図",
+  "subtopics": [
+    "バス、タクシー",
+    "フェリー、港",
+    "車、高速道路",
+    "鉄道、列車、駅",
+    "飛行機、空港"
+  ],
+  "character_count": 4,
+  "characters": [
+    "わこ（女性）",
+    "かずき（男性）",
+    "まさみ（女性）",
+    "みのる（男性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "かずき",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "まさみ"
+        ],
+        "exit": []
+      },
+      "members": [
+        "かずき",
+        "まさみ",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "わこ"
+        ]
+      },
+      "members": [
+        "かずき",
+        "まさみ",
+        "みのる"
+      ]
+    },
+    {
+      "scene": 4,
+      "change": {
+        "add": [],
+        "exit": [
+          "かずき"
+        ]
+      },
+      "members": [
+        "まさみ",
+        "みのる"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "かずき（男性）",
+      "text": "みのるとわこは、電車通学したことある？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "みのる（男性）",
+      "text": "俺、ない。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "わこ（女性）",
+      "text": "私、高校と大学はそうだったよ。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "かずき（男性）",
+      "text": "へえ、どこの路線使ってた？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "わこ（女性）",
+      "text": "埼京線と京王線。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "みのる（男性）",
+      "text": "埼京線って満員電車のイメージがあるんだけど。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "わこ（女性）",
+      "text": "ほんとそう！まじ埼京線やばかった。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "かずき（男性）",
+      "text": "高校も大学もどっちも使ってたの？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "わこ（女性）",
+      "text": "ううん。高校の時だけ。ほんとぎゅうぎゅう詰めでさ。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "かずき（男性）",
+      "text": "そんなに？",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "わこ（女性）",
+      "text": "そうだよ。朝なんてホームに停まってるのに圧力強すぎて開かないドアがあったんだから。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "みのる（男性）",
+      "text": "そんなに！よくケガしなかったね。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "わこ（女性）",
+      "text": "私は大丈夫だったけど、胸ポケットに入れてた音楽プレーヤーが折れたよ。",
+      "subtopic": "鉄道、列車、駅",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "まさみ（女性）",
+      "text": "ねえ、朝から何大きい声で話してるの？",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 15,
+      "speaker": "わこ（女性）",
+      "text": "まさみ！いま、私の高校時代のつらい思い出を語ってたの！",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 16,
+      "speaker": "まさみ（女性）",
+      "text": "高校、そんなにつらかったの？私、楽しかった思い出しかない！",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 17,
+      "speaker": "かずき（男性）",
+      "text": "たとえばどんな？",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 18,
+      "speaker": "まさみ（女性）",
+      "text": "一番楽しかったのは修学旅行かな。",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 19,
+      "speaker": "みのる（男性）",
+      "text": "どこ行ったの？",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 20,
+      "speaker": "まさみ（女性）",
+      "text": "北海道。東京から飛行機で行ったよ。",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 21,
+      "speaker": "かずき（男性）",
+      "text": "修学旅行で飛行機ってすごくない？",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "まさみ（女性）",
+      "text": "うん。私、そのときが人生初飛行機だったよ。",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わこ（女性）",
+      "text": "じゃ、緊張した？",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "まさみ（女性）",
+      "text": "全然！でも耳抜きできなくて途中から超頭痛くなっちゃった。",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "わこ（女性）",
+      "text": "私、いまだに耳抜き下手だよ。あ、ごめん、電車来たみたいだからもう行くね。",
+      "subtopic": "飛行機、空港",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "みのる（男性）",
+      "text": "うん、いってらっしゃい。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 27,
+      "speaker": "まさみ（女性）",
+      "text": "かずきとみのるは、飛行機で旅行したりする？",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 28,
+      "speaker": "かずき（男性）",
+      "text": "俺は車が多いな。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 29,
+      "speaker": "みのる（男性）",
+      "text": "かずき運転できるの？",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 30,
+      "speaker": "かずき（男性）",
+      "text": "うん。大学の時に免許取ったから。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 31,
+      "speaker": "まさみ（女性）",
+      "text": "いいなー。私、ペーパーだからドライブはいつも助手席。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 32,
+      "speaker": "みのる（男性）",
+      "text": "でも免許あるなら練習したら乗れるんじゃない？",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 33,
+      "speaker": "まさみ（女性）",
+      "text": "だめだめ。高速教習のとき、私運転向いてないって気づいちゃったんだよね。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 34,
+      "speaker": "かずき（男性）",
+      "text": "どういうこと？",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 35,
+      "speaker": "まさみ（女性）",
+      "text": "私ってさ、スピード出ると人格が変わるタイプらしいの。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 36,
+      "speaker": "みのる（男性）",
+      "text": "怖っ。",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 37,
+      "speaker": "かずき（男性）",
+      "text": "あ、俺の電車も来た！じゃその話の続きはまた今度な！",
+      "subtopic": "車、高速道路",
+      "scene": 3
+    },
+    {
+      "utt_id": 38,
+      "speaker": "まさみ（女性）",
+      "text": "オッケオッケ！じゃね！",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 39,
+      "speaker": "みのる（男性）",
+      "text": "いやー、まさみがまさかのスピード狂とはね。ま、免許ない俺が言うのもなんだけど。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 40,
+      "speaker": "まさみ（女性）",
+      "text": "みのるだって運転したらスピード出したくなると思うよ！",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 41,
+      "speaker": "みのる（男性）",
+      "text": "そう？俺はゆっくり進む乗り物のほうが好きだけどね。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 42,
+      "speaker": "まさみ（女性）",
+      "text": "ゆっくりって？",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 43,
+      "speaker": "みのる（男性）",
+      "text": "フェリーとか。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 44,
+      "speaker": "まさみ（女性）",
+      "text": "おっ。乗ったことない！あるの？",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 45,
+      "speaker": "みのる（男性）",
+      "text": "うん。実家が長崎なんだけど、天草に遊びに行くときに。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 46,
+      "speaker": "まさみ（女性）",
+      "text": "フェリーでどのくらいで行けるの？",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 47,
+      "speaker": "みのる（男性）",
+      "text": "南島原の口之津港から30分くらいかな。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 48,
+      "speaker": "まさみ（女性）",
+      "text": "そんなにかかるのか。途中、飽きたりしない？",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 49,
+      "speaker": "みのる（男性）",
+      "text": "まったくだね！運が良ければイルカの群れも見れるし。",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    },
+    {
+      "utt_id": 50,
+      "speaker": "まさみ（女性）",
+      "text": "え！それ、私も見てみたい！",
+      "subtopic": "フェリー、港",
+      "scene": 4
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "まさみは、わこが電車通学で埼京線と京王線を使っていたと思っているか。",
+      "correct_answer": "まさみは、わこが電車通学で埼京線と京王線を使っていたことを知らない。",
+      "wrong_answer": "わこは電車通学で埼京線と京王線を使っていた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "かずきは、わこが電車通学で埼京線と京王線を使っていたと思っているか。",
+      "correct_answer": "かずきは、わこが電車通学で埼京線と京王線を使っていたと思っている。",
+      "wrong_answer": "かずきは、わこが電車通学で埼京線と京王線を使っていたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "まさみは、満員電車のせいで、わこの音楽プレーヤーが折れたと思っているか。",
+      "correct_answer": "まさみは、満員電車のせいで、わこの音楽プレーヤーが折れたことを知らない。",
+      "wrong_answer": "満員電車のせいで、わこの音楽プレーヤーが折れた。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "わこは、満員電車のせいで、わこの音楽プレーヤーが折れたと思っているか。",
+      "correct_answer": "わこは、満員電車のせいで、わこの音楽プレーヤーが折れたと思っている。",
+      "wrong_answer": "わこは、満員電車のせいで、わこの音楽プレーヤーが折れたことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "わこは、かずきが大学の時に免許を取ったと思っているか。",
+      "correct_answer": "わこは、かずきが大学の時に免許を取ったことを知らない。",
+      "wrong_answer": "かずきは大学の時に免許を取った。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "かずきは、かずきが大学の時に免許を取ったと思っているか。",
+      "correct_answer": "かずきは、かずきが大学の時に免許を取ったと思っている。",
+      "wrong_answer": "かずきは、かずきが大学の時に免許を取ったことを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "わこは、まさみがスピードが出ると人格が変わると思っているか。",
+      "correct_answer": "わこは、まさみがスピードが出ると人格が変わることを知らない。",
+      "wrong_answer": "まさみはスピードが出ると人格が変わる。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "かずきは、まさみがスピードが出ると人格が変わると思っているか。",
+      "correct_answer": "かずきは、まさみがスピードが出ると人格が変わると思っている。",
+      "wrong_answer": "かずきは、まさみがスピードが出ると人格が変わることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "かずきは、みのるがゆっくり進む乗り物が好きと思っているか。",
+      "correct_answer": "かずきは、みのるがゆっくり進む乗り物が好きことを知らない。",
+      "wrong_answer": "みのるはゆっくり進む乗り物が好き。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "みのるは、みのるがゆっくり進む乗り物が好きと思っているか。",
+      "correct_answer": "みのるは、みのるがゆっくり進む乗り物が好きと思っている。",
+      "wrong_answer": "みのるは、みのるがゆっくり進む乗り物が好きことを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "わこは電車通学で何線を使っていたか。",
+        "answer": "わこは電車通学で埼京線と京王線を使っていた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "満員電車のせいで、わこの何が折れたか。",
+        "answer": "満員電車のせいで、わこの音楽プレーヤーが折れた。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "かずきはいつ免許を取ったか。",
+        "answer": "かずきは大学の時に免許を取った。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "まさみ",
+        "みのる"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "まさみはスピードが出ると何が変わるか。",
+        "answer": "まさみはスピードが出ると人格が変わる。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "まさみ",
+        "みのる"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "みのるはどんな乗り物が好きか。",
+        "answer": "みのるはゆっくり進む乗り物が好き。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさみ",
+        "みのる"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "わこは電車通学で何線を使っていたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "満員電車のせいで、わこの何が折れたか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "みのる",
+        "わこ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "かずきはいつ免許を取ったか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "まさみ",
+        "みのる"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "まさみはスピードが出ると何が変わるか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "かずき",
+        "まさみ",
+        "みのる"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "みのるはどんな乗り物が好きか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "まさみ",
+        "みのる"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "id": 1519,
+  "pattern": "3->4->3",
+  "topic": "Yahoo! JAPAN",
+  "subtopics": [
+    "My Yahoo!",
+    "Yahoo! BB",
+    "Yahoo!ゲーム",
+    "Yahoo!サービス",
+    "Yahoo!ショッピング",
+    "Yahoo!ジオシティーズ",
+    "Yahoo!ツールバー",
+    "Yahoo!ボックス",
+    "Yahoo!メール",
+    "Yahoo!検索",
+    "Yahoo!知恵袋",
+    "ヤフオク!"
+  ],
+  "character_count": 4,
+  "characters": [
+    "もえ（女性）",
+    "わかな（女性）",
+    "こゆき（女性）",
+    "むつみ（女性）"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "members": [
+        "こゆき",
+        "むつみ",
+        "もえ"
+      ]
+    },
+    {
+      "scene": 2,
+      "change": {
+        "add": [
+          "わかな"
+        ],
+        "exit": []
+      },
+      "members": [
+        "こゆき",
+        "むつみ",
+        "もえ",
+        "わかな"
+      ]
+    },
+    {
+      "scene": 3,
+      "change": {
+        "add": [],
+        "exit": [
+          "むつみ"
+        ]
+      },
+      "members": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    }
+  ],
+  "utterances": [
+    {
+      "utt_id": 1,
+      "speaker": "こゆき（女性）",
+      "text": "この前さ、ちょっと気になることあって調べてたんだよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 2,
+      "speaker": "もえ（女性）",
+      "text": "何調べてたの？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 3,
+      "speaker": "こゆき（女性）",
+      "text": "ちょっとした疑問だったんだけど、検索したらYahoo知恵袋が出てきてさ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 4,
+      "speaker": "むつみ（女性）",
+      "text": "あー、あるよね、あそこ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 5,
+      "speaker": "こゆき（女性）",
+      "text": "意外と同じこと気になってる人いてびっくりした。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 6,
+      "speaker": "むつみ（女性）",
+      "text": "分かる、昔の質問とかも出てくるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 7,
+      "speaker": "こゆき（女性）",
+      "text": "回答もいろいろあって面白かった。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 8,
+      "speaker": "もえ（女性）",
+      "text": "ちゃんとした答えもあるけど、ちょっとズレてるのもあるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 9,
+      "speaker": "こゆき（女性）",
+      "text": "そうそう、それも含めて読むの楽しい。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 10,
+      "speaker": "むつみ（女性）",
+      "text": "ベストアンサーって選ばれてるやつあるじゃん。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 11,
+      "speaker": "もえ（女性）",
+      "text": "あるある。あれ見ると、とりあえずそれ信じちゃうかも。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 12,
+      "speaker": "こゆき（女性）",
+      "text": "でもほかの回答も一応チェックしたほうがいいよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 13,
+      "speaker": "もえ（女性）",
+      "text": "たしかに、全部が正しいとは限らないし。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 14,
+      "speaker": "むつみ（女性）",
+      "text": "質問の書き方でも答え変わりそう。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 15,
+      "speaker": "もえ（女性）",
+      "text": "ちょっと曖昧だと変な答え来るときあるよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 16,
+      "speaker": "むつみ（女性）",
+      "text": "それで、解決できたの？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 17,
+      "speaker": "こゆき（女性）",
+      "text": "うん、だいたいは分かったかな。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 18,
+      "speaker": "もえ（女性）",
+      "text": "完全にじゃないけど参考にはなったって感じ？",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 19,
+      "speaker": "むつみ（女性）",
+      "text": "ちょっとした疑問にはちょうどいいよね。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 20,
+      "speaker": "こゆき（女性）",
+      "text": "また何かあったら見ちゃうわ。",
+      "subtopic": "Yahoo!知恵袋",
+      "scene": 1
+    },
+    {
+      "utt_id": 21,
+      "speaker": "わかな（女性）",
+      "text": "おはよう！みんな早いね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 22,
+      "speaker": "こゆき（女性）",
+      "text": "おはよう。ねぇねぇ、最近ネットで買い物とかした？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 23,
+      "speaker": "わかな（女性）",
+      "text": "ちょうどこの前したよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 24,
+      "speaker": "むつみ（女性）",
+      "text": "何買ったの？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 25,
+      "speaker": "わかな（女性）",
+      "text": "ずっと欲しかったデパコスのリップ、ちょっと安くなっててさ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 26,
+      "speaker": "もえ（女性）",
+      "text": "え、いいな、どこで？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 27,
+      "speaker": "わかな（女性）",
+      "text": "Yahooショッピングで見つけた。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 28,
+      "speaker": "むつみ（女性）",
+      "text": "ポイントつくの大きいよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 29,
+      "speaker": "もえ（女性）",
+      "text": "タイミングいいと結構安くなるよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 30,
+      "speaker": "わかな（女性）",
+      "text": "セールのとき狙うといい感じ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 31,
+      "speaker": "こゆき（女性）",
+      "text": "レビューとか見て買った？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 32,
+      "speaker": "わかな（女性）",
+      "text": "一応見たけど、けっこう評価よかったよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 33,
+      "speaker": "むつみ（女性）",
+      "text": "届くの早かった？",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 34,
+      "speaker": "わかな（女性）",
+      "text": "思ったより早かったよ。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 35,
+      "speaker": "もえ（女性）",
+      "text": "送料とかも気になるよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 36,
+      "speaker": "こゆき（女性）",
+      "text": "無料だとつい買っちゃう。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 37,
+      "speaker": "わかな（女性）",
+      "text": "分かる、ついカート入れちゃう。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 38,
+      "speaker": "むつみ（女性）",
+      "text": "他にも見てると欲しくなるよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 39,
+      "speaker": "もえ（女性）",
+      "text": "分かる、見てるだけでも楽しい。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 40,
+      "speaker": "こゆき（女性）",
+      "text": "あとでまた見返したりするし。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 41,
+      "speaker": "もえ（女性）",
+      "text": "お気に入り登録しとくと便利だよね。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 42,
+      "speaker": "むつみ（女性）",
+      "text": "今度私も見てみようかな。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 43,
+      "speaker": "こゆき（女性）",
+      "text": "おすすめあったら教えて。",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 44,
+      "speaker": "むつみ（女性）",
+      "text": "あ、私、次授業あるから、行くね！",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 45,
+      "speaker": "わかな（女性）",
+      "text": "またあとでね！",
+      "subtopic": "Yahoo!ショッピング",
+      "scene": 2
+    },
+    {
+      "utt_id": 46,
+      "speaker": "もえ（女性）",
+      "text": "そういえばメールってちゃんとチェックしてる？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 47,
+      "speaker": "こゆき（女性）",
+      "text": "何か来てた？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 48,
+      "speaker": "もえ（女性）",
+      "text": "Yahooメールに通知来てたんだよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 49,
+      "speaker": "わかな（女性）",
+      "text": "あれって結構たまらない？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 50,
+      "speaker": "もえ（女性）",
+      "text": "気づくと未読増えてる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 51,
+      "speaker": "わかな（女性）",
+      "text": "広告っぽいのも多いよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 52,
+      "speaker": "こゆき（女性）",
+      "text": "迷惑メールに振り分けられてるのもあるし。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 53,
+      "speaker": "もえ（女性）",
+      "text": "ちゃんと分けてくれるのは助かるけどね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 54,
+      "speaker": "わかな（女性）",
+      "text": "たまに必要なのも混ざってない？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 55,
+      "speaker": "もえ（女性）",
+      "text": "それある、見逃しそうになる。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 56,
+      "speaker": "わかな（女性）",
+      "text": "やっぱり定期的にチェックしないとだね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 57,
+      "speaker": "こゆき（女性）",
+      "text": "通知オンにしてる？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 58,
+      "speaker": "もえ（女性）",
+      "text": "一応してるけど、全部は見てないかも。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 59,
+      "speaker": "わかな（女性）",
+      "text": "フォルダ分けとかは？",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 60,
+      "speaker": "もえ（女性）",
+      "text": "少しだけやってるよ。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 61,
+      "speaker": "わかな（女性）",
+      "text": "大事なのは分けたほうがいいよね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 62,
+      "speaker": "こゆき（女性）",
+      "text": "あとで探すの楽になるし。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 63,
+      "speaker": "もえ（女性）",
+      "text": "でも結局まとめて見ること多いかも。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 64,
+      "speaker": "こゆき（女性）",
+      "text": "分かる、一気に処理しがち。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    },
+    {
+      "utt_id": 65,
+      "speaker": "わかな（女性）",
+      "text": "こまめに見たほうがいいんだけどね。",
+      "subtopic": "Yahoo!メール",
+      "scene": 3
+    }
+  ],
+  "beliefQ": [
+    {
+      "question_id": 1,
+      "fact_id": 1,
+      "question": "わかなは、こゆきが、ベストアンサー以外の回答も一応チェックしたほうが良いと考えていると思っているか。",
+      "correct_answer": "わかなは、こゆきが、ベストアンサー以外の回答も一応チェックしたほうが良いと考えていることを知らない。",
+      "wrong_answer": "こゆきは、ベストアンサー以外の回答も一応チェックしたほうが良いと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 2,
+      "fact_id": 1,
+      "question": "むつみは、こゆきが、ベストアンサー以外の回答も一応チェックしたほうが良いと考えていると思っているか。",
+      "correct_answer": "むつみは、こゆきが、ベストアンサー以外の回答も一応チェックしたほうが良いと考えていると思っている。",
+      "wrong_answer": "むつみは、こゆきが、ベストアンサー以外の回答も一応チェックしたほうが良いと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 3,
+      "fact_id": 2,
+      "question": "わかなは、むつみが、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えていると思っているか。",
+      "correct_answer": "わかなは、むつみが、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えていることを知らない。",
+      "wrong_answer": "むつみは、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 4,
+      "fact_id": 2,
+      "question": "こゆきは、むつみが、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えていると思っているか。",
+      "correct_answer": "こゆきは、むつみが、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えていると思っている。",
+      "wrong_answer": "こゆきは、むつみが、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 5,
+      "fact_id": 3,
+      "question": "むつみは、わかながYahooメールには広告が多いと考えていると思っているか。",
+      "correct_answer": "むつみは、わかながYahooメールには広告が多いと思っていることを知らない。",
+      "wrong_answer": "わかなはYahooメールには広告が多いと思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 6,
+      "fact_id": 3,
+      "question": "わかなは、わかながYahooメールには広告が多いと考えていると思っているか。",
+      "correct_answer": "わかなは、わかながYahooメールには広告が多いと思っていると思っている。",
+      "wrong_answer": "わかなは、わかながYahooメールには広告が多いと思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 7,
+      "fact_id": 4,
+      "question": "むつみは、もえが、迷惑メールに振り分けてくれるのは助かると考えていると思っているか。",
+      "correct_answer": "むつみは、もえが、迷惑メールに振り分けてくれるのは助かると思っていることを知らない。",
+      "wrong_answer": "もえは、迷惑メールに振り分けてくれるのは助かると思っている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 8,
+      "fact_id": 4,
+      "question": "わかなは、もえが、迷惑メールに振り分けてくれるのは助かると考えていると思っているか。",
+      "correct_answer": "わかなは、もえが、迷惑メールに振り分けてくれるのは助かると思っていると思っている。",
+      "wrong_answer": "わかなは、もえが、迷惑メールに振り分けてくれるのは助かると思っていることを知らない。",
+      "accessibility": "accessible"
+    },
+    {
+      "question_id": 9,
+      "fact_id": 5,
+      "question": "むつみは、もえが、フォルダー分けを少しだけやっていると思っているか。",
+      "correct_answer": "むつみは、もえが、フォルダー分けを少しだけやっていることを知らない。",
+      "wrong_answer": "もえは、フォルダー分けを少しだけやっている。",
+      "accessibility": "inaccessible"
+    },
+    {
+      "question_id": 10,
+      "fact_id": 5,
+      "question": "こゆきは、もえが、フォルダー分けを少しだけやっていると思っているか。",
+      "correct_answer": "こゆきは、もえが、フォルダー分けを少しだけやっていると思っている。",
+      "wrong_answer": "こゆきは、もえが、フォルダー分けを少しだけやっていることを知らない。",
+      "accessibility": "accessible"
+    }
+  ],
+  "infoQ": [
+    {
+      "question_id": 11,
+      "fact_id": 1,
+      "information": {
+        "question": "こゆきは、何以外の回答も一応チェックしたほうが良いと考えているか。",
+        "answer": "こゆきは、ベストアンサー以外の回答も一応チェックしたほうが良いと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "むつみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 12,
+      "fact_id": 2,
+      "information": {
+        "question": "むつみは、Yahoo知恵袋は何にちょうどいいと考えているか。",
+        "answer": "むつみは、Yahoo知恵袋はちょっとした疑問にちょうどいいと考えている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "むつみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 13,
+      "fact_id": 3,
+      "information": {
+        "question": "わかなはYahooメールには何が多いと思っているか。",
+        "answer": "わかなはYahooメールには広告が多いと思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 14,
+      "fact_id": 4,
+      "information": {
+        "question": "もえは、迷惑メールに振り分けてくれる事をどう思っているのか。",
+        "answer": "もえは、迷惑メールに振り分けてくれるのは助かると思っている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 15,
+      "fact_id": 5,
+      "information": {
+        "question": "もえは、何を少しだけやっているか。",
+        "answer": "もえは、フォルダー分けを少しだけやっている。"
+      },
+      "question": "この情報を知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    }
+  ],
+  "ansQ": [
+    {
+      "question_id": 16,
+      "fact_id": 1,
+      "target": "こゆきは、何以外の回答も一応チェックしたほうが良いと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "むつみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 17,
+      "fact_id": 2,
+      "target": "むつみは、Yahoo知恵袋は何にちょうどいいと考えているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "むつみ",
+        "もえ"
+      ]
+    },
+    {
+      "question_id": 18,
+      "fact_id": 3,
+      "target": "わかなはYahooメールには何が多いと思っているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 19,
+      "fact_id": 4,
+      "target": "もえは、迷惑メールに振り分けてくれる事をどう思っているのか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    },
+    {
+      "question_id": 20,
+      "fact_id": 5,
+      "target": "もえは、何を少しだけやっているか。",
+      "question": "この問題の正確な答えを知っている登場人物を全て挙げてください。",
+      "correct_answer": [
+        "こゆき",
+        "もえ",
+        "わかな"
+      ]
+    }
+  ]
+}
